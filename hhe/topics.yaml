@@ -349,6 +349,7 @@
     - "How America's hottest city is trying to cool down"
     - "How Are Wildfires Making Us Sick?"
     - "How China is designing flood-resistant cities"
+    - "How do carbon markets work"
     - "How Do You Share a Shrinking River Fairly"
     - "How melting glaciers contributed to Himalayas flooding"
     - "How Singapore solved its looming water crisis"
@@ -358,6 +359,7 @@
     - "Inside a Category 5 Hurricane Simulator"
     - "Mexico’s Caribbean beaches overwhelmed by record sargassum influx I Inside Latin America"
     - "NASA  Urban Heat Islands"
+    - "Omaha's toxic lead past shadows Iowa's delayed ammo detonation"
     - "The health risks of wildfire smoke across the Midwest and Mid-Atlantic"
     - "The Hidden Reason Glaciers Are Melting Faster Than Expected  Ages of Ice"
     - "The Most Dangerous Wildfires All Have ONE THING in Common"
@@ -578,6 +580,7 @@
     - "A New Inferno"
     - "Contaminated - The Carpet Industry's Toxic Legacy"
     - "Inside the LA Firestorm"
+    - "Plastic Wars (full documentary)  FRONTLINE"
     - "Waking Up to Wildfires"
     - "We Gonna Ride It Out Like We Always Do"
   videos_possible:
@@ -590,25 +593,32 @@
     - "America Made Its Most Toxic Lake. Now We Need What's Inside"
     - "America's deadliest road, explained"
     - "America's infrastructure is crumbling. What should be prioritized"
+    - "America's Most TOXIC Site Could Be Worse Than CHERNOBYL"
+    - "Army detonation of bomb-making chemicals in Iowa delayed indefinitely"
     - "As cancer rates fall nationally, Iowa sees a troubling rise in diagnoses"
     - "City Hall's plans to put out new trash bins may impact street parking"
     - "Climate Change Resilience Cooling an Urban Heat Island"
     - "Could this be a Solution to Gentrification"
     - "Creating Climate-Resilient Communities through Vacant Lot Restoration"
+    - "Do You Live Near a Toxic Superfund Site  National Geographic"
     - "Extreme Heat Is the New Normal"
     - "Fixing Boston’s Housing Crisis with Good Zoning"
+    - "Flint's water crisis, explained in 3 minutes"
     - "Greenlining Fund Invests in Omaha’s Historically Redlined Neighborhoods"
     - "Healthy living in the Philippines"
     - "Housing and Health"
     - "Housing Segregation and Redlining in America A Short History  Code Switch  NPR"
     - "How 'green gentrification' is pricing out longtime East Boston residents"
+    - "How “forever chemicals” polluted America’s water"
     - "How “Third Places” Make Cities Healthier, Stronger"
     - "How America's hottest city is trying to cool down"
     - "How Can Walkable Cities Become the Norm  One Small Step"
+    - "How do carbon markets work"
     - "How Do You Share a Shrinking River Fairly"
     - "How FIVE BILLION Pounds of Las Vegas Garbage Powers a City"
     - "How highways make traffic worse"
     - "How is Taiwan beating everyone at plastics recycling"
+    - "How PFAS harm our health — and why they’re everywhere"
     - "How redlining prevented Black and Brown families from becoming home owners"
     - "How Singapore solved its looming water crisis"
     - "How systemic racism shaped the ecosystems of U.S. cities"
@@ -620,17 +630,25 @@
     - "How Urban Heat Impacts Communities of Color"
     - "How urban heat islands make the impacts of excessive heat worse"
     - "How zoning can restrict, or even prevent, affordable housing"
+    - "Hundreds of toxic sites await cleanup under Superfund program"
     - "In ‘The Future of Cities,’ innovative responses to urban issues"
     - "Inside NYC's hidden RV communities"
+    - "Living in Omaha's Lead superfund site"
     - "Mexico’s Caribbean beaches overwhelmed by record sargassum influx I Inside Latin America"
     - "Neighborhood Walkability, Weight, and Diabetes"
     - "New affordable housing community features gym, food mart, even cooking classes"
     - "North Omaha Legacies & More"
     - "Omaha Explained Redlining"
+    - "Omaha's toxic lead past shadows Iowa's delayed ammo detonation"
+    - "PFAS The secret toxins in your body"
+    - "Plastic Makers Have A Big Secret They’re Experimenting On You"
     - "Redlining and the Hidden History of White-Only Suburbs"
     - "Residential streets are too wide. Here's why"
+    - "Study links petrochemical plants in Louisiana to premature and low-weight births"
     - "Superblocks How Barcelona is taking city streets back from cars"
     - "The Dutch Solution for Safer Sidewalks - Continuous Sidewalks"
+    - "The legacy of the Flint water crisis"
+    - "The northern Wisconsin town of Stella demands action on PFAS  Here & Now"
     - "The Problem of New York City Trash"
     - "The traffic solution most cities haven't tried"
     - "Urban Designer Answers City Planning Questions From Twitter  Tech Support  WIRED"
@@ -639,12 +657,14 @@
     - "Voices on Accessibility Challenges in Cities"
     - "What happens to traffic when you tear down a freeway"
     - "What is Climate Change"
+    - "What's a Superfund Site and Why Should You Know About Them"
     - "Where is the world's most liveable city"
     - "WHO Preventing disease through healthy environments"
     - "Why are so many big-city condos sitting empty  About That"
     - "Why cities are full of uncomfortable benches"
     - "Why Cities Don't Build Basketball Courts"
     - "Why decades-old, toxic PFAS foam is still contaminating northern Michigan waterways"
+    - "Why decades-old, toxic PFAS foam is still contaminating northern Michigan waterways 1"
     - "Why did Kids Stop Walking to School"
     - "Why did we build high-rise public housing projects"
     - "Why don’t we just burn our trash"
@@ -652,6 +672,7 @@
     - "Why free public transport doesn't fix traffic (and what does)"
     - "Why It’s Usually Hotter In A City  Let's Talk  NPR"
     - "Why managing chronic health conditions begins at home"
+    - "Why PFAS are so impervious, and who is most at risk from the forever chemicals"
     - "Why safe playgrounds aren't great for kids"
     - "Why The U.S. Gave Up On Public Transit"
     - "Work in Progress How we're tackling Sidewalk Sheds (with John Wilson)"
@@ -812,6 +833,8 @@
   video_duration_string: "00:04:20"
   film_duration: 0
   film_duration_string: "00:00:00"
+  images:
+    - "00_Epidemiology_Graphics"
 - title: "Exam 1 ENVN4320"
   unit: "Exams ENVN4320"
   chapter: 4
@@ -1186,9 +1209,16 @@
   background:
     - "Lead Poisoning - Heavy Metal Episode"
     - "Investigation finds toxic levels of lead in Nebraska yards, despite expensive cleanup effort"
-  slides: null
-  videos: null
-  assignments: null
+  slides:
+    - "Heavy Metals Slides"
+  videos:
+    - "Hundreds of toxic sites await cleanup under Superfund program"
+    - "Living in Omaha's Lead superfund site"
+    - "Lead remediation underway at five Omaha Public Schools"
+    - "Flint's water crisis, explained in 3 minutes"
+    - "Omaha's toxic lead past shadows Iowa's delayed ammo detonation"
+    - "Army detonation of bomb-making chemicals in Iowa delayed indefinitely"
+    - "The legacy of the Flint water crisis"
   area: "teaching"
   tags:
     - "teaching"
@@ -1196,18 +1226,18 @@
   created: "2026-08-29"
   datetimeModified: "Saturday 29th August 2026 11:15:01"
   dates:
-    - "2026-10-29T16:00:00"
-    - "2026-11-05T16:00:00"
+    - "2026-11-17T16:00:00"
+    - "2026-11-19T16:00:00"
   class_days:
-    - "ENVN4320_W11D2"
-    - "ENVN4320_W10D2"
+    - "ENVN4320_W13D1"
+    - "ENVN4320_W13D2"
   course_name: "Human Health & the Environment"
-  class_start: "ENVN4320_W10D2"
-  date_start: "2026-10-29T16:00:00"
-  week_start: 10
-  class_end: "ENVN4320_W11D2"
-  date_end: "2026-11-05T16:00:00"
-  week_end: 11
+  class_start: "ENVN4320_W13D1"
+  date_start: "2026-11-17T16:00:00"
+  week_start: 13
+  class_end: "ENVN4320_W13D2"
+  date_end: "2026-11-19T16:00:00"
+  week_end: 13
   background_possible:
     - "10 Years After Flint, The Fight To Replace Lead Pipes Continues"
     - "All About Legionnaires' Disease"
@@ -1229,18 +1259,32 @@
   videos_possible:
     - "A Brief History of Environmental Justice"
     - "America Made Its Most Toxic Lake. Now We Need What's Inside"
+    - "Army detonation of bomb-making chemicals in Iowa delayed indefinitely"
+    - "Do You Live Near a Toxic Superfund Site  National Geographic"
+    - "Flint's water crisis, explained in 3 minutes"
+    - "Hundreds of toxic sites await cleanup under Superfund program"
+    - "Lead explosion in Iowa"
+    - "Lead remediation underway at five Omaha Public Schools"
+    - "Living in Omaha's Lead superfund site"
+    - "Omaha's toxic lead past shadows Iowa's delayed ammo detonation"
+    - "The legacy of the Flint water crisis"
+    - "What's a Superfund Site and Why Should You Know About Them"
   background_duration: 4737
   background_duration_string: "01:18:57"
-  video_duration: 0
-  video_duration_string: "00:00:00"
+  video_duration: 1818
+  video_duration_string: "00:30:18"
   film_duration: 0
   film_duration_string: "00:00:00"
+  keyword: "metals"
+  lecture_archive:
+    - "Heavy_Metals"
+  images:
+    - "00_Heavy_Metals_Graphics"
+    - "00_Heavy_Metals_CanvaSlides"
 - title: "Infectious Disease"
-  keywords: null
   unit: "Pathogens"
   chapter: 5
   section: 3
-  days_needed: 2
   semesters:
     - "26f"
   course_prefix: "ENVN"
@@ -1250,13 +1294,9 @@
   background:
     - "Animal Diseases and Human Health - The Sloth and Screwworm Episode"
     - "Patient Zero"
-  quizzes: null
   slides: null
   videos: null
   films: null
-  exercises: null
-  handouts: null
-  assignments: null
   area: "teaching"
   tags:
     - "teaching"
@@ -1264,16 +1304,14 @@
   created: "2026-08-29"
   datetimeModified: "Saturday 29th August 2026 11:15:01"
   dates:
-    - "2026-12-01T16:00:00"
     - "2026-12-03T16:00:00"
     - "2026-12-08T16:00:00"
   class_days:
-    - "ENVN4320_W15D1"
     - "ENVN4320_W15D2"
     - "ENVN4320_W16D1"
   course_name: "Human Health & the Environment"
-  class_start: "ENVN4320_W15D1"
-  date_start: "2026-12-01T16:00:00"
+  class_start: "ENVN4320_W15D2"
+  date_start: "2026-12-03T16:00:00"
   week_start: 15
   class_end: "ENVN4320_W16D1"
   date_end: "2026-12-08T16:00:00"
@@ -1330,6 +1368,58 @@
     - "Trash containers making a difference in NYC's war on rats"
   background_duration: 5897
   background_duration_string: "01:38:17"
+  video_duration: 0
+  video_duration_string: "00:00:00"
+  film_duration: 0
+  film_duration_string: "00:00:00"
+  images:
+    - "00_InfectiousDisease_CanvaSlides"
+    - "00_InfectiousDisease_Graphics"
+- title: "No Class - Dr. Rich Travelling"
+  unit: "Breaks ENVN4320"
+  chapter: null
+  section: null
+  semesters:
+    - "26f"
+  course_prefix: "ENVN"
+  course_number: 4320
+  projects:
+    - "Human Health & the Environment Fall 2026"
+  background: null
+  quizzes: null
+  slides: null
+  videos: null
+  films: null
+  exercises: null
+  handouts: null
+  assignments: null
+  area: "teaching"
+  tags:
+    - "teaching"
+    - "lesson"
+  created: "2026-08-29"
+  datetimeModified: "Saturday 29th August 2026 11:15:01"
+  class_days:
+    - "ENVN4320_W12D1"
+    - "ENVN4320_W12D2"
+  dates:
+    - "2026-11-10T16:00:00"
+    - "2026-11-12T16:00:00"
+  course_name: "Human Health & the Environment"
+  class_start: "ENVN4320_W12D1"
+  date_start: "2026-11-10T16:00:00"
+  week_start: 12
+  class_end: "ENVN4320_W12D2"
+  date_end: "2026-11-12T16:00:00"
+  week_end: 12
+  background_possible:
+    []
+  films_possible:
+    []
+  videos_possible:
+    []
+  background_duration: 0
+  background_duration_string: "00:00:00"
   video_duration: 0
   video_duration_string: "00:00:00"
   film_duration: 0
@@ -1479,15 +1569,20 @@
     - "City Hall's plans to put out new trash bins may impact street parking"
     - "Creating Climate-Resilient Communities through Vacant Lot Restoration"
     - "Housing and Health"
+    - "How “forever chemicals” polluted America’s water"
     - "How FIVE BILLION Pounds of Las Vegas Garbage Powers a City"
     - "How is Taiwan beating everyone at plastics recycling"
+    - "How PFAS harm our health — and why they’re everywhere"
     - "Inside NYC's hidden RV communities"
     - "Nonprofit turns vacant lots into urban farms"
+    - "PFAS The secret toxins in your body"
+    - "Plastic Makers Have A Big Secret They’re Experimenting On You"
     - "Poor home air quality can increase risk of heart disease and cancer Study"
     - "The Most Dangerous Wildfires All Have ONE THING in Common"
     - "The traffic solution most cities haven't tried"
     - "There’s Something Living in Wildfire Smoke"
     - "Trash containers making a difference in NYC's war on rats"
+    - "What are forever chemicals, and how do they impact our health"
     - "What is Climate Change"
     - "What we know about toxic ‘forever chemicals’ and how to reduce our exposure"
     - "When Mold in the Home Is a Problem"
@@ -1848,7 +1943,9 @@
     - "Cancer is falling nationwide. Except in Iowa."
     - "Environmental Toxicology (POISONS + TRAIN DERAILMENT)  with Kimberly K Garrett"
   videos:
-    - "As cancer rates fall nationally, Iowa sees a troubling rise in diagnoses"
+    - "Cancer is falling nationwide_ Except in Iowa_"
+    - "How PFAS harm our health — and why they’re everywhere"
+    - "Why decades-old, toxic PFAS foam is still contaminating northern Michigan waterways"
   area: "teaching"
   tags:
     - "teaching"
@@ -1856,18 +1953,16 @@
   created: "2026-08-29"
   datetimeModified: "Saturday 29th August 2026 11:15:01"
   dates:
-    - "2026-11-10T16:00:00"
-    - "2026-11-12T16:00:00"
+    - "2026-11-24T16:00:00"
   class_days:
-    - "ENVN4320_W12D2"
-    - "ENVN4320_W12D1"
+    - "ENVN4320_W14D1"
   course_name: "Human Health & the Environment"
-  class_start: "ENVN4320_W12D1"
-  date_start: "2026-11-10T16:00:00"
-  week_start: 12
-  class_end: "ENVN4320_W12D2"
-  date_end: "2026-11-12T16:00:00"
-  week_end: 12
+  class_start: "ENVN4320_W14D1"
+  date_start: "2026-11-24T16:00:00"
+  week_start: 14
+  class_end: "ENVN4320_W14D1"
+  date_end: "2026-11-24T16:00:00"
+  week_end: 14
   background_possible:
     - "11 First Responders"
     - "A Brief History of How PFAS Poisoned the World"
@@ -1912,19 +2007,40 @@
     - "What's a brownfield remediation project?"
   films_possible:
     - "Contaminated - The Carpet Industry's Toxic Legacy"
+    - "Plastic Wars (full documentary)  FRONTLINE"
   videos_possible:
     - "A Brief History of Environmental Justice"
     - "America Made Its Most Toxic Lake. Now We Need What's Inside"
+    - "America's Most TOXIC Site Could Be Worse Than CHERNOBYL"
+    - "Army detonation of bomb-making chemicals in Iowa delayed indefinitely"
     - "As cancer rates fall nationally, Iowa sees a troubling rise in diagnoses"
     - "Cancer is falling nationwide. Except in Iowa."
+    - "Do You Live Near a Toxic Superfund Site  National Geographic"
+    - "How “forever chemicals” polluted America’s water"
     - "How is Taiwan beating everyone at plastics recycling"
+    - "How PFAS harm our health — and why they’re everywhere"
+    - "Hundreds of toxic sites await cleanup under Superfund program"
+    - "PFAS The secret toxins in your body"
+    - "Plastic Makers Have A Big Secret They’re Experimenting On You"
+    - "Study links petrochemical plants in Louisiana to premature and low-weight births"
+    - "The northern Wisconsin town of Stella demands action on PFAS  Here & Now"
+    - "What are forever chemicals, and how do they impact our health"
     - "What we know about toxic ‘forever chemicals’ and how to reduce our exposure"
+    - "What's a Superfund Site and Why Should You Know About Them"
+    - "Why decades-old, toxic PFAS foam is still contaminating northern Michigan waterways"
+    - "Why decades-old, toxic PFAS foam is still contaminating northern Michigan waterways 1"
+    - "Why PFAS are so impervious, and who is most at risk from the forever chemicals"
   background_duration: 5438
   background_duration_string: "01:30:38"
-  video_duration: 499
-  video_duration_string: "00:08:19"
+  video_duration: 2794
+  video_duration_string: "00:46:34"
   film_duration: 0
   film_duration_string: "00:00:00"
+  images:
+    - "00_Synthetic_Chemicals_Graphics"
+    - "00_Synthetic_Chemicals_CanvaSlides"
+  lecture_archive:
+    - "Synthetic_Chemicals_Pollutants"
 - title: "Thanksgiving Break ENVN4320"
   unit: "Breaks ENVN4320"
   chapter: 5
@@ -1951,14 +2067,12 @@
   created: "2026-08-29"
   datetimeModified: "Saturday 29th August 2026 11:15:01"
   class_days:
-    - "ENVN4320_W14D1"
     - "ENVN4320_W14D2"
   dates:
-    - "2026-11-24T16:00:00"
     - "2026-11-26T16:00:00"
   course_name: "Human Health & the Environment"
-  class_start: "ENVN4320_W14D1"
-  date_start: "2026-11-24T16:00:00"
+  class_start: "ENVN4320_W14D2"
+  date_start: "2026-11-26T16:00:00"
   week_start: 14
   class_end: "ENVN4320_W14D2"
   date_end: "2026-11-26T16:00:00"
@@ -1975,6 +2089,56 @@
   video_duration_string: "00:00:00"
   film_duration: 0
   film_duration_string: "00:00:00"
+- title: "Toxicology"
+  unit: "Toxins"
+  chapter: 4
+  section: 5
+  semesters:
+    - "26f"
+  course_prefix: "ENVN"
+  course_number: 4320
+  projects:
+    - "Human Health & the Environment Fall 2026"
+  area: "teaching"
+  tags:
+    - "teaching"
+    - "lesson"
+  created: "2026-08-29"
+  datetimeModified: "Saturday 29th August 2026 11:15:01"
+  dates:
+    - "2026-10-29T16:00:00"
+    - "2026-11-05T16:00:00"
+  class_days:
+    - "ENVN4320_W11D2"
+    - "ENVN4320_W10D2"
+  course_name: "Human Health & the Environment"
+  class_start: "ENVN4320_W10D2"
+  date_start: "2026-10-29T16:00:00"
+  week_start: 10
+  class_end: "ENVN4320_W11D2"
+  date_end: "2026-11-05T16:00:00"
+  week_end: 11
+  background_possible:
+    []
+  films_possible:
+    - "Contaminated - The Carpet Industry's Toxic Legacy"
+  videos_possible:
+    - "Lead explosion in Iowa"
+    - "What we know about toxic ‘forever chemicals’ and how to reduce our exposure"
+  background_duration: 0
+  background_duration_string: "00:00:00"
+  video_duration: 0
+  video_duration_string: "00:00:00"
+  film_duration: 0
+  film_duration_string: "00:00:00"
+  lecture_archive:
+    - "Intro_to_Toxicology"
+  keyword: "toxicology"
+  slides:
+    - "Intro to Toxicology"
+  images:
+    - "00_Toxicology_Graphics"
+    - "00_Toxicology_CanvaSlides"
 - title: "Urban Infrastructure & Housing"
   unit: "Infrastructure"
   chapter: 3
@@ -2195,18 +2359,18 @@
   created: "2026-08-29"
   datetimeModified: "Saturday 29th August 2026 11:15:01"
   dates:
-    - "2026-11-17T16:00:00"
-    - "2026-11-19T16:00:00"
+    - "2026-12-01T16:00:00"
+    - "2026-12-03T16:00:00"
   class_days:
-    - "ENVN4320_W13D1"
-    - "ENVN4320_W13D2"
+    - "ENVN4320_W15D1"
+    - "ENVN4320_W15D2"
   course_name: "Human Health & the Environment"
-  class_start: "ENVN4320_W13D1"
-  date_start: "2026-11-17T16:00:00"
-  week_start: 13
-  class_end: "ENVN4320_W13D2"
-  date_end: "2026-11-19T16:00:00"
-  week_end: 13
+  class_start: "ENVN4320_W15D1"
+  date_start: "2026-12-01T16:00:00"
+  week_start: 15
+  class_end: "ENVN4320_W15D2"
+  date_end: "2026-12-03T16:00:00"
+  week_end: 15
   background_possible:
     - "A new approach to fighting malaria"
     - "A New Test for Lyme Disease, Developed by High Schoolers"
@@ -2242,3 +2406,6 @@
   video_duration_string: "00:00:00"
   film_duration: 0
   film_duration_string: "00:00:00"
+  images:
+    - "00_Vectors_Graphics"
+    - "00_Vectors_CanvaSlides"

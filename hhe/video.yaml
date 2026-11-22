@@ -352,68 +352,65 @@
   profile: "video"
   attachments:
     []
-- title: "As cancer rates fall nationally, Iowa sees a troubling rise in diagnoses"
-  video: "https://www.pbs.org/newshour/show/as-cancer-rates-fall-nationally-iowa-sees-a-troubling-rise-in-diagnoses"
-  description: "For years, national conversations about cancer have often focused on the so-called “Cancer Alley” in the Deep South or Appalachian states with high smoking rates. But recently, a different state has grabbed headlines. Iowa has the second-highest"
-  duration_string: "00:08:19"
-  creator: "Fred de Sam Lazaro, Sam Lane, Simeon Lancaster"
-  published_at: "2026-06-16"
-  cover: "https://d3i6fh83elv35t.cloudfront.net/static/2026/06/CancerontheRise-1024x576.jpg"
-  embed: "https://player.pbs.org/viralplayer/3111589187"
+- title: "Army detonation of bomb-making chemicals in Iowa delayed indefinitely"
+  video: "https://www.youtube.com/watch?v=xAQdGPV9HOc"
+  description: "A federal appeals court decided to delay a detonation of several tons of bomb-making chemicals in Iowa indefinitely. This comes after an outpouring of public concern that a cloud of lead dust could ca"
+  duration_string: "00:02:58"
+  duration: "178"
+  creator: "NBC News"
+  author: "NBC News"
+  published_at: "2026-11-20"
+  released: "2026-11-20"
+  cover: "https://i.ytimg.com/vi/xAQdGPV9HOc/maxresdefault.jpg"
+  embed: "https://www.youtube.com/embed/xAQdGPV9HOc"
   course_prefix: "ENVN"
-  course_number: "4130"
+  course_number: "4320"
   projects:
     - "Human Health & the Environment Fall 2026"
   topics_possible:
-    - "Agricultural Pollution"
-    - "Synthetic Chemicals & Pollutants"
+    - "Heavy Metals"
     - "Environmental Justice"
-  genre: "Health"
-  source: "PBS News"
+    - "Synthetic Chemicals & Pollutants"
+  genre: "News & Politics"
+  source: "YouTube"
   tags:
     - "teaching"
     - "resource"
     - "video"
-    - "segment"
-    - "cancer"
-    - "health"
-    - "iowa"
-    - "science"
   area: "teaching"
   aspect_ratio: "16 / 9"
-  mx-uid: "diagnoses20261025"
+  mx-uid: "xAQdGPV9HOc"
   type: "video"
-  image: "![As cancer rates fall nationally, Iowa sees a troubling rise in diagnoses](https://d3i6fh83elv35t.cloudfront.net/static/2026/06/CancerontheRise-1024x576.jpg)"
-  duration: 499
-  authors: "Fred de Sam Lazaro, Sam Lane, Simeon Lancaster"
-  series: "Fred de Sam Lazaro, Sam Lane, Simeon Lancaster"
-  author_first: "Lazaro"
-  author_last: "Lancaster"
-  author_display: "Fred de Sam Lazaro, Sam Lane, Simeon Lancaster"
-  published: "2026-06-16T00:00:00.000Z"
-  released: "2026-06-16"
+  image: "![Army detonation of bomb-making chemicals in Iowa delayed indefinitely](https://i.ytimg.com/vi/xAQdGPV9HOc/maxresdefault.jpg)"
+  authors: "NBC News"
+  series: "NBC News"
+  author_first: "News"
+  author_last: "News"
+  author_display: "NBC News"
+  published: "2026-11-20T00:00:00.000Z"
   year: 2026
   assigned: true
   themes_possible:
     - "Toxins"
     - "Introduction"
   class_days:
-    - "ENVN4320_W12D2"
-    - "ENVN4320_W12D1"
+    - "ENVN4320_W13D1"
+    - "ENVN4320_W13D2"
   topics:
-    - "Synthetic Chemicals & Pollutants"
+    - "Heavy Metals"
   themes:
     - "Toxins"
   dates:
-    - "2026-11-10T16:00:00"
-    - "2026-11-12T16:00:00"
+    - "2026-11-17T16:00:00"
+    - "2026-11-19T16:00:00"
+  course_name: "Human Health & the Environment"
   profile: "video"
   attachments:
     []
 - title: "Cancer is falling nationwide. Except in Iowa.  The Excerpt"
   video: "https://www.youtube.com/watch?v=_M3fSyDr_Yw&list=PLlvHlI3rc2tOumBquZBOeyXQ_AUY2tzfc&index=18"
   description: "Cancer rates are declining across most of the United States. But Iowa is moving in the opposite direction. Iowa now has one of the nation's highest cancer incidence rates and is one of only three stat"
-  duration_string: "[\"11:22\",\"11:22\"]"
+  duration_string: "11:22"
   creator: "USA TODAY"
   author: "USA TODAY"
   published_at: "2026-10-01"
@@ -451,16 +448,72 @@
   classes_assigned:
     - class_day: "ENVN4320_W12D1"
       date: "2026-11-10T16:00:00"
+    - class_day: "ENVN4320_W14D1"
+      date: "2026-11-24T16:00:00"
   topics:
     - "Synthetic Chemicals & Pollutants"
   themes:
     - "Toxins"
-  class_start: "ENVN4320_W12D1"
-  date_start: "2026-11-10T16:00:00"
-  week_start: 12
-  class_end: "ENVN4320_W12D1"
-  date_end: "2026-11-10T16:00:00"
-  week_end: 12
+  class_start: "ENVN4320_W14D1"
+  date_start: "2026-11-24T16:00:00"
+  week_start: 14
+  class_end: "ENVN4320_W14D1"
+  date_end: "2026-11-24T16:00:00"
+  week_end: 14
+  profile: "video"
+  attachments:
+    []
+- title: "Flint's water crisis, explained in 3 minutes"
+  video: "https://www.youtube.com/watch?v=NUSiLOwkrIw"
+  description: "Flint, Michigan, tried to save money on water. Now its children have lead poisoning. Joe Posner explains. For much more on Flint's water crisis: http://www.vox.com/energy-and-environment/2016/1/20/107"
+  duration_string: "00:03:37"
+  duration: "217"
+  creator: "Vox"
+  author: "Vox"
+  published_at: "2016-01-21"
+  released: "2016-01-21"
+  cover: "https://i.ytimg.com/vi/NUSiLOwkrIw/maxresdefault.jpg"
+  embed: "https://www.youtube.com/embed/NUSiLOwkrIw"
+  course_prefix: "ENVN"
+  course_number: "4320"
+  projects:
+    - "Human Health & the Environment Fall 2026"
+  topics_possible:
+    - "Environmental Justice"
+    - "Heavy Metals"
+  genre: "News & Politics"
+  source: "YouTube"
+  tags:
+    - "teaching"
+    - "resource"
+    - "video"
+  area: "teaching"
+  aspect_ratio: "16 / 9"
+  mx-uid: "NUSiLOwkrIw"
+  type: "video"
+  image: "![Flint's water crisis, explained in 3 minutes](https://i.ytimg.com/vi/NUSiLOwkrIw/maxresdefault.jpg)"
+  authors: "Vox"
+  series: "Vox"
+  author_first: "Vox"
+  author_last: "Vox"
+  author_display: "Vox"
+  published: "2016-01-21T00:00:00.000Z"
+  year: 2016
+  assigned: true
+  themes_possible:
+    - "Introduction"
+    - "Toxins"
+  class_days:
+    - "ENVN4320_W13D1"
+    - "ENVN4320_W13D2"
+  topics:
+    - "Heavy Metals"
+  themes:
+    - "Toxins"
+  dates:
+    - "2026-11-17T16:00:00"
+    - "2026-11-19T16:00:00"
+  course_name: "Human Health & the Environment"
   profile: "video"
   attachments:
     []
@@ -692,6 +745,60 @@
   profile: "video"
   attachments:
     []
+- title: "How PFAS harm our health — and why they’re everywhere"
+  video: "https://www.youtube.com/watch?v=VfYNGZJIlB4"
+  description: "What do non-stick pans, firefighting foam and many of our couches, carpets and cosmetics have in common? They’re all made with PFAS. The so-called forever chemicals helped spur innovation, but they’re"
+  duration_string: "00:26:47"
+  duration: "1607"
+  creator: "PBS NewsHour"
+  author: "PBS NewsHour"
+  published_at: "2026-01-30"
+  released: "2026-01-30"
+  cover: "https://i.ytimg.com/vi/VfYNGZJIlB4/maxresdefault.jpg"
+  embed: "https://www.youtube.com/embed/VfYNGZJIlB4"
+  course_prefix: "ENVN"
+  course_number: "4320"
+  projects:
+    - "Human Health & the Environment Fall 2026"
+  topics_possible:
+    - "Synthetic Chemicals & Pollutants"
+    - "Endocrine Disrupting Chemicals"
+    - "One Health"
+    - "Environmental Justice"
+  genre: "News & Politics"
+  source: "YouTube"
+  tags:
+    - "teaching"
+    - "resource"
+    - "video"
+  area: "teaching"
+  aspect_ratio: "16 / 9"
+  mx-uid: "VfYNGZJIlB4"
+  type: "video"
+  image: "![How PFAS harm our health — and why they’re everywhere](https://i.ytimg.com/vi/VfYNGZJIlB4/maxresdefault.jpg)"
+  authors: "PBS NewsHour"
+  series: "PBS NewsHour"
+  author_first: "NewsHour"
+  author_last: "NewsHour"
+  author_display: "PBS NewsHour"
+  published: "2026-01-30T00:00:00.000Z"
+  year: 2026
+  assigned: true
+  themes_possible:
+    - "Toxins"
+    - "Introduction"
+  class_days:
+    - "ENVN4320_W14D1"
+  topics:
+    - "Synthetic Chemicals & Pollutants"
+  themes:
+    - "Toxins"
+  dates:
+    - "2026-11-24T16:00:00"
+  course_name: "Human Health & the Environment"
+  profile: "video"
+  attachments:
+    []
 - title: "How systemic racism shaped the ecosystems of U.S. cities"
   video: "https://www.youtube.com/watch?v=_KfklILeNZg"
   description: "Historically Black and immigrant communities are more vulnerable to environmental stressorsRead the research: https://scim.ag/3nzjnQECreditsproducerMeagan Cantwellsupervising producerJoel Gol"
@@ -807,6 +914,61 @@
   profile: "video"
   attachments:
     []
+- title: "Hundreds of toxic sites await cleanup under Superfund program"
+  video: "https://www.youtube.com/watch?v=oA0zYfWomvY"
+  description: "In 1980, the Congress approved the Superfund program, generating money to clean up the country’s most hazardous toxic sites by imposing a tax on industries that polluted the most. Since 2000, the prog"
+  duration_string: "00:04:01"
+  duration: "241"
+  creator: "PBS NewsHour"
+  author: "PBS NewsHour"
+  published_at: "2018-08-05"
+  released: "2018-08-05"
+  cover: "https://i.ytimg.com/vi/oA0zYfWomvY/maxresdefault.jpg"
+  embed: "https://www.youtube.com/embed/oA0zYfWomvY"
+  course_prefix: "ENVN"
+  course_number: "4320"
+  projects:
+    - "Human Health & the Environment Fall 2026"
+  topics_possible:
+    - "Synthetic Chemicals & Pollutants"
+    - "Environmental Justice"
+    - "Heavy Metals"
+  genre: "News & Politics"
+  source: "YouTube"
+  tags:
+    - "teaching"
+    - "resource"
+    - "video"
+  area: "teaching"
+  aspect_ratio: "16 / 9"
+  mx-uid: "oA0zYfWomvY"
+  type: "video"
+  image: "![Hundreds of toxic sites await cleanup under Superfund program](https://i.ytimg.com/vi/oA0zYfWomvY/maxresdefault.jpg)"
+  authors: "PBS NewsHour"
+  series: "PBS NewsHour"
+  author_first: "NewsHour"
+  author_last: "NewsHour"
+  author_display: "PBS NewsHour"
+  published: "2018-08-05T00:00:00.000Z"
+  year: 2018
+  assigned: true
+  themes_possible:
+    - "Toxins"
+    - "Introduction"
+  class_days:
+    - "ENVN4320_W13D1"
+    - "ENVN4320_W13D2"
+  topics:
+    - "Heavy Metals"
+  themes:
+    - "Toxins"
+  dates:
+    - "2026-11-17T16:00:00"
+    - "2026-11-19T16:00:00"
+  course_name: "Human Health & the Environment"
+  profile: "video"
+  attachments:
+    []
 - title: "Inside a Category 5 Hurricane Simulator"
   video: "https://www.youtube.com/watch?v=g4SjaZb1AIM&t=603s"
   description: "SUBSCRIBE so you don’t miss a video! ►► http://bit.ly/iotbs_sub We’re on PATREON! Join the community https://www.patreon.com/itsokaytobesmart↓↓↓ More info and sources below ↓↓↓Hurricanes, typhoons"
@@ -857,6 +1019,112 @@
   author_first: "Smart"
   author_last: "Smart"
   author_display: "Be Smart"
+  profile: "video"
+  attachments:
+    []
+- title: "Lead remediation underway at five Omaha Public Schools"
+  video: "https://www.youtube.com/watch?v=AX4B3Xp1Ulw"
+  description: "Lead remediation got underway at five different Omaha Public Schools on Thursday evening.   For more Local News from WOWT:  https://www.wowt.com/ For more YouTube Content: https://www.youtube.co"
+  duration_string: "00:01:01"
+  duration: "61"
+  creator: "First Alert 6"
+  author: "First Alert 6"
+  published_at: "2023-10-26"
+  released: "2023-10-26"
+  cover: "https://i.ytimg.com/vi/AX4B3Xp1Ulw/maxresdefault.jpg"
+  embed: "https://www.youtube.com/embed/AX4B3Xp1Ulw"
+  course_prefix: "ENVN"
+  course_number: "4320"
+  projects:
+    - "Human Health & the Environment Fall 2026"
+  topics_possible:
+    - "Heavy Metals"
+  genre: "News & Politics"
+  source: "YouTube"
+  tags:
+    - "teaching"
+    - "resource"
+    - "video"
+  area: "teaching"
+  aspect_ratio: "16 / 9"
+  mx-uid: "AX4B3Xp1Ulw"
+  type: "video"
+  image: "![Lead remediation underway at five Omaha Public Schools](https://i.ytimg.com/vi/AX4B3Xp1Ulw/maxresdefault.jpg)"
+  authors: "First Alert 6"
+  series: "First Alert 6"
+  author_first: "6"
+  author_last: "6"
+  author_display: "First Alert 6"
+  published: "2023-10-26T00:00:00.000Z"
+  year: 2023
+  assigned: true
+  themes_possible:
+    - "Toxins"
+  class_days:
+    - "ENVN4320_W13D1"
+    - "ENVN4320_W13D2"
+  topics:
+    - "Heavy Metals"
+  themes:
+    - "Toxins"
+  dates:
+    - "2026-11-17T16:00:00"
+    - "2026-11-19T16:00:00"
+  course_name: "Human Health & the Environment"
+  profile: "video"
+  attachments:
+    []
+- title: "Living in Omaha's Lead superfund site"
+  video: "https://www.youtube.com/watch?v=lA654nkRO58"
+  description: "Living in Omaha's Lead superfund siteSubscribe to KETV on YouTube now for more: http://bit.ly/1emyaD5Get more Omaha news: http://www.ketv.comLike us: http://facebook.com/ketv7Follow us: http://t"
+  duration_string: "00:03:27"
+  duration: "207"
+  creator: "KETV NewsWatch 7"
+  author: "KETV NewsWatch 7"
+  published_at: "2019-11-13"
+  released: "2019-11-13"
+  cover: "https://i.ytimg.com/vi/lA654nkRO58/maxresdefault.jpg"
+  embed: "https://www.youtube.com/embed/lA654nkRO58"
+  course_prefix: "ENVN"
+  course_number: "4320"
+  projects:
+    - "Human Health & the Environment Fall 2026"
+  topics_possible:
+    - "Heavy Metals"
+    - "Environmental Justice"
+  genre: "News & Politics"
+  source: "YouTube"
+  tags:
+    - "teaching"
+    - "resource"
+    - "video"
+  area: "teaching"
+  aspect_ratio: "16 / 9"
+  mx-uid: "lA654nkRO58"
+  type: "video"
+  image: "![Living in Omaha's Lead superfund site](https://i.ytimg.com/vi/lA654nkRO58/maxresdefault.jpg)"
+  authors: "KETV NewsWatch 7"
+  series: "KETV NewsWatch 7"
+  author_first: "7"
+  author_last: "7"
+  author_display: "KETV NewsWatch 7"
+  published: "2019-11-13T00:00:00.000Z"
+  year: 2019
+  assigned: true
+  themes_possible:
+    - "Toxins"
+    - "Introduction"
+  class_days:
+    - "ENVN4320_W13D1"
+    - "ENVN4320_W13D2"
+  topics:
+    - "Heavy Metals"
+  themes:
+    - "Toxins"
+  dates:
+    - "2026-11-17T16:00:00"
+    - "2026-11-19T16:00:00"
+  course_name: "Human Health & the Environment"
   profile: "video"
   attachments:
     []
@@ -918,6 +1186,117 @@
     - "2026-10-13T16:00:00"
     - "2026-10-22T16:00:00"
     - "2026-10-27T16:00:00"
+  course_name: "Human Health & the Environment"
+  profile: "video"
+  attachments:
+    []
+- title: "Omaha's toxic lead past shadows Iowa's delayed ammo detonation"
+  video: "https://www.youtube.com/watch?v=N8IWGLuSbnA"
+  description: "From Omaha's decades-old Superfund site to southeast Iowa, health experts warn lead exposure can cause lifelong harm — and a judge has now delayed the Army's planned detonation over those fears."
+  duration_string: "00:02:04"
+  duration: "124"
+  creator: "KMTV 3 News Now"
+  author: "KMTV 3 News Now"
+  published_at: "2026-11-20"
+  released: "2026-11-20"
+  cover: "https://i.ytimg.com/vi/N8IWGLuSbnA/maxresdefault.jpg"
+  embed: "https://www.youtube.com/embed/N8IWGLuSbnA?si=-xVTk2T_SA5nrcHk"
+  course_prefix: "ENVN"
+  course_number: "4320"
+  projects:
+    - "Human Health & the Environment Fall 2026"
+  topics_possible:
+    - "Heavy Metals"
+    - "Environmental Justice"
+    - "Climate Change & Extreme Weather"
+    - "Healthy Housing"
+  genre: "News & Politics"
+  source: "YouTube"
+  tags:
+    - "teaching"
+    - "resource"
+    - "video"
+  area: "teaching"
+  aspect_ratio: "16 / 9"
+  mx-uid: "N8IWGLuSbnA"
+  type: "video"
+  image: "![Omaha's toxic lead past shadows Iowa's delayed ammo detonation](https://i.ytimg.com/vi/N8IWGLuSbnA/maxresdefault.jpg)"
+  authors: "KMTV 3 News Now"
+  series: "KMTV 3 News Now"
+  author_first: "Now"
+  author_last: "Now"
+  author_display: "KMTV 3 News Now"
+  published: "2026-11-20T00:00:00.000Z"
+  year: 2026
+  assigned: true
+  themes_possible:
+    - "Toxins"
+    - "Introduction"
+    - "Disasters"
+  class_days:
+    - "ENVN4320_W13D1"
+    - "ENVN4320_W13D2"
+  topics:
+    - "Heavy Metals"
+  themes:
+    - "Toxins"
+  dates:
+    - "2026-11-17T16:00:00"
+    - "2026-11-19T16:00:00"
+  course_name: "Human Health & the Environment"
+  profile: "video"
+  attachments:
+    []
+- title: "The legacy of the Flint water crisis"
+  video: "https://www.youtube.com/watch?v=GYiVHh4U4pE"
+  description: "Six years ago, lead seeped into the tap water in Flint, Michigan, while state and local officials said everything was fine. Now, the same doctor who proved something was wrong is taking the first comp"
+  duration_string: "00:13:10"
+  duration: "790"
+  creator: "60 Minutes"
+  author: "60 Minutes"
+  published_at: "2021-01-12"
+  released: "2021-01-12"
+  cover: "https://i.ytimg.com/vi/GYiVHh4U4pE/maxresdefault.jpg"
+  embed: "https://www.youtube.com/embed/GYiVHh4U4pE"
+  course_prefix: "ENVN"
+  course_number: "4320"
+  projects:
+    - "Human Health & the Environment Fall 2026"
+  topics_possible:
+    - "Environmental Justice"
+    - "Heavy Metals"
+  genre: "News & Politics"
+  source: "YouTube"
+  tags:
+    - "teaching"
+    - "resource"
+    - "video"
+  area: "teaching"
+  aspect_ratio: "16 / 9"
+  mx-uid: "GYiVHh4U4pE"
+  type: "video"
+  image: "![The legacy of the Flint water crisis](https://i.ytimg.com/vi/GYiVHh4U4pE/maxresdefault.jpg)"
+  authors: "60 Minutes"
+  series: "60 Minutes"
+  author_first: "Minutes"
+  author_last: "Minutes"
+  author_display: "60 Minutes"
+  published: "2021-01-12T00:00:00.000Z"
+  year: 2021
+  assigned: true
+  themes_possible:
+    - "Introduction"
+    - "Toxins"
+  class_days:
+    - "ENVN4320_W13D1"
+    - "ENVN4320_W13D2"
+  topics:
+    - "Heavy Metals"
+  themes:
+    - "Toxins"
+  dates:
+    - "2026-11-17T16:00:00"
+    - "2026-11-19T16:00:00"
   course_name: "Human Health & the Environment"
   profile: "video"
   attachments:
@@ -1216,6 +1595,60 @@
   author_first: "CrashCourse"
   author_last: "CrashCourse"
   author_display: "CrashCourse"
+  profile: "video"
+  attachments:
+    []
+- title: "Why decades-old, toxic PFAS foam is still contaminating northern Michigan waterways"
+  video: "https://www.youtube.com/watch?v=f98I9W6H060"
+  description: "The Defense Department missed a deadline this fall to stop using a toxic firefighting foam that has caused widespread contamination across the country. In the small town of Oscoda, Michigan, a group o"
+  duration_string: "8:20"
+  creator: "PBS NewsHour"
+  author: "PBS NewsHour"
+  published_at: "2024-11-23"
+  released: "2024-11-23"
+  cover: "https://i.ytimg.com/vi/f98I9W6H060/maxresdefault.jpg"
+  embed: "https://www.youtube.com/embed/f98I9W6H060"
+  course_prefix: "ENVN"
+  course_number: 4320
+  projects:
+    - "Human Health & the Environment Fall 2026"
+  topics_possible:
+    - "PFAS"
+    - "One Health"
+    - "Environmental Justice"
+    - "Synthetic Chemicals & Pollutants"
+  genre: "News & Politics"
+  source: "YouTube"
+  tags:
+    - "teaching"
+    - "resource"
+    - "video"
+  area: "teaching"
+  aspect_ratio: "16 / 9"
+  mx-uid: "f98I9W6H06087741124305"
+  duration: "501"
+  type: "video"
+  image: "![Why decades-old, toxic PFAS foam is still contaminating northern Michigan waterways](https://i.ytimg.com/vi/f98I9W6H060/maxresdefault.jpg)"
+  authors: "PBS NewsHour"
+  series: "PBS NewsHour"
+  author_first: "NewsHour"
+  author_last: "NewsHour"
+  author_display: "PBS NewsHour"
+  published: "2024-11-23T00:00:00.000Z"
+  year: 2024
+  assigned: true
+  themes_possible:
+    - "Toxins"
+    - "Introduction"
+  class_days:
+    - "ENVN4320_W14D1"
+  topics:
+    - "Synthetic Chemicals & Pollutants"
+  themes:
+    - "Toxins"
+  dates:
+    - "2026-11-24T16:00:00"
+  course_name: "Human Health & the Environment"
   profile: "video"
   attachments:
     []

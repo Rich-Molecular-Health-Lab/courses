@@ -1,6 +1,6 @@
 ---
 title: "Heavy Metals"
-date: "2026-10-29T16:00:00"
+date: "2026-11-17T16:00:00"
 date-modified: "2026-08-29T11:15:01"
 profile:
   - "topic"
@@ -15,7 +15,495 @@ listing:
 
 ## Class Meetings
 
-**Dates:** 2026-10-29T16:00:00, 2026-11-05T16:00:00
+**Dates:** 2026-11-17T16:00:00, 2026-11-19T16:00:00
+
+<a class='btn btn-outline-primary p-3 m-2' href='../slides/Heavy Metals Slides/index.html'>Heavy Metals Slides <i class='fa-solid fa-link'></i></a>
+<a class='btn btn-outline-secondary p-3 m-2' href='../slides/Heavy Metals Slides/index.html?print-pdf' target='_blank' rel='noopener'>Printable PDF <i class='fa-solid fa-file-pdf'></i></a>
+
+### Videos or Films Watched
+
+### Hundreds of toxic sites await cleanup under Superfund program
+
+**PBS NewsHour**, *2018-08-05*
+
+#### Video (00:04:01)
+
+<iframe width="560" height="315" src=https://www.youtube.com/embed/oA0zYfWomvY title="Hundreds of toxic sites await cleanup under Superfund program" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+#### Description
+
+In 1980, the Congress approved the Superfund program, generating money to clean up the country’s most hazardous toxic sites by imposing a tax on industries that polluted the most. Since 2000, the program’s purchasing power has declined by 40 percent and over 1,300 sites still need to be cleaned up. Katherine Probst, who has analyzed the program, joins Megan Thompson for more.
+
+#### Transcript
+
+##### Intro
+
+
+**0:00** · Thompson: IN DECEMBER OF 1980, TWO YEARS AFTER PRESIDENT CARTER DECLARED THE FIRST EMERGENCY AT LOVE CANAL, CONGRESS PASSED THE COMPREHENSIVE ENVIRONMENTAL RESPONSE, COMPENSATION, AND LIABILITY ACT, KNOWN TODAY AS "SUPERFUND." THE LAW IMPOSED A TAX ON INDUSTRIES THAT POLLUTE THE MOST, LIKE CHEMICAL AND PETROLEUM BUSINESSES. THAT TAX GENERATED A $1.6 BILLION TRUST FUND FOR CLEANING UP THE NATION'S MOST HAZARDOUS WASTE SITES.
+
+**0:26** · SO HOW IS THE PROGRAM WORKING, NEARLY 40 YEARS LATER?
+
+**0:29** · JOINING ME NOW IS KATHERINE PROBST. SHE'S AN INDEPENDENT CONSULTANT WHO'S SPENT MORE THAN 20 YEARS RESEARCHING AND ANALYZING THE SUPERFUND PROGRAM.
+
+##### Is the Superfund program working
+
+**0:37** · SO KATHERINE, HOW ABOUT THAT?
+
+**0:38** · 40 YEARS LATER IS SUPERFUND WORKING AS IT WAS FIRST INTENDED?
+
+**0:43** · WELL, I THINK WHEN SUPERFUND WAS FIRST ENACTED, WE ALL THOUGHT IT WAS GOING TO BE A FIVE YEAR PROGRAM, E.P.A. COULD GO AND CLEAN UP THESE SITES AND WE WOULD BE DONE. WE WERE ALL WRONG. THAT'S NOT WHAT'S HAPPENED, THERE ARE OVER 1300 SITES STILL ON THE NATIONAL PRIORITIES LIST FOR CLEANUP, AND I THINK EVERYBODY IS SURPRISED BY HOW LONG IT'S TAKEN TO CLEAN UP SOME OF THESE SITES.
+
+**1:02** · SOME OF THESE SITES HAVE BEEN ON THE LIST AND ARE NOT CLEANED UP FOR 20, 30 YEARS.
+
+**1:06** · Thompson: HOW IS THE PROGRAM FINANCED TODAY, ARE WE STILL USING THE POLLUTER PAYS TAX?
+
+**1:11** · NO, THE SUPERFUND TAX EXPIRED AT THE END OF 1995 AND THERE WAS STILL SOME MONEY IN THE TRUST FUND AND FOR SOME YEARS CONGRESS COULD APPROPRIATE MONEYS FROM THOSE TRUST FUNDS. THIS YEAR THEY GOT ABOUT $1.1 BILLION, THAT MONEY COMES PREDOMINANTLY FROM GENERAL REVENUES, SO FROM ALL OF OUR TAXES AND THE REAL PURCHASING POWER OF SUPERFUND IS NOW DOWN 40% FROM WHAT IT WAS IN THE YEAR 2000.
+
+##### The pace of cleanup
+
+
+**1:33** · Thompson: CAN YOU TALK A LITTLE BIT MORE ABOUT THE PACE AT WHICH THESE SITES HAVE BEEN CLEANED UP OVER THE YEARS?
+
+**1:39** · IT'S SLOW.
+
+**1:40** · IT'S HARD TO KNOW WHY THAT IS, AND ONE OF MY CONCERNS IS THAT I THINK IT'S REALLY IMPORTANT THAT THE ADMINISTRATION TRY TO FIGURE OUT WHY ARE CLEANUPS SO SLOW.
+
+**1:48** · IS IT LACK OF FUNDING, LACK OF ENFORCEMENT, TECHNICALLY CHALLENGING SITES, WHAT IS THE REASON WHY SOME CLEANUPS ARE TAKING SO LONG?
+
+##### The Superfund Task Force
+
+
+**1:56** · Thompson: THE TRUMP ADMINISTRATION HAS LAUNCHED SOMETHING CALLED THE SUPERFUND TASK FORCE.
+
+**2:01** · WHAT IS THAT ALL ABOUT?
+
+**2:02** · SO WHEN THE ADMINISTRATOR CAME IN, WHEN ADMINISTRATOR PRUITT CAME IN, HE STARTED A 30-DAY TASK FORCE, THEY ISSUED A REPORT. THAT REPORT HAS 42 RECOMMENDATIONS, WHICH FRANKLY IS WAY TOO MANY. IT LOOKS AT A BROAD SWATH OF THE PROGRAM. AND THE RECOMMENDATIONS ARE IN THEORY TO ACCELERATE CLEANUP AND ALSO TO STIMULATE REUSE AND REVITALIZATION OF CONTAMINATED SITES.
+
+##### Are we seeing more cleanup
+
+
+**2:24** · Thompson: ARE WE SEEING THESE SITES GETTING CLEANED UP MORE QUICKLY NOW?
+
+**2:27** · IT'S REALLY HARD TO SAY.
+
+**2:28** · THE ADMINISTRATION JUST ISSUED THEIR ONE-YEAR REPORT OF THE PROGRESS IMPLEMENTING THE 42 RECOMMENDATIONS, AND WHILE THEY HAVE IMPLEMENTED SOME OF THEIR RECOMMENDATIONS, IT IS REALLY TOO SOON TO TELL WHETHER CLEANUP HAS BEEN ACCELERATED. IN TERMS OF RECOMMENDATIONS THAT WOULD SPEED CLEANUP ACROSS THE BOARD, I DON'T THINK THAT THEY REALLY DID THAT.
+
+##### Peter Wright
+
+
+**2:45** · Thompson: PETER WRIGHT IS THE PRESIDENT'S NOMINEE TO RUN THE SUPERFUND PROGRAM, HE SPENT NEARLY 20 YEARS AT DOW CHEMICAL, WHICH RECENTLY MERGED WITH DUPONT, A COMPANY THAT WAS ACTUALLY RESPONSIBLE FOR POLLUTING MANY OF THESE SUPERFUND SITES.
+
+**2:58** · WHAT DO YOU MAKE OF THAT NOMINATION?
+
+**3:00** · WELL, I DON'T KNOW PETER WRIGHT PERSONALLY, I HAVEN'T DEALT WITH HIM, I JUST KNOW THAT ANYONE WHO HAS HAD A CAREER AT DOW AND DUPONT IS GOING TO HAVE TO RECUSE HIMSELF FROM A LARGE NUMBER OF DECISIONS IN A LARGE NUMBER OF SITES IN THE SUPERFUND PROGRAM, SO THAT JUST PRESENTS A CHALLENGE, SINCE THEY ARE RESPONSIBLE FOR A NUMBER OF THE SITES, HE'S NOT GOING TO BE ABLE TO BE INVOLVED IN A LOT OF THOSE DECISIONS.
+
+**3:19** · Thompson: LOOKING FORWARD, ABOUT 50 MILLION PEOPLE IN THIS COUNTRY LIVE WITHIN THREE MILES OF A SUPERFUND SITE.
+
+**3:26** · CAN YOU JUST TALK A LITTLE BIT ABOUT THE POTENTIAL FOR HUMAN EXPOSURE FOR PEOPLE WHO LIVE SO CLOSE TO THESE SITES AND IS IT SOMETHING WE ARE PAYING ENOUGH ATTENTION TO?
+
+**3:35** · ACCORDING TO THE E.P.A.'S OWN DATA, THERE ARE OVER 100 SITES, THE 1344 SITES ON THE LIST WHERE E.P.A. SAYS THAT HUMAN EXPOSURE IS NOT UNDER CONTROL AND THERE ARE ANOTHER 185 SITES WHERE THEY SAY THEY DON'T HAVE ENOUGH INFORMATION TO DETERMINE IF THERE ARE RISKS AT THESE SITES. SO THAT'S ALMOST 300 SITES WHERE THERE IS A POTENTIAL OR CURRENT RISK OF HUMAN EXPOSURE TO CONTAMINANTS.
+
+**3:56** · Thompson: ALL RIGHT, KATHERINE PROBST THANK YOU SO MUCH FOR JOINING ME.
+
+**3:59** · THANK YOU VERY MUCH.
+
+### Living in Omaha's Lead superfund site
+
+**KETV NewsWatch 7**, *2019-11-13*
+
+#### Video (00:03:27)
+
+<iframe width="560" height="315" src=https://www.youtube.com/embed/lA654nkRO58 title="Living in Omaha's Lead superfund site" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+#### Description
+
+Living in Omaha's Lead superfund site
+
+Subscribe to KETV on YouTube now for more: http://bit.ly/1emyaD5
+
+Get more Omaha news: http://www.ketv.com
+
+Like us: http://facebook.com/ketv7
+
+Follow us: http://twitter.com/KETV
+
+Instagram: https://www.instagram.com/ketv7/
+
+#### Transcript
+
+**0:02** · KNOW GOING INTO THIS STORY.
+
+**0:06** · 130,000 PEOPLE IN OMAHA RIGHT NOW ARE LIVING INSIDE AN EPA SUPERFUND SITE CONTAIMINAT -- CONTAMINATED WITH LEAD.
+
+**0:19** · GETTING THE BACKYARD READY F -- NOT EVERY PROPERTY IN THE SUPERFUND SITE QUALIFY FOR MEDIATION.
+
+**0:29** · INCLUDING THIS HOME NEAR 45TH AND LOVE FOR YET.
+
+**0:33** · GETTING THE BACKYARD READY FOR WINTER, IT IS A ROUTINE SITE THIS TIME OF YEAR.
+
+**0:39** · -- ROUTINE SIGHT THIS TIME OF YEAR.
+
+**0:42** · MAGGIE AND CHARLES FISHER WANT TO KEEP THEIR SPACE LOOKING GOOD AFTER SPENDING ALL SUMMER SPRUCING IT UP.
+
+**0:49** · I GET HOME AT 5:30, 10:00 P.M.
+
+**0:51** · DAVID: BACK ACHES, SORE MUSCLES. YOU’D EXPECT THAT FROM ALL THE WORK OUTDOORS, BUT THAT WASN’T WHAT MAGGIE WAS FEELING. IT WAS LIKE BRAIN FOG CONSTANTLY, NOT BEING ABLE TO KEEP A THOUGHT IN MY HEAD FOR LONGER THAN THREE MINUTES. DAVI FINALLY, A TRIP TO THE DOCTOR WOULD REVEAL THE PROBLEM. I WENT TO THE URGENT CARE AND GOT A BLOOD TEST, AND THEY WERE LIKE, "YEAH, YOU GOT LEAD POISONING."
+
+**1:15** · DAVID: THE FISHERS LIVE HERE, ON THE 4300 BLOCK OF LAFAYETTE AVENUE. THEY BOUGHT THE PLACE THREE YEARS AGO. IT’S RIGHT IN THE MIDDLE OF THE OMAHA SUPERFUND SITE. IF A SOIL TEST SHOWED LEAD AT 400 PARTS-PER MILLION OR ABOVE, THE FEDS WOULD CLEAN UP THE YARD. THIS HOME TESTED AT MORE THAN 3,000 PARTS PER MILLIO THIS PROPERTY, AT 819. THIS ONE, AT 1800.
+
+**1:33** · BUT IN 2003, WHEN THE EPA TESTED THE FISHER’S HOME, ITS LEAD LEVELS TESTED AT 141 PARTS P MILLION, WELL BELOW THE 400 PARTS PER MILLION THRESHOLD THE FEDS SET FOR CLEAN-U WE THOUGHT THIS IS AT LEAST OK, WE KNOW THEY DID REMEDIATION BETWEEN 2003 AND 2013 AT SOME POINT, BUT IN HERE IT SHOULD HAVE BEEN FINE, BUT NOW WE’RE FINDING OUT THAT NO, THAT’S REALLY NOT THE CAS DAVID: IN A ROUTINE REVIEW OF THE SUPERFUND SITE, RELEASED I AUGUST, THE EPA IDENTIFIED WHAT IT CALLS A ISSUE -- "THE CLEANUP LEVEL SELECTED FOR RESIDENTIAL YARDS MAY NOT PROTECT CHILDREN TO CURRENT CDC ACCEPTABLE BLOOD-LEAD CONCENTRATIONS."
+
+**2:10** · PUT SIMPLY, LEAD IN THE SOIL UNDER 400 PARTS PER MILLION COULD STILL CAUSE DANGEROUS LEAD POISONIN THE FISHERS ARE PUSHING FOR MORE ACTION.
+
+**2:24** · TRIAGE MODE IS INSUFFICIENT, RADICAL WIDESPREAD ACTION NEED TO TAKE PLACE.
+
+**2:30** · IF THEY WERE TO LOWER TO 200 PARTS PER MILLION, THAT WOUL POTENTIALLY DOUBLE THE LOTS TH WOULD NEED TO BE ADDRESSED. DAVID: STEVE ZIVNY RUNS THE OMAHA LEAD OFFICE.
+
+**2:42** · IT TOOK OVER REMEDIATION RESPONSIBILITIES FROM THE EPA IN 2015, BUT EVEN WITH NEW QUESTIONS ABOUT THE LEAD LEVELS, HE SAYS THERE’S NOT MUCH HE CA DO WITHOUT AN ORDER FROM THE FEDS >> UNFORTUNATELY, MY HANDS ARE TIED THAT I CAN ONLY CLEAN UP AT THOSE LEVELS WITH OUR AGREEMENT WITH THE EPA.
+
+**2:59** · DAVID: THE EPA’S RECENT REVIEW SHOWS THE AGENCY IS SUPPORTING THE REEXAMINATION PROTECTIVENESS, AND THE RESULTS WILL DETERMINE "WHETHER ADDITIONAL ACTIONS SHOULD BE TAKEN TO FURTHER REDUCE THE RISK IN YOUNG CHILDREN AT THE SITE." >> I’M NOT HOLDING MY BREAT AND I’M NOT HAVING KIDS.
+
+**3:20** · I
+
+### Lead remediation underway at five Omaha Public Schools
+
+**First Alert 6**, *2023-10-26*
+
+#### Video (00:01:01)
+
+<iframe width="560" height="315" src=https://www.youtube.com/embed/AX4B3Xp1Ulw title="Lead remediation underway at five Omaha Public Schools" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+#### Description
+
+Lead remediation got underway at five different Omaha Public Schools on Thursday evening.
+  
+ For more Local News from WOWT:  https://www.wowt.com/
+
+ For more YouTube Content: https://www.youtube.com/channel/UCHyFuvaP40uvL0RE48NbsMw
+
+#### Transcript
+
+**0:00** · BREAKING HERE IN THE METRO TONIGHT — OMAHA BREAKING HERE IN THE METRO TONIGHT — OMAHA PUBLIC TONIGHT — OMAHA PUBLIC TONIGHT — OMAHA PUBLIC SCHOOLS TONIGHT — OMAHA PUBLIC SCHOOLS SAYS TONIGHT — OMAHA PUBLIC SCHOOLS SAYS RECENT TONIGHT — OMAHA PUBLIC SCHOOLS SAYS RECENT TESTING SCHOOLS SAYS RECENT TESTING SCHOOLS SAYS RECENT TESTING SHOWS SCHOOLS SAYS RECENT TESTING SHOWS ELEVATED SCHOOLS SAYS RECENT TESTING SHOWS ELEVATED LEAD SCHOOLS SAYS RECENT TESTING SHOWS ELEVATED LEAD LEVELS SCHOOLS SAYS RECENT TESTING SHOWS ELEVATED LEAD LEVELS AT SHOWS ELEVATED LEAD LEVELS AT SHOWS ELEVATED LEAD LEVELS AT FIVE SHOWS ELEVATED LEAD LEVELS AT FIVE ELEMENTARY SHOWS ELEVATED LEAD LEVELS AT FIVE ELEMENTARY SCHOOLS SHOWS ELEVATED LEAD LEVELS AT FIVE ELEMENTARY SCHOOLS WITHIN FIVE ELEMENTARY SCHOOLS WITHIN FIVE ELEMENTARY SCHOOLS WITHIN THE FIVE ELEMENTARY SCHOOLS WITHIN THE OMAHA FIVE ELEMENTARY SCHOOLS WITHIN THE OMAHA LEAD FIVE ELEMENTARY SCHOOLS WITHIN THE OMAHA LEAD SUPERFUND FIVE ELEMENTARY SCHOOLS WITHIN THE OMAHA LEAD SUPERFUND SITE.
+
+**0:06** · THE OMAHA LEAD SUPERFUND SITE.
+
+**0:06** · THE OMAHA LEAD SUPERFUND SITE. AND THE OMAHA LEAD SUPERFUND SITE. AND THERE THE OMAHA LEAD SUPERFUND SITE. AND THERE COULD THE OMAHA LEAD SUPERFUND SITE. AND THERE COULD BE THE OMAHA LEAD SUPERFUND SITE. AND THERE COULD BE MORE THE OMAHA LEAD SUPERFUND SITE. AND THERE COULD BE MORE -- THE OMAHA LEAD SUPERFUND SITE. AND THERE COULD BE MORE -- AS AND THERE COULD BE MORE -- AS AND THERE COULD BE MORE -- AS TESTING AND THERE COULD BE MORE -- AS TESTING IS AND THERE COULD BE MORE -- AS TESTING IS DONE AND THERE COULD BE MORE -- AS TESTING IS DONE AT AND THERE COULD BE MORE -- AS TESTING IS DONE AT OTHER TESTING IS DONE AT OTHER TESTING IS DONE AT OTHER SCHOOLS.
+
+**0:10** · TESTING IS DONE AT OTHER SCHOOLS. THE TESTING IS DONE AT OTHER SCHOOLS. THE SCHOOLS TESTING IS DONE AT OTHER SCHOOLS. THE SCHOOLS ARE TESTING IS DONE AT OTHER SCHOOLS. THE SCHOOLS ARE ALL SCHOOLS. THE SCHOOLS ARE ALL SCHOOLS. THE SCHOOLS ARE ALL WITHIN SCHOOLS. THE SCHOOLS ARE ALL WITHIN SEVEN SCHOOLS. THE SCHOOLS ARE ALL WITHIN SEVEN MILES SCHOOLS. THE SCHOOLS ARE ALL WITHIN SEVEN MILES OF SCHOOLS. THE SCHOOLS ARE ALL WITHIN SEVEN MILES OF EACH WITHIN SEVEN MILES OF EACH WITHIN SEVEN MILES OF EACH OTHER.
+
+**0:13** · WITHIN SEVEN MILES OF EACH OTHER. THE WITHIN SEVEN MILES OF EACH OTHER. THE ONES WITHIN SEVEN MILES OF EACH OTHER. THE ONES IMPACTED WITHIN SEVEN MILES OF EACH OTHER. THE ONES IMPACTED ARE OTHER. THE ONES IMPACTED ARE OTHER. THE ONES IMPACTED ARE SHOWN OTHER. THE ONES IMPACTED ARE SHOWN HERE OTHER. THE ONES IMPACTED ARE SHOWN HERE -- OTHER. THE ONES IMPACTED ARE SHOWN HERE -- BEALS, OTHER. THE ONES IMPACTED ARE SHOWN HERE -- BEALS, CONESTOGA SHOWN HERE -- BEALS, CONESTOGA SHOWN HERE -- BEALS, CONESTOGA , SHOWN HERE -- BEALS, CONESTOGA , KENNEDY, SHOWN HERE -- BEALS, CONESTOGA , KENNEDY, SKINNER, SHOWN HERE -- BEALS, CONESTOGA , KENNEDY, SKINNER, AND , KENNEDY, SKINNER, AND , KENNEDY, SKINNER, AND WALNUT.
+
+**0:19** · , KENNEDY, SKINNER, AND WALNUT. THESE , KENNEDY, SKINNER, AND WALNUT. THESE HAVE , KENNEDY, SKINNER, AND WALNUT. THESE HAVE BEEN , KENNEDY, SKINNER, AND WALNUT. THESE HAVE BEEN TESTED WALNUT. THESE HAVE BEEN TESTED WALNUT. THESE HAVE BEEN TESTED BEFORE WALNUT. THESE HAVE BEEN TESTED BEFORE -- WALNUT. THESE HAVE BEEN TESTED BEFORE -- BUT WALNUT. THESE HAVE BEEN TESTED BEFORE -- BUT THE WALNUT. THESE HAVE BEEN TESTED BEFORE -- BUT THE TECHNOLOGY BEFORE -- BUT THE TECHNOLOGY BEFORE -- BUT THE TECHNOLOGY IN BEFORE -- BUT THE TECHNOLOGY IN THE BEFORE -- BUT THE TECHNOLOGY IN THE TESTS BEFORE -- BUT THE TECHNOLOGY IN THE TESTS HAS BEFORE -- BUT THE TECHNOLOGY IN THE TESTS HAS IMPROVED, BEFORE -- BUT THE TECHNOLOGY IN THE TESTS HAS IMPROVED, SO IN THE TESTS HAS IMPROVED, SO IN THE TESTS HAS IMPROVED, SO THE IN THE TESTS HAS IMPROVED, SO THE DISTRICT IN THE TESTS HAS IMPROVED, SO THE DISTRICT AND IN THE TESTS HAS IMPROVED, SO THE DISTRICT AND CITY THE DISTRICT AND CITY THE DISTRICT AND CITY RE-TESTED THE DISTRICT AND CITY RE-TESTED THE THE DISTRICT AND CITY RE-TESTED THE SCHOOLS THE DISTRICT AND CITY RE-TESTED THE SCHOOLS WITH THE DISTRICT AND CITY RE-TESTED THE SCHOOLS WITH A RE-TESTED THE SCHOOLS WITH A RE-TESTED THE SCHOOLS WITH A SENSE RE-TESTED THE SCHOOLS WITH A SENSE OF RE-TESTED THE SCHOOLS WITH A SENSE OF URGENCY.
+
+**0:30** · SENSE OF URGENCY.
+
+**0:31** · SENSE OF URGENCY. JUSTIN SENSE OF URGENCY. JUSTIN FREDERICK SENSE OF URGENCY. JUSTIN FREDERICK / SENSE OF URGENCY. JUSTIN FREDERICK / DOUGLAS SENSE OF URGENCY. JUSTIN FREDERICK / DOUGLAS CO.
+
+**0:32** · JUSTIN FREDERICK / DOUGLAS CO.
+
+**0:32** · JUSTIN FREDERICK / DOUGLAS CO. HEALTH JUSTIN FREDERICK / DOUGLAS CO. HEALTH DEPARTMENT JUSTIN FREDERICK / DOUGLAS CO. HEALTH DEPARTMENT SAYS," JUSTIN FREDERICK / DOUGLAS CO. HEALTH DEPARTMENT SAYS," LEAD HEALTH DEPARTMENT SAYS," LEAD HEALTH DEPARTMENT SAYS," LEAD POISONING HEALTH DEPARTMENT SAYS," LEAD POISONING CNA HEALTH DEPARTMENT SAYS," LEAD POISONING CNA LEAD HEALTH DEPARTMENT SAYS," LEAD POISONING CNA LEAD TO HEALTH DEPARTMENT SAYS," LEAD POISONING CNA LEAD TO MANY POISONING CNA LEAD TO MANY POISONING CNA LEAD TO MANY DETRIMENTAL POISONING CNA LEAD TO MANY DETRIMENTAL HEALTH POISONING CNA LEAD TO MANY DETRIMENTAL HEALTH EFFECTS POISONING CNA LEAD TO MANY DETRIMENTAL HEALTH EFFECTS IN DETRIMENTAL HEALTH EFFECTS IN DETRIMENTAL HEALTH EFFECTS IN YOUNG DETRIMENTAL HEALTH EFFECTS IN YOUNG CHILDREN DETRIMENTAL HEALTH EFFECTS IN YOUNG CHILDREN -- DETRIMENTAL HEALTH EFFECTS IN YOUNG CHILDREN -- SOME DETRIMENTAL HEALTH EFFECTS IN YOUNG CHILDREN -- SOME OF YOUNG CHILDREN -- SOME OF YOUNG CHILDREN -- SOME OF THESE YOUNG CHILDREN -- SOME OF THESE INCLUDE YOUNG CHILDREN -- SOME OF THESE INCLUDE SLOW YOUNG CHILDREN -- SOME OF THESE INCLUDE SLOW GROWTH, THESE INCLUDE SLOW GROWTH, THESE INCLUDE SLOW GROWTH, SPEECH THESE INCLUDE SLOW GROWTH, SPEECH - THESE INCLUDE SLOW GROWTH, SPEECH - LANGUAGE THESE INCLUDE SLOW GROWTH, SPEECH - LANGUAGE - THESE INCLUDE SLOW GROWTH, SPEECH - LANGUAGE - AND SPEECH - LANGUAGE - AND SPEECH - LANGUAGE - AND HEARING SPEECH - LANGUAGE - AND HEARING PROBLEMS, SPEECH - LANGUAGE - AND HEARING PROBLEMS, NERVOUS HEARING PROBLEMS, NERVOUS HEARING PROBLEMS, NERVOUS SYSTEM HEARING PROBLEMS, NERVOUS SYSTEM AND HEARING PROBLEMS, NERVOUS SYSTEM AND KIDNEY HEARING PROBLEMS, NERVOUS SYSTEM AND KIDNEY DAMAGE, SYSTEM AND KIDNEY DAMAGE, SYSTEM AND KIDNEY DAMAGE, BEHAVIOR SYSTEM AND KIDNEY DAMAGE, BEHAVIOR PROBLEMS SYSTEM AND KIDNEY DAMAGE, BEHAVIOR PROBLEMS AND SYSTEM AND KIDNEY DAMAGE, BEHAVIOR PROBLEMS AND LOW SYSTEM AND KIDNEY DAMAGE, BEHAVIOR PROBLEMS AND LOW IQ BEHAVIOR PROBLEMS AND LOW IQ BEHAVIOR PROBLEMS AND LOW IQ AND BEHAVIOR PROBLEMS AND LOW IQ AND POOR BEHAVIOR PROBLEMS AND LOW IQ AND POOR EDUCATIONAL BEHAVIOR PROBLEMS AND LOW IQ AND POOR EDUCATIONAL OUTCOMES.
+
+**0:48** · AND POOR EDUCATIONAL OUTCOMES.
+
+**0:48** · AND POOR EDUCATIONAL OUTCOMES. O-P-S AND POOR EDUCATIONAL OUTCOMES. O-P-S SAYS AND POOR EDUCATIONAL OUTCOMES. O-P-S SAYS FENCING AND POOR EDUCATIONAL OUTCOMES. O-P-S SAYS FENCING HAS AND POOR EDUCATIONAL OUTCOMES. O-P-S SAYS FENCING HAS BEEN O-P-S SAYS FENCING HAS BEEN O-P-S SAYS FENCING HAS BEEN PUT O-P-S SAYS FENCING HAS BEEN PUT OUT O-P-S SAYS FENCING HAS BEEN PUT OUT TO O-P-S SAYS FENCING HAS BEEN PUT OUT TO BLOCK O-P-S SAYS FENCING HAS BEEN PUT OUT TO BLOCK AREAS O-P-S SAYS FENCING HAS BEEN PUT OUT TO BLOCK AREAS WHERE PUT OUT TO BLOCK AREAS WHERE PUT OUT TO BLOCK AREAS WHERE LEAD PUT OUT TO BLOCK AREAS WHERE LEAD WAS PUT OUT TO BLOCK AREAS WHERE LEAD WAS FOUND PUT OUT TO BLOCK AREAS WHERE LEAD WAS FOUND IN PUT OUT TO BLOCK AREAS WHERE LEAD WAS FOUND IN THE PUT OUT TO BLOCK AREAS WHERE LEAD WAS FOUND IN THE SOIL.
+
+**0:53** · LEAD WAS FOUND IN THE SOIL.
+
+**0:53** · LEAD WAS FOUND IN THE SOIL. THEY LEAD WAS FOUND IN THE SOIL. THEY STRESS LEAD WAS FOUND IN THE SOIL. THEY STRESS NO LEAD WAS FOUND IN THE SOIL. THEY STRESS NO CHILDREN LEAD WAS FOUND IN THE SOIL. THEY STRESS NO CHILDREN AT THEY STRESS NO CHILDREN AT THEY STRESS NO CHILDREN AT THESE THEY STRESS NO CHILDREN AT THESE SCHOOLS THEY STRESS NO CHILDREN AT THESE SCHOOLS HAVE THEY STRESS NO CHILDREN AT THESE SCHOOLS HAVE TESTED THEY STRESS NO CHILDREN AT THESE SCHOOLS HAVE TESTED FOR THESE SCHOOLS HAVE TESTED FOR THESE SCHOOLS HAVE TESTED FOR HIGH THESE SCHOOLS HAVE TESTED FOR HIGH LEVELS THESE SCHOOLS HAVE TESTED FOR HIGH LEVELS OF
+
+### Flint's water crisis, explained in 3 minutes
+
+**Vox**, *2016-01-21*
+
+#### Video (00:03:37)
+
+<iframe width="560" height="315" src=https://www.youtube.com/embed/NUSiLOwkrIw title="Flint's water crisis, explained in 3 minutes" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+#### Description
+
+Flint, Michigan, tried to save money on water. Now its children have lead poisoning. Joe Posner explains. For much more on Flint's water crisis: http://www.vox.com/energy-and-environment/2016/1/20/10799294/flint-michigan-water-crisis-lead-contaminated
+
+Subscribe to our channel! http://goo.gl/0bsAjO
+
+Vox.com is a news website that helps you cut through the noise and understand what's really driving the events in the headlines. Check out http://www.vox.com to get up to speed on everything from Kurdistan to the Kim Kardashian app. 
+
+Check out our full video catalog: http://goo.gl/IZONyE
+
+Follow Vox on Twitter: http://goo.gl/XFrZ5H
+
+Or on Facebook: http://goo.gl/U2g06o
+
+#### Transcript
+
+**0:00** · The images of the water are shocking enough.
+
+**0:03** · And then come the headlines: An American city failed to provide basic protections to its citizens, and now the children of Flint have much higher than normal levels of lead in their blood.
+
+**0:19** · Rick Snyder, Governor of Michigan has apologized.
+
+**0:23** · President Obama declared a national emergency starting to weigh in. CLINTON: "The governor of that state acted as though he didn't really care."
+
+**0:41** · Lead poisoning is terrible and terrifying. No amount of exposure is safe.
+
+**0:46** · There’s evidence that years after we got it out of paint, gas, and more, it contributed to a drastic drop in crime in the 90s.
+
+**0:54** · The city has switched back to cleaner water, but the effects will last decades.
+
+**0:59** · We take clean water for granted. How could this possibly happen in 2016?
+
+**1:03** · You’ve got to rewind back to 2011.
+
+**1:06** · Flint was broke. It had lost about half of its population after the car factories closed.
+
+**1:11** · closed.
+
+**1:12** · It had $1.1 billion in unfunded pension costs. It had to cut half its police force.
+
+**1:18** · These managers can make cost-cutting measures without the normal political procedure.
+
+**1:23** · They decided the city could save money on water. Flint would stop buying water from Detroit and join a new regional water system.
+
+**1:42** · And as a temporary measure, Flint would use water from the Flint River.
+
+**1:45** · The switch happened in 2014.
+
+**1:52** · 2014.
+
+**1:54** · But regardless of blame, the story gets worse. Residents saw and tasted the dirty water, and started complaining.
+
+**1:58** · But regardless of blame, the story gets worse. Residents started complaining, but the city MAN: "Water's brown, has a bad odor. I'm afraid to even feed it to my cat or to my dogs."
+
+**2:11** · WOMAN: "We should not have to pay for the water, it's nasty."
+
+**2:15** · But the city claimed federal tests showed the water was safe.
+
+**2:18** · An employee at the Environmental Protection Agency leaked a Michigan report to local activists which showed the water had higher than normal lead levels.
+
+**2:27** · The city’s response? Flint told the woman the lead came from her plumbing.
+
+**2:31** · It took an outside investigation by Virginia Tech researchers that found elevated lead levels in the water for the state to admit there was a problem in September 2015.
+
+**2:40** · EDWARDS: "So the corrosion's eating up the pipes, it's eating up the iron pipes. It's causing main breaks, discolored water. And in about 20 percent of the homes, there's just too much lead."
+
+**2:49** · In October 2015 the government bought water filters for its citizens and switched back to water from Detroit.
+
+**2:55** · Before all this, 2.1 percent of the city’s children had high blood lead levels. After, it was 4 percent.
+
+**3:02** · For kids under 5 in the most affected zip codes, it was 6.3 percent.
+
+**3:05** · Why did Flint poison its citizenry? Under emergency managers from the state, it wanted to save money.
+
+**3:12** · To reverse the affects will cost dearly. Just switching back to Detroit's water cost $12 million.
+
+**3:19** · A class action lawsuit against the city is pending.
+
+### Omaha's toxic lead past shadows Iowa's delayed ammo detonation
+
+**KMTV 3 News Now**, *2026-11-20*
+
+#### Video (00:02:04)
+
+<iframe width="560" height="315" src= title="Omaha's toxic lead past shadows Iowa's delayed ammo detonation" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+#### Description
+
+From Omaha's decades-old Superfund site to southeast Iowa, health experts warn lead exposure can cause lifelong harm — and a judge has now delayed the Army's planned detonation over those fears.
+
+#### Transcript
+
+**0:01** · The detonation of 5 tons Iowa was delayed by a fed Gambeau and I cover topic of you have reached out w at home, the same concern departments have, as well groups.
+
+**0:16** · The effects of le living things, it can be what health experts will the bat, especially in Do Most of Omaha proper sits site today, still dealing of smelting and refining down 30 years ago. This i still ongoing. We still h within our community.
+
+**0:41** · It' has southeastern Iowans u US Army's planned detonat containing lead azide ori for Friday, then pushed t judge issuing a stay on a groups permitting the Arm We are calling on our sta
+
+**1:05** · regarding this potential Reynolds issuing a statem she's grateful for the de Rob Sand also writing on the public deserves to kn safest option. It's what are pushing for to do it way it should be done.
+
+**1:21** · Le long-term health issues, cardiovascular issues amo ranks 2nd in the nation f Potential contributing fa
+
+**1:39** · and nitrates in water, PF calling the Army's motive of those pollutants can e And that's a concern as w to pay attention to the w saying that you need to e to clean properly, defini from southwest Iowa, Ryan
+
+### Army detonation of bomb-making chemicals in Iowa delayed indefinitely
+
+**NBC News**, *2026-11-20*
+
+#### Video (00:02:58)
+
+<iframe width="560" height="315" src=https://www.youtube.com/embed/xAQdGPV9HOc title="Army detonation of bomb-making chemicals in Iowa delayed indefinitely" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+#### Description
+
+A federal appeals court decided to delay a detonation of several tons of bomb-making chemicals in Iowa indefinitely. This comes after an outpouring of public concern that a cloud of lead dust could cause environmental contamination and health problems. NBC News' Andres Gutierrez has the latest. 
+
+For more context and news coverage of the most important stories of our day, click here: https://www.nbcnews.com
+
+Every day, NBC News helps people understand what’s happening and why it matters — through fact-based reporting, meaningful conversations, and powerful stories. From its leading news broadcasts — TODAY, NBC Nightly News, Meet the Press, and Dateline — to NBC News NOW, the 24/7 streaming news channel, plus chart-topping podcasts, the NBC News app, and NBCNews.com, NBC News keeps audiences informed and connected to the stories shaping our world. 
+
+NBC News. Reporting for America.
+
+» Subscribe to NBC News: http://nbcnews.to/SubscribeToNBC
+
+» Subscribe to Here's the Scoop podcast: https://www.nbcnews.com/heres-the-scoop-daily-podcast
+
+» NBC News App: https://apps.nbcnews.com/mobile
+
+» Breaking News Alerts: https://link.nbcnews.com/join/5cj/breaking-news-signup?cid=sm_npd_nn_yt_bn-clip_190621
+
+» Visit NBCNews.Com: http://nbcnews.to/ReadNBC
+
+» Find NBC News on Facebook: http://nbcnews.to/LikeNBC
+
+» Follow NBC News on Twitter: http://nbcnews.to/FollowNBC
+
+» Follow NBC News on Instagram: http://nbcnews.to/InstaNBC
+
+
+
+#### Transcript
+
+**0:04** · BACK NOW WITH THE ARMY'S CONTROVERSIAL PLAN TO DETONATE FIVE TONS OF BOMB MAKING CHEMICALS IN IOWA, A JUDGE HAS PUT IN PLACE AN ORDER NOW TO PAUSE THOSE PLANS INDEFINITELY.
+
+**0:13** · SEVERAL GROUPS SUED, CITING HEALTH CONCERNS FOR THE COMMUNITY BECAUSE THAT EXPLOSION COULD SPREAD A PLUME OF LEAD FOR MILES. ANDRES GUTIERREZ IS COVERING THIS ONE FOR US. THIS IS A STORY THAT REALLY CAME ON THE RADAR. QUICK, THE ARMY ISSUED THIS ADVISORY FOR THE DETONATION THIS WEEK.
+
+**0:29** · EVEN IOWA'S GOVERNOR WAS CAUGHT OFF GUARD BY THAT, RIGHT?
+
+**0:32** · YEAH, THAT'S ABSOLUTELY THE CASE, ALI. SHE DIDN'T KNOW THIS WAS COMING. IOWA'S GOVERNOR FOUND OUT ABOUT IT JUST LIKE EVERYONE ELSE DID. BECAUSE OF THAT PUBLIC ADVISORY. THE ARMY ITSELF SAYS SOME OF THIS LEAD WILL GET INTO THE AIR. WE'RE TALKING ABOUT NEARLY FIVE TONS OF LEAD AZIDE. IT'S A CHEMICAL THAT'S USED TO SET OFF EXPLOSIVES. RIGHT NOW, IT'S SITTING IN BARRELS IN EASTERN IOWA AT THE ARMY'S AMMO PLANT.
+
+**0:53** · OFFICIALS SAY THE MATERIAL HAS BECOME SO UNSTABLE THAT EVEN MOVING THE STUFF COULD SET IT OFF. SO THE PLAN IS TO BLOW IT UP RIGHT WHERE IT'S BEING STORED. BUT THE ARMY SAYS THAT IT WOULD LEAVE BEHIND A CLOUD THAT COULD DRIFT 100 MILES AWAY FROM THE PLANT ALL THE WAY INTO ILLINOIS. AS YOU CAN IMAGINE, THERE ARE A LOT OF LOCALS THERE WHO ARE WORRIED THAT SOME OF THIS LEAD COULD END UP SETTLING ON THEIR HOMES, THEIR FARMLAND, THEIR CATTLE, AND EVEN END UP IN THE MISSISSIPPI RIVER.
+
+**1:18** · TODAY, IN A JOINT STATEMENT, THE ARMY, THE E, P A AND HEALTH AND HUMAN SERVICES SAID THAT THEY'VE BEEN METICULOUSLY PLANNING FOR THIS SINCE MARCH, AND THEY ARE PREPARED TO TAKE THE MOST EXTREME MITIGATION MEASURES AVAILABLE. SO THERE IS NO RISK TO THE PUBLIC. BUT DESPITE MONTHS OF PLANNING FOR THIS, THE ARMY DIDN'T GET THE GREEN LIGHT FROM THE EPA FOR THIS BLAST UNTIL A WEEK AGO. AND THE PEOPLE WHO LIVE WITHIN A 100 MILE RADIUS OF THIS PLANT WEREN'T WARNED ABOUT THIS UNTIL THE START OF THIS WEEK. OF COURSE, THE EPA HAS PREVIOUSLY SAID THAT THERE IS NO LEVEL OF LEAD EXPOSURE THAT IS SAFE.
+
+**1:50** · IT CAN CAUSE DAMAGE TO THE BRAIN, THE NERVOUS SYSTEM, AND CAUSE DEVELOPMENTAL ISSUES IN CHILDREN. AND SO, OF COURSE, PEOPLE ARE UPSET ABOUT HOW LITTLE WARNING THEY SAY THEY RECEIVED AHEAD OF THIS HALLIE.
+
+**2:02** · IT'S ALSO NOT RULED OUT.
+
+**2:03** · RIGHT. I MEAN, POSTPONED INDEFINITELY, BUT NOT TOTALLY CALLED OFF. WHAT ARE THE OTHER OPTIONS EXACTLY? LIKE WHAT ELSE COULD.
+
+**2:08** · THEY DO? BLAST WAS ACTUALLY.
+
+**2:10** · YEAH. SO THE BLAST WAS ACTUALLY SET FOR TODAY AT NOON. THE ARMY PUSHED IT BACK TO MONDAY. THEN YOU HAVE THE ENVIRONMENTAL GROUPS WHO WENT TO COURT ARGUING THAT THERE WERE OTHER ALTERNATIVES THAT WEREN'T FULLY CONSIDERED. SO AN APPEALS COURT DECIDED LATE YESTERDAY TO PUT THAT PERMIT ON HOLD WHILE THEY REVIEW THE CHALLENGES. THE ARMY SAYS THAT TIME IS RUNNING OUT.
+
+**2:26** · THEY SAY THAT THERE'S A COLD SNAP THAT'S COMING, AND THEY COULD MAKE THOSE CHEMICALS EVEN MORE UNSTABLE. SO THIS BLAST COULD HAPPEN ON MONDAY IF THE COURT DECIDES TO GIVE THE GO AHEAD. BUT UNTIL THEN, THE ARMY CANNOT MOVE
+
+### The legacy of the Flint water crisis
+
+**60 Minutes**, *2021-01-12*
+
+#### Video (00:13:10)
+
+<iframe width="560" height="315" src=https://www.youtube.com/embed/GYiVHh4U4pE title="The legacy of the Flint water crisis" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+#### Description
+
+Six years ago, lead seeped into the tap water in Flint, Michigan, while state and local officials said everything was fine. Now, the same doctor who proved something was wrong is taking the first comprehensive look at the thousands of kids exposed to lead in Flint. Sharyn Alfonsi reports.
+
+Subscribe to the 60 Minutes Channel HERE: http://bit.ly/1S7CLRu
+
+Watch Full Episodes of 60 Minutes HERE: http://cbsn.ws/1Qkjo1F
+
+Get more 60 Minutes from 60 Minutes: Overtime HERE: http://cbsn.ws/1KG3sdr
+
+Relive past episodes and interviews with 60 Minutes Rewind HERE: http://cbsn.ws/1PlZiGI
+
+Follow 60 Minutes on Instagram HERE: http://bit.ly/23Xv8Ry
+
+Like 60 Minutes on Facebook HERE: http://on.fb.me/1Xb1Dao
+
+Follow 60 Minutes on Twitter HERE: http://bit.ly/1KxUsqX
+
+Get the latest news and best in original reporting from CBS News delivered to your inbox. Subscribe to newsletters HERE: http://cbsn.ws/1RqHw7T
+
+Get your news on the go! Download CBS News mobile apps HERE: http://cbsn.ws/1Xb1WC8
+
+Get new episodes of shows you love across devices the next day, stream local news live, and watch full seasons of CBS fan favorites anytime, anywhere with CBS All Access. Try it free! http://bit.ly/1OQA29B
+
+
+60 Minutes, the most successful American television broadcast in history, began its 52nd season in September. Offering hard-hitting investigative reports, interviews, feature segments and profiles of people in the news, the broadcast began in 1968 is still a hit in 2020. 60 Minutes makes Nielsen’s weekly Top 10 nearly every week and was the #1 weekly television broadcast three times last season.
+
+
+The program still averages more than 10 million viewers, more than double the audience of its nearest network news magazine competitor. The average audience for a 60 Minutes broadcast is 150% higher than those of the network morning news programs; the audience dwarfs the number of viewers drawn by the most popular cable news programs.  
+
+
+About a million more people listen to the 60 Minutes radio simulcast in several major cities and on its companion podcast. Tens of thousands each week experience 60 Minutes online. The broadcast’s segments can be watched at 60Minutes.com and on the CBS All Access app. Its webcast, 60MinutesOvertime.com, offers content originally produced for the web, including behind-the-scenes video about the production of 60 Minutes stories and timely archival segments.
+
+
+60 Minutes has won every major broadcast award. Its 25 Peabody and 150 Emmy awards are the most won by any single news program. It has also won 20 duPont-Columbia University journalism awards. Other distinguished journalism honors won multiple times include the George Polk, RTDNA Edward R. Murrow, Investigative Reporters and Editors, RFK Journalism, Sigma Delta Chi and Gerald Loeb awards.
+
+60 Minutes premiered on CBS September 24, 1968. Bill Owens is the program’s executive producer. The correspondents and contributors of 60 Minutes are Sharyn Alfonsi, Anderson Cooper, John Dickerson, Norah O’Donnell, Scott Pelley, Lesley Stahl, Bill Whitaker and L. Jon Wertheim.
+
+#### Transcript
+
+##### The Flint crisis legacy
+
+**0:01** · you may remember the pictures from the water crisis six years ago in flint michigan hundreds of angry residents holding up bottles of rust-colored water and demanding answers months of protests were waived off by officials who denied anything was wrong the turning point came when a local pediatrician found conclusive proof that the children of flint were being exposed to high levels of lead in their water and prompted the state to declare an emergency now that same
+
+**0:31** · doctor is working to solve a mystery that still worries parents in flint what lasting damage did the water do to their kids as we first reported in march her initial findings were worse than she feared but we begin with the legacy of flint's water crisis the story will continue in a moment
+
+##### Lingering water dependency
+
+**0:56** · once a week hundreds of cars line up for bottled water at the greater holy temple church of god in flint you know you're too old to be driving come on where's your sticker baby sandra jones is in command she is a pastor's wife god bless with the voice of a four-star general let him go
+
+**1:15** · don't talk to him come around me he's 90 take his number we're going to find a way to deliver to him jones keeps the cars moving he almost got my toes and the water coming each family is allowed four cases of water on this day they gave away 36 thousand bottles it just strikes me it's been five years and you're still doing this five years and the thing about it is it's not lightening up i could see it if it was lightening up but it isn't
+
+**1:49** · all right it is not the state stopped giving away bottled water two years ago because it said the water is safe sandra jones relies on donations of water what's it been like it's been kind of hard larry marshall was second in line the widowed father of four got here at five a.m he's been waiting five hours for water water should be a basic necessity
+
+**2:16** · that we shouldn't have to wait or stand in line for you know this is not a third world country but we're living like one marshall like many in flint still refuses to drink tap water and if they come to you the city or the state and they say you're drinking water safe are you going to believe them no they like so much and we know they lying i when they say something it's like talking to the wind
+
+**2:44** · you know i don't believe nothing they say none of the politicians none flint once a prosperous hub of the american auto industry was nearly bankrupt back in 2014 officials hope to save money by switching the city water source from the great lakes to the flint river almost immediately residents began noticing something wasn't right the water was rust colored and many people had rashes
+
+##### How the poisoning happened
+
+**3:19** · but michigan's department of environmental quality and the city insisted the water in flint is safe later a state investigation found those officials hid the fact that the river water was not treated with chemicals that would prevent the pipes from corroding so for months the water ate away at flint's old pipes releasing lead into residents tap water they were poisoned
+
+**3:44** · i mean they were poisoned by this water they they were all exposed to toxic water dr mona hannah atisha is a pediatrician in flint who her patients call dr mona see how strong kids are dr mona is a bit of a superhero herself here because she was the first to link the water to high levels of lead in the children of flint so within a few months of
+
+##### Dr. Mona's crucial research
+
+**4:12** · being on this water general motors which was born in flint and still has plants in flint notice that this water our drinking water was corroding their engine parts let's just pause like the drinking water was corroding engine parts so they were allowed to go back to great lakes water
+
+**4:31** · didn't anybody at that point say if it's corroding an engine maybe this shouldn't be going into our bodies into our kids i mean that should have been like fire alarm bells like red flags so what did it take before your your eyes opened about this yeah it was the word lead because the word
+
+**4:50** · lead when you're a physician or a pediatrician signals what in your brain there is no safe level of lead we're never supposed to expose a population or a child to lead because we can't do much about it it is an irreversible neurotoxin it attacks the core of what it means to be you and impacts cognition how children think actually drops iq levels it impacts behavior leading to things like developmental delays and it has these life-altering consequences in 2015 dr mona and
+
+**5:27** · a colleague started digging through blood test records of 1700 flint children including the kids she sees at the hurley children's clinic ready the non-profit clinic serves most of flint's kids the city is 53 percent black and has one of the highest poverty rates in the country so we looked
+
+**5:48** · at the children's blood levels before the water switch we compared them to children's blood levels after the water switch and in the areas where the water lead levels were the highest in that those parts of the city we saw the greatest increase in children's lead levels armed with the first medical evidence the kids were being exposed to lead from the water dr mona did something controversial she quickly held a press conference to share the blood test study before other doctors reviewed her work it was a bit of an academic no-no um kind of a
+
+**6:21** · form of academic disobedience but you knew that i i knew that but like but there was no choice there was no way i was going to wait um to have this this research vetted two weeks later michigan governor rick snyder ordered the water switched back to the great lakes and declared a state of emergency i say tonight as i have before i'm sorry and i will fix it but the damage was done dr mona estimates 14 000 kids in flint under the age of six may
+
+**6:54** · have been exposed to lead in their water i never should have had to do the research that literally used the blood of our children as detectors of environmental contamination three years after the crisis began the percentage of third graders in flint who passed michigan's standardized literacy test dropped from 41 percent to 10 percent i'm very concerned about my children and not only my
+
+##### Long-term damage and fears
+
+**7:21** · children but i'm concerned about the children of flint kenyatta dotson is still fearful of the water even though the state is spending more than 300 million dollars to fix the water system the city promised to replace all 12 000 supply lines that may have been contaminated with lead by last fall now they say the work won't be done until summer dotson says she and her daughters will continue to use bottled water for cooking and brushing their teeth i need time
+
+**7:52** · to come back to a place where i feel whole again you don't feel whole right now oh no would this have happened in a rich white suburb maybe it would have happened in in a rich white suburb would it have continued for as long as it has i don't believe so we found many parents in flint still bathe their young children with bottled water first warmed on the stove then brought to the tub when i'm in clinic almost every day a mom asks me is my kid
+
+**8:29** · going to be okay so that's the number one kind of anxiety and how do you answer that i i sit down i sometimes hold their hand and i reassure my patients and their parents just as i would before the crisis to to keep doing everything that you're supposed to be doing to promote your children's development the flint registry is now live in january of 2019 she launched the flint registry
+
+##### Tracking health with data
+
+**8:56** · the first comprehensive look at the thousands of kids exposed to lead in flint the goal of the federal and state funded program is to track the health of those kids and get them the help they need so today is the final day of his assessment the registry refers
+
+**9:15** · hundreds of kids to specialists who conduct eight hours of neuropsychological assessments of their behavior and development dr mona shared her preliminary findings with 60 minutes before the crisis about 15 percent of the kids in flint required special education services but of the 174 children who went through the extensive neuro exams specialists determined that 80 percent
+
+**9:41** · will require help for a language learning or intellectual disorder what are you going to do there's not much we can do so there's no magic pill there's no antidote there's no cure we can't take away this exposure but incredible science has taught us that there's a lot that we can do to promote the health and development of children and that's exactly what we're doing through the registry already two thousand flint children who are exposed to lead have been connected to services such as speech and occupational therapy
+
+**10:14** · which some may need for the rest of their lives but we also realized that our research our science this data and facts was also an underestimation of the exposure why underestimated because we were looking at blood data done as part of these surveillance programs which are done at the ages of one and two lead in water impacts a younger age group it impacts the unborn to determine that impact dr mona turned to a novel technique developed by dr
+
+##### Analyzing teeth for exposure
+
+**10:44** · manish aurora at new york's mount sinai hospital he examines baby teeth baby teeth begin to grow in utero just like growth rings in trees every day a tooth forms a ring and anything that we're exposed to in our diet what we eat what we breed what we drink gets trapped in those growth rings a laser cuts through the tooth to analyze whether lead is embedded in the growth rings of teeth dr mona has sent teeth from 49 flynn kids to be analyzed this was a scan on the tooth of a child
+
+**11:20** · who was six months old when the water source switched in flint as we hit that six-month mark where the water's water supply was changed you can see how that you can see how the lead levels go up and then they just keep keep going up as more and more leads entering the body it shoots straight up wow for the first time researchers can pinpoint to the day even before birth when a child was
+
+**11:44** · exposed to lead from the water and at what levels those early years are a critical time for brain development you're taking giant steps as we were following dr mona's work in flint another american city was forced to hand out cases of water testing on the drinking water in newark new jersey found lead levels four times higher than the federal limit in some places higher than flint
+
+##### The crisis expands elsewhere
+
+**12:11** · newark officials were warned about its water more than two years ago newark new jersey is like living flint all over again if we cannot guarantee that all kids get access to safe drinking water not just privileged kids but all kids have access to safe drinking water um that's just one issue like who are we this is not isolated this is an everywhere story this is an america story
+
+**12:39** · we made another visit to flint to check in with sandra jones okay let's move on out y'all moving too slow let's move him out you all need to keep up with him that's the way you do that she was still in command despite temperatures in the single digits come on hop out hundreds in flint are still coming to her church parking lot for their weekly supply of water more than five years after the crisis began
 
 ## Assigned Background
 
@@ -978,6 +1466,846 @@ Instagram:  https://instagram.com/pbsterra
 **15:02** · Happy Earth Month.
 
 **15:04** · PBS is celebrating by releasing a ton of great new episodes across all of our channels, diving deep into our amazing planet, like the latest episode of Nine PBS's "What Do I Do with This?", "Disc Junkies." This video explores how we consume media today. A super fun topic after a superfund video. You know, insert rim shot. All right, links to that video and the full Earth Month playlist are down in the description. (gentle music)
+
+#### Army detonation of bomb-making chemicals in Iowa delayed indefinitely
+
+**NBC News**, *2026-11-20*
+
+##### Video (00:02:58)
+
+<iframe width="560" height="315" src=https://www.youtube.com/embed/xAQdGPV9HOc title="Army detonation of bomb-making chemicals in Iowa delayed indefinitely" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+##### Description
+
+A federal appeals court decided to delay a detonation of several tons of bomb-making chemicals in Iowa indefinitely. This comes after an outpouring of public concern that a cloud of lead dust could cause environmental contamination and health problems. NBC News' Andres Gutierrez has the latest. 
+
+For more context and news coverage of the most important stories of our day, click here: https://www.nbcnews.com
+
+Every day, NBC News helps people understand what’s happening and why it matters — through fact-based reporting, meaningful conversations, and powerful stories. From its leading news broadcasts — TODAY, NBC Nightly News, Meet the Press, and Dateline — to NBC News NOW, the 24/7 streaming news channel, plus chart-topping podcasts, the NBC News app, and NBCNews.com, NBC News keeps audiences informed and connected to the stories shaping our world. 
+
+NBC News. Reporting for America.
+
+» Subscribe to NBC News: http://nbcnews.to/SubscribeToNBC
+
+» Subscribe to Here's the Scoop podcast: https://www.nbcnews.com/heres-the-scoop-daily-podcast
+
+» NBC News App: https://apps.nbcnews.com/mobile
+
+» Breaking News Alerts: https://link.nbcnews.com/join/5cj/breaking-news-signup?cid=sm_npd_nn_yt_bn-clip_190621
+
+» Visit NBCNews.Com: http://nbcnews.to/ReadNBC
+
+» Find NBC News on Facebook: http://nbcnews.to/LikeNBC
+
+» Follow NBC News on Twitter: http://nbcnews.to/FollowNBC
+
+» Follow NBC News on Instagram: http://nbcnews.to/InstaNBC
+
+
+
+##### Transcript
+
+**0:04** · BACK NOW WITH THE ARMY'S CONTROVERSIAL PLAN TO DETONATE FIVE TONS OF BOMB MAKING CHEMICALS IN IOWA, A JUDGE HAS PUT IN PLACE AN ORDER NOW TO PAUSE THOSE PLANS INDEFINITELY.
+
+**0:13** · SEVERAL GROUPS SUED, CITING HEALTH CONCERNS FOR THE COMMUNITY BECAUSE THAT EXPLOSION COULD SPREAD A PLUME OF LEAD FOR MILES. ANDRES GUTIERREZ IS COVERING THIS ONE FOR US. THIS IS A STORY THAT REALLY CAME ON THE RADAR. QUICK, THE ARMY ISSUED THIS ADVISORY FOR THE DETONATION THIS WEEK.
+
+**0:29** · EVEN IOWA'S GOVERNOR WAS CAUGHT OFF GUARD BY THAT, RIGHT?
+
+**0:32** · YEAH, THAT'S ABSOLUTELY THE CASE, ALI. SHE DIDN'T KNOW THIS WAS COMING. IOWA'S GOVERNOR FOUND OUT ABOUT IT JUST LIKE EVERYONE ELSE DID. BECAUSE OF THAT PUBLIC ADVISORY. THE ARMY ITSELF SAYS SOME OF THIS LEAD WILL GET INTO THE AIR. WE'RE TALKING ABOUT NEARLY FIVE TONS OF LEAD AZIDE. IT'S A CHEMICAL THAT'S USED TO SET OFF EXPLOSIVES. RIGHT NOW, IT'S SITTING IN BARRELS IN EASTERN IOWA AT THE ARMY'S AMMO PLANT.
+
+**0:53** · OFFICIALS SAY THE MATERIAL HAS BECOME SO UNSTABLE THAT EVEN MOVING THE STUFF COULD SET IT OFF. SO THE PLAN IS TO BLOW IT UP RIGHT WHERE IT'S BEING STORED. BUT THE ARMY SAYS THAT IT WOULD LEAVE BEHIND A CLOUD THAT COULD DRIFT 100 MILES AWAY FROM THE PLANT ALL THE WAY INTO ILLINOIS. AS YOU CAN IMAGINE, THERE ARE A LOT OF LOCALS THERE WHO ARE WORRIED THAT SOME OF THIS LEAD COULD END UP SETTLING ON THEIR HOMES, THEIR FARMLAND, THEIR CATTLE, AND EVEN END UP IN THE MISSISSIPPI RIVER.
+
+**1:18** · TODAY, IN A JOINT STATEMENT, THE ARMY, THE E, P A AND HEALTH AND HUMAN SERVICES SAID THAT THEY'VE BEEN METICULOUSLY PLANNING FOR THIS SINCE MARCH, AND THEY ARE PREPARED TO TAKE THE MOST EXTREME MITIGATION MEASURES AVAILABLE. SO THERE IS NO RISK TO THE PUBLIC. BUT DESPITE MONTHS OF PLANNING FOR THIS, THE ARMY DIDN'T GET THE GREEN LIGHT FROM THE EPA FOR THIS BLAST UNTIL A WEEK AGO. AND THE PEOPLE WHO LIVE WITHIN A 100 MILE RADIUS OF THIS PLANT WEREN'T WARNED ABOUT THIS UNTIL THE START OF THIS WEEK. OF COURSE, THE EPA HAS PREVIOUSLY SAID THAT THERE IS NO LEVEL OF LEAD EXPOSURE THAT IS SAFE.
+
+**1:50** · IT CAN CAUSE DAMAGE TO THE BRAIN, THE NERVOUS SYSTEM, AND CAUSE DEVELOPMENTAL ISSUES IN CHILDREN. AND SO, OF COURSE, PEOPLE ARE UPSET ABOUT HOW LITTLE WARNING THEY SAY THEY RECEIVED AHEAD OF THIS HALLIE.
+
+**2:02** · IT'S ALSO NOT RULED OUT.
+
+**2:03** · RIGHT. I MEAN, POSTPONED INDEFINITELY, BUT NOT TOTALLY CALLED OFF. WHAT ARE THE OTHER OPTIONS EXACTLY? LIKE WHAT ELSE COULD.
+
+**2:08** · THEY DO? BLAST WAS ACTUALLY.
+
+**2:10** · YEAH. SO THE BLAST WAS ACTUALLY SET FOR TODAY AT NOON. THE ARMY PUSHED IT BACK TO MONDAY. THEN YOU HAVE THE ENVIRONMENTAL GROUPS WHO WENT TO COURT ARGUING THAT THERE WERE OTHER ALTERNATIVES THAT WEREN'T FULLY CONSIDERED. SO AN APPEALS COURT DECIDED LATE YESTERDAY TO PUT THAT PERMIT ON HOLD WHILE THEY REVIEW THE CHALLENGES. THE ARMY SAYS THAT TIME IS RUNNING OUT.
+
+**2:26** · THEY SAY THAT THERE'S A COLD SNAP THAT'S COMING, AND THEY COULD MAKE THOSE CHEMICALS EVEN MORE UNSTABLE. SO THIS BLAST COULD HAPPEN ON MONDAY IF THE COURT DECIDES TO GIVE THE GO AHEAD. BUT UNTIL THEN, THE ARMY CANNOT MOVE
+
+#### Do You Live Near a Toxic Superfund Site  National Geographic
+
+**National Geographic**, *2014-11-20*
+
+##### Video (00:01:27)
+
+<iframe width="560" height="315" src=https://www.youtube.com/embed/XD0fPVIe3zQ title="Do You Live Near a Toxic Superfund Site  National Geographic" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+##### Description
+
+In 1980, the U.S. Congress created the Superfund program, which identified and cleaned up areas polluted by hazardous waste. Decades later, nearly one in six Americans still lives within three miles of a major hazardous waste site, though few people could tell you where it is.
+
+➡ Subscribe: http://bit.ly/NatGeoSubscribe
+
+About National Geographic:
+
+National Geographic is the world's premium destination for science, exploration, and adventure. Through their world-class scientists, photographers, journalists, and filmmakers, Nat Geo gets you closer to the stories that matter and past the edge of what's possible.
+
+Get More National Geographic:
+
+Official Site: http://bit.ly/NatGeoOfficialSite
+
+Facebook: http://bit.ly/FBNatGeo
+
+Twitter: http://bit.ly/NatGeoTwitter
+
+Instagram: http://bit.ly/NatGeoInsta
+
+How close are you to a Superfund site? Find out here:
+
+http://goo.gl/BqiYF1
+
+SENIOR PRODUCER: Hans Weise
+
+TIME-LAPSE PHOTOGRAPHY: Fritz Hoffman
+
+Do You Live Near a Toxic Superfund Site? | National Geographic
+
+https://youtu.be/XD0fPVIe3zQ
+
+National Geographic
+
+https://www.youtube.com/natgeo
+
+##### Transcript
+
+#### Flint's water crisis, explained in 3 minutes
+
+**Vox**, *2016-01-21*
+
+##### Video (00:03:37)
+
+<iframe width="560" height="315" src=https://www.youtube.com/embed/NUSiLOwkrIw title="Flint's water crisis, explained in 3 minutes" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+##### Description
+
+Flint, Michigan, tried to save money on water. Now its children have lead poisoning. Joe Posner explains. For much more on Flint's water crisis: http://www.vox.com/energy-and-environment/2016/1/20/10799294/flint-michigan-water-crisis-lead-contaminated
+
+Subscribe to our channel! http://goo.gl/0bsAjO
+
+Vox.com is a news website that helps you cut through the noise and understand what's really driving the events in the headlines. Check out http://www.vox.com to get up to speed on everything from Kurdistan to the Kim Kardashian app. 
+
+Check out our full video catalog: http://goo.gl/IZONyE
+
+Follow Vox on Twitter: http://goo.gl/XFrZ5H
+
+Or on Facebook: http://goo.gl/U2g06o
+
+##### Transcript
+
+**0:00** · The images of the water are shocking enough.
+
+**0:03** · And then come the headlines: An American city failed to provide basic protections to its citizens, and now the children of Flint have much higher than normal levels of lead in their blood.
+
+**0:19** · Rick Snyder, Governor of Michigan has apologized.
+
+**0:23** · President Obama declared a national emergency starting to weigh in. CLINTON: "The governor of that state acted as though he didn't really care."
+
+**0:41** · Lead poisoning is terrible and terrifying. No amount of exposure is safe.
+
+**0:46** · There’s evidence that years after we got it out of paint, gas, and more, it contributed to a drastic drop in crime in the 90s.
+
+**0:54** · The city has switched back to cleaner water, but the effects will last decades.
+
+**0:59** · We take clean water for granted. How could this possibly happen in 2016?
+
+**1:03** · You’ve got to rewind back to 2011.
+
+**1:06** · Flint was broke. It had lost about half of its population after the car factories closed.
+
+**1:11** · closed.
+
+**1:12** · It had $1.1 billion in unfunded pension costs. It had to cut half its police force.
+
+**1:18** · These managers can make cost-cutting measures without the normal political procedure.
+
+**1:23** · They decided the city could save money on water. Flint would stop buying water from Detroit and join a new regional water system.
+
+**1:42** · And as a temporary measure, Flint would use water from the Flint River.
+
+**1:45** · The switch happened in 2014.
+
+**1:52** · 2014.
+
+**1:54** · But regardless of blame, the story gets worse. Residents saw and tasted the dirty water, and started complaining.
+
+**1:58** · But regardless of blame, the story gets worse. Residents started complaining, but the city MAN: "Water's brown, has a bad odor. I'm afraid to even feed it to my cat or to my dogs."
+
+**2:11** · WOMAN: "We should not have to pay for the water, it's nasty."
+
+**2:15** · But the city claimed federal tests showed the water was safe.
+
+**2:18** · An employee at the Environmental Protection Agency leaked a Michigan report to local activists which showed the water had higher than normal lead levels.
+
+**2:27** · The city’s response? Flint told the woman the lead came from her plumbing.
+
+**2:31** · It took an outside investigation by Virginia Tech researchers that found elevated lead levels in the water for the state to admit there was a problem in September 2015.
+
+**2:40** · EDWARDS: "So the corrosion's eating up the pipes, it's eating up the iron pipes. It's causing main breaks, discolored water. And in about 20 percent of the homes, there's just too much lead."
+
+**2:49** · In October 2015 the government bought water filters for its citizens and switched back to water from Detroit.
+
+**2:55** · Before all this, 2.1 percent of the city’s children had high blood lead levels. After, it was 4 percent.
+
+**3:02** · For kids under 5 in the most affected zip codes, it was 6.3 percent.
+
+**3:05** · Why did Flint poison its citizenry? Under emergency managers from the state, it wanted to save money.
+
+**3:12** · To reverse the affects will cost dearly. Just switching back to Detroit's water cost $12 million.
+
+**3:19** · A class action lawsuit against the city is pending.
+
+#### Hundreds of toxic sites await cleanup under Superfund program
+
+**PBS NewsHour**, *2018-08-05*
+
+##### Video (00:04:01)
+
+<iframe width="560" height="315" src=https://www.youtube.com/embed/oA0zYfWomvY title="Hundreds of toxic sites await cleanup under Superfund program" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+##### Description
+
+In 1980, the Congress approved the Superfund program, generating money to clean up the country’s most hazardous toxic sites by imposing a tax on industries that polluted the most. Since 2000, the program’s purchasing power has declined by 40 percent and over 1,300 sites still need to be cleaned up. Katherine Probst, who has analyzed the program, joins Megan Thompson for more.
+
+##### Transcript
+
+###### Intro
+
+
+**0:00** · Thompson: IN DECEMBER OF 1980, TWO YEARS AFTER PRESIDENT CARTER DECLARED THE FIRST EMERGENCY AT LOVE CANAL, CONGRESS PASSED THE COMPREHENSIVE ENVIRONMENTAL RESPONSE, COMPENSATION, AND LIABILITY ACT, KNOWN TODAY AS "SUPERFUND." THE LAW IMPOSED A TAX ON INDUSTRIES THAT POLLUTE THE MOST, LIKE CHEMICAL AND PETROLEUM BUSINESSES. THAT TAX GENERATED A $1.6 BILLION TRUST FUND FOR CLEANING UP THE NATION'S MOST HAZARDOUS WASTE SITES.
+
+**0:26** · SO HOW IS THE PROGRAM WORKING, NEARLY 40 YEARS LATER?
+
+**0:29** · JOINING ME NOW IS KATHERINE PROBST. SHE'S AN INDEPENDENT CONSULTANT WHO'S SPENT MORE THAN 20 YEARS RESEARCHING AND ANALYZING THE SUPERFUND PROGRAM.
+
+###### Is the Superfund program working
+
+**0:37** · SO KATHERINE, HOW ABOUT THAT?
+
+**0:38** · 40 YEARS LATER IS SUPERFUND WORKING AS IT WAS FIRST INTENDED?
+
+**0:43** · WELL, I THINK WHEN SUPERFUND WAS FIRST ENACTED, WE ALL THOUGHT IT WAS GOING TO BE A FIVE YEAR PROGRAM, E.P.A. COULD GO AND CLEAN UP THESE SITES AND WE WOULD BE DONE. WE WERE ALL WRONG. THAT'S NOT WHAT'S HAPPENED, THERE ARE OVER 1300 SITES STILL ON THE NATIONAL PRIORITIES LIST FOR CLEANUP, AND I THINK EVERYBODY IS SURPRISED BY HOW LONG IT'S TAKEN TO CLEAN UP SOME OF THESE SITES.
+
+**1:02** · SOME OF THESE SITES HAVE BEEN ON THE LIST AND ARE NOT CLEANED UP FOR 20, 30 YEARS.
+
+**1:06** · Thompson: HOW IS THE PROGRAM FINANCED TODAY, ARE WE STILL USING THE POLLUTER PAYS TAX?
+
+**1:11** · NO, THE SUPERFUND TAX EXPIRED AT THE END OF 1995 AND THERE WAS STILL SOME MONEY IN THE TRUST FUND AND FOR SOME YEARS CONGRESS COULD APPROPRIATE MONEYS FROM THOSE TRUST FUNDS. THIS YEAR THEY GOT ABOUT $1.1 BILLION, THAT MONEY COMES PREDOMINANTLY FROM GENERAL REVENUES, SO FROM ALL OF OUR TAXES AND THE REAL PURCHASING POWER OF SUPERFUND IS NOW DOWN 40% FROM WHAT IT WAS IN THE YEAR 2000.
+
+###### The pace of cleanup
+
+
+**1:33** · Thompson: CAN YOU TALK A LITTLE BIT MORE ABOUT THE PACE AT WHICH THESE SITES HAVE BEEN CLEANED UP OVER THE YEARS?
+
+**1:39** · IT'S SLOW.
+
+**1:40** · IT'S HARD TO KNOW WHY THAT IS, AND ONE OF MY CONCERNS IS THAT I THINK IT'S REALLY IMPORTANT THAT THE ADMINISTRATION TRY TO FIGURE OUT WHY ARE CLEANUPS SO SLOW.
+
+**1:48** · IS IT LACK OF FUNDING, LACK OF ENFORCEMENT, TECHNICALLY CHALLENGING SITES, WHAT IS THE REASON WHY SOME CLEANUPS ARE TAKING SO LONG?
+
+###### The Superfund Task Force
+
+
+**1:56** · Thompson: THE TRUMP ADMINISTRATION HAS LAUNCHED SOMETHING CALLED THE SUPERFUND TASK FORCE.
+
+**2:01** · WHAT IS THAT ALL ABOUT?
+
+**2:02** · SO WHEN THE ADMINISTRATOR CAME IN, WHEN ADMINISTRATOR PRUITT CAME IN, HE STARTED A 30-DAY TASK FORCE, THEY ISSUED A REPORT. THAT REPORT HAS 42 RECOMMENDATIONS, WHICH FRANKLY IS WAY TOO MANY. IT LOOKS AT A BROAD SWATH OF THE PROGRAM. AND THE RECOMMENDATIONS ARE IN THEORY TO ACCELERATE CLEANUP AND ALSO TO STIMULATE REUSE AND REVITALIZATION OF CONTAMINATED SITES.
+
+###### Are we seeing more cleanup
+
+
+**2:24** · Thompson: ARE WE SEEING THESE SITES GETTING CLEANED UP MORE QUICKLY NOW?
+
+**2:27** · IT'S REALLY HARD TO SAY.
+
+**2:28** · THE ADMINISTRATION JUST ISSUED THEIR ONE-YEAR REPORT OF THE PROGRESS IMPLEMENTING THE 42 RECOMMENDATIONS, AND WHILE THEY HAVE IMPLEMENTED SOME OF THEIR RECOMMENDATIONS, IT IS REALLY TOO SOON TO TELL WHETHER CLEANUP HAS BEEN ACCELERATED. IN TERMS OF RECOMMENDATIONS THAT WOULD SPEED CLEANUP ACROSS THE BOARD, I DON'T THINK THAT THEY REALLY DID THAT.
+
+###### Peter Wright
+
+
+**2:45** · Thompson: PETER WRIGHT IS THE PRESIDENT'S NOMINEE TO RUN THE SUPERFUND PROGRAM, HE SPENT NEARLY 20 YEARS AT DOW CHEMICAL, WHICH RECENTLY MERGED WITH DUPONT, A COMPANY THAT WAS ACTUALLY RESPONSIBLE FOR POLLUTING MANY OF THESE SUPERFUND SITES.
+
+**2:58** · WHAT DO YOU MAKE OF THAT NOMINATION?
+
+**3:00** · WELL, I DON'T KNOW PETER WRIGHT PERSONALLY, I HAVEN'T DEALT WITH HIM, I JUST KNOW THAT ANYONE WHO HAS HAD A CAREER AT DOW AND DUPONT IS GOING TO HAVE TO RECUSE HIMSELF FROM A LARGE NUMBER OF DECISIONS IN A LARGE NUMBER OF SITES IN THE SUPERFUND PROGRAM, SO THAT JUST PRESENTS A CHALLENGE, SINCE THEY ARE RESPONSIBLE FOR A NUMBER OF THE SITES, HE'S NOT GOING TO BE ABLE TO BE INVOLVED IN A LOT OF THOSE DECISIONS.
+
+**3:19** · Thompson: LOOKING FORWARD, ABOUT 50 MILLION PEOPLE IN THIS COUNTRY LIVE WITHIN THREE MILES OF A SUPERFUND SITE.
+
+**3:26** · CAN YOU JUST TALK A LITTLE BIT ABOUT THE POTENTIAL FOR HUMAN EXPOSURE FOR PEOPLE WHO LIVE SO CLOSE TO THESE SITES AND IS IT SOMETHING WE ARE PAYING ENOUGH ATTENTION TO?
+
+**3:35** · ACCORDING TO THE E.P.A.'S OWN DATA, THERE ARE OVER 100 SITES, THE 1344 SITES ON THE LIST WHERE E.P.A. SAYS THAT HUMAN EXPOSURE IS NOT UNDER CONTROL AND THERE ARE ANOTHER 185 SITES WHERE THEY SAY THEY DON'T HAVE ENOUGH INFORMATION TO DETERMINE IF THERE ARE RISKS AT THESE SITES. SO THAT'S ALMOST 300 SITES WHERE THERE IS A POTENTIAL OR CURRENT RISK OF HUMAN EXPOSURE TO CONTAMINANTS.
+
+**3:56** · Thompson: ALL RIGHT, KATHERINE PROBST THANK YOU SO MUCH FOR JOINING ME.
+
+**3:59** · THANK YOU VERY MUCH.
+
+#### Lead explosion in Iowa
+
+**PBS NewsHour**, *2026-11-18*
+
+##### Video (00:17:48)
+
+<iframe width="560" height="315" src=https://www.youtube.com/embed/vbeuCUbe1Pw title="Lead explosion in Iowa" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+##### Description
+
+🚨 EMERGENCY PODCAST EPISODE: Please share this with anyone living in Iowa, Illinois, or surrounding communities.
+
+On November 20, 2026, the U.S. Army plans to conduct two controlled detonations involving approximately 9,700 pounds of degraded lead azide at the Iowa Army Ammunition Plant in Middletown, Iowa.
+
+While the detonation is intended to safely dispose of an unstable explosive compound, it is expected to generate a dust plume containing lead—a persistent environmental toxin with potentially serious health consequences.
+
+In this emergency episode of *From Bench to Bedside*, Dr. Zachary Rubin, a double board-certified physician, and Dr. Melanie Matheu, an immunologist and scientist, break down:
+
+- Why the Army is conducting these emergency detonations
+- The chemistry behind lead azide
+- The differences between lead poisoning and azide poisoning
+- Why children and pregnant individuals are particularly vulnerable
+- Potential long-term contamination of soil, water and home gardens
+- How residents can reduce their risk of exposure
+- When to discuss blood lead testing with your physician
+- Questions surrounding environmental monitoring, government transparency and remediation
+
+There is no known safe blood lead level in children. Lead exposure can cause lasting health consequences even in the absence of immediate symptoms.
+
+Families deserve transparent environmental monitoring, clear public health guidance, access to appropriate medical testing, and fully funded remediation if contamination occurs.
+
+Please follow local emergency management guidance, as weather conditions and official recommendations may change.
+
+Official resources:
+
+U.S. Army Public Advisory:
+
+https://www.army.mil/article/296772/iaaap_public_advisory
+
+Illinois Department of Public Health:
+
+https://dph.illinois.gov/resource-center/news/2026/november/18-release-2.html
+
+CDC Lead Poisoning Prevention:
+
+https://www.cdc.gov/lead-prevention/
+
+Email usarmy.ria.asc.list.pa@army.mil with the subject line  "IAAAP Environmental Updates" for more information.
+
+Subscribe to From Bench to Bedside for evidence-based discussions about science, medicine, and public health.
+
+
+
+##### Transcript
+
+**0:00** · This episode of From Bench to Bedside podcast is an emergency episode that we're trying to get some important information out to you quickly as possible.
+
+**0:07** · Especially if you live in the Iowa or Northwestern Illinois area and potentially downstream in the Mississippi River, the US Army is going to detonate 68 barrels, about 9,700 lbs of a compound called lead azide on November 20th, 2026. And this is unfortunately the safest way for them to take care of a large collection of crystallized lead azide. It could detonate at any moment. It could go boom.
+
+**0:40** · And there is an email that you can send to the US Army. We'll put it on the screen with a subject header, and we'll put that on the screen if you would like timely updates. But there is a shelter-in-place order for Middleton, Iowa and potentially as far as Davenport, Iowa on November 20th.
+
+**1:02** · These details are likely going to rapidly change as well based on weather patterns. So please make sure that you're checking out your local news sources Yes.
+
+**1:12** · in addition to any communications from the Army.
+
+**1:14** · If you're watching this on YouTube, on the screen you will see two patterns that the Army is predicting that the lead will blow after detonation. We're going to talk now about the chemistry, the health effects, potential long-term issues after this detonation. But first, I'm going to read you the media advisory put out by the US Army, okay? So this is Middleton, Iowa. Two controlled detonations are scheduled at Iowa Army Ammunition Plant November 20th at approximately noon.
+
+**1:45** · This is noon Central Time. Residents will be asked to vacate the area from 8:00 a.m. to 2:00 p.m. local time, and dust is expected to linger for no more than 1 hour depending on wind speed.
+
+**1:57** · We're going to talk about the lead and the lead azide potential dust because if this detonation does not go as planned or is not complete, you will have azide in the environment. Azide acts the same way as cyanide on your mitochondria. It is very deadly and we'll talk about the symptoms associated with azide and acute lead poisoning.
+
+**2:20** · This is a planned and controlled safety operation to dispose of the degraded lead azide that has been permitted by the US Environmental Protection Agency under the Resource Conservation and Recovery Act. While safety measures will be fully enforced, the controlled detonation will cause temporary noise, ground vibrations, and a dust plume that will contain some lead.
+
+**2:42** · The lead does not get degraded in this detonation. The detonation only degrades the azide component. There are two toxic components in this, the azide and the lead. All right, so the lead after a detonation of lead azide can stay in the environment for hundreds to thousands of years. We're going to discuss where it will be in the environment and what you can do about it. Let me continue with the media advisory.
+
+**3:07** · Residents in Middleton will hear a loud noise, feel vibrations from two consecutive rapid detonations. Say that five times fast. And we'll see a plume of dust. Due to the potential for localized window damage, the US Army recommends that residents in Middleton City Park neighborhood temporarily vacate the area during the detonations out of an abundance of caution. Residents are asked to vacate starting at 8:00 a.m. when the explosives team begins setting up the detonations.
+
+**3:38** · If residents need a place to stay, they are invited to come to the Armed Forces Reserve Center, 16815 DMC Highway 34, Middleton, Iowa. All family members are welcome including pets. Please ensure pets are appropriately secured in carrying containers or on leashes. Refreshments will be available at this relatively new building complete with a gym and classrooms. It is in the same location as the open house the Army hosted on the detonation.
+
+**4:06** · The US Army has taken extraordinary measures to mitigate the plume by following strict permit requirements set by the EPA such as earthworks, soil wetting, air sampling. Pre-controlled detonation sampling has taken place. Air monitors have been established for perimeter air monitoring during the event. Environmental sampling of blast of the blast radius will take place. All members of the public who reside or work within this affected area should remain indoors during potential exposure period. They cannot evacuate beforehand.
+
+**4:38** · Close all windows, exterior doors, and other openings during the exposure period. Turn off or place heating, ventilation, and air conditioning HVAC systems on recirculation mode. So turn it off or recirculate it. Minimize the outdoor intake air intake and maximize indoor air filtration during this potential exposure period. Avoid traveling through the affected area during the potential exposure period. Wet clean surfaces that may be contacted by children. Children are especially susceptible to lead poisoning as are pregnant women.
+
+**5:12** · Including outdoor play equipment, toys, tables, chairs, handrails, patios, decks, exterior window sills, and other high contact surface areas, door handles, etc. So this is going to be a doozy of an event. And if you looked at those two plumes, both of them touch the northern Mississippi River.
+
+**5:33** · The major concern about this event, in my opinion, is the lead exposure because from this explosion, it's going to cause dispersion of lead particles all over the place. And while we have models, that's making assumptions about the weather patterns that we won't be able to know until after everything is set and done.
+
+**5:53** · Or how this detonation is really going to go. This is a highly liable product. It's ready to blow right now. That's why they filed for an emergency permit to detonate it.
+
+**6:04** · very quickly from announcement to actual detonation.
+
+**6:06** · Yes.
+
+**6:07** · But to keep this in perspective, there is no safe level of lead exposure for children. Just don't have an established blood lead level that will tell you it's safe. And the problem with lead is that it can accumulate in your body and affect neurological development. It can also cause anemia because it disrupts heme synthesis and it can damage kidneys and your cardiovascular system. A lot of the times people who have lead poisoning don't even know they have it because it's very slow. It slowly accumulates and can be asymptomatic.
+
+**6:42** · So this is why this episode is so important to take this issue seriously and we have to ask leaders from the EPA, from the Army, and from other related agencies about what they expect to happen, what has happened, and further steps to mitigate a potential disaster.
+
+**7:06** · So there are some lead poisoning symptoms in adults that are acute that you can look for that may happen right away and they include cramps, hyperactivity, restlessness, fidgeting, aggression, changes in behavior associated with that, headaches, vomiting, and fatigue.
+
+**7:23** · And you could have all those symptoms or you could have none of them. Lead poisoning doesn't immediately send somebody to the hospital and it can still change the trajectory of your life.
+
+**7:33** · Unfortunately, this is true.
+
+**7:35** · The blast radius is expected to be roughly 40 miles with dust traveling up to 100 miles. So although they are taking all these mitigation measures, we're talking about tons of toxic particles. And so lead, let's talk about it in the soil.
+
+**7:58** · So I did a little research on this when I was preparing. So the detonated lead from lead azide remains in the soil nearly permanently, hundreds to thousands of years. Unless it is physically removed, it does not biodegrade over time. It also, if you are rinsing it off of things, will accumulate in that runoff water. This area is near the northern Mississippi River, just a heads up there.
+
+**8:24** · So that's the bad news. The good news is lead binds tightly to organic matter and clay. And so it is typical that the first 1 to 2 inches of soil in your garden up to 6 to 8 inches, if you are tilling the garden, will retain the lead. And so that's how remediation works. They can strip the soil.
+
+**8:48** · And I actually am very curious. I think this is important to raise questions to the EPA and the Army, which is who's paying for this remediation effort?
+
+**8:58** · Right.
+
+**8:58** · Right.
+
+**8:58** · How are they going to decide who gets remediation?
+
+**9:01** · How are they going to do it? Is it going to be an independent agency that's going to verify this? And what are going to be considered safe levels for children to go back to schools and playgrounds after this explosion in these areas? And who's going to sample the water that could potentially be contaminated?
+
+**9:19** · That's right.
+
+**9:20** · And ultimately, and I don't know if you know the answer to this, cuz I don't, how did it get this bad in the first place? Were there any ways to prevent this from happening at all?
+
+**9:31** · I'm sure there were ways to prevent it from happening, but something in their checks and their safety organization and the paperwork slipped through the cracks. And when you have crystallized or dried lead azide, it becomes very explosive. Friction, shock, heat, static electricity, unexpected impact can all cause an explosion of this lead azide.
+
+**9:54** · And what really scares me, so my my first encounter working with sodium azide, which is similar to lead azide and some of its toxicity, was in a chemistry lab and it was highly controlled. And if you look at what it does to your system, it shuts down your mitochondria. It works on the same pathway that cyanide does. It is immediately toxic. And if this explosion is incomplete or not done correctly, you will also have azide in the environment, lead azide, which is extremely toxic.
+
+**10:23** · So let me talk about azide symptoms, symptoms of azide poisoning.
+
+**10:30** · Can I ask a question?
+
+**10:31** · Of course.
+
+**10:32** · So if the explosion goes well, as far as I know, the azide should be converted to nitrogen gas and not be toxic, and it's just a lead problem. You said if it's not a complete explosion, then what you're about to explain becomes a much more concerning issue.
+
+**10:50** · Exactly.
+
+**10:50** · And I'm not sure how they're monitoring complete or incomplete detonation and or testing for azide. They've only talked about lead. All right. So here are the symptoms of azide exposure/poisoning, and the symptoms can start within minutes. This is why it is so important.
+
+**11:08** · I personally would leave the area if you can, and really to follow their their instructions about sheltering and closing up all windows, doors, etc. All right. So symptoms of azide poisoning can start within minutes depending on the amount and the root of exposure. Early to mild and moderate signs include headache, dizziness, weakness, restlessness similar to lead, nausea, vomiting, rapid heart rate, rapid breathing, eye, nose, or throat irritations or burns.
+
+**11:42** · Severe signs, your blood pressure will drop, markedly low blood pressure, slow heart rate, convulsions, loss of consciousness, lung injury, respiratory failure, and potential heart or brain injury in survivors.
+
+**11:56** · It's bad.
+
+**11:57** · This is not a good chemical. When I saw this, my heart dropped. I went cold cuz I know how dangerous this is, and we're talking about tons of it, 9,700 lbs.
+
+**12:08** · Now one thing I think about cuz I garden at home a lot is what if you have a garden outside. So first of all, any of the dust is obviously toxic. The first two inches or a little deeper of soil can have lead in it, but what you grow may be contaminated with lead. So the plants don't necessarily absorb it, but if they're in contact with soil for a long time that you may be at risk from getting lead intake from your home garden.
+
+**12:35** · So root crops such as carrots, potatoes, radishes and beets, turnips, etc. are at the highest level of risk. Leafy greens and herbs are kind of a moderate level of risk. Any broad leaf vegetables that you would eat can easily trap that dust. And then fruiting crops, tomatoes, peppers, squashes and apples are at a lower level of risk. God, I just these people must be going through it. I would be so concerned.
+
+**13:05** · Absolutely.
+
+**13:05** · I'd be collecting soil samples. You know me, I'd be out there.
+
+**13:09** · Marking and flagging.
+
+**13:10** · Yeah.
+
+**13:11** · Yeah.
+
+**13:12** · So I want to make this a reminder for what people should do Absolutely.
+
+**13:15** · this situation. Even though there was a really good overview that you gave from the government itself, I want to remind people if you live in the area where you could be directly affected by this, make sure you stay indoors if you have to stay in the area potentially 24 to 48 hours with your windows and doors closed, your HVAC system being on recirculation mode. You don't want outside air being put into your home as the lead particles are having to settle down into the surface.
+
+**13:47** · If you are outside and you're coming into your home, immediately put your shoes in one part of the house, never tracking them in and removing your clothes and washing off immediately. Before eating, wash your hands with soap and water vigorously for at least 20 seconds. If you have to clean contaminated surfaces, do it in a wet manner, not with dry cloths because that could aerosolize particles and you could end up breathing that in.
+
+**14:15** · And if you are at all concerned about exposure to lead during this time, please talk with your doctor about possibly getting tested for blood lead levels.
+
+**14:25** · Yes, and if you experience any of the symptoms that we've listed, immediately contact urgent care or your local hospital or physician.
+
+**14:33** · Again, there are no safe levels of lead for anyone. And children and pregnant people are especially vulnerable. And I really like what you said about shoes off, clothes off, dusting everything, hosing everything down is something else they recommend, but that is how people are usually exposed. After inhalation, it is touching contaminated surfaces and accidentally swallowing the lead dust.
+
+**14:59** · You know, politicians for a while now have been talking about children being exposed to toxins.
+
+**15:05** · Yeah, and issues with attention and nervous system and learning, all those issues can be caused by lead exposure.
+
+**15:12** · We have decades of scientific evidence that supports the toxic nature of lead exposure. We've seen it from leaded gasoline, lead paint, Yeah.
+
+**15:25** · from airplane fuel.
+
+**15:27** · These are real issues that have impacted generations of Americans that this is an important issue to raise awareness to, whether you live in the area impacted or in other places in the country or globally. Lead toxicity is a real public health problem, and we want to make sure that people are aware of it and take it seriously.
+
+**15:49** · Yeah, and long-term exposure in adults causes nervous system issues, kidney, cardiovascular issues, and it can accumulate in your bones over time. So it doesn't just rinse out of your system. This kind of toxin, similar to mercury, will accumulate in your body. I'm just so upset. I'm so upset for these people.
+
+**16:12** · Me too.
+
+**16:12** · Emergency situation, they can't do anything about it. It is the safest thing to detonate it. But I have been going through all of the communications.
+
+**16:22** · And they say they're doing mitigation measures, but I struggle with the cuts that this government has seen with the people who are in charge. We have an interim director who signed off on this. Now he's been in the government for quite a while, but he's the acting United States Secretary of the Army. He was not confirmed by Congress. He was appointed by Trump. And this kind of thing just it maybe they're going to do everything right, but my confidence is low in this administration because of so many errors.
+
+**16:55** · Families that are potentially impacted by this should demand environmental monitoring that is fully transparent, clear guidance on what to do, access to appropriate medical testing, and if there's contamination, they need to have fully funded remediation efforts.
+
+**17:14** · Please talk to your local politicians as well. This is I really feel for everyone in this area.
+
+**17:20** · Please stay safe.
+
+**17:22** · Can you imagine?
+
+**17:24** · I know. This is really tough.
+
+**17:26** · So please, folks, we're thinking of you and stay safe.
+
+**17:30** · We're really thinking of everyone.
+
+**17:32** · I've tried to put myself in the shoes of these people and I'm just heartbroken, everyone. I don't even know what to say.
+
+**17:40** · If we hear anything more that's important, we'll try to give you another update episode as quickly as possible.
+
+**17:45** · Absolutely. Take care out there.
+
+#### Lead remediation underway at five Omaha Public Schools
+
+**First Alert 6**, *2023-10-26*
+
+##### Video (00:01:01)
+
+<iframe width="560" height="315" src=https://www.youtube.com/embed/AX4B3Xp1Ulw title="Lead remediation underway at five Omaha Public Schools" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+##### Description
+
+Lead remediation got underway at five different Omaha Public Schools on Thursday evening.
+  
+ For more Local News from WOWT:  https://www.wowt.com/
+
+ For more YouTube Content: https://www.youtube.com/channel/UCHyFuvaP40uvL0RE48NbsMw
+
+##### Transcript
+
+**0:00** · BREAKING HERE IN THE METRO TONIGHT — OMAHA BREAKING HERE IN THE METRO TONIGHT — OMAHA PUBLIC TONIGHT — OMAHA PUBLIC TONIGHT — OMAHA PUBLIC SCHOOLS TONIGHT — OMAHA PUBLIC SCHOOLS SAYS TONIGHT — OMAHA PUBLIC SCHOOLS SAYS RECENT TONIGHT — OMAHA PUBLIC SCHOOLS SAYS RECENT TESTING SCHOOLS SAYS RECENT TESTING SCHOOLS SAYS RECENT TESTING SHOWS SCHOOLS SAYS RECENT TESTING SHOWS ELEVATED SCHOOLS SAYS RECENT TESTING SHOWS ELEVATED LEAD SCHOOLS SAYS RECENT TESTING SHOWS ELEVATED LEAD LEVELS SCHOOLS SAYS RECENT TESTING SHOWS ELEVATED LEAD LEVELS AT SHOWS ELEVATED LEAD LEVELS AT SHOWS ELEVATED LEAD LEVELS AT FIVE SHOWS ELEVATED LEAD LEVELS AT FIVE ELEMENTARY SHOWS ELEVATED LEAD LEVELS AT FIVE ELEMENTARY SCHOOLS SHOWS ELEVATED LEAD LEVELS AT FIVE ELEMENTARY SCHOOLS WITHIN FIVE ELEMENTARY SCHOOLS WITHIN FIVE ELEMENTARY SCHOOLS WITHIN THE FIVE ELEMENTARY SCHOOLS WITHIN THE OMAHA FIVE ELEMENTARY SCHOOLS WITHIN THE OMAHA LEAD FIVE ELEMENTARY SCHOOLS WITHIN THE OMAHA LEAD SUPERFUND FIVE ELEMENTARY SCHOOLS WITHIN THE OMAHA LEAD SUPERFUND SITE.
+
+**0:06** · THE OMAHA LEAD SUPERFUND SITE.
+
+**0:06** · THE OMAHA LEAD SUPERFUND SITE. AND THE OMAHA LEAD SUPERFUND SITE. AND THERE THE OMAHA LEAD SUPERFUND SITE. AND THERE COULD THE OMAHA LEAD SUPERFUND SITE. AND THERE COULD BE THE OMAHA LEAD SUPERFUND SITE. AND THERE COULD BE MORE THE OMAHA LEAD SUPERFUND SITE. AND THERE COULD BE MORE -- THE OMAHA LEAD SUPERFUND SITE. AND THERE COULD BE MORE -- AS AND THERE COULD BE MORE -- AS AND THERE COULD BE MORE -- AS TESTING AND THERE COULD BE MORE -- AS TESTING IS AND THERE COULD BE MORE -- AS TESTING IS DONE AND THERE COULD BE MORE -- AS TESTING IS DONE AT AND THERE COULD BE MORE -- AS TESTING IS DONE AT OTHER TESTING IS DONE AT OTHER TESTING IS DONE AT OTHER SCHOOLS.
+
+**0:10** · TESTING IS DONE AT OTHER SCHOOLS. THE TESTING IS DONE AT OTHER SCHOOLS. THE SCHOOLS TESTING IS DONE AT OTHER SCHOOLS. THE SCHOOLS ARE TESTING IS DONE AT OTHER SCHOOLS. THE SCHOOLS ARE ALL SCHOOLS. THE SCHOOLS ARE ALL SCHOOLS. THE SCHOOLS ARE ALL WITHIN SCHOOLS. THE SCHOOLS ARE ALL WITHIN SEVEN SCHOOLS. THE SCHOOLS ARE ALL WITHIN SEVEN MILES SCHOOLS. THE SCHOOLS ARE ALL WITHIN SEVEN MILES OF SCHOOLS. THE SCHOOLS ARE ALL WITHIN SEVEN MILES OF EACH WITHIN SEVEN MILES OF EACH WITHIN SEVEN MILES OF EACH OTHER.
+
+**0:13** · WITHIN SEVEN MILES OF EACH OTHER. THE WITHIN SEVEN MILES OF EACH OTHER. THE ONES WITHIN SEVEN MILES OF EACH OTHER. THE ONES IMPACTED WITHIN SEVEN MILES OF EACH OTHER. THE ONES IMPACTED ARE OTHER. THE ONES IMPACTED ARE OTHER. THE ONES IMPACTED ARE SHOWN OTHER. THE ONES IMPACTED ARE SHOWN HERE OTHER. THE ONES IMPACTED ARE SHOWN HERE -- OTHER. THE ONES IMPACTED ARE SHOWN HERE -- BEALS, OTHER. THE ONES IMPACTED ARE SHOWN HERE -- BEALS, CONESTOGA SHOWN HERE -- BEALS, CONESTOGA SHOWN HERE -- BEALS, CONESTOGA , SHOWN HERE -- BEALS, CONESTOGA , KENNEDY, SHOWN HERE -- BEALS, CONESTOGA , KENNEDY, SKINNER, SHOWN HERE -- BEALS, CONESTOGA , KENNEDY, SKINNER, AND , KENNEDY, SKINNER, AND , KENNEDY, SKINNER, AND WALNUT.
+
+**0:19** · , KENNEDY, SKINNER, AND WALNUT. THESE , KENNEDY, SKINNER, AND WALNUT. THESE HAVE , KENNEDY, SKINNER, AND WALNUT. THESE HAVE BEEN , KENNEDY, SKINNER, AND WALNUT. THESE HAVE BEEN TESTED WALNUT. THESE HAVE BEEN TESTED WALNUT. THESE HAVE BEEN TESTED BEFORE WALNUT. THESE HAVE BEEN TESTED BEFORE -- WALNUT. THESE HAVE BEEN TESTED BEFORE -- BUT WALNUT. THESE HAVE BEEN TESTED BEFORE -- BUT THE WALNUT. THESE HAVE BEEN TESTED BEFORE -- BUT THE TECHNOLOGY BEFORE -- BUT THE TECHNOLOGY BEFORE -- BUT THE TECHNOLOGY IN BEFORE -- BUT THE TECHNOLOGY IN THE BEFORE -- BUT THE TECHNOLOGY IN THE TESTS BEFORE -- BUT THE TECHNOLOGY IN THE TESTS HAS BEFORE -- BUT THE TECHNOLOGY IN THE TESTS HAS IMPROVED, BEFORE -- BUT THE TECHNOLOGY IN THE TESTS HAS IMPROVED, SO IN THE TESTS HAS IMPROVED, SO IN THE TESTS HAS IMPROVED, SO THE IN THE TESTS HAS IMPROVED, SO THE DISTRICT IN THE TESTS HAS IMPROVED, SO THE DISTRICT AND IN THE TESTS HAS IMPROVED, SO THE DISTRICT AND CITY THE DISTRICT AND CITY THE DISTRICT AND CITY RE-TESTED THE DISTRICT AND CITY RE-TESTED THE THE DISTRICT AND CITY RE-TESTED THE SCHOOLS THE DISTRICT AND CITY RE-TESTED THE SCHOOLS WITH THE DISTRICT AND CITY RE-TESTED THE SCHOOLS WITH A RE-TESTED THE SCHOOLS WITH A RE-TESTED THE SCHOOLS WITH A SENSE RE-TESTED THE SCHOOLS WITH A SENSE OF RE-TESTED THE SCHOOLS WITH A SENSE OF URGENCY.
+
+**0:30** · SENSE OF URGENCY.
+
+**0:31** · SENSE OF URGENCY. JUSTIN SENSE OF URGENCY. JUSTIN FREDERICK SENSE OF URGENCY. JUSTIN FREDERICK / SENSE OF URGENCY. JUSTIN FREDERICK / DOUGLAS SENSE OF URGENCY. JUSTIN FREDERICK / DOUGLAS CO.
+
+**0:32** · JUSTIN FREDERICK / DOUGLAS CO.
+
+**0:32** · JUSTIN FREDERICK / DOUGLAS CO. HEALTH JUSTIN FREDERICK / DOUGLAS CO. HEALTH DEPARTMENT JUSTIN FREDERICK / DOUGLAS CO. HEALTH DEPARTMENT SAYS," JUSTIN FREDERICK / DOUGLAS CO. HEALTH DEPARTMENT SAYS," LEAD HEALTH DEPARTMENT SAYS," LEAD HEALTH DEPARTMENT SAYS," LEAD POISONING HEALTH DEPARTMENT SAYS," LEAD POISONING CNA HEALTH DEPARTMENT SAYS," LEAD POISONING CNA LEAD HEALTH DEPARTMENT SAYS," LEAD POISONING CNA LEAD TO HEALTH DEPARTMENT SAYS," LEAD POISONING CNA LEAD TO MANY POISONING CNA LEAD TO MANY POISONING CNA LEAD TO MANY DETRIMENTAL POISONING CNA LEAD TO MANY DETRIMENTAL HEALTH POISONING CNA LEAD TO MANY DETRIMENTAL HEALTH EFFECTS POISONING CNA LEAD TO MANY DETRIMENTAL HEALTH EFFECTS IN DETRIMENTAL HEALTH EFFECTS IN DETRIMENTAL HEALTH EFFECTS IN YOUNG DETRIMENTAL HEALTH EFFECTS IN YOUNG CHILDREN DETRIMENTAL HEALTH EFFECTS IN YOUNG CHILDREN -- DETRIMENTAL HEALTH EFFECTS IN YOUNG CHILDREN -- SOME DETRIMENTAL HEALTH EFFECTS IN YOUNG CHILDREN -- SOME OF YOUNG CHILDREN -- SOME OF YOUNG CHILDREN -- SOME OF THESE YOUNG CHILDREN -- SOME OF THESE INCLUDE YOUNG CHILDREN -- SOME OF THESE INCLUDE SLOW YOUNG CHILDREN -- SOME OF THESE INCLUDE SLOW GROWTH, THESE INCLUDE SLOW GROWTH, THESE INCLUDE SLOW GROWTH, SPEECH THESE INCLUDE SLOW GROWTH, SPEECH - THESE INCLUDE SLOW GROWTH, SPEECH - LANGUAGE THESE INCLUDE SLOW GROWTH, SPEECH - LANGUAGE - THESE INCLUDE SLOW GROWTH, SPEECH - LANGUAGE - AND SPEECH - LANGUAGE - AND SPEECH - LANGUAGE - AND HEARING SPEECH - LANGUAGE - AND HEARING PROBLEMS, SPEECH - LANGUAGE - AND HEARING PROBLEMS, NERVOUS HEARING PROBLEMS, NERVOUS HEARING PROBLEMS, NERVOUS SYSTEM HEARING PROBLEMS, NERVOUS SYSTEM AND HEARING PROBLEMS, NERVOUS SYSTEM AND KIDNEY HEARING PROBLEMS, NERVOUS SYSTEM AND KIDNEY DAMAGE, SYSTEM AND KIDNEY DAMAGE, SYSTEM AND KIDNEY DAMAGE, BEHAVIOR SYSTEM AND KIDNEY DAMAGE, BEHAVIOR PROBLEMS SYSTEM AND KIDNEY DAMAGE, BEHAVIOR PROBLEMS AND SYSTEM AND KIDNEY DAMAGE, BEHAVIOR PROBLEMS AND LOW SYSTEM AND KIDNEY DAMAGE, BEHAVIOR PROBLEMS AND LOW IQ BEHAVIOR PROBLEMS AND LOW IQ BEHAVIOR PROBLEMS AND LOW IQ AND BEHAVIOR PROBLEMS AND LOW IQ AND POOR BEHAVIOR PROBLEMS AND LOW IQ AND POOR EDUCATIONAL BEHAVIOR PROBLEMS AND LOW IQ AND POOR EDUCATIONAL OUTCOMES.
+
+**0:48** · AND POOR EDUCATIONAL OUTCOMES.
+
+**0:48** · AND POOR EDUCATIONAL OUTCOMES. O-P-S AND POOR EDUCATIONAL OUTCOMES. O-P-S SAYS AND POOR EDUCATIONAL OUTCOMES. O-P-S SAYS FENCING AND POOR EDUCATIONAL OUTCOMES. O-P-S SAYS FENCING HAS AND POOR EDUCATIONAL OUTCOMES. O-P-S SAYS FENCING HAS BEEN O-P-S SAYS FENCING HAS BEEN O-P-S SAYS FENCING HAS BEEN PUT O-P-S SAYS FENCING HAS BEEN PUT OUT O-P-S SAYS FENCING HAS BEEN PUT OUT TO O-P-S SAYS FENCING HAS BEEN PUT OUT TO BLOCK O-P-S SAYS FENCING HAS BEEN PUT OUT TO BLOCK AREAS O-P-S SAYS FENCING HAS BEEN PUT OUT TO BLOCK AREAS WHERE PUT OUT TO BLOCK AREAS WHERE PUT OUT TO BLOCK AREAS WHERE LEAD PUT OUT TO BLOCK AREAS WHERE LEAD WAS PUT OUT TO BLOCK AREAS WHERE LEAD WAS FOUND PUT OUT TO BLOCK AREAS WHERE LEAD WAS FOUND IN PUT OUT TO BLOCK AREAS WHERE LEAD WAS FOUND IN THE PUT OUT TO BLOCK AREAS WHERE LEAD WAS FOUND IN THE SOIL.
+
+**0:53** · LEAD WAS FOUND IN THE SOIL.
+
+**0:53** · LEAD WAS FOUND IN THE SOIL. THEY LEAD WAS FOUND IN THE SOIL. THEY STRESS LEAD WAS FOUND IN THE SOIL. THEY STRESS NO LEAD WAS FOUND IN THE SOIL. THEY STRESS NO CHILDREN LEAD WAS FOUND IN THE SOIL. THEY STRESS NO CHILDREN AT THEY STRESS NO CHILDREN AT THEY STRESS NO CHILDREN AT THESE THEY STRESS NO CHILDREN AT THESE SCHOOLS THEY STRESS NO CHILDREN AT THESE SCHOOLS HAVE THEY STRESS NO CHILDREN AT THESE SCHOOLS HAVE TESTED THEY STRESS NO CHILDREN AT THESE SCHOOLS HAVE TESTED FOR THESE SCHOOLS HAVE TESTED FOR THESE SCHOOLS HAVE TESTED FOR HIGH THESE SCHOOLS HAVE TESTED FOR HIGH LEVELS THESE SCHOOLS HAVE TESTED FOR HIGH LEVELS OF
+
+#### Living in Omaha's Lead superfund site
+
+**KETV NewsWatch 7**, *2019-11-13*
+
+##### Video (00:03:27)
+
+<iframe width="560" height="315" src=https://www.youtube.com/embed/lA654nkRO58 title="Living in Omaha's Lead superfund site" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+##### Description
+
+Living in Omaha's Lead superfund site
+
+Subscribe to KETV on YouTube now for more: http://bit.ly/1emyaD5
+
+Get more Omaha news: http://www.ketv.com
+
+Like us: http://facebook.com/ketv7
+
+Follow us: http://twitter.com/KETV
+
+Instagram: https://www.instagram.com/ketv7/
+
+##### Transcript
+
+**0:02** · KNOW GOING INTO THIS STORY.
+
+**0:06** · 130,000 PEOPLE IN OMAHA RIGHT NOW ARE LIVING INSIDE AN EPA SUPERFUND SITE CONTAIMINAT -- CONTAMINATED WITH LEAD.
+
+**0:19** · GETTING THE BACKYARD READY F -- NOT EVERY PROPERTY IN THE SUPERFUND SITE QUALIFY FOR MEDIATION.
+
+**0:29** · INCLUDING THIS HOME NEAR 45TH AND LOVE FOR YET.
+
+**0:33** · GETTING THE BACKYARD READY FOR WINTER, IT IS A ROUTINE SITE THIS TIME OF YEAR.
+
+**0:39** · -- ROUTINE SIGHT THIS TIME OF YEAR.
+
+**0:42** · MAGGIE AND CHARLES FISHER WANT TO KEEP THEIR SPACE LOOKING GOOD AFTER SPENDING ALL SUMMER SPRUCING IT UP.
+
+**0:49** · I GET HOME AT 5:30, 10:00 P.M.
+
+**0:51** · DAVID: BACK ACHES, SORE MUSCLES. YOU’D EXPECT THAT FROM ALL THE WORK OUTDOORS, BUT THAT WASN’T WHAT MAGGIE WAS FEELING. IT WAS LIKE BRAIN FOG CONSTANTLY, NOT BEING ABLE TO KEEP A THOUGHT IN MY HEAD FOR LONGER THAN THREE MINUTES. DAVI FINALLY, A TRIP TO THE DOCTOR WOULD REVEAL THE PROBLEM. I WENT TO THE URGENT CARE AND GOT A BLOOD TEST, AND THEY WERE LIKE, "YEAH, YOU GOT LEAD POISONING."
+
+**1:15** · DAVID: THE FISHERS LIVE HERE, ON THE 4300 BLOCK OF LAFAYETTE AVENUE. THEY BOUGHT THE PLACE THREE YEARS AGO. IT’S RIGHT IN THE MIDDLE OF THE OMAHA SUPERFUND SITE. IF A SOIL TEST SHOWED LEAD AT 400 PARTS-PER MILLION OR ABOVE, THE FEDS WOULD CLEAN UP THE YARD. THIS HOME TESTED AT MORE THAN 3,000 PARTS PER MILLIO THIS PROPERTY, AT 819. THIS ONE, AT 1800.
+
+**1:33** · BUT IN 2003, WHEN THE EPA TESTED THE FISHER’S HOME, ITS LEAD LEVELS TESTED AT 141 PARTS P MILLION, WELL BELOW THE 400 PARTS PER MILLION THRESHOLD THE FEDS SET FOR CLEAN-U WE THOUGHT THIS IS AT LEAST OK, WE KNOW THEY DID REMEDIATION BETWEEN 2003 AND 2013 AT SOME POINT, BUT IN HERE IT SHOULD HAVE BEEN FINE, BUT NOW WE’RE FINDING OUT THAT NO, THAT’S REALLY NOT THE CAS DAVID: IN A ROUTINE REVIEW OF THE SUPERFUND SITE, RELEASED I AUGUST, THE EPA IDENTIFIED WHAT IT CALLS A ISSUE -- "THE CLEANUP LEVEL SELECTED FOR RESIDENTIAL YARDS MAY NOT PROTECT CHILDREN TO CURRENT CDC ACCEPTABLE BLOOD-LEAD CONCENTRATIONS."
+
+**2:10** · PUT SIMPLY, LEAD IN THE SOIL UNDER 400 PARTS PER MILLION COULD STILL CAUSE DANGEROUS LEAD POISONIN THE FISHERS ARE PUSHING FOR MORE ACTION.
+
+**2:24** · TRIAGE MODE IS INSUFFICIENT, RADICAL WIDESPREAD ACTION NEED TO TAKE PLACE.
+
+**2:30** · IF THEY WERE TO LOWER TO 200 PARTS PER MILLION, THAT WOUL POTENTIALLY DOUBLE THE LOTS TH WOULD NEED TO BE ADDRESSED. DAVID: STEVE ZIVNY RUNS THE OMAHA LEAD OFFICE.
+
+**2:42** · IT TOOK OVER REMEDIATION RESPONSIBILITIES FROM THE EPA IN 2015, BUT EVEN WITH NEW QUESTIONS ABOUT THE LEAD LEVELS, HE SAYS THERE’S NOT MUCH HE CA DO WITHOUT AN ORDER FROM THE FEDS >> UNFORTUNATELY, MY HANDS ARE TIED THAT I CAN ONLY CLEAN UP AT THOSE LEVELS WITH OUR AGREEMENT WITH THE EPA.
+
+**2:59** · DAVID: THE EPA’S RECENT REVIEW SHOWS THE AGENCY IS SUPPORTING THE REEXAMINATION PROTECTIVENESS, AND THE RESULTS WILL DETERMINE "WHETHER ADDITIONAL ACTIONS SHOULD BE TAKEN TO FURTHER REDUCE THE RISK IN YOUNG CHILDREN AT THE SITE." >> I’M NOT HOLDING MY BREAT AND I’M NOT HAVING KIDS.
+
+**3:20** · I
+
+#### Omaha's toxic lead past shadows Iowa's delayed ammo detonation
+
+**KMTV 3 News Now**, *2026-11-20*
+
+##### Video (00:02:04)
+
+<iframe width="560" height="315" src= title="Omaha's toxic lead past shadows Iowa's delayed ammo detonation" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+##### Description
+
+From Omaha's decades-old Superfund site to southeast Iowa, health experts warn lead exposure can cause lifelong harm — and a judge has now delayed the Army's planned detonation over those fears.
+
+##### Transcript
+
+**0:01** · The detonation of 5 tons Iowa was delayed by a fed Gambeau and I cover topic of you have reached out w at home, the same concern departments have, as well groups.
+
+**0:16** · The effects of le living things, it can be what health experts will the bat, especially in Do Most of Omaha proper sits site today, still dealing of smelting and refining down 30 years ago. This i still ongoing. We still h within our community.
+
+**0:41** · It' has southeastern Iowans u US Army's planned detonat containing lead azide ori for Friday, then pushed t judge issuing a stay on a groups permitting the Arm We are calling on our sta
+
+**1:05** · regarding this potential Reynolds issuing a statem she's grateful for the de Rob Sand also writing on the public deserves to kn safest option. It's what are pushing for to do it way it should be done.
+
+**1:21** · Le long-term health issues, cardiovascular issues amo ranks 2nd in the nation f Potential contributing fa
+
+**1:39** · and nitrates in water, PF calling the Army's motive of those pollutants can e And that's a concern as w to pay attention to the w saying that you need to e to clean properly, defini from southwest Iowa, Ryan
+
+#### The legacy of the Flint water crisis
+
+**60 Minutes**, *2021-01-12*
+
+##### Video (00:13:10)
+
+<iframe width="560" height="315" src=https://www.youtube.com/embed/GYiVHh4U4pE title="The legacy of the Flint water crisis" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+##### Description
+
+Six years ago, lead seeped into the tap water in Flint, Michigan, while state and local officials said everything was fine. Now, the same doctor who proved something was wrong is taking the first comprehensive look at the thousands of kids exposed to lead in Flint. Sharyn Alfonsi reports.
+
+Subscribe to the 60 Minutes Channel HERE: http://bit.ly/1S7CLRu
+
+Watch Full Episodes of 60 Minutes HERE: http://cbsn.ws/1Qkjo1F
+
+Get more 60 Minutes from 60 Minutes: Overtime HERE: http://cbsn.ws/1KG3sdr
+
+Relive past episodes and interviews with 60 Minutes Rewind HERE: http://cbsn.ws/1PlZiGI
+
+Follow 60 Minutes on Instagram HERE: http://bit.ly/23Xv8Ry
+
+Like 60 Minutes on Facebook HERE: http://on.fb.me/1Xb1Dao
+
+Follow 60 Minutes on Twitter HERE: http://bit.ly/1KxUsqX
+
+Get the latest news and best in original reporting from CBS News delivered to your inbox. Subscribe to newsletters HERE: http://cbsn.ws/1RqHw7T
+
+Get your news on the go! Download CBS News mobile apps HERE: http://cbsn.ws/1Xb1WC8
+
+Get new episodes of shows you love across devices the next day, stream local news live, and watch full seasons of CBS fan favorites anytime, anywhere with CBS All Access. Try it free! http://bit.ly/1OQA29B
+
+
+60 Minutes, the most successful American television broadcast in history, began its 52nd season in September. Offering hard-hitting investigative reports, interviews, feature segments and profiles of people in the news, the broadcast began in 1968 is still a hit in 2020. 60 Minutes makes Nielsen’s weekly Top 10 nearly every week and was the #1 weekly television broadcast three times last season.
+
+
+The program still averages more than 10 million viewers, more than double the audience of its nearest network news magazine competitor. The average audience for a 60 Minutes broadcast is 150% higher than those of the network morning news programs; the audience dwarfs the number of viewers drawn by the most popular cable news programs.  
+
+
+About a million more people listen to the 60 Minutes radio simulcast in several major cities and on its companion podcast. Tens of thousands each week experience 60 Minutes online. The broadcast’s segments can be watched at 60Minutes.com and on the CBS All Access app. Its webcast, 60MinutesOvertime.com, offers content originally produced for the web, including behind-the-scenes video about the production of 60 Minutes stories and timely archival segments.
+
+
+60 Minutes has won every major broadcast award. Its 25 Peabody and 150 Emmy awards are the most won by any single news program. It has also won 20 duPont-Columbia University journalism awards. Other distinguished journalism honors won multiple times include the George Polk, RTDNA Edward R. Murrow, Investigative Reporters and Editors, RFK Journalism, Sigma Delta Chi and Gerald Loeb awards.
+
+60 Minutes premiered on CBS September 24, 1968. Bill Owens is the program’s executive producer. The correspondents and contributors of 60 Minutes are Sharyn Alfonsi, Anderson Cooper, John Dickerson, Norah O’Donnell, Scott Pelley, Lesley Stahl, Bill Whitaker and L. Jon Wertheim.
+
+##### Transcript
+
+###### The Flint crisis legacy
+
+**0:01** · you may remember the pictures from the water crisis six years ago in flint michigan hundreds of angry residents holding up bottles of rust-colored water and demanding answers months of protests were waived off by officials who denied anything was wrong the turning point came when a local pediatrician found conclusive proof that the children of flint were being exposed to high levels of lead in their water and prompted the state to declare an emergency now that same
+
+**0:31** · doctor is working to solve a mystery that still worries parents in flint what lasting damage did the water do to their kids as we first reported in march her initial findings were worse than she feared but we begin with the legacy of flint's water crisis the story will continue in a moment
+
+###### Lingering water dependency
+
+**0:56** · once a week hundreds of cars line up for bottled water at the greater holy temple church of god in flint you know you're too old to be driving come on where's your sticker baby sandra jones is in command she is a pastor's wife god bless with the voice of a four-star general let him go
+
+**1:15** · don't talk to him come around me he's 90 take his number we're going to find a way to deliver to him jones keeps the cars moving he almost got my toes and the water coming each family is allowed four cases of water on this day they gave away 36 thousand bottles it just strikes me it's been five years and you're still doing this five years and the thing about it is it's not lightening up i could see it if it was lightening up but it isn't
+
+**1:49** · all right it is not the state stopped giving away bottled water two years ago because it said the water is safe sandra jones relies on donations of water what's it been like it's been kind of hard larry marshall was second in line the widowed father of four got here at five a.m he's been waiting five hours for water water should be a basic necessity
+
+**2:16** · that we shouldn't have to wait or stand in line for you know this is not a third world country but we're living like one marshall like many in flint still refuses to drink tap water and if they come to you the city or the state and they say you're drinking water safe are you going to believe them no they like so much and we know they lying i when they say something it's like talking to the wind
+
+**2:44** · you know i don't believe nothing they say none of the politicians none flint once a prosperous hub of the american auto industry was nearly bankrupt back in 2014 officials hope to save money by switching the city water source from the great lakes to the flint river almost immediately residents began noticing something wasn't right the water was rust colored and many people had rashes
+
+###### How the poisoning happened
+
+**3:19** · but michigan's department of environmental quality and the city insisted the water in flint is safe later a state investigation found those officials hid the fact that the river water was not treated with chemicals that would prevent the pipes from corroding so for months the water ate away at flint's old pipes releasing lead into residents tap water they were poisoned
+
+**3:44** · i mean they were poisoned by this water they they were all exposed to toxic water dr mona hannah atisha is a pediatrician in flint who her patients call dr mona see how strong kids are dr mona is a bit of a superhero herself here because she was the first to link the water to high levels of lead in the children of flint so within a few months of
+
+###### Dr. Mona's crucial research
+
+**4:12** · being on this water general motors which was born in flint and still has plants in flint notice that this water our drinking water was corroding their engine parts let's just pause like the drinking water was corroding engine parts so they were allowed to go back to great lakes water
+
+**4:31** · didn't anybody at that point say if it's corroding an engine maybe this shouldn't be going into our bodies into our kids i mean that should have been like fire alarm bells like red flags so what did it take before your your eyes opened about this yeah it was the word lead because the word
+
+**4:50** · lead when you're a physician or a pediatrician signals what in your brain there is no safe level of lead we're never supposed to expose a population or a child to lead because we can't do much about it it is an irreversible neurotoxin it attacks the core of what it means to be you and impacts cognition how children think actually drops iq levels it impacts behavior leading to things like developmental delays and it has these life-altering consequences in 2015 dr mona and
+
+**5:27** · a colleague started digging through blood test records of 1700 flint children including the kids she sees at the hurley children's clinic ready the non-profit clinic serves most of flint's kids the city is 53 percent black and has one of the highest poverty rates in the country so we looked
+
+**5:48** · at the children's blood levels before the water switch we compared them to children's blood levels after the water switch and in the areas where the water lead levels were the highest in that those parts of the city we saw the greatest increase in children's lead levels armed with the first medical evidence the kids were being exposed to lead from the water dr mona did something controversial she quickly held a press conference to share the blood test study before other doctors reviewed her work it was a bit of an academic no-no um kind of a
+
+**6:21** · form of academic disobedience but you knew that i i knew that but like but there was no choice there was no way i was going to wait um to have this this research vetted two weeks later michigan governor rick snyder ordered the water switched back to the great lakes and declared a state of emergency i say tonight as i have before i'm sorry and i will fix it but the damage was done dr mona estimates 14 000 kids in flint under the age of six may
+
+**6:54** · have been exposed to lead in their water i never should have had to do the research that literally used the blood of our children as detectors of environmental contamination three years after the crisis began the percentage of third graders in flint who passed michigan's standardized literacy test dropped from 41 percent to 10 percent i'm very concerned about my children and not only my
+
+###### Long-term damage and fears
+
+**7:21** · children but i'm concerned about the children of flint kenyatta dotson is still fearful of the water even though the state is spending more than 300 million dollars to fix the water system the city promised to replace all 12 000 supply lines that may have been contaminated with lead by last fall now they say the work won't be done until summer dotson says she and her daughters will continue to use bottled water for cooking and brushing their teeth i need time
+
+**7:52** · to come back to a place where i feel whole again you don't feel whole right now oh no would this have happened in a rich white suburb maybe it would have happened in in a rich white suburb would it have continued for as long as it has i don't believe so we found many parents in flint still bathe their young children with bottled water first warmed on the stove then brought to the tub when i'm in clinic almost every day a mom asks me is my kid
+
+**8:29** · going to be okay so that's the number one kind of anxiety and how do you answer that i i sit down i sometimes hold their hand and i reassure my patients and their parents just as i would before the crisis to to keep doing everything that you're supposed to be doing to promote your children's development the flint registry is now live in january of 2019 she launched the flint registry
+
+###### Tracking health with data
+
+**8:56** · the first comprehensive look at the thousands of kids exposed to lead in flint the goal of the federal and state funded program is to track the health of those kids and get them the help they need so today is the final day of his assessment the registry refers
+
+**9:15** · hundreds of kids to specialists who conduct eight hours of neuropsychological assessments of their behavior and development dr mona shared her preliminary findings with 60 minutes before the crisis about 15 percent of the kids in flint required special education services but of the 174 children who went through the extensive neuro exams specialists determined that 80 percent
+
+**9:41** · will require help for a language learning or intellectual disorder what are you going to do there's not much we can do so there's no magic pill there's no antidote there's no cure we can't take away this exposure but incredible science has taught us that there's a lot that we can do to promote the health and development of children and that's exactly what we're doing through the registry already two thousand flint children who are exposed to lead have been connected to services such as speech and occupational therapy
+
+**10:14** · which some may need for the rest of their lives but we also realized that our research our science this data and facts was also an underestimation of the exposure why underestimated because we were looking at blood data done as part of these surveillance programs which are done at the ages of one and two lead in water impacts a younger age group it impacts the unborn to determine that impact dr mona turned to a novel technique developed by dr
+
+###### Analyzing teeth for exposure
+
+**10:44** · manish aurora at new york's mount sinai hospital he examines baby teeth baby teeth begin to grow in utero just like growth rings in trees every day a tooth forms a ring and anything that we're exposed to in our diet what we eat what we breed what we drink gets trapped in those growth rings a laser cuts through the tooth to analyze whether lead is embedded in the growth rings of teeth dr mona has sent teeth from 49 flynn kids to be analyzed this was a scan on the tooth of a child
+
+**11:20** · who was six months old when the water source switched in flint as we hit that six-month mark where the water's water supply was changed you can see how that you can see how the lead levels go up and then they just keep keep going up as more and more leads entering the body it shoots straight up wow for the first time researchers can pinpoint to the day even before birth when a child was
+
+**11:44** · exposed to lead from the water and at what levels those early years are a critical time for brain development you're taking giant steps as we were following dr mona's work in flint another american city was forced to hand out cases of water testing on the drinking water in newark new jersey found lead levels four times higher than the federal limit in some places higher than flint
+
+###### The crisis expands elsewhere
+
+**12:11** · newark officials were warned about its water more than two years ago newark new jersey is like living flint all over again if we cannot guarantee that all kids get access to safe drinking water not just privileged kids but all kids have access to safe drinking water um that's just one issue like who are we this is not isolated this is an everywhere story this is an america story
+
+**12:39** · we made another visit to flint to check in with sandra jones okay let's move on out y'all moving too slow let's move him out you all need to keep up with him that's the way you do that she was still in command despite temperatures in the single digits come on hop out hundreds in flint are still coming to her church parking lot for their weekly supply of water more than five years after the crisis began
+
+#### What's a Superfund Site and Why Should You Know About Them
+
+**PBS Documentaries**, *2024-04-24*
+
+##### Video (00:08:21)
+
+<iframe width="560" height="315" src=https://www.youtube.com/embed/0mB1vUQ1gig title="What's a Superfund Site and Why Should You Know About Them" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+##### Description
+
+Watch Sovereign Innovations: https://www.youtube.com/watch?v=TQw5e5yA-ek
+
+Climate change impacts our natural environment, but it's also a racial justice issue. Communities of color in the US and globally are impacted first and worst by flooding, heat, and pollution. That's why environmental justice advocates from these communities in South Carolina are working toward  solutions—from monitoring the water in their neighborhoods to lobbying their local legislators. 
+
+*****
+PBS Member Stations rely on viewers like you. To support your local station, go to: http://to.pbs.org/DonateVoices
+*****
+
+So, is it possible to be civically engaged outside of formal activities? Citizen Better will follow KJ Kearney as he finds the ‘informal’ ways to be civically engaged in everyday life so that viewers can feel empowered to make a meaningful impact on the reg rather than just on election days. Like shoes, one size does not fit all, “trying on” various types of informal civic engagement KJ will find what pairs suit him to make a footprint in our democracy. 
+
+
+Subscribe to PBS Voices so you never miss an episode! 
+
+http://www.youtube.com/@PBSDocumentaries 
+
+And keep up with Citizen Better and PBS Voices on:
+
+Facebook: https://www.facebook.com/PBSDigitalStudios/
+
+Twitter: https://twitter.com/pbsds
+
+Instagram: https://www.instagram.com/pbsds
+
+##### Transcript
+
+###### Climate effects in SC
+
+
+**0:00** · So we're going to add 10 drops to our 10 milliliters, right?
+
+**0:06** · What happens if she does 11?
+
+**0:09** · I mean, it probably wouldn't be the biggest deal, but- Oh, okay. (upbeat music) Climate change is not a future problem.
+
+**0:14** · It's here now.
+
+**0:16** · And as global temperatures rise, the glaciers are melting and the sea level is rising too. You can see the effects all over South Carolina, right now. Coastal cities like Charleston have seen the sea level rise about half an inch per year since 2010. And heavier rain has led to flooding all across South Carolina.
+
+**0:37** · I was born and raised in Columbia, and I lived in the lower Richland community. So now I'm a graduate student at USC trying to address environmental justice issues in my community. Since 2015 when we were hit with the 1000-year flood, my community was impacted drastically. Mold, property damage, road closures, and even now we have more recurring rain events and flooding, as you can see along the Congaree.
+
+**1:07** · We don't have all the answers and we know that the flood's gonna keep on happening, it's just figuring out the best way to mitigate and respond.
+
+**1:16** · And those flood waters bring with them even more problems, from property damage to pollution, because many of the same fossil fuel facilities that are responsible for warming our climate are also polluting our environment. Climate change and environmental destruction are part of our present, but just how much they affect our future is still in our power because the answers of what you could do about it could be closer than you think.
+
+**1:42** · I'm KJ Kearney, and this is "Citizen Better." (upbeat music) South Carolina is home to 28 of the country's 1,300+ Superfund sites, land contaminated with toxic waste that can infiltrate our water systems, especially during floods, and sometimes waste gets dumped directly into the rivers. As recently as 2010, South Carolina's DHEC determined that a former manufactured gas plant had been discharging coal waste, which was found in the Congaree River sediment.
+
+###### Water contamination
+
+**2:18** · The $20 million cleanup efforts were only completed in 2023. In the meantime, everywhere the Congaree flood waters went, coal tar pollution followed it. So I'm out here in Congaree National Park with Beata Dewitt. She's close to the problem and she's close to the solution because she's teaching the next generation of lower Richland residents how to monitor the quality of their water.
+
+**2:43** · So how do you find these groups of people that you're leading?
+
+**2:47** · And do other states have similar programs?
+
+**2:49** · So we started with the high school students. And so these students are in a biology course, environmental health course. So they kind of already have the passion or the awareness of our ecosystem. And so we hope that not only just engaging with them, but also showing them like, you can do this in your own backyard.
+
+**3:07** · That will spark people to want to come out and do more and probably tell their friends that, "Hey, this is something interesting, but we're also doing something impactful for our environment."
+
+**3:17** · Things like rising sea levels and temperatures, heavy rains, toxic waste sites, and pollution in river ways may seem like separate issues from environmental degradation, but they're deeply intertwined. And like many other civic issues we face, they impact vulnerable populations first.
+
+###### Environmental racism
+
+
+**3:34** · I work a lot in the energy space, and one thing that we found is that when it comes to energy and when it's where they place these fossil fuel facilities and coal plants and gas plants, it's almost exclusively in communities of color, so black and brown communities.
+
+**3:53** · And we found that these communities suffer the brunt of whatever's being done, and we call 'em often frontline communities, fence line communities, but they are suffering unequally the burden of energy generation everywhere throughout the US.
+
+**4:10** · In 1982, environmental advocates discovered a disturbing pattern, when a toxic waste dump was slated for placement in a black neighborhood in Warren County, North Carolina. The Warren County project was just one instance of a nationwide trend of placing waste sites, power plants and other pollution generators and non-white, low-income neighborhoods, leaving communities of color to bear the health consequences.
+
+**4:37** · Residents in Warren County marched and protested the dump for over six weeks, concerned that it would leach toxic chemicals into their drinking water. The dump was still built, but they brought national attention to the issue of environmental justice. Congress requested a report on the locations of toxic waste sites in the US, which was released the following year. The US Government Accountability Office found that most of the population living close to surveyed hazardous landfill sites were black.
+
+**5:08** · Other organizations, including the United Church of Christ Commission for Racial Justice, launched their own investigations. The group found that communities next to at least one hazardous site were on average, 24% people of color, where communities without a waste site, were only 12% non-White. Dr. Benjamin Chavis Jr, who worked on this report, coined the term "environmental racism" to describe this concerning pattern that environmental justice advocates like Beata and Paul are still trying to unravel today.
+
+###### Taking action
+
+
+**5:43** · One of the real world consequences of the climate change is local flooding. And here in the Midlands, it's been a little bit insane. We can have flood events in Five Points area if it rains more than an inch at any given time. And not only does it have an impact, like with a car that might be floating, it also impacts communities down river as well. So the Lower Richland community is right beside Congaree National Park.
+
+**6:14** · They have every form of pollution you can think of down there. In the outskirts of the community, there is even a nuclear fuel fabrication facility that has been known to leak contamination out into the community.
+
+**6:25** · To address environmental racism and climate injustice, people need to be able to access information about what's happening in their community, whether that's at the side of a river or behind a keyboard. You'd be surprised what's happening in your neck of the woods, what's happened in your backyard. If you were to go onto the EPA or their state equivalents websites and look for Superfund sites or Brownfields, you'd find they're all around you.
+
+**6:54** · So by looking up and trying to find what's going on around you, you can know a little bit more about the risks that are at play and hopefully take action to stop them. But then importantly, environmental justice advocates share that information with the people around them so they can work together towards a solution.
+
+**7:11** · Climate change is an all-hands on deck issue that starts with observing the world around us and speaking up when we notice that something isn't right. Black and brown communities are often most affected by these changes, but that also means environmental justice communities can be on the front lines of making change. As Paul Black says, the people closest to the problem are also closest to the solution.
+
+**7:38** · So what solutions will you create in your community?
+
+**7:42** · Happy Earth Month, everybody. All this month, PBS is dropping new episodes, celebrating our amazing planet, like the new video from Sovereign Innovations, all about the history of the buffalo and indigenous foods. Links to that video and the full Earth Month playlist are in the description. I'm KJ Kearney and thanks for watching "Citizen Better." (upbeat music)
 
 ### Films
 

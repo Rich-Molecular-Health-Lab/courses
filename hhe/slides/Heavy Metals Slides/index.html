@@ -1,0 +1,2171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+
+    <title>Heavy Metals Slides</title>
+    <link rel="stylesheet" href="dist/reset.css">
+    <link rel="stylesheet" href="dist/reveal.css" />
+    <link rel="stylesheet" href="css/slides-extended.css" />
+    <link rel="stylesheet" href="dist/theme/consult.css" id="theme" />
+    <link rel="stylesheet" href="plugin/highlight/zenburn.css" />
+    <link rel="stylesheet" href="plugin/customcontrols/style.css">
+    <link rel="stylesheet" href="plugin/chalkboard/style.css">
+
+    <link rel="stylesheet" href="plugin/reveal-pointer/pointer.css" />
+
+    <link rel="stylesheet" href="css/slides-teaching.css" />
+    <link rel="stylesheet" href="callouts.css" />
+    <link rel="stylesheet" href="custom-snippets.css" />
+
+    <script defer src="dist/fontawesome/all.min.js"></script>
+
+    <script type="text/javascript">
+        function pageInIframe() {
+            return (window.location !== window.parent.location);
+        }
+
+        let forgetPop = true;
+        function onPopState(event) {
+            if(forgetPop){
+                forgetPop = false;
+            } else if( pageInIframe()) {
+                parent.postMessage(event.target.location.href, "app://obsidian.md");
+            }
+        }
+        window.onpopstate = onPopState;
+        window.onmessage = event => {
+            if(event.data == "reload"){
+                window.document.location.reload();
+            }
+            forgetPop = true;
+        }
+
+        function fitElements() {
+            const itemsToFit = document.getElementsByClassName('fitText');
+            for (const item in itemsToFit) {
+                if (Object.hasOwnProperty.call(itemsToFit, item)) {
+                    const element = itemsToFit[item];
+                    fitElement(element, 1, 1000);
+                    element.classList.remove('fitText');
+                }
+            }
+        }
+
+        function fitElement(element, start, end) {
+
+            let size = (end + start) / 2;
+            element.style.fontSize = `${size}px`;
+
+            if (Math.abs(start - end) < 1) {
+                while (element.scrollHeight > element.offsetHeight) {
+                    size--;
+                    element.style.fontSize = `${size}px`;
+                }
+                return;
+            }
+
+            if (element.scrollHeight > element.offsetHeight) {
+                fitElement(element, start, size);
+            } else {
+                fitElement(element, size, end);
+            }
+        }
+
+        document.onreadystatechange = () => {
+            fitElements();
+            if (document.readyState === 'complete') {
+                if (pageInIframe() && window.location.href.indexOf("?export") != -1){
+                    parent.postMessage(event.target.location.href, "app://obsidian.md");
+                }
+                if (window.location.href.indexOf("print-pdf") != -1){
+                    let stateCheck = setInterval(() => {
+                        clearInterval(stateCheck);
+                        window.print();
+                    }, 250);
+                }
+            }
+        };
+    </script>
+</head>
+
+<body>
+    <div class="reveal">
+        <div class="slides"><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 700px; width: 960px; min-height: 700px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="presentation-title" style="position: absolute; left: 1%; top: 0%; height: 10%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+Heavy Metals
+ 
+</div>
+
+ 
+</div> 
+
+<div class="slide-image" style="position: absolute; left: 2%; top: 7%; height: 68%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+
+
+<div class="block">
+
+<img src="2_Areas/24_Teaching/ENVN4320_Human_Health_the_Environment/figures/heavy_metals/Heavy_Metals.png" alt="" style="object-fit: scale-down">
+
+</div>
+
+ <!-- .element: class="fit-image" -->
+
+</div>
+
+<div class="presentation-subtitle" style="position: absolute; left: 0%; top: 80%; height: 5%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+
+
+<div class="block">
+
+Toxins
+
+</div>
+
+
+
+
+</div>
+
+<div class="presentation-date" style="position: absolute; left: 48%; top: 80%; height: 5%; width: 50%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+
+
+<div class="block">
+
+November 17, 2026, November 19, 2026
+
+</div>
+
+
+ 
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+<div class="footer-course" style="position: absolute; left: 0%; top: 85%; height: 5%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+Human Health & the Environment (ENVN 4320)
+
+</div>
+
+
+
+</div> 
+
+<div class="footer-copyrite" style="position: absolute; left: 74%; top: 85%; height: 5%; width: 25%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+ © 2026 Alicia M. Rich, Ph.D.
+ 
+</div>
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 700px; width: 960px; min-height: 700px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="slide-image" style="position: absolute; left: 0%; top: 0%; height: 90%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+<div class="block">
+
+<img src="2_Areas/24_Teaching/ENVN4320_Human_Health_the_Environment/canva_slides/heavy_metals/02.png" alt="" style="object-fit: scale-down">
+
+
+</div>
+
+<!-- .element: class="fit-image" -->
+
+
+
+
+
+
+
+
+
+</div> 
+
+
+
+<div class="footer-course" style="position: absolute; left: 0%; top: 85%; height: 5%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+ENVN 4320 Human Health & the Environment
+</div>
+
+
+
+</div> 
+
+<div class="footer-copyrite" style="position: absolute; left: 74%; top: 85%; height: 5%; width: 25%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+ © 2026 Alicia M. Rich, Ph.D.
+ 
+</div>
+</div>
+
+<aside class="notes"><p>Title: Classifying Toxins. Subtitle: Orthogonal Dimensions of Agents in Ecotoxicology. A diagram shows a central purple circle labeled &quot;Toxin Dimensions&quot; with three colored bands extending outward to the right, each connecting to a labeled box. The yellow band at the top connects to a box labeled &quot;Origin or Entry Context&quot; with the description &quot;Where a toxin comes from or how it enters the system.&quot; The orange band in the middle connects to a box labeled &quot;Intrinsic Chemical/Physical Class&quot; with the description &quot;What is the element/compound involved.&quot; The red band at the bottom connects to a box labeled &quot;Biological Mode(s) of Action&quot; with the description &quot;How does the toxin harm health?&quot; Each box contains an icon: the Origin or Entry Context box shows factory smokestacks, the Intrinsic Chemical/Physical Class box shows a molecular structure diagram, and the Biological Mode(s) of Action box shows a DNA double helix. The diagram illustrates three orthogonal dimensions for classifying toxins in ecotoxicology.</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 700px; width: 960px; min-height: 700px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="slide-image" style="position: absolute; left: 0%; top: 0%; height: 90%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+<div class="block">
+
+<img src="2_Areas/24_Teaching/ENVN4320_Human_Health_the_Environment/canva_slides/heavy_metals/03.png" alt="" style="object-fit: scale-down">
+
+
+</div>
+
+<!-- .element: class="fit-image" -->
+
+
+
+
+
+
+
+
+
+</div> 
+
+
+
+<div class="footer-course" style="position: absolute; left: 0%; top: 85%; height: 5%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+ENVN 4320 Human Health & the Environment
+</div>
+
+
+
+</div> 
+
+<div class="footer-copyrite" style="position: absolute; left: 74%; top: 85%; height: 5%; width: 25%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+ © 2026 Alicia M. Rich, Ph.D.
+ 
+</div>
+</div>
+
+<aside class="notes"><p>Title: Sources and Sinks of Heavy Metals in the Environment. The slide contains a landscape diagram showing how heavy metals move through environmental systems from sources to sinks. At the top of the diagram are five sources of heavy metals: Agricultural (shown with a farm and barn icon), Industrial (shown with factory smokestacks emitting dark smoke), Mining (shown with mining equipment), Urban (shown with city buildings), and Water treatment (shown with treatment tanks). From these sources, arrows in orange and purple point downward into a water body. The orange arrows are labeled Erosion and the purple arrows are labeled Fertilization from the agricultural source, and unlabeled arrows from Mining and Urban sources. Below the water surface, the diagram shows several processes occurring within the water and sediment: Biological and chemical transformation (shown with purple dots), Uptake by organisms (shown with fish icons and purple dots), Attachment and release from sediment (shown with orange sediment deposits and aquatic plants), Settling and resuspension (shown with orange sediment and aquatic plants), Storage streambed (shown with orange sediment deposits in the streambed), and Volatilization (shown with purple dots rising from the water and plants). A legend at the bottom left indicates that purple dots represent Heavy metal and orange shapes represent Sediments. The diagram illustrates the complete cycle of heavy metal movement from environmental sources through water systems and sediments, showing both transport and transformation processes.</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 700px; width: 960px; min-height: 700px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="slide-image" style="position: absolute; left: 0%; top: 0%; height: 90%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+<div class="block">
+
+<img src="2_Areas/24_Teaching/ENVN4320_Human_Health_the_Environment/canva_slides/heavy_metals/04.png" alt="" style="object-fit: scale-down">
+
+
+</div>
+
+<!-- .element: class="fit-image" -->
+
+
+
+
+
+
+
+
+
+</div> 
+
+
+
+<div class="footer-course" style="position: absolute; left: 0%; top: 85%; height: 5%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+ENVN 4320 Human Health & the Environment
+</div>
+
+
+
+</div> 
+
+<div class="footer-copyrite" style="position: absolute; left: 74%; top: 85%; height: 5%; width: 25%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+ © 2026 Alicia M. Rich, Ph.D.
+ 
+</div>
+</div>
+
+<aside class="notes"><p>Title: Impact of Heavy Metals on Human Health. The slide displays a circular diagram with &quot;Impact of Heavy Metals on Human Health&quot; as the central heading. Surrounding this central text in a clockwise arrangement are ten circles, each containing an illustration of a human organ or tissue system and labeled with a type of toxicity. Starting from the top and moving clockwise, these are: Reproductive and developmental toxicity (showing a uterus), Genotoxicity (showing chromosomes), Neurotoxicity (showing a brain), Skin toxicity (showing a cross-section of skin layers), Immunological toxicity (showing a lung), Cardiovascular toxicity (showing a heart), Hepatotoxicity (showing a liver), Carcinogenicity (showing cancer cells), Nephrotoxicity (showing a kidney), and Nephrotoxicity (showing a kidney). At the center of the diagram, below the main title, is a collection of chemical element symbols representing heavy metals: Pb, Cd, As, Cu, Cr, Ni, Mn, Hg, Co, and Zn. The entire diagram is set against a light purple background, creating a cohesive visual representation of how various heavy metals can affect different human body systems and cause multiple types of health toxicity.</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 700px; width: 960px; min-height: 700px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="slide-image" style="position: absolute; left: 0%; top: 0%; height: 90%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+<div class="block">
+
+<img src="2_Areas/24_Teaching/ENVN4320_Human_Health_the_Environment/canva_slides/heavy_metals/05.png" alt="" style="object-fit: scale-down">
+
+
+</div>
+
+<!-- .element: class="fit-image" -->
+
+
+
+
+
+
+
+
+
+</div> 
+
+
+
+<div class="footer-course" style="position: absolute; left: 0%; top: 85%; height: 5%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+ENVN 4320 Human Health & the Environment
+</div>
+
+
+
+</div> 
+
+<div class="footer-copyrite" style="position: absolute; left: 74%; top: 85%; height: 5%; width: 25%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+ © 2026 Alicia M. Rich, Ph.D.
+ 
+</div>
+</div>
+
+<aside class="notes"><p>Title: Heavy Metals. The slide is divided into two sections. On the left side is a white background with black text that reads: &quot;Toxic to humans due to their ability to interfere with essential biological processes in the body. When ingested, inhaled, or absorbed, heavy metals can accumulate in various tissues and organs, leading to a range of adverse health effects.&quot; On the right side is a teal background with white text at the top reading &quot;6 Heavy Metals.&quot; Below this heading are six circles arranged in three rows of two, each containing a photograph or illustration of a heavy metal element and its name in white text. The top left circle shows a silvery liquid droplet labeled &quot;Mercury.&quot; The top right circle shows a dark triangular crystal labeled &quot;Arsenic.&quot; The middle left circle shows dark rocky chunks labeled &quot;Lead.&quot; The middle right circle shows a crumpled silvery-white metal labeled &quot;Aluminum.&quot; The bottom left circle shows dark crystalline material labeled &quot;Cadmium.&quot; The bottom right circle shows tan and brown granular material labeled &quot;Manganese.&quot;</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 700px; width: 960px; min-height: 700px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="slide-image" style="position: absolute; left: 0%; top: 0%; height: 90%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+<div class="block">
+
+<img src="2_Areas/24_Teaching/ENVN4320_Human_Health_the_Environment/canva_slides/heavy_metals/06.png" alt="" style="object-fit: scale-down">
+
+
+</div>
+
+<!-- .element: class="fit-image" -->
+
+
+
+
+
+
+
+
+
+</div> 
+
+
+
+<div class="footer-course" style="position: absolute; left: 0%; top: 85%; height: 5%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+ENVN 4320 Human Health & the Environment
+</div>
+
+
+
+</div> 
+
+<div class="footer-copyrite" style="position: absolute; left: 74%; top: 85%; height: 5%; width: 25%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+ © 2026 Alicia M. Rich, Ph.D.
+ 
+</div>
+</div>
+
+<aside class="notes"><p>Title: Lead Toxicity. The slide is divided into three main sections. On the left side is a white background with the large black heading &quot;Lead Toxicity&quot; followed by a section titled &quot;Sources of Lead Intake&quot; that lists and illustrates six sources with small images: Paint (showing a turquoise painted door), Soil (showing a pile of brown soil), Spices and foods (showing various colorful spices and ingredients), Battery recycling and smelting (showing an industrial facility with smokestacks), Tobacco (showing a cigarette), Aircraft emissions (showing a military aircraft), and Lead service lines (showing a metal pipe). The center section is titled &quot;Consequences of Low-Level Lead Poisoning&quot; and is divided into two subsections. The Children subsection shows a skeleton illustration with text stating &quot;70% of retained lead stored in skeleton&quot; and four consequence icons with labels: Preterm births (showing a fetus), Cognitive deficits ADHD (showing a brain), Increased blood pressure (showing a blood pressure monitor), and Reduced heart rate variability (showing a heart). The Adults subsection shows a skeleton illustration with text stating &quot;95% of retained lead stored in skeleton&quot; and three consequence icons with labels: Cardiovascular disease (showing a heart), Kidney failure (showing a kidney), and Hypertension (showing a blood pressure cuff). On the right side is a white background with three text sections explaining mechanisms of lead toxicity. The first section is titled &quot;Mimicks Essential Minerals&quot; and states: &quot;allows lead to be taken up by cells and incorporated into biological processes where calcium and iron are normally utilized.&quot; The second section is titled &quot;Enzyme Function&quot; and states: &quot;By interfering with enzyme function, lead disrupts essential biochemical reactions, affecting the normal functioning of cells and tissues.&quot; The third section is titled &quot;Oxidative Stress&quot; and states: &quot;Lead exposure can increase the production of reactive oxygen species (ROS), which are highly reactive molecules that can damage cellular structures, including proteins, lipids, and DNA.&quot;</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 700px; width: 960px; min-height: 700px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="slide-image" style="position: absolute; left: 0%; top: 0%; height: 90%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+<div class="block">
+
+<img src="2_Areas/24_Teaching/ENVN4320_Human_Health_the_Environment/canva_slides/heavy_metals/07.png" alt="" style="object-fit: scale-down">
+
+
+</div>
+
+<!-- .element: class="fit-image" -->
+
+
+
+
+
+
+
+
+
+</div> 
+
+
+
+<div class="footer-course" style="position: absolute; left: 0%; top: 85%; height: 5%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+ENVN 4320 Human Health & the Environment
+</div>
+
+
+
+</div> 
+
+<div class="footer-copyrite" style="position: absolute; left: 74%; top: 85%; height: 5%; width: 25%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+ © 2026 Alicia M. Rich, Ph.D.
+ 
+</div>
+</div>
+
+<aside class="notes"><p>Title: Lead Toxicity. The slide is divided into two main sections. On the left side is a white background with the large black heading &quot;Lead Toxicity&quot; followed by a section titled &quot;Sources of Lead Intake&quot; that lists and illustrates eight sources with small images: Paint (showing a turquoise painted door), Soil (showing a pile of brown soil), Spices and foods (showing various colorful spices and ingredients), Battery recycling and smelting (showing an industrial facility with smokestacks), Tobacco (showing a cigarette), Aircraft emissions (showing a military aircraft), and Lead service lines (showing a metal pipe). The center section is titled &quot;Consequences of Low-Level Lead Poisoning&quot; and is divided into two subsections. The Children subsection shows a skeleton illustration with text stating &quot;70% of retained lead stored in skeleton&quot; and four consequence icons with labels: Preterm births (showing a fetus), Cognitive deficits ADHD (showing a brain), Increased blood pressure (showing a blood pressure monitor), and Reduced heart rate variability (showing a heart). The Adults subsection shows a skeleton illustration with text stating &quot;95% of retained lead stored in skeleton&quot; and three consequence icons with labels: Cardiovascular disease (showing a heart), Kidney failure (showing a kidney), and Hypertension (showing a blood pressure cuff). On the right side is a white background with three text sections explaining mechanisms of lead toxicity. The first section is titled &quot;Neurotoxicity&quot; and states: &quot;It can cross the blood-brain barrier and affect the development and function of the central nervous system.&quot; The second section is titled &quot;Hematological Effects&quot; and states: &quot;Lead exposure can disrupt the formation of hemoglobin, the oxygen-carrying protein in red blood cells.&quot; The third section is titled &quot;Renal Effects&quot; and states: &quot;Lead can accumulate in the kidneys, where it can cause kidney damage and impair the normal filtration and excretion of waste products from the body.&quot;</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 700px; width: 960px; min-height: 700px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="slide-image" style="position: absolute; left: 0%; top: 0%; height: 90%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+<div class="block">
+
+<img src="2_Areas/24_Teaching/ENVN4320_Human_Health_the_Environment/canva_slides/heavy_metals/08.png" alt="" style="object-fit: scale-down">
+
+
+</div>
+
+<!-- .element: class="fit-image" -->
+
+
+
+
+
+
+
+
+
+</div> 
+
+
+
+<div class="footer-course" style="position: absolute; left: 0%; top: 85%; height: 5%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+ENVN 4320 Human Health & the Environment
+</div>
+
+
+
+</div> 
+
+<div class="footer-copyrite" style="position: absolute; left: 74%; top: 85%; height: 5%; width: 25%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+ © 2026 Alicia M. Rich, Ph.D.
+ 
+</div>
+</div>
+
+<aside class="notes"><p>Title: Lead Toxicity. The slide is divided into two main sections on the left and right. On the left is a large black heading &quot;Lead Toxicity&quot; followed by a section titled &quot;Neurotoxicity&quot; with text stating: &quot;In children, exposure to lead can lead to cognitive impairments, developmental delays, and behavioral problems. In adults, it can cause neurocognitive deficits, mood disorders, and reduced IQ.&quot; Below this is a section titled &quot;Hematological Effects&quot; with text stating: &quot;This can lead to anemia, causing fatigue, weakness, and impaired oxygen delivery to tissues.&quot; On the right side of the slide are three graphs showing the relationship between blood lead levels and health outcomes. Graph A is titled &quot;Blood Lead and IQ&quot; with the x-axis labeled &quot;Concurrent Blood Lead Level (μg/liter)&quot; ranging from 0 to 400 and the y-axis labeled &quot;IQ&quot; ranging from 85 to 105. The graph shows a solid blue line with dashed blue lines above and below it representing confidence intervals. The lines show a downward trend as blood lead levels increase, with IQ decreasing from approximately 95 at 0 μg/liter to approximately 90 at 400 μg/liter. Graph B is titled &quot;Blood Lead and Mortality from Cardiovascular Disease&quot; with the x-axis labeled &quot;Blood Lead Level (μg/liter)&quot; ranging from 0 to 100 and the y-axis labeled &quot;Hazard Ratio&quot; ranging from 1 to 4. The graph shows a solid blue line with dashed blue lines above and below it. The lines show an upward trend as blood lead levels increase, with the hazard ratio increasing from approximately 1 at 0 μg/liter to approximately 2 at 100 μg/liter. Graph C is titled &quot;Blood Lead and Mortality from Coronary Heart Disease&quot; with the x-axis labeled &quot;Blood Lead Level (μg/liter)&quot; ranging from 0 to 100 and the y-axis labeled &quot;Hazard Ratio&quot; ranging from 1 to 5. The graph shows a solid blue line with dashed blue lines above and below it. The lines show an upward trend as blood lead levels increase, with the hazard ratio increasing from approximately 1 at 0 μg/liter to approximately 2.5 at 100 μg/liter.</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 700px; width: 960px; min-height: 700px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="slide-image" style="position: absolute; left: 0%; top: 0%; height: 90%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+<div class="block">
+
+<img src="2_Areas/24_Teaching/ENVN4320_Human_Health_the_Environment/canva_slides/heavy_metals/09.png" alt="" style="object-fit: scale-down">
+
+
+</div>
+
+<!-- .element: class="fit-image" -->
+
+
+
+
+
+
+
+
+
+</div> 
+
+
+
+<div class="footer-course" style="position: absolute; left: 0%; top: 85%; height: 5%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+ENVN 4320 Human Health & the Environment
+</div>
+
+
+
+</div> 
+
+<div class="footer-copyrite" style="position: absolute; left: 74%; top: 85%; height: 5%; width: 25%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+ © 2026 Alicia M. Rich, Ph.D.
+ 
+</div>
+</div>
+
+<aside class="notes"><p>Title: Lead Toxicity. The slide is divided into two main sections. On the left is a large black heading &quot;Lead Toxicity&quot; followed by four sections describing health effects. The &quot;Reproductive &amp; Developmental&quot; section states: &quot;In pregnant people, it can lead to miscarriages, stillbirths, and preterm births. In children exposed in utero, lead can result in developmental issues, including intellectual disabilities.&quot; The &quot;Cardiovascular&quot; section states: &quot;increased risk of cardiovascular diseases, including hypertension and heart disease.&quot; The &quot;Bone&quot; section states: &quot;Lead can be stored in bone tissue, where it can accumulate over time.&quot; The &quot;Gastrointestinal&quot; section states: &quot;abdominal pain, constipation, and loss of appetite.&quot; On the right side of the slide are three graphs showing the relationship between blood lead levels and health outcomes. Graph A is titled &quot;Blood Lead and IQ&quot; with the x-axis labeled &quot;Concurrent Blood Lead Level (μg/liter)&quot; ranging from 0 to 400 and the y-axis labeled &quot;IQ&quot; ranging from 85 to 105. The graph shows a solid blue line with dashed blue lines above and below it representing confidence intervals. The lines show a downward trend as blood lead levels increase, with IQ decreasing from approximately 95 at 0 μg/liter to approximately 90 at 400 μg/liter. Graph B is titled &quot;Blood Lead and Mortality from Cardiovascular Disease&quot; with the x-axis labeled &quot;Blood Lead Level (μg/liter)&quot; ranging from 0 to 100 and the y-axis labeled &quot;Hazard Ratio&quot; ranging from 1 to 4. The graph shows a solid blue line with dashed blue lines above and below it. The lines show an upward trend as blood lead levels increase, with the hazard ratio increasing from approximately 1 at 0 μg/liter to approximately 2 at 100 μg/liter. Graph C is titled &quot;Blood Lead and Mortality from Coronary Heart Disease&quot; with the x-axis labeled &quot;Blood Lead Level (μg/liter)&quot; ranging from 0 to 100 and the y-axis labeled &quot;Hazard Ratio&quot; ranging from 1 to 5. The graph shows a solid blue line with dashed blue lines above and below it. The lines show an upward trend as blood lead levels increase, with the hazard ratio increasing from approximately 1 at 0 μg/liter to approximately 2.5 at 100 μg/liter.</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 700px; width: 960px; min-height: 700px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="slide-image" style="position: absolute; left: 0%; top: 0%; height: 90%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+<div class="block">
+
+<img src="2_Areas/24_Teaching/ENVN4320_Human_Health_the_Environment/canva_slides/heavy_metals/10.png" alt="" style="object-fit: scale-down">
+
+
+</div>
+
+<!-- .element: class="fit-image" -->
+
+
+
+
+
+
+
+
+
+</div> 
+
+
+
+<div class="footer-course" style="position: absolute; left: 0%; top: 85%; height: 5%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+ENVN 4320 Human Health & the Environment
+</div>
+
+
+
+</div> 
+
+<div class="footer-copyrite" style="position: absolute; left: 74%; top: 85%; height: 5%; width: 25%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+ © 2026 Alicia M. Rich, Ph.D.
+ 
+</div>
+</div>
+
+<aside class="notes"><p>Title: THE INTEGRATED EXPOSURE UPTAKE BIOKINETIC MODEL FOR LEAD IN CHILDREN (IEUBK). On the left side of the slide is a diagram showing the IEUBK model with three main sections labeled &quot;Exposure Component,&quot; &quot;Uptake Component,&quot; and &quot;Biokinetic Component.&quot; The Exposure Component section at the top shows six environmental media sources (Air, Diet, Dust, Other, Soil, and Water) represented as ovals with arrows pointing downward to two body compartments: Lungs and GI Tract. The Uptake Component section in the middle shows the Lungs and GI Tract compartments with arrows indicating pathways: from Lungs to Exhaled Air and Plasma Extra-Cellular Fluid, and from GI Tract to Feces and Plasma Extra-Cellular Fluid. The Biokinetic Component section at the bottom shows Plasma Extra-Cellular Fluid at the center with arrows distributing lead to multiple body compartments: Trabecular Bone, Cortical Bone, Red Blood Cells, Kidney, Other Soft Tissues, and Liver. Additional elimination pathways are shown: arrows from Red Blood Cells to Urine, and from Other Soft Tissues to Skin, Hair, Nails, and Feces. A legend at the bottom indicates that ovals represent Environmental Media, rectangles represent Body Compartments, and rounded rectangles represent Elimination Pools of the Body. Dashed lines indicate Body Compartment or Elimination Pool Required in More Than One Component. On the right side of the slide is a dark green text box with white text stating: &quot;THE INTEGRATED EXPOSURE UPTAKE BIOKINETIC MODEL FOR LEAD IN CHILDREN (IEUBK). Soil lead level of 400 ppm is proposed as the intervention threshold. In May 2021, EPA adjusted the lead action level target to reflect the CDC recommendation... 5 μg/dL blood lead level in children 7 years and younger.&quot;</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 700px; width: 960px; min-height: 700px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="slide-image" style="position: absolute; left: 0%; top: 0%; height: 90%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+<div class="block">
+
+<img src="2_Areas/24_Teaching/ENVN4320_Human_Health_the_Environment/canva_slides/heavy_metals/11.png" alt="" style="object-fit: scale-down">
+
+
+</div>
+
+<!-- .element: class="fit-image" -->
+
+
+
+
+
+
+
+
+
+</div> 
+
+
+
+<div class="footer-course" style="position: absolute; left: 0%; top: 85%; height: 5%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+ENVN 4320 Human Health & the Environment
+</div>
+
+
+
+</div> 
+
+<div class="footer-copyrite" style="position: absolute; left: 74%; top: 85%; height: 5%; width: 25%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+ © 2026 Alicia M. Rich, Ph.D.
+ 
+</div>
+</div>
+
+<aside class="notes"><p>Title: THE &quot;TRUTH FAIRY&quot; PROJECT. On the left side of the slide is a journal cover image from Environmental Science &amp; Technology showing an industrial facility with pollution. The cover text reads &quot;Urban Soil Lead Treatment and Bioavailability: Can Amendments Reduce Exposure?&quot; Below the image is a citation: &quot;ACS Publications / May 6, 2019&quot;. To the right of the image is the full title of the research article: &quot;Lead and Arsenic in Shed Deciduous Teeth of Children Living Near a Lead-Acid Battery Smelter&quot;. The abstract begins: &quot;Lead (Pb) is a potent neurotoxicant with no safe level of exposure. Elevated levels of Pb and arsenic (As)...&quot; Below the article information are two bullet points describing the study: &quot;50 shed deciduous teeth from 43 children living their entire lives within 2 miles of a lead smelter in CA&quot; and &quot;Retrospective estimate of exposure to toxic metals.&quot;</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 700px; width: 960px; min-height: 700px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="slide-image" style="position: absolute; left: 0%; top: 0%; height: 90%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+<div class="block">
+
+<img src="2_Areas/24_Teaching/ENVN4320_Human_Health_the_Environment/canva_slides/heavy_metals/12.png" alt="" style="object-fit: scale-down">
+
+
+</div>
+
+<!-- .element: class="fit-image" -->
+
+
+
+
+
+
+
+
+
+</div> 
+
+
+
+<div class="footer-course" style="position: absolute; left: 0%; top: 85%; height: 5%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+ENVN 4320 Human Health & the Environment
+</div>
+
+
+
+</div> 
+
+<div class="footer-copyrite" style="position: absolute; left: 74%; top: 85%; height: 5%; width: 25%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+ © 2026 Alicia M. Rich, Ph.D.
+ 
+</div>
+</div>
+
+<aside class="notes"><p>Title: THE &quot;TRUTH FAIRY&quot; PROJECT. A scatter plot displays the relationship between predicted soil lead levels (ppm) on the x-axis, ranging from approximately 200 to 350 ppm, and teeth Pb levels on the y-axis, ranging from 0 to 20. Two trend lines are shown: a solid blue line representing prenatal lead exposure (Prenatal Pb) and a dashed orange line representing postnatal lead exposure (Postnatal Pb). Blue filled triangles represent prenatal Pb measurements, and orange open circles represent postnatal Pb measurements. The data points are scattered around both trend lines, with both lines showing a positive slope, indicating that greater soil lead concentration correlates with higher lead concentrations in teeth. The plot demonstrates measurements taken prenatally and during year 1 of life. A text box on the right side of the slide states: &quot;Greater soil lead concentration correlated with higher lead concentrations in teeth. Prenatally and during year 1 of life.&quot;</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 700px; width: 960px; min-height: 700px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="slide-title" style="position: absolute; left: 1%; top: 0%; height: 6%; width: 98%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+Video: Flint's water crisis, explained in 3 minutes
+
+</div>
+
+ 
+</div> 
+
+<div class="" style="position: absolute; left: 1%; top: 7%; height: 85%; width: 98%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+<div class="block">
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/NUSiLOwkrIw" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen>
+</iframe>
+
+</div>
+
+
+
+<!-- .element: class="caption-box" -->
+
+</div> 
+
+
+
+
+
+
+
+
+
+
+ 
+
+<div class="footer-course" style="position: absolute; left: 0%; top: 85%; height: 5%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+ENVN 4320 Human Health & the Environment
+</div>
+
+
+
+</div> 
+
+<div class="footer-copyrite" style="position: absolute; left: 74%; top: 85%; height: 5%; width: 25%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+ © 2026 Alicia M. Rich, Ph.D.
+ 
+</div>
+</div>
+
+<aside class="notes"><p><strong>Length: 00:03:37</strong></p>
+<p>Flint, Michigan, tried to save money on water. Now its children have lead poisoning. Joe Posner explains. For much more on Flint&#39;s water crisis: <a href="http://www.vox.com/energy-and-environment/2016/1/20/107">http://www.vox.com/energy-and-environment/2016/1/20/107</a></p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 700px; width: 960px; min-height: 700px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="slide-title" style="position: absolute; left: 1%; top: 0%; height: 6%; width: 98%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+Video: The legacy of the Flint water crisis
+
+</div>
+
+ 
+</div> 
+
+<div class="" style="position: absolute; left: 1%; top: 7%; height: 85%; width: 98%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+<div class="block">
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/GYiVHh4U4pE" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen>
+</iframe>
+
+</div>
+
+
+
+<!-- .element: class="caption-box" -->
+
+</div> 
+
+
+
+
+
+
+
+
+
+
+ 
+
+<div class="footer-course" style="position: absolute; left: 0%; top: 85%; height: 5%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+ENVN 4320 Human Health & the Environment
+</div>
+
+
+
+</div> 
+
+<div class="footer-copyrite" style="position: absolute; left: 74%; top: 85%; height: 5%; width: 25%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+ © 2026 Alicia M. Rich, Ph.D.
+ 
+</div>
+</div>
+
+<aside class="notes"><p><strong>Length: 00:13:10</strong></p>
+<p>Six years ago, lead seeped into the tap water in Flint, Michigan, while state and local officials said everything was fine. Now, the same doctor who proved something was wrong is taking the first comp</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 700px; width: 960px; min-height: 700px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="slide-image" style="position: absolute; left: 0%; top: 0%; height: 90%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+<div class="block">
+
+<img src="2_Areas/24_Teaching/ENVN4320_Human_Health_the_Environment/canva_slides/heavy_metals/15.png" alt="" style="object-fit: scale-down">
+
+
+</div>
+
+<!-- .element: class="fit-image" -->
+
+
+
+
+
+
+
+
+
+</div> 
+
+
+
+<div class="footer-course" style="position: absolute; left: 0%; top: 85%; height: 5%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+ENVN 4320 Human Health & the Environment
+</div>
+
+
+
+</div> 
+
+<div class="footer-copyrite" style="position: absolute; left: 74%; top: 85%; height: 5%; width: 25%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+ © 2026 Alicia M. Rich, Ph.D.
+ 
+</div>
+</div>
+
+<aside class="notes"><p>Title: The Problem with Flint. The slide contains two bullet points explaining the water contamination issue. The first bullet states: &quot;When chlorine is added to drinking water as a disinfectant, it can react with the materials in plumbing systems, especially if the water is corrosive or has a low pH. This can lead to lead pipes&#39; corrosion or lead particles&#39; dissolution from lead-based solder.&quot; The second bullet states: &quot;As a result of this corrosion and leaching process, lead can be released into the drinking water, increasing the lead concentration in the water.&quot; To the right of the text are two photographs of test tubes or vials containing water samples. The left vial is labeled &quot;Flint&quot; and contains yellowish-brown colored water. The right vial is labeled &quot;Detroit&quot; and contains reddish-brown colored water. Both vials are sealed with plastic wrap at the top. The visual comparison demonstrates the difference in water quality and contamination levels between the two cities.</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 700px; width: 960px; min-height: 700px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="slide-image" style="position: absolute; left: 0%; top: 0%; height: 90%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+<div class="block">
+
+<img src="2_Areas/24_Teaching/ENVN4320_Human_Health_the_Environment/canva_slides/heavy_metals/16.png" alt="" style="object-fit: scale-down">
+
+
+</div>
+
+<!-- .element: class="fit-image" -->
+
+
+
+
+
+
+
+
+
+</div> 
+
+
+
+<div class="footer-course" style="position: absolute; left: 0%; top: 85%; height: 5%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+ENVN 4320 Human Health & the Environment
+</div>
+
+
+
+</div> 
+
+<div class="footer-copyrite" style="position: absolute; left: 74%; top: 85%; height: 5%; width: 25%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+ © 2026 Alicia M. Rich, Ph.D.
+ 
+</div>
+</div>
+
+<aside class="notes"><p>Title: Legionnaires&#39; Disease. The slide presents four numbered points explaining the transmission and risk factors of Legionella infection in building water systems. Point 1 states: &quot;Internal and external factors can lead to Legionella growth in building water systems.&quot; This point is accompanied by three hexagonal icons showing Construction (a building under construction), Biofilm (a cross-section of pipe showing biofilm buildup), and Water temperature fluctuations (a pipe with temperature indicators). Point 2 states: &quot;Legionella grows best in large, complex water systems that are not adequately maintained.&quot; This point is illustrated by three hexagonal icons depicting large buildings and a cruise ship, representing the types of complex water systems where Legionella thrives. Point 3 states: &quot;Water containing Legionella is aerosolized through devices.&quot; This point is accompanied by four hexagonal icons showing specific water sources: Cooling towers, Showers, Hot tubs, and Fountains. Point 4 states: &quot;People can get sick when they breathe in small droplets of water or accidentally swallow water containing Legionella into the lungs. Those at increased risk are adults 50 years or older, current or former smokers, and people with a weakened immune system or chronic disease.&quot; This point is illustrated by a diagram of human lungs with a red arrow pointing to them, and a warning triangle icon containing a Legionella bacterium illustration, showing how the pathogen enters and affects the respiratory system.</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 700px; width: 960px; min-height: 700px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="slide-image" style="position: absolute; left: 0%; top: 0%; height: 90%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+<div class="block">
+
+<img src="2_Areas/24_Teaching/ENVN4320_Human_Health_the_Environment/canva_slides/heavy_metals/17.png" alt="" style="object-fit: scale-down">
+
+
+</div>
+
+<!-- .element: class="fit-image" -->
+
+
+
+
+
+
+
+
+
+</div> 
+
+
+
+<div class="footer-course" style="position: absolute; left: 0%; top: 85%; height: 5%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+ENVN 4320 Human Health & the Environment
+</div>
+
+
+
+</div> 
+
+<div class="footer-copyrite" style="position: absolute; left: 74%; top: 85%; height: 5%; width: 25%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+ © 2026 Alicia M. Rich, Ph.D.
+ 
+</div>
+</div>
+
+<aside class="notes"><p>Title: OMAHA LEAD SUPERFUND SITE. The slide includes a green rounded rectangle callout box in the upper left containing the title text. Below the title is a white rounded rectangle containing an arrow icon and the text &quot;The largest residential lead site in the US.&quot; A black and white aerial photograph occupies the right side and center of the slide, showing an industrial site with multiple large warehouse and storage buildings, railroad tracks, and what appears to be a waterway or river. The photograph shows the site from above, revealing its extensive layout with various structures and infrastructure. At the bottom right of the slide is another white rounded rectangle callout containing the text &quot;Site consists of residential and residential-like properties that contain soil lead levels above health-based standards.&quot;</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 700px; width: 960px; min-height: 700px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="slide-title" style="position: absolute; left: 1%; top: 0%; height: 6%; width: 98%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+Video: Hundreds of toxic sites await cleanup under Superfund program
+
+</div>
+
+ 
+</div> 
+
+<div class="" style="position: absolute; left: 1%; top: 7%; height: 85%; width: 98%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+<div class="block">
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/oA0zYfWomvY" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen>
+</iframe>
+
+</div>
+
+
+
+<!-- .element: class="caption-box" -->
+
+</div> 
+
+
+
+
+
+
+
+
+
+
+ 
+
+<div class="footer-course" style="position: absolute; left: 0%; top: 85%; height: 5%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+ENVN 4320 Human Health & the Environment
+</div>
+
+
+
+</div> 
+
+<div class="footer-copyrite" style="position: absolute; left: 74%; top: 85%; height: 5%; width: 25%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+ © 2026 Alicia M. Rich, Ph.D.
+ 
+</div>
+</div>
+
+<aside class="notes"><p><strong>Length: 00:04:01</strong></p>
+<p>In 1980, the Congress approved the Superfund program, generating money to clean up the country’s most hazardous toxic sites by imposing a tax on industries that polluted the most. Since 2000, the prog</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 700px; width: 960px; min-height: 700px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="slide-image" style="position: absolute; left: 0%; top: 0%; height: 90%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+<div class="block">
+
+<img src="2_Areas/24_Teaching/ENVN4320_Human_Health_the_Environment/canva_slides/heavy_metals/19.png" alt="" style="object-fit: scale-down">
+
+
+</div>
+
+<!-- .element: class="fit-image" -->
+
+
+
+
+
+
+
+
+
+</div> 
+
+
+
+<div class="footer-course" style="position: absolute; left: 0%; top: 85%; height: 5%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+ENVN 4320 Human Health & the Environment
+</div>
+
+
+
+</div> 
+
+<div class="footer-copyrite" style="position: absolute; left: 74%; top: 85%; height: 5%; width: 25%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+ © 2026 Alicia M. Rich, Ph.D.
+ 
+</div>
+</div>
+
+<aside class="notes"><p>Title: WHAT IS A BROWNFIELD SITE? The U.S. Environmental Protection Agency (EPA) defines a brownfield as real property that may be complicated to expand, redevelop, or reuse due to the presence or potential presence of a hazardous substance, pollutant, or contaminant. On the left side of the slide is a photograph showing an industrial brownfield site. The image depicts a contaminated landscape with debris scattered across barren ground, industrial structures and smokestacks in the background, a chain-link fence in the foreground, and standing water or a polluted pond in the lower portion of the scene. The photograph serves as a visual example of the type of degraded industrial property described in the EPA definition. In the bottom right corner of the slide is the official seal of the United States Environmental Protection Agency, which features a circular blue border with green leaves and a sun symbol in the center.</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 700px; width: 960px; min-height: 700px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="slide-image" style="position: absolute; left: 0%; top: 0%; height: 90%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+<div class="block">
+
+<img src="2_Areas/24_Teaching/ENVN4320_Human_Health_the_Environment/canva_slides/heavy_metals/20.png" alt="" style="object-fit: scale-down">
+
+
+</div>
+
+<!-- .element: class="fit-image" -->
+
+
+
+
+
+
+
+
+
+</div> 
+
+
+
+<div class="footer-course" style="position: absolute; left: 0%; top: 85%; height: 5%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+ENVN 4320 Human Health & the Environment
+</div>
+
+
+
+</div> 
+
+<div class="footer-copyrite" style="position: absolute; left: 74%; top: 85%; height: 5%; width: 25%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+ © 2026 Alicia M. Rich, Ph.D.
+ 
+</div>
+</div>
+
+<aside class="notes"><p>Title: HISTORY OF OMAHA SUPERFUND. On the left side of the slide is a historical map of Omaha showing the city&#39;s street grid, the Missouri River to the east, and Council Bluffs across the river. The map labels the ASARCO Plant location along the riverfront. A green banner at the bottom of the map reads &quot;ASARCO Plant.&quot; On the right side of the slide is body text that reads: &quot;Omaha got the Superfund label largely because of lead contamination from the ASARCO (American Smelting and Refining Company) lead-refining plant that operated along the riverfront from 1870 to 1997.&quot; Below this text is a historical black-and-white photograph showing an industrial facility with multiple tall smokestacks and various industrial buildings along what appears to be a waterfront or rail line, representing the ASARCO plant during its period of operation.</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 700px; width: 960px; min-height: 700px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="slide-image" style="position: absolute; left: 0%; top: 0%; height: 90%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+<div class="block">
+
+<img src="2_Areas/24_Teaching/ENVN4320_Human_Health_the_Environment/canva_slides/heavy_metals/21.png" alt="" style="object-fit: scale-down">
+
+
+</div>
+
+<!-- .element: class="fit-image" -->
+
+
+
+
+
+
+
+
+
+</div> 
+
+
+
+<div class="footer-course" style="position: absolute; left: 0%; top: 85%; height: 5%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+ENVN 4320 Human Health & the Environment
+</div>
+
+
+
+</div> 
+
+<div class="footer-copyrite" style="position: absolute; left: 74%; top: 85%; height: 5%; width: 25%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+ © 2026 Alicia M. Rich, Ph.D.
+ 
+</div>
+</div>
+
+<aside class="notes"><p>Title: LEAD CONTAMINATION. On the right side of the slide is a large dark green box containing the title &quot;LEAD CONTAMINATION&quot; in all capital letters. Below the title are three paragraphs of body text: &quot;Smelting exhaust releases vast quantities of lead particles into the air.&quot; &quot;Airborne particulates mixed with windy-heavy weather patterns cause wide dispersion.&quot; &quot;Particulates gather on the ground surface and penetrate the soil during rainfall.&quot; On the left side of the slide are two detailed illustrations. The top illustration is a three-dimensional cross-section diagram labeled &quot;Lead smelting site&quot; showing an industrial facility with smokestacks, storage tanks, and buildings on the surface, with the subsurface showing soil layers and groundwater. Chemical element symbols are labeled in the soil and groundwater: Pb (lead), Hg (mercury), As (arsenic), Zn (zinc), Cd (cadmium), and Cu (copper). To the right of this diagram are four smaller panels showing data visualizations: &quot;Spatial distribution&quot; (a grid of colored squares in orange, yellow, and green), &quot;Leachability&quot; (bar charts), &quot;Chemical speciation&quot; (stacked bar charts), and an unlabeled panel with line graphs and scatter plots. Below the lead smelting site diagram is a second, larger illustration labeled &quot;Sources and sinks of heavy metals&quot; showing a landscape cross-section with industrial, urban, mining, and agricultural areas on the surface. The subsurface shows a water body with labeled processes including &quot;Wastewater treatment,&quot; &quot;Biological and chemical transformation,&quot; &quot;Attachment and release,&quot; &quot;Settling and resuspension,&quot; &quot;Uptake by organisms,&quot; &quot;Volatilization,&quot; and &quot;Storage in streambed.&quot; A legend at the bottom left indicates &quot;Heavy metals&quot; (shown in yellow) and &quot;Sediments&quot; (shown in dark red). The source attribution at the bottom reads &quot;Source: Adapted from Alloway (1990).&quot;</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 700px; width: 960px; min-height: 700px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="slide-image" style="position: absolute; left: 0%; top: 0%; height: 90%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+<div class="block">
+
+<img src="2_Areas/24_Teaching/ENVN4320_Human_Health_the_Environment/canva_slides/heavy_metals/22.png" alt="" style="object-fit: scale-down">
+
+
+</div>
+
+<!-- .element: class="fit-image" -->
+
+
+
+
+
+
+
+
+
+</div> 
+
+
+
+<div class="footer-course" style="position: absolute; left: 0%; top: 85%; height: 5%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+ENVN 4320 Human Health & the Environment
+</div>
+
+
+
+</div> 
+
+<div class="footer-copyrite" style="position: absolute; left: 74%; top: 85%; height: 5%; width: 25%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+ © 2026 Alicia M. Rich, Ph.D.
+ 
+</div>
+</div>
+
+<aside class="notes"><p>Title: Aromatic Contaminants in Metal/Metalloid Tailings Ponds. The slide contains a detailed diagram showing the sources and pathways of aromatic contaminants in tailings ponds associated with metal and metalloid mining and processing operations. On the left side of the diagram is a grinding and metallurgical processing facility with a biohazard symbol and stacked gold bars, emitting dark smoke. On the right side is an ore processing and mineral processing facility with multiple smokestacks emitting dark and light gray smoke. A bright yellow sun with radiating lines labeled &quot;Light energy&quot; is positioned above the center of the diagram. Both facilities have arrows pointing downward toward a large cross-section of a tailings pond shown in beige/tan color below ground level. The diagram shows that organic mineral flotation reagents from the processing facilities flow into the tailings pond. Inside the pond, organic contaminants including xanthate, PAHs (polycyclic aromatic hydrocarbons), PAEs (phthalic acid esters), and others accumulate. These undergo degradation, producing CS₂, esters, and benzenes through a secondary pollution process. At the bottom of the pond, persistent organic pollutants (POPs) accumulate. At the bottom left of the slide is a legend defining PAHs as polycyclic aromatic hydrocarbons and PAEs as phthalic acid esters. The diagram illustrates the complete pathway from industrial processing through contaminant accumulation and transformation in tailings pond environments.</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 700px; width: 960px; min-height: 700px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="slide-image" style="position: absolute; left: 0%; top: 0%; height: 90%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+<div class="block">
+
+<img src="2_Areas/24_Teaching/ENVN4320_Human_Health_the_Environment/canva_slides/heavy_metals/23.png" alt="" style="object-fit: scale-down">
+
+
+</div>
+
+<!-- .element: class="fit-image" -->
+
+
+
+
+
+
+
+
+
+</div> 
+
+
+
+<div class="footer-course" style="position: absolute; left: 0%; top: 85%; height: 5%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+ENVN 4320 Human Health & the Environment
+</div>
+
+
+
+</div> 
+
+<div class="footer-copyrite" style="position: absolute; left: 74%; top: 85%; height: 5%; width: 25%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+ © 2026 Alicia M. Rich, Ph.D.
+ 
+</div>
+</div>
+
+<aside class="notes"><p>Map of the Omaha Lead Site in Omaha, Nebraska, showing the Omaha Lead Site Boundary marked with a yellow and black line. The map includes a legend identifying the Former ASARCO Lead Smelting/Refining Facility location marked with a pink heart symbol, the Omaha Lead Site Boundary shown as a yellow and black line, the Missouri River shown in blue, the Central Business District shown in orange, and state boundaries shown as dashed lines. The map shows the site&#39;s location relative to the University of Nebraska at Omaha, Levi Carter Park, Carter Lake, and the Missouri River, which forms the border between Nebraska and Iowa. A smaller inset map in the bottom right corner shows the location of the Omaha Lead Site within Nebraska. A text box on the map states: &quot;Per the Operable Unit 2 Record of Decision for the Omaha Lead Superfund site, the site only includes residential properties in the area impacted by historic lead processing emissions. Commercial and industrial properties are excluded from the site.&quot;</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 700px; width: 960px; min-height: 700px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="slide-image" style="position: absolute; left: 0%; top: 0%; height: 90%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+<div class="block">
+
+<img src="2_Areas/24_Teaching/ENVN4320_Human_Health_the_Environment/canva_slides/heavy_metals/24.png" alt="" style="object-fit: scale-down">
+
+
+</div>
+
+<!-- .element: class="fit-image" -->
+
+
+
+
+
+
+
+
+
+</div> 
+
+
+
+<div class="footer-course" style="position: absolute; left: 0%; top: 85%; height: 5%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+ENVN 4320 Human Health & the Environment
+</div>
+
+
+
+</div> 
+
+<div class="footer-copyrite" style="position: absolute; left: 74%; top: 85%; height: 5%; width: 25%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+ © 2026 Alicia M. Rich, Ph.D.
+ 
+</div>
+</div>
+
+<aside class="notes"><p>Title: OTHER CONTRIBUTORS. The slide presents two black and white historical photographs of industrial facilities side by side. On the left is a photograph labeled &quot;Aaron Ferer &amp; Sons Co&quot; showing an industrial smelter facility with various structures, smokestacks, and equipment. On the right is a photograph labeled &quot;Gould Electronics, Inc&quot; showing an industrial building with a &quot;LEAD DIVISION&quot; sign visible and various roofing structures. Below both photographs is explanatory text stating: &quot;Both were smaller smelter facilities for recycling of lead batteries near the much larger ASARCO smelter.&quot; At the bottom of the slide is a green text box containing the statement: &quot;Meanwhile, during its heyday ASARCO was considered the largest lead refinery in the world.&quot;</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 700px; width: 960px; min-height: 700px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="slide-image" style="position: absolute; left: 0%; top: 0%; height: 90%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+<div class="block">
+
+<img src="2_Areas/24_Teaching/ENVN4320_Human_Health_the_Environment/canva_slides/heavy_metals/25.png" alt="" style="object-fit: scale-down">
+
+
+</div>
+
+<!-- .element: class="fit-image" -->
+
+
+
+
+
+
+
+
+
+</div> 
+
+
+
+<div class="footer-course" style="position: absolute; left: 0%; top: 85%; height: 5%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+ENVN 4320 Human Health & the Environment
+</div>
+
+
+
+</div> 
+
+<div class="footer-copyrite" style="position: absolute; left: 74%; top: 85%; height: 5%; width: 25%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+ © 2026 Alicia M. Rich, Ph.D.
+ 
+</div>
+</div>
+
+<aside class="notes"><p>Title: OMAHA LEAD SITE. The slide displays a map of the Omaha, Nebraska area with various boundary lines and data points overlaid. The map shows the EPA-delineated 27-square-mile area as the OLS (Omaha Lead Site), identified as the largest residential Superfund site in the country. The map includes a legend on the right side identifying different boundary types: RCRA CA Polygon (orange outline), RCRA Boundaries (orange line), Operable Unit Boundary (dark blue line), and Other (tan line). Additional legend categories show Superfund Site Boundaries, Superfund Operable Unit Boundaries, Superfund Institutional Control Boundaries, Incidents of National Significance, Federal Facility Docket/Superfund, NPL/RCRA, Federal Facility Docket/Superfund Non-NPL, Federal Facility Docket/Superfund Non-NPL/RCRA, RCRA Corrective Action/Superfund/NPL, RCRA Corrective Action/Superfund Non-NPL, Brownfields/RCRA CA/Superfund Non-NPL, Brownfields/RCRA CA/Superfund, Federal Facility Docket, Brownfields/Proposition, RCRA Corrective Action, Superfund NPL Sites, and Superfund Non-NPL Sites. The map shows numerous orange plus-sign markers scattered throughout the delineated area, indicating sampling or monitoring locations. Blue circles and red triangles mark specific sites of significance. Notable locations labeled on the map include Carter Lake, Council Bluffs, Creighton University, Elmwood Park, Adams Park, and various other geographic features. The text on the slide states: &quot;The EPA delineated a 27-square-mile area as the OLS, the largest residential Superfund site in the country.&quot;</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 700px; width: 960px; min-height: 700px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="slide-image" style="position: absolute; left: 0%; top: 0%; height: 90%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+<div class="block">
+
+<img src="2_Areas/24_Teaching/ENVN4320_Human_Health_the_Environment/canva_slides/heavy_metals/26.png" alt="" style="object-fit: scale-down">
+
+
+</div>
+
+<!-- .element: class="fit-image" -->
+
+
+
+
+
+
+
+
+
+</div> 
+
+
+
+<div class="footer-course" style="position: absolute; left: 0%; top: 85%; height: 5%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+ENVN 4320 Human Health & the Environment
+</div>
+
+
+
+</div> 
+
+<div class="footer-copyrite" style="position: absolute; left: 74%; top: 85%; height: 5%; width: 25%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+ © 2026 Alicia M. Rich, Ph.D.
+ 
+</div>
+</div>
+
+<aside class="notes"><p>Title: OMAHA LEAD SITE INVESTIGATION. The slide presents a diagram illustrating the Superfund Remedial Process, which consists of five main phases: Assessment, Characterization, Selection of Remedy, Cleanup, and Post-Construction. Under Assessment (shown in light green), the phases include Discovery of Contamination, Preliminary Assessment, Site Inspection, and National Priorities List (NPL) Site Listing. Under Characterization (shown in light orange), the phase includes Remedial Investigation/Feasibility Study &amp; Proposed Plan. Under Selection of Remedy (shown in light blue), the phase includes Record of Decision. Under Cleanup (shown in light tan), the phases include Remedial Design and Remedial Action, with Five-Year Reviews indicated by an arrow spanning across this and the next section. Under Post-Construction (shown in light purple), the phases include Operation and Maintenance and NPL Deletion. A gray arrow at the bottom of the diagram states: &quot;Community involvement and planning for a site&#39;s redevelopment are integral to the entire process.&quot; The diagram shows two key dates: April 2003, marked with the text &quot;Omaha was first listed on the National Priorities List (NPL) as a Superfund Site,&quot; and May 2009, marked with the text &quot;The EPA signed the final Record of Decision (ROD).&quot;</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 700px; width: 960px; min-height: 700px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="slide-image" style="position: absolute; left: 0%; top: 0%; height: 90%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+<div class="block">
+
+<img src="2_Areas/24_Teaching/ENVN4320_Human_Health_the_Environment/canva_slides/heavy_metals/27.png" alt="" style="object-fit: scale-down">
+
+
+</div>
+
+<!-- .element: class="fit-image" -->
+
+
+
+
+
+
+
+
+
+</div> 
+
+
+
+<div class="footer-course" style="position: absolute; left: 0%; top: 85%; height: 5%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+ENVN 4320 Human Health & the Environment
+</div>
+
+
+
+</div> 
+
+<div class="footer-copyrite" style="position: absolute; left: 74%; top: 85%; height: 5%; width: 25%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+ © 2026 Alicia M. Rich, Ph.D.
+ 
+</div>
+</div>
+
+<aside class="notes"><p>Title: REMEDIATION STEPS. The slide shows three photographs arranged horizontally, each illustrating a step in the remediation process for the Omaha lead site. Step 1, labeled &quot;Excavation,&quot; shows a photograph of heavy machinery (an excavator with a yellow bucket) removing contaminated soil from the ground near a tree. The caption states: &quot;Soil with lead concentrations &gt; 400 ppm is excavated.&quot; Step 2, labeled &quot;Disposal,&quot; shows a photograph of a large blue industrial truck or container at what appears to be a waste management facility, with various equipment and structures visible in the background. The caption states: &quot;Contaminated soil is transported to an off-site disposal facility.&quot; Step 3, labeled &quot;Backfilling,&quot; shows a photograph of an excavated area being filled with clean soil, with a piece of equipment visible at the top of the image distributing material. The caption states: &quot;The excavation site is backfilled with clean soil and then surface vegetation is restored.&quot; The three steps are presented sequentially to illustrate the complete remediation process for removing and replacing lead-contaminated soil at the site.</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 700px; width: 960px; min-height: 700px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="slide-image" style="position: absolute; left: 0%; top: 0%; height: 90%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+<div class="block">
+
+<img src="2_Areas/24_Teaching/ENVN4320_Human_Health_the_Environment/canva_slides/heavy_metals/28.png" alt="" style="object-fit: scale-down">
+
+
+</div>
+
+<!-- .element: class="fit-image" -->
+
+
+
+
+
+
+
+
+
+</div> 
+
+
+
+<div class="footer-course" style="position: absolute; left: 0%; top: 85%; height: 5%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+ENVN 4320 Human Health & the Environment
+</div>
+
+
+
+</div> 
+
+<div class="footer-copyrite" style="position: absolute; left: 74%; top: 85%; height: 5%; width: 25%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+ © 2026 Alicia M. Rich, Ph.D.
+ 
+</div>
+</div>
+
+<aside class="notes"><p>Title: LEAD CONTAMINATION. The slide contains text on the left side and four photographs arranged on the right side. The text reads: &quot;DCHD began testing children in eastern Omaha in the 1990&#39;s. Over 36% of children had elevated blood level concentrations above the CDC&#39;s recommended action level (10 ug/dL). In 1999, EPA began the first sampling and cleanup of residential properties to address the risk of lead exposure in contaminated soil.&quot; The four photographs show: (top left) a close-up of a child&#39;s hands covered in brown soil or dirt, playing outdoors; (top right) a gloved hand holding what appears to be a soil sample or test material with a purple label or indicator; (bottom left) an EPA Superfund Site warning sign that reads &quot;WARNING: Hazardous substances present in soil and sediment. No Trespassing. For further information call the U.S. Environmental Protection Agency (800) 346-5009,&quot; with overgrown vegetation visible in the background; and (bottom right) a group of workers wearing orange safety vests and hard hats conducting fieldwork or cleanup activities at what appears to be a contaminated site. These images illustrate the public health concern of lead contamination in eastern Omaha, the testing and sampling efforts, and the remediation work undertaken by the EPA.</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 700px; width: 960px; min-height: 700px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="slide-image" style="position: absolute; left: 0%; top: 0%; height: 90%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+<div class="block">
+
+<img src="2_Areas/24_Teaching/ENVN4320_Human_Health_the_Environment/canva_slides/heavy_metals/29.png" alt="" style="object-fit: scale-down">
+
+
+</div>
+
+<!-- .element: class="fit-image" -->
+
+
+
+
+
+
+
+
+
+</div> 
+
+
+
+<div class="footer-course" style="position: absolute; left: 0%; top: 85%; height: 5%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+ENVN 4320 Human Health & the Environment
+</div>
+
+
+
+</div> 
+
+<div class="footer-copyrite" style="position: absolute; left: 74%; top: 85%; height: 5%; width: 25%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+ © 2026 Alicia M. Rich, Ph.D.
+ 
+</div>
+</div>
+
+<aside class="notes"><p>Title: LEAD CONTAMINATION. On the left side of the slide is text reading &quot;DCHD began testing children in eastern Omaha in the 1990&#39;s.&quot; Below this is a strikethrough statement in white text on a dark green background: &quot;Over 36% of children had elevated blood level concentrations above the CDC&#39;s recommended action level (10 ug/dL).&quot; Below that is another statement in white text on a dark green background: &quot;In 2004 9.1% of children had elevated blood level concentrations above the CDC&#39;s recommended action level (10 ug/dL).&quot; At the bottom left is underlined text reading &quot;EPA Public Report for More Information.&quot; The center of the slide contains three visuals. The top visual is a line graph with years from 1994 to 2008 on the x-axis and BLL&#39;s (blood lead levels) on the y-axis ranging from 0 to 35. The graph shows four lines tracking blood lead levels over time: the Omaha Lead Site (shown in red, starting around 30 in 1994 and declining sharply to around 5 by 2000), Nebraska State (shown in black, starting around 10 in 1994 and declining to around 2 by 2008), National (shown in green, starting around 3 in 1994 and declining to around 1.5 by 2008), and Lancaster County (Lincoln) (shown in red, remaining relatively flat around 2 throughout the period). A legend at the bottom of the graph identifies these four lines. Below the graph is a map of eastern Omaha showing the Omaha Lead Site boundary marked with a yellow outline. The map includes labels for Carter Lake, the Missouri River, the Central Business District, and various streets and neighborhoods. A legend indicates the Former ASARCO Facility location, the Omaha Lead Site Boundary, the Missouri River, the Central Business District, and State boundaries. An inset map in the lower right corner shows the location of the study area within Nebraska. On the right side of the slide are two photographs. The top photograph shows a gloved hand holding what appears to be a soil sample or test material with a purple label or indicator. The bottom photograph shows a group of workers wearing orange safety vests and hard hats conducting fieldwork or cleanup activities at what appears to be a contaminated site near water or sandy terrain.</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 700px; width: 960px; min-height: 700px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="slide-image" style="position: absolute; left: 0%; top: 0%; height: 90%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+<div class="block">
+
+<img src="2_Areas/24_Teaching/ENVN4320_Human_Health_the_Environment/canva_slides/heavy_metals/30.png" alt="" style="object-fit: scale-down">
+
+
+</div>
+
+<!-- .element: class="fit-image" -->
+
+
+
+
+
+
+
+
+
+</div> 
+
+
+
+<div class="footer-course" style="position: absolute; left: 0%; top: 85%; height: 5%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+ENVN 4320 Human Health & the Environment
+</div>
+
+
+
+</div> 
+
+<div class="footer-copyrite" style="position: absolute; left: 74%; top: 85%; height: 5%; width: 25%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+ © 2026 Alicia M. Rich, Ph.D.
+ 
+</div>
+</div>
+
+<aside class="notes"><p>Title: Douglas County, Nebraska Blood Lead Monitoring Results for 2011-2015. The slide contains a map of Douglas County, Nebraska showing blood lead monitoring data by zip code for the years 2011 through 2015. At the top of the slide is text reading &quot;FOR OFFICIAL USE ONLY&quot; followed by &quot;This map portrays data of a sensitive nature. It may not be distributed to non-agency personnel. The increase, decrease, and no change outcome is based on the comparison of 2011 and 2015 EBLs (≥ 9.5μg/dL).&quot; On the left side of the map is a legend titled &quot;Number of Children Screened/EBLs ≥ 9.5 μg/dL (2011 - 2015) by Zip Code&quot; with three color categories: green indicating &quot;Decrease,&quot; red indicating &quot;Increase,&quot; and gray indicating &quot;No Change.&quot; The map shows Douglas County divided into zip code areas, each labeled with a five-digit zip code and containing data for years 2011 through 2015 in the format &quot;Year: Number/Number&quot; (representing children screened and those with elevated blood lead levels). Zip codes shown include 68064, 68022, 68069, 68007, 68116, 68010, 68118, 68142, 68164, 68154, 68134, 68114, 68122, 68127, 68137, 68104, 68152, 68111, 68110, 68102, 68106, 68105, 68131, 68132, 68112, and others. Most zip codes are colored green, indicating a decrease in blood lead levels from 2011 to 2015, while a few central zip codes (68010, 68137, 68118) are colored red, indicating an increase. Several zip codes on the western edge are colored gray, indicating no change. At the bottom left of the slide is the Douglas County Health Department logo.</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 700px; width: 960px; min-height: 700px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="slide-image" style="position: absolute; left: 0%; top: 0%; height: 90%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+<div class="block">
+
+<img src="2_Areas/24_Teaching/ENVN4320_Human_Health_the_Environment/canva_slides/heavy_metals/31.png" alt="" style="object-fit: scale-down">
+
+
+</div>
+
+<!-- .element: class="fit-image" -->
+
+
+
+
+
+
+
+
+
+</div> 
+
+
+
+<div class="footer-course" style="position: absolute; left: 0%; top: 85%; height: 5%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+ENVN 4320 Human Health & the Environment
+</div>
+
+
+
+</div> 
+
+<div class="footer-copyrite" style="position: absolute; left: 74%; top: 85%; height: 5%; width: 25%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+ © 2026 Alicia M. Rich, Ph.D.
+ 
+</div>
+</div>
+
+<aside class="notes"><p>Title: Omaha Lead Superfund Site From. The slide displays a dashboard of data for the Omaha Lead Superfund Site covering the date range 1/12/1999 – 12/5/2024. The dashboard contains eight metric cards arranged in two rows. The top row shows: 42,943 Sampled (with a &quot;View Details&quot; link); 145 To Be Sampled (marked with a pink alert indicator and &quot;View Details&quot; link); 13,745 Remediated (with &quot;View Details&quot; link); and 384 To Be Remediated (marked with a pink alert indicator and &quot;View Details&quot; link). The bottom row displays: 414,309 Cubic Yds Remediated (with &quot;View Details&quot; link); 6,492 Paint Stabilization (with &quot;View Details&quot; link); and 7,244 Dust Response (with &quot;View Details&quot; link). Below the metric cards are two visualizations. On the left is a pie chart titled &quot;Soil Activity for Lead&quot; showing the distribution of soil samples by category: High (14,196) in pink, Low (28,740) in green, Not Sampled (46) in light blue, and Access Denied (422) in gray. The green &quot;Low&quot; category represents the largest portion of the pie. On the right is a line and area chart titled &quot;Last 12 Month&#39;s Activity&quot; with the x-axis showing months from December 2023 to February 2024 and the y-axis showing values from 0 to 35. The chart displays three overlapping areas representing Soil (gray), Paint (red), and Dust (yellow) activities, with Soil showing the highest activity levels, peaking around September 2024 at approximately 35, and Paint and Dust showing lower activity levels throughout the period.</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 700px; width: 960px; min-height: 700px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="slide-title" style="position: absolute; left: 1%; top: 0%; height: 6%; width: 98%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+Video: Living in Omaha's Lead superfund site
+
+</div>
+
+ 
+</div> 
+
+<div class="" style="position: absolute; left: 1%; top: 7%; height: 85%; width: 98%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+<div class="block">
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/lA654nkRO58" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen>
+</iframe>
+
+</div>
+
+
+
+<!-- .element: class="caption-box" -->
+
+</div> 
+
+
+
+
+
+
+
+
+
+
+ 
+
+<div class="footer-course" style="position: absolute; left: 0%; top: 85%; height: 5%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+ENVN 4320 Human Health & the Environment
+</div>
+
+
+
+</div> 
+
+<div class="footer-copyrite" style="position: absolute; left: 74%; top: 85%; height: 5%; width: 25%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+ © 2026 Alicia M. Rich, Ph.D.
+ 
+</div>
+</div>
+
+<aside class="notes"><p><strong>Length: 00:03:27</strong></p>
+<p>Living in Omaha&#39;s Lead superfund siteSubscribe to KETV on YouTube now for more: <a href="http://bit.ly/1emyaD5Get">http://bit.ly/1emyaD5Get</a> more Omaha news: <a href="http://www.ketv.comLike">http://www.ketv.comLike</a> us: <a href="http://facebook.com/ketv7Follow">http://facebook.com/ketv7Follow</a> us: <a href="http://t">http://t</a></p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 700px; width: 960px; min-height: 700px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="slide-title" style="position: absolute; left: 1%; top: 0%; height: 6%; width: 98%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+Video: Lead remediation underway at five Omaha Public Schools
+
+</div>
+
+ 
+</div> 
+
+<div class="" style="position: absolute; left: 1%; top: 7%; height: 85%; width: 98%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+<div class="block">
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/AX4B3Xp1Ulw" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen>
+</iframe>
+
+</div>
+
+
+
+<!-- .element: class="caption-box" -->
+
+</div> 
+
+
+
+
+
+
+
+
+
+
+ 
+
+<div class="footer-course" style="position: absolute; left: 0%; top: 85%; height: 5%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+ENVN 4320 Human Health & the Environment
+</div>
+
+
+
+</div> 
+
+<div class="footer-copyrite" style="position: absolute; left: 74%; top: 85%; height: 5%; width: 25%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+ © 2026 Alicia M. Rich, Ph.D.
+ 
+</div>
+</div>
+
+<aside class="notes"><p><strong>Length: 00:01:01</strong></p>
+<p>Lead remediation got underway at five different Omaha Public Schools on Thursday evening.   For more Local News from WOWT:  <a href="https://www.wowt.com/">https://www.wowt.com/</a> For more YouTube Content: <a href="https://www.youtube.co">https://www.youtube.co</a></p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 700px; width: 960px; min-height: 700px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="slide-title" style="position: absolute; left: 1%; top: 0%; height: 6%; width: 98%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+Video: Army detonation of bomb-making chemicals in Iowa delayed indefinitely
+
+</div>
+
+ 
+</div> 
+
+<div class="" style="position: absolute; left: 1%; top: 7%; height: 85%; width: 98%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+<div class="block">
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/xAQdGPV9HOc" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen>
+</iframe>
+
+</div>
+
+
+
+<!-- .element: class="caption-box" -->
+
+</div> 
+
+
+
+
+
+
+
+
+
+
+ 
+
+<div class="footer-course" style="position: absolute; left: 0%; top: 85%; height: 5%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+ENVN 4320 Human Health & the Environment
+</div>
+
+
+
+</div> 
+
+<div class="footer-copyrite" style="position: absolute; left: 74%; top: 85%; height: 5%; width: 25%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+ © 2026 Alicia M. Rich, Ph.D.
+ 
+</div>
+</div>
+
+<aside class="notes"><p><strong>Length: 00:02:58</strong></p>
+<p>A federal appeals court decided to delay a detonation of several tons of bomb-making chemicals in Iowa indefinitely. This comes after an outpouring of public concern that a cloud of lead dust could ca</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 700px; width: 960px; min-height: 700px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="slide-title" style="position: absolute; left: 1%; top: 0%; height: 6%; width: 98%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+Video: Omaha's toxic lead past shadows Iowa's delayed ammo detonation
+
+</div>
+
+ 
+</div> 
+
+<div class="" style="position: absolute; left: 1%; top: 7%; height: 85%; width: 98%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+<div class="block">
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/N8IWGLuSbnA?si=-xVTk2T_SA5nrcHk" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen>
+</iframe>
+
+</div>
+
+
+
+<!-- .element: class="caption-box" -->
+
+</div> 
+
+
+
+
+
+
+
+
+
+
+ 
+
+<div class="footer-course" style="position: absolute; left: 0%; top: 85%; height: 5%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+ENVN 4320 Human Health & the Environment
+</div>
+
+
+
+</div> 
+
+<div class="footer-copyrite" style="position: absolute; left: 74%; top: 85%; height: 5%; width: 25%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+ © 2026 Alicia M. Rich, Ph.D.
+ 
+</div>
+</div>
+
+<aside class="notes"><p><strong>Length: 00:02:04</strong></p>
+<p>From Omaha&#39;s decades-old Superfund site to southeast Iowa, health experts warn lead exposure can cause lifelong harm — and a judge has now delayed the Army&#39;s planned detonation over those fears.</p>
+</aside></script></section></div>
+    </div>
+
+    <script src="dist/reveal.js"></script>
+    <script src="plugin/notes/notes.js"></script>
+    <script src="plugin/markdown/markdown.js"></script>
+    <script src="plugin/obsidian-markdown.js"></script>
+    <script src="plugin/highlight/highlight.js"></script>
+
+    <script src="plugin/zoom/zoom.js"></script>
+    <script src="plugin/math/math.js"></script>
+    <script src="plugin/mermaid/mermaid.js"></script>
+    <script src="plugin/chart/chart.umd.js"></script>
+    <script src="plugin/chart/plugin.js"></script>
+    <script src="plugin/menu/menu.js"></script>
+    <script src="plugin/customcontrols/plugin.js"></script>
+    <script src="plugin/chalkboard/plugin.js"></script>
+    <script src="plugin/reveal-pointer/pointer.js"></script>
+    <script src="plugin/elapsed-time-bar/elapsed-time-bar.js"></script>
+
+
+    <script>
+        function extend() {
+            const target = {};
+            for (let i = 0; i < arguments.length; i++) {
+                const source = arguments[i];
+                for (const key in source) {
+                    if (source.hasOwnProperty(key)) {
+                        target[key] = source[key];
+                    }
+                }
+            }
+            return target;
+        }
+
+        function isLight(color) {
+            // normalize to rgb(a)
+            const optionEl = document.createElement("option");
+            optionEl.style.color = color;
+            const normalizedColor = optionEl.style.color;
+
+            const match = normalizedColor.match(/(\d+), (\d+), (\d+)/);
+            if (!match) return false;
+            const [, c_r, c_g, c_b] = match;
+
+            const brightness = ((c_r * 299) + (c_g * 587) + (c_b * 114)) / 1000;
+            return brightness > 155;
+        }
+
+        const bgColor = getComputedStyle(document.documentElement).getPropertyValue('--r-background-color').trim();
+
+        if (isLight(bgColor)) {
+            document.body.classList.add('has-light-background');
+        } else {
+            document.body.classList.add('has-dark-background');
+        }
+
+        // default options to init reveal.js
+        const defaultOptions = {
+            controls: true,
+            progress: true,
+            history: true,
+            center: true,
+            transition: 'default', // none/fade/slide/convex/concave/zoom
+            plugins: [
+                ObsidianMarkdown,
+                RevealHighlight,
+                RevealZoom,
+                RevealNotes,
+                RevealMath.KaTeX,
+                RevealMermaid,
+                RevealChart,
+                RevealCustomControls,
+                RevealMenu,
+                RevealPointer,
+                RevealChalkboard,
+                ElapsedTimeBar
+            ],
+            allottedTime: "120",
+
+            katex: {
+                local: 'plugin/math/katex',
+                extensions: ["mhchem"],
+            },
+            markdown: {
+                gfm: true,
+            },
+            mermaid: {
+                theme: isLight(bgColor) ? 'default' : 'dark',
+            },
+            customcontrols: {
+                controls: [
+                    {
+                        id: 'toggle-overview',
+                        title: 'Toggle overview (O)',
+                        icon: '<i class="fa fa-th"></i>',
+                        action: 'Reveal.toggleOverview();'
+                    },
+                    {
+                        icon: '<i class="fa fa-pen-square"></i>',
+                        title: 'Toggle chalkboard (B)',
+                        action: 'RevealChalkboard.toggleChalkboard();'
+                    },
+                    {
+                        icon: '<i class="fa fa-pen"></i>',
+                        title: 'Toggle notes canvas (C)',
+                        action: 'RevealChalkboard.toggleNotesCanvas();'
+                    },
+                ]
+            },
+            menu: {
+                loadIcons: false
+            },
+        };
+
+        if ( pageInIframe() ) {
+            defaultOptions.scrollActivationWidth = 5;
+        }
+
+        // options from URL query string
+        const queryOptions = Reveal().getQueryHash() || {};
+
+        const options = extend(defaultOptions, {"controls":true,"progress":true,"slideNumber":false,"center":false,"transition":"slide","transitionSpeed":"normal","width":960,"height":700,"margin":0,"maxScale":4}, queryOptions);
+    </script>
+
+    <script>
+      /**
+       * KaTeX Equation Numbering Note
+       *
+       * KaTeX maintains a global equation counter for \begin{equation} environments.
+       * When navigating between slides, reveal.js math plugin may re-render math, causing
+       * equation numbers to change randomly.
+       *
+       * Note: Regular $$ blocks don't have equation numbers - only \begin{equation} does.
+       *
+       * If you experience issues with equation numbers changing:
+       * Use manual \tag{} commands: \begin{equation}\tag{1} ... \end{equation}
+       */
+
+      Reveal.initialize(options);
+    </script>
+    <!-- created with Slides Extended reveal.html template -->
+</body>
+</html>

@@ -10,6 +10,7 @@
       "/hhe/topics/Agricultural Pollution.html",
       "/hhe/topics/Air Pollution.html",
       "/hhe/video/America's deadliest road, explained.html",
+      "/hhe/video/Army detonation of bomb-making chemicals in Iowa delayed indefinitely.html",
       "/hhe/video/As cancer rates fall nationally, Iowa sees a troubling rise in diagnoses.html",
       "/hhe/topics/Biotoxins & Microbes.html",
       "/hhe/video/Cancer is falling nationwide. Except in Iowa..html",
@@ -36,6 +37,7 @@
       "/hhe/topics/Final Exam ENVN4320.html",
       "/hhe/topics/Final Exam.html",
       "/hhe/topics/Fires.html",
+      "/hhe/video/Flint's water crisis, explained in 3 minutes.html",
       "/hhe/topics/Floods.html",
       "/hhe/video/Greenlining Fund Invests in Omaha’s Historically Redlined Neighborhoods.html",
       "/hhe/topics/Healthy Housing.html",
@@ -44,14 +46,20 @@
       "/hhe/topics/Heavy Metals.html",
       "/hhe/video/Housing Segregation and Redlining in America A Short History  Code Switch  NPR.html",
       "/hhe/video/How Can Walkable Cities Become the Norm  One Small Step.html",
+      "/hhe/video/How PFAS harm our health — and why they’re everywhere.html",
       "/hhe/video/How Urban Heat Impacts Communities of Color.html",
       "/hhe/video/How melting glaciers contributed to Himalayas flooding.html",
       "/hhe/video/How systemic racism shaped the ecosystems of U.S. cities.html",
       "/hhe/index.html",
+      "/hhe/video/Hundreds of toxic sites await cleanup under Superfund program.html",
       "/hhe/topics/Infectious Disease.html",
       "/hhe/video/Inside a Category 5 Hurricane Simulator.html",
+      "/hhe/video/Lead remediation underway at five Omaha Public Schools.html",
+      "/hhe/video/Living in Omaha's Lead superfund site.html",
       "/hhe/video/Neighborhood Walkability, Weight, and Diabetes.html",
+      "/hhe/topics/No Class - Dr. Rich Travelling.html",
       "/hhe/topics/No Class - VOTE!.html",
+      "/hhe/video/Omaha's toxic lead past shadows Iowa's delayed ammo detonation.html",
       "/hhe/topics/One Health.html",
       "/hhe/topics/Overview & Syllabus ENVN4320.html",
       "/hhe/topics/PFAS.html",
@@ -63,12 +71,15 @@
       "/hhe/topics/Thanksgiving Break ENVN4320.html",
       "/hhe/video/The Most Dangerous Wildfires All Have ONE THING in Common.html",
       "/hhe/film/The Urban Jungle.html",
+      "/hhe/video/The legacy of the Flint water crisis.html",
+      "/hhe/topics/Toxicology.html",
       "/hhe/video/Trash containers making a difference in NYC's war on rats.html",
       "/hhe/video/Trump makes announcement on autism and links condition to paracetamol.html",
       "/hhe/topics/Urban Infrastructure & Housing.html",
       "/hhe/topics/Vectors.html",
       "/hhe/video/What Does Extreme Heat Do to the Body?.html",
       "/hhe/video/What is Climate Change.html",
+      "/hhe/video/Why decades-old, toxic PFAS foam is still contaminating northern Michigan waterways.html",
       "/hhe/film/Why is THIS the DEADLIEST river in the US.html",
       "/hhe/video/Why managing chronic health conditions begins at home.html",
       "/hhe/video/Why the Nepal flash flood was almost impossible to predict.html",
@@ -242,23 +253,27 @@
     "items": []
   },
   {
-    "listing": "/hhe/topics/Synthetic Chemicals & Pollutants.html",
+    "listing": "/hhe/topics/Thanksgiving Break ENVN4320.html",
     "items": []
   },
   {
-    "listing": "/hhe/topics/Redlining.html",
+    "listing": "/hhe/topics/Review.html",
     "items": []
   },
   {
-    "listing": "/hhe/topics/Poster Session.html",
+    "listing": "/hhe/topics/Radiation.html",
     "items": []
   },
   {
-    "listing": "/hhe/topics/Overview & Syllabus ENVN4320.html",
+    "listing": "/hhe/topics/PFAS.html",
     "items": []
   },
   {
-    "listing": "/hhe/topics/No Class - VOTE!.html",
+    "listing": "/hhe/topics/One Health.html",
+    "items": []
+  },
+  {
+    "listing": "/hhe/topics/No Class - Dr. Rich Travelling.html",
     "items": []
   },
   {
@@ -434,23 +449,27 @@
     "items": []
   },
   {
-    "listing": "/hhe/topics/One Health.html",
+    "listing": "/hhe/topics/No Class - VOTE!.html",
     "items": []
   },
   {
-    "listing": "/hhe/topics/PFAS.html",
+    "listing": "/hhe/topics/Overview & Syllabus ENVN4320.html",
     "items": []
   },
   {
-    "listing": "/hhe/topics/Radiation.html",
+    "listing": "/hhe/topics/Poster Session.html",
     "items": []
   },
   {
-    "listing": "/hhe/topics/Review.html",
+    "listing": "/hhe/topics/Redlining.html",
     "items": []
   },
   {
-    "listing": "/hhe/topics/Thanksgiving Break ENVN4320.html",
+    "listing": "/hhe/topics/Synthetic Chemicals & Pollutants.html",
+    "items": []
+  },
+  {
+    "listing": "/hhe/topics/Toxicology.html",
     "items": []
   },
   {
@@ -472,10 +491,12 @@
       "/hhe/video/America's deadliest road, explained.html",
       "/hhe/podcast/Animal Diseases and Human Health - The Sloth and Screwworm Episode.html",
       "/hhe/podcast/Are extreme wildfires the new normal?.html",
+      "/hhe/video/Army detonation of bomb-making chemicals in Iowa delayed indefinitely.html",
       "/hhe/video/As cancer rates fall nationally, Iowa sees a troubling rise in diagnoses.html",
       "/hhe/podcast/As the climate changes, is the deadly flooding in Nepal a sign of things to come?.html",
       "/hhe/topics/Biotoxins & Microbes.html",
       "/hhe/units/Breaks ENVN4320.html",
+      "/hhe/podcast/Cancer is falling nationwide_ Except in Iowa_.html",
       "/hhe/video/Cancer is falling nationwide. Except in Iowa..html",
       "/hhe/case_convos/Case Conversation 1 - Disasters.html",
       "/hhe/case_convos/Case Conversation 2 - Disasters.html",
@@ -506,6 +527,7 @@
       "/hhe/topics/Final Exam ENVN4320.html",
       "/hhe/topics/Final Exam.html",
       "/hhe/topics/Fires.html",
+      "/hhe/video/Flint's water crisis, explained in 3 minutes.html",
       "/hhe/topics/Floods.html",
       "/hhe/units/Food.html",
       "/hhe/podcast/From Redlining to Inclusive Planning.html",
@@ -518,10 +540,12 @@
       "/hhe/video/Housing Segregation and Redlining in America A Short History  Code Switch  NPR.html",
       "/hhe/video/How Can Walkable Cities Become the Norm  One Small Step.html",
       "/hhe/podcast/How Housing Discrimination Works.html",
+      "/hhe/video/How PFAS harm our health — and why they’re everywhere.html",
       "/hhe/podcast/How The Current Heat Dome Can Affect Human Health.html",
       "/hhe/video/How Urban Heat Impacts Communities of Color.html",
       "/hhe/video/How melting glaciers contributed to Himalayas flooding.html",
       "/hhe/video/How systemic racism shaped the ecosystems of U.S. cities.html",
+      "/hhe/video/Hundreds of toxic sites await cleanup under Superfund program.html",
       "/hhe/podcast/Hurricane Katrina.html",
       "/hhe/topics/Infectious Disease.html",
       "/hhe/units/Infrastructure.html",
@@ -529,9 +553,13 @@
       "/hhe/units/Introduction.html",
       "/hhe/podcast/Investigation finds toxic levels of lead in Nebraska yards, despite expensive cleanup effort.html",
       "/hhe/podcast/Lead Poisoning - Heavy Metal Episode.html",
+      "/hhe/video/Lead remediation underway at five Omaha Public Schools.html",
+      "/hhe/video/Living in Omaha's Lead superfund site.html",
       "/hhe/video/Neighborhood Walkability, Weight, and Diabetes.html",
+      "/hhe/topics/No Class - Dr. Rich Travelling.html",
       "/hhe/topics/No Class - VOTE!.html",
       "/hhe/podcast/Nsilo Berry on making buildings healthier.html",
+      "/hhe/video/Omaha's toxic lead past shadows Iowa's delayed ammo detonation.html",
       "/hhe/topics/One Health.html",
       "/hhe/podcast/Our tick nightmare.html",
       "/hhe/topics/Overview & Syllabus ENVN4320.html",
@@ -552,7 +580,9 @@
       "/hhe/podcast/The DRC Ebola Outbreak Is Spreading At A Rapid Pace - Why?.html",
       "/hhe/video/The Most Dangerous Wildfires All Have ONE THING in Common.html",
       "/hhe/film/The Urban Jungle.html",
+      "/hhe/video/The legacy of the Flint water crisis.html",
       "/hhe/podcast/Ticks are a growing problem, no matter where you live.html",
+      "/hhe/topics/Toxicology.html",
       "/hhe/units/Toxins.html",
       "/hhe/video/Trash containers making a difference in NYC's war on rats.html",
       "/hhe/video/Trump makes announcement on autism and links condition to paracetamol.html",
@@ -561,6 +591,7 @@
       "/hhe/video/What Does Extreme Heat Do to the Body?.html",
       "/hhe/video/What is Climate Change.html",
       "/hhe/podcast/What we lose if the Great Salt Lake dries up.html",
+      "/hhe/video/Why decades-old, toxic PFAS foam is still contaminating northern Michigan waterways.html",
       "/hhe/film/Why is THIS the DEADLIEST river in the US.html",
       "/hhe/video/Why managing chronic health conditions begins at home.html",
       "/hhe/video/Why the Nepal flash flood was almost impossible to predict.html",

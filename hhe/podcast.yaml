@@ -30,13 +30,15 @@
       date: "2026-11-17T16:00:00"
     - class_day: "ENVN4320_W12D2"
       date: "2026-11-12T16:00:00"
+    - class_day: "ENVN4320_W15D1"
+      date: "2026-12-01T16:00:00"
   duration_string: "00:11:50"
-  class_start: "ENVN4320_W13D1"
-  date_start: "2026-11-17T16:00:00"
-  week_start: 13
-  class_end: "ENVN4320_W13D1"
-  date_end: "2026-11-17T16:00:00"
-  week_end: 13
+  class_start: "ENVN4320_W15D1"
+  date_start: "2026-12-01T16:00:00"
+  week_start: 15
+  class_end: "ENVN4320_W15D1"
+  date_end: "2026-12-01T16:00:00"
+  week_end: 15
   topics_possible:
     - "Vectors"
     - "Epidemiology"
@@ -160,12 +162,14 @@
   classes_assigned:
     - class_day: "ENVN4320_W15D1"
       date: "2026-12-01T16:00:00"
+    - class_day: "ENVN4320_W15D2"
+      date: "2026-12-03T16:00:00"
   duration_string: "00:21:48"
-  class_start: "ENVN4320_W15D1"
-  date_start: "2026-12-01T16:00:00"
+  class_start: "ENVN4320_W15D2"
+  date_start: "2026-12-03T16:00:00"
   week_start: 15
-  class_end: "ENVN4320_W15D1"
-  date_end: "2026-12-01T16:00:00"
+  class_end: "ENVN4320_W15D2"
+  date_end: "2026-12-03T16:00:00"
   week_end: 15
   topics_possible:
     - "Infectious Disease"
@@ -323,6 +327,60 @@
   author_last: "NPR"
   author_display: "Consider This from NPR"
   url_direct: "https://www.npr.org/2026/08/27/nx-s1-5946819/as-the-climate-changes-is-the-deadly-flooding-in-nepal-a-sign-of-things-to-come"
+  profile: "podcast"
+  attachments:
+    []
+- topics:
+    - "Synthetic Chemicals & Pollutants"
+  themes:
+    - "Toxins"
+  classes_assigned:
+    []
+  semesters:
+    - "26f"
+  course_prefix: "ENVN"
+  course_number: 4320
+  projects:
+    - "Human Health & the Environment Fall 2026"
+  area: "teaching"
+  tags:
+    - "teaching"
+    - "resource"
+    - "background"
+    - "podcast"
+  created: "2026-10-25"
+  title: "Cancer is falling nationwide. Except in Iowa."
+  url_spotify: "https://open.spotify.com/episode/1yl8QT0Cibhi22f1s4PQYx"
+  url_direct: ""
+  description: "Cancer rates are declining across most of the United States. But Iowa is moving in the opposite direction. Iowa now has one of the nation's highest cancer incidence rates and is one of only three states where rates continue to rise. So what's different about Iowa? Nick El Hajj, reporter for the Des Moines Register, joins The Excerpt to discuss the theories researchers are investigating, from drinking water and nitrate pollution to radon exposure and other environmental factors. He also shares the stories of Iowa families searching for answers.Let us know what you think of this episode by sending an email to podcasts@usatoday.com. See Privacy Policy at https://art19.com/privacy and California Privacy Notice at https://art19.com/privacy#do-not-sell-my-info."
+  released: "2026-10-01"
+  image: "![Cancer is falling nationwide. Except in Iowa.](https://i.scdn.co/image/ab67656300005f1f35bb739af4bea6b3e521ae70)"
+  series: "The Excerpt"
+  series_description: "Get context, not just headlines. Every weekday The Excerpt brings USA TODAY's award-winning journalists from across the nation together to unpack America's most pressing stories — from politics and culture to sports and entertainment — with host Dana Taylor."
+  series_spotify: "https://open.spotify.com/show/01lfF43JXe9yW6AKxxwhUC"
+  duration_ms: "686680"
+  duration: 686
+  duration_string: "00:12:31"
+  topics_possible:
+    - "Agricultural Pollution"
+    - "Synthetic Chemicals & Pollutants"
+  type: "podcast"
+  cover: "https://i.scdn.co/image/ab67656300005f1f35bb739af4bea6b3e521ae70"
+  authors: "The Excerpt"
+  creator: "The Excerpt"
+  author_first: "Excerpt"
+  author_last: "Excerpt"
+  author_display: "The Excerpt"
+  published: "2026-10-01T00:00:00.000Z"
+  published_at: "2026-10-01"
+  year: 2026
+  assigned: true
+  themes_possible:
+    - "Toxins"
+  class_days:
+    - "ENVN4320_W14D1"
+  dates:
+    - "2026-11-24T16:00:00"
   profile: "podcast"
   attachments:
     []
@@ -578,12 +636,14 @@
   classes_assigned:
     - class_day: "ENVN4320_W12D1"
       date: "2026-11-10T16:00:00"
-  class_start: "ENVN4320_W12D1"
-  date_start: "2026-11-10T16:00:00"
-  week_start: 12
-  class_end: "ENVN4320_W12D1"
-  date_end: "2026-11-10T16:00:00"
-  week_end: 12
+    - class_day: "ENVN4320_W14D1"
+      date: "2026-11-24T16:00:00"
+  class_start: "ENVN4320_W14D1"
+  date_start: "2026-11-24T16:00:00"
+  week_start: 14
+  class_end: "ENVN4320_W14D1"
+  date_end: "2026-11-24T16:00:00"
+  week_end: 14
   profile: "podcast"
   attachments:
     - "Environmental Toxicology (POISONS + TRAIN DERAILMENT)  with Kimberly K Garrett.pdf"
@@ -896,16 +956,18 @@
   classes_assigned:
     - class_day: "ENVN4320_W10D2"
       date: "2026-10-29T16:00:00"
+    - class_day: "ENVN4320_W13D1"
+      date: "2026-11-17T16:00:00"
   topics:
     - "Heavy Metals"
   themes:
     - "Toxins"
-  class_start: "ENVN4320_W10D2"
-  date_start: "2026-10-29T16:00:00"
-  week_start: 10
-  class_end: "ENVN4320_W10D2"
-  date_end: "2026-10-29T16:00:00"
-  week_end: 10
+  class_start: "ENVN4320_W13D1"
+  date_start: "2026-11-17T16:00:00"
+  week_start: 13
+  class_end: "ENVN4320_W13D1"
+  date_end: "2026-11-17T16:00:00"
+  week_end: 13
   profile: "podcast"
   attachments:
     []
@@ -958,12 +1020,14 @@
   classes_assigned:
     - class_day: "ENVN4320_W10D2"
       date: "2026-10-29T16:00:00"
-  class_start: "ENVN4320_W10D2"
-  date_start: "2026-10-29T16:00:00"
-  week_start: 10
-  class_end: "ENVN4320_W10D2"
-  date_end: "2026-10-29T16:00:00"
-  week_end: 10
+    - class_day: "ENVN4320_W13D1"
+      date: "2026-11-17T16:00:00"
+  class_start: "ENVN4320_W13D1"
+  date_start: "2026-11-17T16:00:00"
+  week_start: 13
+  class_end: "ENVN4320_W13D1"
+  date_end: "2026-11-17T16:00:00"
+  week_end: 13
   profile: "podcast"
   attachments:
     - "Lead Poisoning - Heavy Metal Episode.pdf"
@@ -1068,13 +1132,15 @@
       date: "2026-11-17T16:00:00"
     - class_day: "ENVN4320_W12D2"
       date: "2026-11-12T16:00:00"
+    - class_day: "ENVN4320_W15D1"
+      date: "2026-12-01T16:00:00"
   duration_string: "00:28:42"
-  class_start: "ENVN4320_W13D1"
-  date_start: "2026-11-17T16:00:00"
-  week_start: 13
-  class_end: "ENVN4320_W13D1"
-  date_end: "2026-11-17T16:00:00"
-  week_end: 13
+  class_start: "ENVN4320_W15D1"
+  date_start: "2026-12-01T16:00:00"
+  week_start: 15
+  class_end: "ENVN4320_W15D1"
+  date_end: "2026-12-01T16:00:00"
+  week_end: 15
   topics_possible:
     - "Vectors"
     - "Epidemiology"
@@ -1109,6 +1175,8 @@
   classes_assigned:
     - class_day: "ENVN4320_W15D1"
       date: "2026-12-01T16:00:00"
+    - class_day: "ENVN4320_W15D2"
+      date: "2026-12-03T16:00:00"
   semesters:
     - "26f"
   course_prefix: "ENVN"
@@ -1132,11 +1200,11 @@
   series_spotify: "https://open.spotify.com/show/2hmkzUtix0qTqvtpPcMzEL"
   duration: 4589
   duration_string: "01:16:29"
-  class_start: "ENVN4320_W15D1"
-  date_start: "2026-12-01T16:00:00"
+  class_start: "ENVN4320_W15D2"
+  date_start: "2026-12-03T16:00:00"
   week_start: 15
-  class_end: "ENVN4320_W15D1"
-  date_end: "2026-12-01T16:00:00"
+  class_end: "ENVN4320_W15D2"
+  date_end: "2026-12-03T16:00:00"
   week_end: 15
   topics_possible:
     - "Epidemics & Pandemics"
@@ -1260,13 +1328,15 @@
       date: "2026-11-17T16:00:00"
     - class_day: "ENVN4320_W12D2"
       date: "2026-11-12T16:00:00"
+    - class_day: "ENVN4320_W15D1"
+      date: "2026-12-01T16:00:00"
   duration_string: "00:11:59"
-  class_start: "ENVN4320_W13D1"
-  date_start: "2026-11-17T16:00:00"
-  week_start: 13
-  class_end: "ENVN4320_W13D1"
-  date_end: "2026-11-17T16:00:00"
-  week_end: 13
+  class_start: "ENVN4320_W15D1"
+  date_start: "2026-12-01T16:00:00"
+  week_start: 15
+  class_end: "ENVN4320_W15D1"
+  date_end: "2026-12-01T16:00:00"
+  week_end: 15
   topics_possible:
     - "Vectors"
     - "Epidemics & Pandemics"
@@ -1388,13 +1458,15 @@
       date: "2026-11-17T16:00:00"
     - class_day: "ENVN4320_W12D2"
       date: "2026-11-12T16:00:00"
+    - class_day: "ENVN4320_W15D1"
+      date: "2026-12-01T16:00:00"
   duration_string: "00:13:14"
-  class_start: "ENVN4320_W13D1"
-  date_start: "2026-11-17T16:00:00"
-  week_start: 13
-  class_end: "ENVN4320_W13D1"
-  date_end: "2026-11-17T16:00:00"
-  week_end: 13
+  class_start: "ENVN4320_W15D1"
+  date_start: "2026-12-01T16:00:00"
+  week_start: 15
+  class_end: "ENVN4320_W15D1"
+  date_end: "2026-12-01T16:00:00"
+  week_end: 15
   topics_possible:
     - "Vectors"
     - "Infectious Disease"

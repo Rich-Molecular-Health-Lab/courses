@@ -1,0 +1,436 @@
+---
+title: "Toxicology"
+date: "2026-10-29T16:00:00"
+date-modified: "2026-08-29T11:15:01"
+profile:
+  - "topic"
+  - "hhe"
+categories:
+  - "topic"
+  - "ENVN4320"
+listing:
+  template: "resources.ejs.md"
+  contents: "Toxicology_resources.yaml"
+---
+
+## Class Meetings
+
+**Dates:** 2026-10-29T16:00:00, 2026-11-05T16:00:00
+
+<a class='btn btn-outline-primary p-3 m-2' href='../slides/Intro to Toxicology/index.html'>Intro to Toxicology <i class='fa-solid fa-link'></i></a>
+<a class='btn btn-outline-secondary p-3 m-2' href='../slides/Intro to Toxicology/index.html?print-pdf' target='_blank' rel='noopener'>Printable PDF <i class='fa-solid fa-file-pdf'></i></a>
+
+## Optional Material (Dive Deeper)
+
+### Video Clips
+
+#### Lead explosion in Iowa
+
+**PBS NewsHour**, *2026-11-18*
+
+##### Video (00:17:48)
+
+<iframe width="560" height="315" src=https://www.youtube.com/embed/vbeuCUbe1Pw title="Lead explosion in Iowa" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+##### Description
+
+🚨 EMERGENCY PODCAST EPISODE: Please share this with anyone living in Iowa, Illinois, or surrounding communities.
+
+On November 20, 2026, the U.S. Army plans to conduct two controlled detonations involving approximately 9,700 pounds of degraded lead azide at the Iowa Army Ammunition Plant in Middletown, Iowa.
+
+While the detonation is intended to safely dispose of an unstable explosive compound, it is expected to generate a dust plume containing lead—a persistent environmental toxin with potentially serious health consequences.
+
+In this emergency episode of *From Bench to Bedside*, Dr. Zachary Rubin, a double board-certified physician, and Dr. Melanie Matheu, an immunologist and scientist, break down:
+
+- Why the Army is conducting these emergency detonations
+- The chemistry behind lead azide
+- The differences between lead poisoning and azide poisoning
+- Why children and pregnant individuals are particularly vulnerable
+- Potential long-term contamination of soil, water and home gardens
+- How residents can reduce their risk of exposure
+- When to discuss blood lead testing with your physician
+- Questions surrounding environmental monitoring, government transparency and remediation
+
+There is no known safe blood lead level in children. Lead exposure can cause lasting health consequences even in the absence of immediate symptoms.
+
+Families deserve transparent environmental monitoring, clear public health guidance, access to appropriate medical testing, and fully funded remediation if contamination occurs.
+
+Please follow local emergency management guidance, as weather conditions and official recommendations may change.
+
+Official resources:
+
+U.S. Army Public Advisory:
+
+https://www.army.mil/article/296772/iaaap_public_advisory
+
+Illinois Department of Public Health:
+
+https://dph.illinois.gov/resource-center/news/2026/november/18-release-2.html
+
+CDC Lead Poisoning Prevention:
+
+https://www.cdc.gov/lead-prevention/
+
+Email usarmy.ria.asc.list.pa@army.mil with the subject line  "IAAAP Environmental Updates" for more information.
+
+Subscribe to From Bench to Bedside for evidence-based discussions about science, medicine, and public health.
+
+
+
+##### Transcript
+
+**0:00** · This episode of From Bench to Bedside podcast is an emergency episode that we're trying to get some important information out to you quickly as possible.
+
+**0:07** · Especially if you live in the Iowa or Northwestern Illinois area and potentially downstream in the Mississippi River, the US Army is going to detonate 68 barrels, about 9,700 lbs of a compound called lead azide on November 20th, 2026. And this is unfortunately the safest way for them to take care of a large collection of crystallized lead azide. It could detonate at any moment. It could go boom.
+
+**0:40** · And there is an email that you can send to the US Army. We'll put it on the screen with a subject header, and we'll put that on the screen if you would like timely updates. But there is a shelter-in-place order for Middleton, Iowa and potentially as far as Davenport, Iowa on November 20th.
+
+**1:02** · These details are likely going to rapidly change as well based on weather patterns. So please make sure that you're checking out your local news sources Yes.
+
+**1:12** · in addition to any communications from the Army.
+
+**1:14** · If you're watching this on YouTube, on the screen you will see two patterns that the Army is predicting that the lead will blow after detonation. We're going to talk now about the chemistry, the health effects, potential long-term issues after this detonation. But first, I'm going to read you the media advisory put out by the US Army, okay? So this is Middleton, Iowa. Two controlled detonations are scheduled at Iowa Army Ammunition Plant November 20th at approximately noon.
+
+**1:45** · This is noon Central Time. Residents will be asked to vacate the area from 8:00 a.m. to 2:00 p.m. local time, and dust is expected to linger for no more than 1 hour depending on wind speed.
+
+**1:57** · We're going to talk about the lead and the lead azide potential dust because if this detonation does not go as planned or is not complete, you will have azide in the environment. Azide acts the same way as cyanide on your mitochondria. It is very deadly and we'll talk about the symptoms associated with azide and acute lead poisoning.
+
+**2:20** · This is a planned and controlled safety operation to dispose of the degraded lead azide that has been permitted by the US Environmental Protection Agency under the Resource Conservation and Recovery Act. While safety measures will be fully enforced, the controlled detonation will cause temporary noise, ground vibrations, and a dust plume that will contain some lead.
+
+**2:42** · The lead does not get degraded in this detonation. The detonation only degrades the azide component. There are two toxic components in this, the azide and the lead. All right, so the lead after a detonation of lead azide can stay in the environment for hundreds to thousands of years. We're going to discuss where it will be in the environment and what you can do about it. Let me continue with the media advisory.
+
+**3:07** · Residents in Middleton will hear a loud noise, feel vibrations from two consecutive rapid detonations. Say that five times fast. And we'll see a plume of dust. Due to the potential for localized window damage, the US Army recommends that residents in Middleton City Park neighborhood temporarily vacate the area during the detonations out of an abundance of caution. Residents are asked to vacate starting at 8:00 a.m. when the explosives team begins setting up the detonations.
+
+**3:38** · If residents need a place to stay, they are invited to come to the Armed Forces Reserve Center, 16815 DMC Highway 34, Middleton, Iowa. All family members are welcome including pets. Please ensure pets are appropriately secured in carrying containers or on leashes. Refreshments will be available at this relatively new building complete with a gym and classrooms. It is in the same location as the open house the Army hosted on the detonation.
+
+**4:06** · The US Army has taken extraordinary measures to mitigate the plume by following strict permit requirements set by the EPA such as earthworks, soil wetting, air sampling. Pre-controlled detonation sampling has taken place. Air monitors have been established for perimeter air monitoring during the event. Environmental sampling of blast of the blast radius will take place. All members of the public who reside or work within this affected area should remain indoors during potential exposure period. They cannot evacuate beforehand.
+
+**4:38** · Close all windows, exterior doors, and other openings during the exposure period. Turn off or place heating, ventilation, and air conditioning HVAC systems on recirculation mode. So turn it off or recirculate it. Minimize the outdoor intake air intake and maximize indoor air filtration during this potential exposure period. Avoid traveling through the affected area during the potential exposure period. Wet clean surfaces that may be contacted by children. Children are especially susceptible to lead poisoning as are pregnant women.
+
+**5:12** · Including outdoor play equipment, toys, tables, chairs, handrails, patios, decks, exterior window sills, and other high contact surface areas, door handles, etc. So this is going to be a doozy of an event. And if you looked at those two plumes, both of them touch the northern Mississippi River.
+
+**5:33** · The major concern about this event, in my opinion, is the lead exposure because from this explosion, it's going to cause dispersion of lead particles all over the place. And while we have models, that's making assumptions about the weather patterns that we won't be able to know until after everything is set and done.
+
+**5:53** · Or how this detonation is really going to go. This is a highly liable product. It's ready to blow right now. That's why they filed for an emergency permit to detonate it.
+
+**6:04** · very quickly from announcement to actual detonation.
+
+**6:06** · Yes.
+
+**6:07** · But to keep this in perspective, there is no safe level of lead exposure for children. Just don't have an established blood lead level that will tell you it's safe. And the problem with lead is that it can accumulate in your body and affect neurological development. It can also cause anemia because it disrupts heme synthesis and it can damage kidneys and your cardiovascular system. A lot of the times people who have lead poisoning don't even know they have it because it's very slow. It slowly accumulates and can be asymptomatic.
+
+**6:42** · So this is why this episode is so important to take this issue seriously and we have to ask leaders from the EPA, from the Army, and from other related agencies about what they expect to happen, what has happened, and further steps to mitigate a potential disaster.
+
+**7:06** · So there are some lead poisoning symptoms in adults that are acute that you can look for that may happen right away and they include cramps, hyperactivity, restlessness, fidgeting, aggression, changes in behavior associated with that, headaches, vomiting, and fatigue.
+
+**7:23** · And you could have all those symptoms or you could have none of them. Lead poisoning doesn't immediately send somebody to the hospital and it can still change the trajectory of your life.
+
+**7:33** · Unfortunately, this is true.
+
+**7:35** · The blast radius is expected to be roughly 40 miles with dust traveling up to 100 miles. So although they are taking all these mitigation measures, we're talking about tons of toxic particles. And so lead, let's talk about it in the soil.
+
+**7:58** · So I did a little research on this when I was preparing. So the detonated lead from lead azide remains in the soil nearly permanently, hundreds to thousands of years. Unless it is physically removed, it does not biodegrade over time. It also, if you are rinsing it off of things, will accumulate in that runoff water. This area is near the northern Mississippi River, just a heads up there.
+
+**8:24** · So that's the bad news. The good news is lead binds tightly to organic matter and clay. And so it is typical that the first 1 to 2 inches of soil in your garden up to 6 to 8 inches, if you are tilling the garden, will retain the lead. And so that's how remediation works. They can strip the soil.
+
+**8:48** · And I actually am very curious. I think this is important to raise questions to the EPA and the Army, which is who's paying for this remediation effort?
+
+**8:58** · Right.
+
+**8:58** · Right.
+
+**8:58** · How are they going to decide who gets remediation?
+
+**9:01** · How are they going to do it? Is it going to be an independent agency that's going to verify this? And what are going to be considered safe levels for children to go back to schools and playgrounds after this explosion in these areas? And who's going to sample the water that could potentially be contaminated?
+
+**9:19** · That's right.
+
+**9:20** · And ultimately, and I don't know if you know the answer to this, cuz I don't, how did it get this bad in the first place? Were there any ways to prevent this from happening at all?
+
+**9:31** · I'm sure there were ways to prevent it from happening, but something in their checks and their safety organization and the paperwork slipped through the cracks. And when you have crystallized or dried lead azide, it becomes very explosive. Friction, shock, heat, static electricity, unexpected impact can all cause an explosion of this lead azide.
+
+**9:54** · And what really scares me, so my my first encounter working with sodium azide, which is similar to lead azide and some of its toxicity, was in a chemistry lab and it was highly controlled. And if you look at what it does to your system, it shuts down your mitochondria. It works on the same pathway that cyanide does. It is immediately toxic. And if this explosion is incomplete or not done correctly, you will also have azide in the environment, lead azide, which is extremely toxic.
+
+**10:23** · So let me talk about azide symptoms, symptoms of azide poisoning.
+
+**10:30** · Can I ask a question?
+
+**10:31** · Of course.
+
+**10:32** · So if the explosion goes well, as far as I know, the azide should be converted to nitrogen gas and not be toxic, and it's just a lead problem. You said if it's not a complete explosion, then what you're about to explain becomes a much more concerning issue.
+
+**10:50** · Exactly.
+
+**10:50** · And I'm not sure how they're monitoring complete or incomplete detonation and or testing for azide. They've only talked about lead. All right. So here are the symptoms of azide exposure/poisoning, and the symptoms can start within minutes. This is why it is so important.
+
+**11:08** · I personally would leave the area if you can, and really to follow their their instructions about sheltering and closing up all windows, doors, etc. All right. So symptoms of azide poisoning can start within minutes depending on the amount and the root of exposure. Early to mild and moderate signs include headache, dizziness, weakness, restlessness similar to lead, nausea, vomiting, rapid heart rate, rapid breathing, eye, nose, or throat irritations or burns.
+
+**11:42** · Severe signs, your blood pressure will drop, markedly low blood pressure, slow heart rate, convulsions, loss of consciousness, lung injury, respiratory failure, and potential heart or brain injury in survivors.
+
+**11:56** · It's bad.
+
+**11:57** · This is not a good chemical. When I saw this, my heart dropped. I went cold cuz I know how dangerous this is, and we're talking about tons of it, 9,700 lbs.
+
+**12:08** · Now one thing I think about cuz I garden at home a lot is what if you have a garden outside. So first of all, any of the dust is obviously toxic. The first two inches or a little deeper of soil can have lead in it, but what you grow may be contaminated with lead. So the plants don't necessarily absorb it, but if they're in contact with soil for a long time that you may be at risk from getting lead intake from your home garden.
+
+**12:35** · So root crops such as carrots, potatoes, radishes and beets, turnips, etc. are at the highest level of risk. Leafy greens and herbs are kind of a moderate level of risk. Any broad leaf vegetables that you would eat can easily trap that dust. And then fruiting crops, tomatoes, peppers, squashes and apples are at a lower level of risk. God, I just these people must be going through it. I would be so concerned.
+
+**13:05** · Absolutely.
+
+**13:05** · I'd be collecting soil samples. You know me, I'd be out there.
+
+**13:09** · Marking and flagging.
+
+**13:10** · Yeah.
+
+**13:11** · Yeah.
+
+**13:12** · So I want to make this a reminder for what people should do Absolutely.
+
+**13:15** · this situation. Even though there was a really good overview that you gave from the government itself, I want to remind people if you live in the area where you could be directly affected by this, make sure you stay indoors if you have to stay in the area potentially 24 to 48 hours with your windows and doors closed, your HVAC system being on recirculation mode. You don't want outside air being put into your home as the lead particles are having to settle down into the surface.
+
+**13:47** · If you are outside and you're coming into your home, immediately put your shoes in one part of the house, never tracking them in and removing your clothes and washing off immediately. Before eating, wash your hands with soap and water vigorously for at least 20 seconds. If you have to clean contaminated surfaces, do it in a wet manner, not with dry cloths because that could aerosolize particles and you could end up breathing that in.
+
+**14:15** · And if you are at all concerned about exposure to lead during this time, please talk with your doctor about possibly getting tested for blood lead levels.
+
+**14:25** · Yes, and if you experience any of the symptoms that we've listed, immediately contact urgent care or your local hospital or physician.
+
+**14:33** · Again, there are no safe levels of lead for anyone. And children and pregnant people are especially vulnerable. And I really like what you said about shoes off, clothes off, dusting everything, hosing everything down is something else they recommend, but that is how people are usually exposed. After inhalation, it is touching contaminated surfaces and accidentally swallowing the lead dust.
+
+**14:59** · You know, politicians for a while now have been talking about children being exposed to toxins.
+
+**15:05** · Yeah, and issues with attention and nervous system and learning, all those issues can be caused by lead exposure.
+
+**15:12** · We have decades of scientific evidence that supports the toxic nature of lead exposure. We've seen it from leaded gasoline, lead paint, Yeah.
+
+**15:25** · from airplane fuel.
+
+**15:27** · These are real issues that have impacted generations of Americans that this is an important issue to raise awareness to, whether you live in the area impacted or in other places in the country or globally. Lead toxicity is a real public health problem, and we want to make sure that people are aware of it and take it seriously.
+
+**15:49** · Yeah, and long-term exposure in adults causes nervous system issues, kidney, cardiovascular issues, and it can accumulate in your bones over time. So it doesn't just rinse out of your system. This kind of toxin, similar to mercury, will accumulate in your body. I'm just so upset. I'm so upset for these people.
+
+**16:12** · Me too.
+
+**16:12** · Emergency situation, they can't do anything about it. It is the safest thing to detonate it. But I have been going through all of the communications.
+
+**16:22** · And they say they're doing mitigation measures, but I struggle with the cuts that this government has seen with the people who are in charge. We have an interim director who signed off on this. Now he's been in the government for quite a while, but he's the acting United States Secretary of the Army. He was not confirmed by Congress. He was appointed by Trump. And this kind of thing just it maybe they're going to do everything right, but my confidence is low in this administration because of so many errors.
+
+**16:55** · Families that are potentially impacted by this should demand environmental monitoring that is fully transparent, clear guidance on what to do, access to appropriate medical testing, and if there's contamination, they need to have fully funded remediation efforts.
+
+**17:14** · Please talk to your local politicians as well. This is I really feel for everyone in this area.
+
+**17:20** · Please stay safe.
+
+**17:22** · Can you imagine?
+
+**17:24** · I know. This is really tough.
+
+**17:26** · So please, folks, we're thinking of you and stay safe.
+
+**17:30** · We're really thinking of everyone.
+
+**17:32** · I've tried to put myself in the shoes of these people and I'm just heartbroken, everyone. I don't even know what to say.
+
+**17:40** · If we hear anything more that's important, we'll try to give you another update episode as quickly as possible.
+
+**17:45** · Absolutely. Take care out there.
+
+#### What we know about toxic ‘forever chemicals’ and how to reduce our exposure
+
+**PBS NewsHour**, *03 26, 2023*
+
+##### Video (6:21)
+
+<iframe width="560" height="315" src=https://www.youtube.com/embed/Jd2gBcwOWkE title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+##### Description
+
+A class of toxic chemicals known as PFAS has made its way into food, soil, water and even most people’s blood in America. In March, the EPA proposed the first regulatory standard limiting the quantity of PFAS in drinking water. Erin Bell, an environmental epidemiologist at the State University of New York at Albany, joins Ali Rogin to discuss these “forever chemicals” and our exposure to them.
+
+Stream your PBS favorites with the PBS app: https://to.pbs.org/2Jb8twG
+
+Find more from PBS NewsHour at https://www.pbs.org/newshour
+
+Subscribe to our YouTube channel: https://bit.ly/2HfsCD6
+
+Follow us:
+
+Facebook: http://www.pbs.org/newshour
+
+Twitter: http://www.twitter.com/newshour
+
+Instagram: http://www.instagram.com/newshour
+
+Subscribe:
+
+PBS NewsHour podcasts: https://www.pbs.org/newshour/podcasts
+
+Newsletters: https://www.pbs.org/newshour/subscribe
+
+##### Transcript
+
+###### Intro
+
+**0:01** · home of the pbs newshour, weeknights on pbs.
+
+**0:04** · John: There's a class of toxic chemicals so pervasive that they are found in food, soil, water, and in the blood of most people in America.
+
+**0:13** · Earlier this month, the EPA proposed the first-ever regulatory standard to limit the quantity allowed in drinking water.
+
+###### What are Forever Chemicals
+
+**0:20** · Ali rogin looks at the growing health concerns about these chemicals.
+
+**0:27** · Ali: Pfas, sometimes called forever chemicals, repel fire, water, oil and stains and have been used since the 1940s in a wide variety of everyday products.
+
+**0:35** · You can find them in nonstick cookware, fast food wrappers, clothes, and cosmetics.
+
+**0:42** · But these man made chemicals don't break down easily, and a number of them have been linked to serious health problems.
+
+**0:47** · For more on their impact, we turn to Erin bell.
+
+**0:49** · She's an environmental epidemiologist at the state university of New York at Albany who studies human exposure to these toxins.
+
+**0:55** · Erin, thank you so much for joining us.
+
+**0:57** · Just how widespread are these chemicals?
+
+**1:03** · Erin: These chemicals have been detected in the drinking water and soil in every state of the United States, and it is also being detected in many countries across the world.
+
+**1:13** · A number of health concerns are related to exposure to these chemicals.
+
+**1:18** · They include impact on the immune system.
+
+**1:21** · Folks with higher exposures are more likely to have thyroid changes, changes in kidney function, as well as higher cholesterol.
+
+**1:30** · We're also concerned about impacts on children with regards to low birth weight and neurodevelopment in those children.
+
+**1:39** · And there are a number of other health outcomes where the literature is more mixed.
+
+**1:42** · We sometimes see an association, other times we see less of an association and we have more work to do.
+
+**1:49** · These would include infertility factors around ulcerative colitis and other autoimmune diseases.
+
+**1:55** · Ali: And are these things that people can determine by taking a blood test?
+
+**2:00** · I mean, how how does one test to see where their levels are?
+
+**2:05** · Erin: That's correct.
+
+**2:07** · So for each individual, we measure concentrations in their blood, and that is the best way to determine the individual level of exposure for people who have lived in communities or for people in occupations that have these higher exposures.
+
+**2:17** · Unfortunately, there's no consistent guidance or coverage from insurance companies for testing for pfas in your blood.
+
+**2:26** · If you contact your local health department, they will let you know if there are programs at the state level sponsored through state health departments, if they have opportunities for you to get tested.
+
+**2:37** · But this is a situation that we're still working on in terms of making sure there's coverage for people to get tested if they wish to know what their levels are.
+
+###### EPA Proposal
+
+**2:48** · Ali: Now, the EPA, as we mentioned in the introduction, is proposing a new regulation pertaining to pfas in water.
+
+**2:54** · Can you explain what exactly this proposal would do?
+
+**3:01** · Erin: There are 12,000 chemicals in the family of pfas.
+
+**3:03** · The EPA has suggested that for six of these chemicals, there should be a standard federal rule that would require that water utilities test for these six chemicals.
+
+**3:16** · And if they were above a certain level, that those levels be monitored for and companies be required to reduce their exposure in the water utility.
+
+###### Are we missing something
+
+**3:29** · Ali: Now six out of 12,000 doesn't sound like a lot.
+
+**3:32** · Are we missing something here?
+
+**3:34** · Are these very significant versions of these chemicals?
+
+**3:37** · Erin: So that's an excellent question.
+
+**3:38** · And this is one of the challenges we have in the field.
+
+**3:40** · Out of the 12,000, we've obviously studied very few of them.
+
+**3:45** · So these six are particularly of concern because we know the most about them.
+
+**3:51** · We also have detected them in higher levels in drinking water across the country.
+
+**3:56** · However, it is quite literally a drop in the bucket.
+
+**4:02** · It is just a very small number.
+
+**4:03** · There is concern in the scientific community that we will never catch up in terms of understanding what the health effects are for the much larger group of pfas's.
+
+###### How is it that these companies are able to continue
+
+**4:16** · Ali: How is it that these companies are able to continue to manufacture products with these dangerous chemicals in them?
+
+**4:25** · Erin: So historically, when we talk about environmental exposures and removing them from production, we focus on their persistence.
+
+**4:34** · They stay in the environment and in our bodies for a very long time.
+
+**4:38** · The newer versions are not as long lasting in the environment, however, because they are structurally designed to in essence do the same thing that made them good for production and for our consumer products.
+
+**4:49** · They're still related to some of these adverse health outcomes.
+
+**4:51** · So they're still being used because we have not regulated them and we still require them in the manufacturing process.
+
+###### Reducing our exposure
+
+**4:56** · And until those rules and laws change, then that will be allowed to happen.
+
+**4:59** · Ali: So my understanding is that this EPA rule, if it is approved, is still going to take a few years before it's fully operational.
+
+**5:05** · So what kind of things can people do if they want to begin reducing their exposure now?
+
+**5:08** · Erin: There are a number of things that people can do and communities can do.
+
+**5:17** · The first is awareness.
+
+**5:19** · Please be sure and keep mindful of what might be going on in your community, especially in the drinking water.
+
+**5:22** · If you are not sure what the levels of pfas are in your drinking water, you can contact your local water utility, your state health department, as well as any university or college researchers that are in the area.
+
+**5:39** · In terms of reduction, we can use filters on our water systems and in our homes.
+
+**5:42** · You also want to be mindful of what you use on an individual basis.
+
+**5:47** · Again, minimizing fast food wrappers, the wrappers are lined with these materials as well as microwave popcorn is another example.
+
+**5:53** · Pots and pans have these linings .
+
+**5:55** · As they become scratched the pfas can leach into the food and cause us more exposure.
+
+**6:04** · So again, be mindful of that.
+
+**6:07** · And as you replace them with things that are nonstick with that don't have the nonstick chemicals or have the other types of coatings on them that would potentially have these chemicals.
+
+**6:14** · Ali: Erin bell with suny Albany, thank you so much for your time.
+
+### Films
+
+#### Contaminated - The Carpet Industry's Toxic Legacy
+
+**FRONTLINE**, *2026*
+
+##### Documentary Film (53 min)
+
+<iframe title="amazon-player" src=https://www.amazon.com/gp/video/detail/0FVL2RZBBFI1HM5AN57RNNCYUB?autoplay=1&t=0&ref_=atv_dp_atf_3p_hd_mv_wfb_t1B3AAAAAA0wr0 width="640" height="360" frameborder="0" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share"   allowfullscreen></iframe>
+
+##### Description
+
+"
+
+How carpet mills contaminated Southern communities with forever chemicals, known as PFAS. With The Associated Press, The Atlanta Journal-Constitution, The Post and Courier, AL.com, investigating the industry, accountability, and the health impacts. From FRONTLINE.
+
+5/5
+
+IMDb 7.6/10 2026 53min
+
+5/5
+
+IMDb 7.6/10 2026 53min
+
+"
+
+##### Transcript

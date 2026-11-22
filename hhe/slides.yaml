@@ -216,6 +216,147 @@
     - "cre_uscounties.jpg"
     - "heat_vulnerability.png"
     - "greenery_heat_mitigation.png"
+- title: "Heavy Metals Slides"
+  image: "Heavy_Metals.png"
+  tags:
+    - "teaching"
+    - "slides"
+  course_prefix: "ENVN"
+  course_number: 4320
+  course_name: "Human Health & the Environment"
+  projects:
+    - "Human Health & the Environment Fall 2026"
+  dates:
+    - "2026-11-17T16:00:00"
+    - "2026-11-19T16:00:00"
+  videos:
+    - "Hundreds of toxic sites await cleanup under Superfund program"
+    - "Living in Omaha's Lead superfund site"
+    - "Lead remediation underway at five Omaha Public Schools"
+    - "Flint's water crisis, explained in 3 minutes"
+  films:
+    []
+  class_days:
+    - "ENVN4320_W13D1"
+    - "ENVN4320_W13D2"
+  themes:
+    - "Toxins"
+  area: "teaching"
+  topics:
+    - "Heavy Metals"
+  date_start: "2026-11-17T16:00:00"
+  class_start: "ENVN4320_W13D1"
+  week_start: 13
+  week_end: 13
+  class_end: "ENVN4320_W13D2"
+  date_end: "2026-11-19T16:00:00"
+  margin: 0
+  maxScale: 4
+  css:
+    - "slides-teaching.css"
+    - "callouts.css"
+    - "custom-snippets.css"
+  defaultTemplate: "tpl-canva-slide"
+  enableOverview: "true"
+  profile: "slides"
+  attachments:
+    - "Heavy_Metals.png"
+    - "02.png"
+    - "03.png"
+    - "04.png"
+    - "05.png"
+    - "06.png"
+    - "07.png"
+    - "08.png"
+    - "09.png"
+    - "10.png"
+    - "11.png"
+    - "12.png"
+    - "15.png"
+    - "16.png"
+    - "17.png"
+    - "19.png"
+    - "20.png"
+    - "21.png"
+    - "22.png"
+    - "23.png"
+    - "24.png"
+    - "25.png"
+    - "26.png"
+    - "27.png"
+    - "28.png"
+    - "29.png"
+    - "30.png"
+    - "31.png"
+- title: "Intro to Toxicology"
+  image: "Intro_to_Toxicology (8).png"
+  tags:
+    - "teaching"
+    - "slides"
+  course_prefix: "ENVN"
+  course_number: 4320
+  course_name: "Human Health & the Environment"
+  projects:
+    - "Human Health & the Environment Fall 2026"
+  dates:
+    - "2026-10-29T16:00:00"
+    - "2026-11-05T16:00:00"
+  videos:
+    []
+  films:
+    []
+  class_days:
+    - "ENVN4320_W11D2"
+    - "ENVN4320_W10D2"
+  themes:
+    - "Toxins"
+  area: "teaching"
+  topics:
+    - "Toxicology"
+  date_start: "2026-10-29T16:00:00"
+  class_start: "ENVN4320_W10D2"
+  week_start: 10
+  week_end: 11
+  class_end: "ENVN4320_W11D2"
+  date_end: "2026-11-05T16:00:00"
+  margin: 0
+  maxScale: 4
+  css:
+    - "slides-teaching.css"
+    - "callouts.css"
+    - "custom-snippets.css"
+  defaultTemplate: "tpl-canva-slide"
+  enableOverview: "true"
+  profile: "slides"
+  attachments:
+    - "Intro_to_Toxicology (8).png"
+    - "02.png"
+    - "03.png"
+    - "04.png"
+    - "05.png"
+    - "06.png"
+    - "07.png"
+    - "08.png"
+    - "09.png"
+    - "10.png"
+    - "11.png"
+    - "12.png"
+    - "13.png"
+    - "14.png"
+    - "15.png"
+    - "16.png"
+    - "17.png"
+    - "18.png"
+    - "19.png"
+    - "20.png"
+    - "21.png"
+    - "22.png"
+    - "23.png"
+    - "24.png"
+    - "25.png"
+    - "26.png"
+    - "27.png"
+    - "28.png"
 - title: "Introduction to Environmental Justice"
   image: "Introduction to Environmental Justice-3.png"
   tags:

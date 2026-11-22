@@ -1,0 +1,1710 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+
+    <title>Intro to Toxicology</title>
+    <link rel="stylesheet" href="dist/reset.css">
+    <link rel="stylesheet" href="dist/reveal.css" />
+    <link rel="stylesheet" href="css/slides-extended.css" />
+    <link rel="stylesheet" href="dist/theme/consult.css" id="theme" />
+    <link rel="stylesheet" href="plugin/highlight/zenburn.css" />
+    <link rel="stylesheet" href="plugin/customcontrols/style.css">
+    <link rel="stylesheet" href="plugin/chalkboard/style.css">
+
+    <link rel="stylesheet" href="plugin/reveal-pointer/pointer.css" />
+
+    <link rel="stylesheet" href="css/slides-teaching.css" />
+    <link rel="stylesheet" href="callouts.css" />
+    <link rel="stylesheet" href="custom-snippets.css" />
+
+    <script defer src="dist/fontawesome/all.min.js"></script>
+
+    <script type="text/javascript">
+        function pageInIframe() {
+            return (window.location !== window.parent.location);
+        }
+
+        let forgetPop = true;
+        function onPopState(event) {
+            if(forgetPop){
+                forgetPop = false;
+            } else if( pageInIframe()) {
+                parent.postMessage(event.target.location.href, "app://obsidian.md");
+            }
+        }
+        window.onpopstate = onPopState;
+        window.onmessage = event => {
+            if(event.data == "reload"){
+                window.document.location.reload();
+            }
+            forgetPop = true;
+        }
+
+        function fitElements() {
+            const itemsToFit = document.getElementsByClassName('fitText');
+            for (const item in itemsToFit) {
+                if (Object.hasOwnProperty.call(itemsToFit, item)) {
+                    const element = itemsToFit[item];
+                    fitElement(element, 1, 1000);
+                    element.classList.remove('fitText');
+                }
+            }
+        }
+
+        function fitElement(element, start, end) {
+
+            let size = (end + start) / 2;
+            element.style.fontSize = `${size}px`;
+
+            if (Math.abs(start - end) < 1) {
+                while (element.scrollHeight > element.offsetHeight) {
+                    size--;
+                    element.style.fontSize = `${size}px`;
+                }
+                return;
+            }
+
+            if (element.scrollHeight > element.offsetHeight) {
+                fitElement(element, start, size);
+            } else {
+                fitElement(element, size, end);
+            }
+        }
+
+        document.onreadystatechange = () => {
+            fitElements();
+            if (document.readyState === 'complete') {
+                if (pageInIframe() && window.location.href.indexOf("?export") != -1){
+                    parent.postMessage(event.target.location.href, "app://obsidian.md");
+                }
+                if (window.location.href.indexOf("print-pdf") != -1){
+                    let stateCheck = setInterval(() => {
+                        clearInterval(stateCheck);
+                        window.print();
+                    }, 250);
+                }
+            }
+        };
+    </script>
+</head>
+
+<body>
+    <div class="reveal">
+        <div class="slides"><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 700px; width: 960px; min-height: 700px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="presentation-title" style="position: absolute; left: 1%; top: 0%; height: 10%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+Toxicology
+ 
+</div>
+
+ 
+</div> 
+
+<div class="slide-image" style="position: absolute; left: 2%; top: 7%; height: 68%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+
+
+<div class="block">
+
+<img src="2_Areas/24_Teaching/ENVN4320_Human_Health_the_Environment/figures/toxicology_intro/Intro_to_Toxicology (8).png" alt="" style="object-fit: scale-down">
+
+
+</div>
+
+ <!-- .element: class="fit-image" -->
+
+</div>
+
+<div class="presentation-subtitle" style="position: absolute; left: 0%; top: 80%; height: 5%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+
+
+<div class="block">
+
+Toxins
+
+</div>
+
+
+
+
+</div>
+
+<div class="presentation-date" style="position: absolute; left: 48%; top: 80%; height: 5%; width: 50%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+
+
+<div class="block">
+
+October 29, 2026, November 5, 2026
+
+</div>
+
+
+ 
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+<div class="footer-course" style="position: absolute; left: 0%; top: 85%; height: 5%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+Human Health & the Environment (ENVN 4320)
+
+</div>
+
+
+
+</div> 
+
+<div class="footer-copyrite" style="position: absolute; left: 74%; top: 85%; height: 5%; width: 25%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+ © 2026 Alicia M. Rich, Ph.D.
+ 
+</div>
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 700px; width: 960px; min-height: 700px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="slide-image" style="position: absolute; left: 0%; top: 0%; height: 90%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+<div class="block">
+
+<img src="2_Areas/24_Teaching/ENVN4320_Human_Health_the_Environment/canva_slides/toxicology/02.png" alt="" style="object-fit: scale-down">
+
+
+</div>
+
+<!-- .element: class="fit-image" -->
+
+
+
+
+
+
+
+
+
+</div> 
+
+
+
+<div class="footer-course" style="position: absolute; left: 0%; top: 85%; height: 5%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+ENVN 4320 Human Health & the Environment
+</div>
+
+
+
+</div> 
+
+<div class="footer-copyrite" style="position: absolute; left: 74%; top: 85%; height: 5%; width: 25%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+ © 2026 Alicia M. Rich, Ph.D.
+ 
+</div>
+</div>
+
+<aside class="notes"><p>Title: Toxicology. The slide defines toxicology as focusing on the study of toxic substances and their effects on living organisms, including humans, animals, and the environment. Below this definition, the slide states &quot;Toxicologists aim to:&quot; followed by four bullet points: Understand the mechanisms of toxicology; Assess the risk/impact of toxins; Manage the environmental load; and Prevent or mitigate toxic effects in biological systems. On the left side of the slide is a photograph showing a person wearing protective gear (green suit, gas mask, and gloves) collecting a water sample in a test tube near a polluted waterway. In the background, there is a large rusted pipe extending into the water, suggesting industrial contamination or environmental hazard. The image illustrates the practical application of toxicology in environmental sampling and assessment.</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 700px; width: 960px; min-height: 700px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="slide-image" style="position: absolute; left: 0%; top: 0%; height: 90%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+<div class="block">
+
+<img src="2_Areas/24_Teaching/ENVN4320_Human_Health_the_Environment/canva_slides/toxicology/03.png" alt="" style="object-fit: scale-down">
+
+
+</div>
+
+<!-- .element: class="fit-image" -->
+
+
+
+
+
+
+
+
+
+</div> 
+
+
+
+<div class="footer-course" style="position: absolute; left: 0%; top: 85%; height: 5%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+ENVN 4320 Human Health & the Environment
+</div>
+
+
+
+</div> 
+
+<div class="footer-copyrite" style="position: absolute; left: 74%; top: 85%; height: 5%; width: 25%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+ © 2026 Alicia M. Rich, Ph.D.
+ 
+</div>
+</div>
+
+<aside class="notes"><p>Title: Fields of Toxicology. The slide lists four main fields of toxicology, each with a brief description. Environmental toxicology is described as &quot;Contamination of ecosystems and the effect on organisms.&quot; Occupational toxicology is described as &quot;Health risks associated with workplace exposures.&quot; Developmental toxicology is described as &quot;Exposure routes and effects of toxins on developing organisms.&quot; Pharmacological toxicology is described as &quot;Efficacy and safety of drugs and other therapeutic agents.&quot; On the right side of the slide is a photograph of a laboratory setting showing several conical flasks (Erlenmeyer flasks) containing colored liquids—one with blue liquid, one with pink/magenta liquid, and one with red liquid—arranged on a white surface with a blue background. Additional laboratory glassware and equipment are visible but blurred in the background. The image illustrates a typical toxicology laboratory environment where substances are tested and analyzed.</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 700px; width: 960px; min-height: 700px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="slide-image" style="position: absolute; left: 0%; top: 0%; height: 90%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+<div class="block">
+
+<img src="2_Areas/24_Teaching/ENVN4320_Human_Health_the_Environment/canva_slides/toxicology/04.png" alt="" style="object-fit: scale-down">
+
+
+</div>
+
+<!-- .element: class="fit-image" -->
+
+
+
+
+
+
+
+
+
+</div> 
+
+
+
+<div class="footer-course" style="position: absolute; left: 0%; top: 85%; height: 5%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+ENVN 4320 Human Health & the Environment
+</div>
+
+
+
+</div> 
+
+<div class="footer-copyrite" style="position: absolute; left: 74%; top: 85%; height: 5%; width: 25%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+ © 2026 Alicia M. Rich, Ph.D.
+ 
+</div>
+</div>
+
+<aside class="notes"><p>Title: Key Factors in Research. The slide presents four key factors in toxicology research, each with a heading and explanatory text. Dose-response relationship is defined as &quot;Relationship between the amount of a substance and its effects on an organism.&quot; Exposure pathways is defined as &quot;Understanding how chemicals enter the body.&quot; Susceptibility factors is defined as &quot;Individual differences, such as age, sex, genetics, and health status.&quot; Critical windows of exposure is defined as &quot;During certain life stages people are generally more sensitive to chemical exposures.&quot; On the left side of the slide is a photograph of a clear glass or plastic container holding a purple or magenta-colored liquid. The container appears to be tilted or being held at an angle, with the liquid visible inside. The image illustrates a chemical or substance being studied or tested, which relates to the research factors discussed on the slide.</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 700px; width: 960px; min-height: 700px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="slide-image" style="position: absolute; left: 0%; top: 0%; height: 90%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+<div class="block">
+
+<img src="2_Areas/24_Teaching/ENVN4320_Human_Health_the_Environment/canva_slides/toxicology/05.png" alt="" style="object-fit: scale-down">
+
+
+</div>
+
+<!-- .element: class="fit-image" -->
+
+
+
+
+
+
+
+
+
+</div> 
+
+
+
+<div class="footer-course" style="position: absolute; left: 0%; top: 85%; height: 5%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+ENVN 4320 Human Health & the Environment
+</div>
+
+
+
+</div> 
+
+<div class="footer-copyrite" style="position: absolute; left: 74%; top: 85%; height: 5%; width: 25%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+ © 2026 Alicia M. Rich, Ph.D.
+ 
+</div>
+</div>
+
+<aside class="notes"><p>Title: Dose-Response Relationship. The slide displays a dose-response curve graph with a logarithmic x-axis labeled &quot;Log dose/concentration (unit)&quot; ranging from 0 to 1000, and a y-axis labeled &quot;Response (%)&quot; ranging from 0 to 100. Two compounds are plotted: Compound A (blue circles) with EC50 = 1.4738, and Compound B (red squares) with EC50 = 2.6236. Both curves show a sigmoidal pattern, with Compound A&#39;s curve positioned to the left of Compound B&#39;s curve, indicating that Compound A reaches 50% response at a lower dose. Horizontal dashed lines are drawn at the 50% response level, with vertical dashed lines extending down to show where each compound&#39;s EC50 value intersects the x-axis. The curves plateau at approximately 90-95% response at higher doses. A callout box on the right side states &quot;THE DOSE MAKES THE POISON.&quot; Below the graph, explanatory text reads: &quot;This analysis helps determine the level of exposure (dose) at which a substance may become harmful and pose a health risk to humans.&quot; Additional text states: &quot;All substances have the potential to be toxic under certain conditions or at certain doses.&quot; An illustration of a laboratory flask containing blue liquid appears in the upper right corner of the slide. The image caption at the bottom reads &quot;Image: example of a dose-response curve for two compounds.&quot;</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 700px; width: 960px; min-height: 700px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="slide-image" style="position: absolute; left: 0%; top: 0%; height: 90%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+<div class="block">
+
+<img src="2_Areas/24_Teaching/ENVN4320_Human_Health_the_Environment/canva_slides/toxicology/06.png" alt="" style="object-fit: scale-down">
+
+
+</div>
+
+<!-- .element: class="fit-image" -->
+
+
+
+
+
+
+
+
+
+</div> 
+
+
+
+<div class="footer-course" style="position: absolute; left: 0%; top: 85%; height: 5%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+ENVN 4320 Human Health & the Environment
+</div>
+
+
+
+</div> 
+
+<div class="footer-copyrite" style="position: absolute; left: 74%; top: 85%; height: 5%; width: 25%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+ © 2026 Alicia M. Rich, Ph.D.
+ 
+</div>
+</div>
+
+<aside class="notes"><p>Title: Exposure Pathways. Subtitle: Understanding how chemicals enter the body is crucial for assessing risk and developing safety measures. The slide displays a diagram of a human body silhouette in gray, centered on the page. To the left of the figure are four circular icons with labels and descriptions of routes of exposure: Ingestion (eating/swallowing), shown with a red stomach icon; Inhalation (breathing), shown with a green lung icon; Dermal (absorbed through the skin), shown with an orange hand icon; and Endogenous (stored in mineralizing tissue e.g., teeth and bones), shown with a blue bone/joint icon. On the right side of the slide, text states &quot;Routes of exposure include:&quot; followed by three bullet points: Inhalation, Ingestion, and Direct skin contact. An illustration of a laboratory flask containing blue liquid appears in the upper right corner. At the bottom of the slide, a caption reads: &quot;Image: human physiology infographic summarizing toxins by system impacted (neurotoxins, hepatotoxins, respiratory irritants, nephrotoxins, endocrine disruptors, reproductive toxins, carcinogens, immunotoxicants).&quot;</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 700px; width: 960px; min-height: 700px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="slide-image" style="position: absolute; left: 0%; top: 0%; height: 90%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+<div class="block">
+
+<img src="2_Areas/24_Teaching/ENVN4320_Human_Health_the_Environment/canva_slides/toxicology/07.png" alt="" style="object-fit: scale-down">
+
+
+</div>
+
+<!-- .element: class="fit-image" -->
+
+
+
+
+
+
+
+
+
+</div> 
+
+
+
+<div class="footer-course" style="position: absolute; left: 0%; top: 85%; height: 5%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+ENVN 4320 Human Health & the Environment
+</div>
+
+
+
+</div> 
+
+<div class="footer-copyrite" style="position: absolute; left: 74%; top: 85%; height: 5%; width: 25%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+ © 2026 Alicia M. Rich, Ph.D.
+ 
+</div>
+</div>
+
+<aside class="notes"><p>Title: Susceptibility factors. An illustration of a laboratory flask containing blue liquid appears in the upper right corner. The slide states &quot;Individual responses to environmental exposure may depend on:&quot; followed by four bullet points: Age, Sex, Genetics, and Health Status. A photograph showing a diverse group of people walking on a city street with buildings and vegetation in the background illustrates the concept of population diversity. At the bottom of the slide, a callout box contains the text &quot;Just because someone is exposed to a harmful substance does not mean they will get sick.&quot; Image caption: people walking on a city street.</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 700px; width: 960px; min-height: 700px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="slide-image" style="position: absolute; left: 0%; top: 0%; height: 90%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+<div class="block">
+
+<img src="2_Areas/24_Teaching/ENVN4320_Human_Health_the_Environment/canva_slides/toxicology/08.png" alt="" style="object-fit: scale-down">
+
+
+</div>
+
+<!-- .element: class="fit-image" -->
+
+
+
+
+
+
+
+
+
+</div> 
+
+
+
+<div class="footer-course" style="position: absolute; left: 0%; top: 85%; height: 5%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+ENVN 4320 Human Health & the Environment
+</div>
+
+
+
+</div> 
+
+<div class="footer-copyrite" style="position: absolute; left: 74%; top: 85%; height: 5%; width: 25%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+ © 2026 Alicia M. Rich, Ph.D.
+ 
+</div>
+</div>
+
+<aside class="notes"><p>Title: Critical windows of exposure. A laboratory flask icon containing blue liquid appears in the upper right corner. The slide presents a timeline comparison between mouse pregnancy and human pregnancy, showing critical developmental stages and their corresponding timing. For mouse pregnancy, the timeline shows: Mouse pregnancy beginning with placentaton at E4.5, followed by rapid fetal growth at E19.5, with intermediate stages of placenta maturation occurring between E8.5–E14.5. The visual includes illustrations of a mouse, a cross-section of a blastocyst, fetal development stages, and a developed fetus. For human pregnancy, the timeline shows: Human pregnancy with lateblastocyst stage at D8–D9, placenta maturation at Wk12/D84, and delivery/fetus stage at Wk37/D259–Wk40/D280. The visual includes illustrations of a pregnant woman, a cross-section showing trophoblast lineage development, a developing fetus in the uterus, and a more developed fetus. Below the timelines, labeled processes include: Trophoblast lineage development, Trophoblast invasion, Spiral artery remodelling, Placenta maturation, and Continued fetal development. A callout box at the bottom states: &quot;Even low-dose exposures that may seem insignificant could have biological effects or lead to an adverse health effect if the exposure happens during a critical window of development, such as when the brain and reproductive tract are forming.&quot; On the right side, a text box titled &quot;Critical windows of exposure&quot; lists: &quot;Increased sensitivity to chemical exposures during: Pregnancy, Early childhood, Adolescence&quot; followed by &quot;Toxicologists tend to focus on these critical periods for studies.&quot; Image caption: Mouse vs. human pregnancy stages.</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 700px; width: 960px; min-height: 700px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="slide-image" style="position: absolute; left: 0%; top: 0%; height: 90%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+<div class="block">
+
+<img src="2_Areas/24_Teaching/ENVN4320_Human_Health_the_Environment/canva_slides/toxicology/09.png" alt="" style="object-fit: scale-down">
+
+
+</div>
+
+<!-- .element: class="fit-image" -->
+
+
+
+
+
+
+
+
+
+</div> 
+
+
+
+<div class="footer-course" style="position: absolute; left: 0%; top: 85%; height: 5%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+ENVN 4320 Human Health & the Environment
+</div>
+
+
+
+</div> 
+
+<div class="footer-copyrite" style="position: absolute; left: 74%; top: 85%; height: 5%; width: 25%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+ © 2026 Alicia M. Rich, Ph.D.
+ 
+</div>
+</div>
+
+<aside class="notes"><p>Title: Classifying Toxins. Subtitle: Orthogonal Dimensions of Agents in Ecotoxicology. The slide presents a diagram showing three orthogonal dimensions used to classify toxins. On the left is a large purple circle labeled &quot;Toxin Dimensions.&quot; Three colored curved segments extend from this circle to the right, each connecting to a labeled box with an icon and explanatory text. The first segment is yellow and connects to a yellow box labeled &quot;Origin or Entry Context&quot; with an icon showing three vertical lines (representing industrial sources or emissions). The accompanying text reads: &quot;Where a toxin comes from or how it enters the system.&quot; The second segment is orange and connects to an orange box labeled &quot;Intrinsic Chemical/Physical Class&quot; with an icon showing a molecular structure (hexagonal ring with atoms). The accompanying text reads: &quot;What is the element/compound involved.&quot; The third segment is red/pink and connects to a red box labeled &quot;Biological Mode(s) of Action&quot; with an icon showing a DNA double helix. The accompanying text reads: &quot;How does the toxin harm health?&quot; These three dimensions are presented as independent, orthogonal (perpendicular) ways to categorize and understand toxins in the context of ecotoxicology.</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 700px; width: 960px; min-height: 700px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="slide-image" style="position: absolute; left: 0%; top: 0%; height: 90%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+<div class="block">
+
+<img src="2_Areas/24_Teaching/ENVN4320_Human_Health_the_Environment/canva_slides/toxicology/10.png" alt="" style="object-fit: scale-down">
+
+
+</div>
+
+<!-- .element: class="fit-image" -->
+
+
+
+
+
+
+
+
+
+</div> 
+
+
+
+<div class="footer-course" style="position: absolute; left: 0%; top: 85%; height: 5%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+ENVN 4320 Human Health & the Environment
+</div>
+
+
+
+</div> 
+
+<div class="footer-copyrite" style="position: absolute; left: 74%; top: 85%; height: 5%; width: 25%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+ © 2026 Alicia M. Rich, Ph.D.
+ 
+</div>
+</div>
+
+<aside class="notes"><p>Title: Classifying Toxins. Subtitle: Orthogonal Dimensions of Agents in Ecotoxicology. The slide presents a diagram showing three orthogonal dimensions used to classify toxins. On the left is a large purple circle labeled &quot;Toxin Dimensions.&quot; Three colored curved segments extend from this circle to the right, each connecting to a labeled box with an icon and explanatory text. The first segment is yellow and connects to a yellow box labeled &quot;Origin or Entry Context&quot; with an icon showing three vertical lines (representing industrial sources or emissions). The accompanying text reads: &quot;Where a toxin comes from or how it enters the system.&quot; The second and third segments are partially visible but not fully labeled or explained on this slide view.</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 700px; width: 960px; min-height: 700px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="slide-image" style="position: absolute; left: 0%; top: 0%; height: 90%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+<div class="block">
+
+<img src="2_Areas/24_Teaching/ENVN4320_Human_Health_the_Environment/canva_slides/toxicology/11.png" alt="" style="object-fit: scale-down">
+
+
+</div>
+
+<!-- .element: class="fit-image" -->
+
+
+
+
+
+
+
+
+
+</div> 
+
+
+
+<div class="footer-course" style="position: absolute; left: 0%; top: 85%; height: 5%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+ENVN 4320 Human Health & the Environment
+</div>
+
+
+
+</div> 
+
+<div class="footer-copyrite" style="position: absolute; left: 74%; top: 85%; height: 5%; width: 25%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+ © 2026 Alicia M. Rich, Ph.D.
+ 
+</div>
+</div>
+
+<aside class="notes"><p>Title: Origin or Entry Context. Subtitle: Natural (Biogenic). The slide shows two photographs on the left side representing natural sources of toxins. The first photograph depicts a pond or small body of water surrounded by dense green vegetation and ivy-covered banks, with the water surface appearing bright green, likely from algal growth. The second photograph shows a close-up view of a brown spider viewed from above against a black background, displaying distinctive white markings on its abdomen and body. To the right of these images is the heading &quot;NATURAL (BIOGENIC)&quot; in large black text, followed by explanatory text that reads: &quot;Produced by organisms: bacterial endotoxins, algal microcysts, fungal mycotoxins, plant alkaloids, animal venoms.&quot; A decorative green leaf illustration appears in the upper right corner of the slide.</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 700px; width: 960px; min-height: 700px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="slide-image" style="position: absolute; left: 0%; top: 0%; height: 90%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+<div class="block">
+
+<img src="2_Areas/24_Teaching/ENVN4320_Human_Health_the_Environment/canva_slides/toxicology/12.png" alt="" style="object-fit: scale-down">
+
+
+</div>
+
+<!-- .element: class="fit-image" -->
+
+
+
+
+
+
+
+
+
+</div> 
+
+
+
+<div class="footer-course" style="position: absolute; left: 0%; top: 85%; height: 5%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+ENVN 4320 Human Health & the Environment
+</div>
+
+
+
+</div> 
+
+<div class="footer-copyrite" style="position: absolute; left: 74%; top: 85%; height: 5%; width: 25%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+ © 2026 Alicia M. Rich, Ph.D.
+ 
+</div>
+</div>
+
+<aside class="notes"><p>Title: Origin or Entry Context. Subtitle: Synthetic or Xenobiotic. The slide presents a categorized list of anthropogenic (human-made) contaminants organized into four main categories, each marked with a black square bullet point. The first category is &quot;Intentional Releases&quot; which includes pesticides, herbicides, pharmaceuticals, and fertilizers. The second category is &quot;Industrial Byproducts&quot; which lists combustion residues (PAHs, soot), smelting and mining metals, and manufacturing effluents. The third category is &quot;Legacy Pollutants&quot; which includes DDT, PCBs, leaded gasoline, and mercury from mining. The fourth and final category is &quot;Emerging Contaminants&quot; which encompasses PFAS, nanomaterials, microplastics, pharmaceuticals, and personal-care products (PPCPs). Each category is separated by a horizontal black line. The large heading &quot;ANTHROPOGENIC&quot; appears on the left side of the slide in bold black text, with the subtitle &quot;Synthetic or Xenobiotic&quot; positioned directly beneath it.</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 700px; width: 960px; min-height: 700px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="slide-image" style="position: absolute; left: 0%; top: 0%; height: 90%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+<div class="block">
+
+<img src="2_Areas/24_Teaching/ENVN4320_Human_Health_the_Environment/canva_slides/toxicology/13.png" alt="" style="object-fit: scale-down">
+
+
+</div>
+
+<!-- .element: class="fit-image" -->
+
+
+
+
+
+
+
+
+
+</div> 
+
+
+
+<div class="footer-course" style="position: absolute; left: 0%; top: 85%; height: 5%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+ENVN 4320 Human Health & the Environment
+</div>
+
+
+
+</div> 
+
+<div class="footer-copyrite" style="position: absolute; left: 74%; top: 85%; height: 5%; width: 25%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+ © 2026 Alicia M. Rich, Ph.D.
+ 
+</div>
+</div>
+
+<aside class="notes"><p>Title: Classifying Toxins. Subtitle: Orthogonal Dimensions of Agents in Ecotoxicology. The slide presents a conceptual diagram with a large purple circle on the left labeled &quot;Toxin Dimensions&quot; from which three colored curved segments extend outward to the right. The segments are colored yellow (top), orange (middle), and red (bottom). The yellow segment at the top connects to a yellow rounded square box containing a factory icon with three smokestacks. Next to this box is a label reading &quot;Origin or Entry Context&quot; followed by explanatory text: &quot;Where a toxin comes from or how it enters the system.&quot; The orange and red segments extend from the circle but do not connect to labeled boxes on this slide, suggesting they represent additional dimensions of toxin classification that will be explained on subsequent slides. The overall design indicates that toxin classification involves multiple orthogonal (independent) dimensions, with origin or entry context being the first dimension presented.</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 700px; width: 960px; min-height: 700px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="slide-image" style="position: absolute; left: 0%; top: 0%; height: 90%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+<div class="block">
+
+<img src="2_Areas/24_Teaching/ENVN4320_Human_Health_the_Environment/canva_slides/toxicology/14.png" alt="" style="object-fit: scale-down">
+
+
+</div>
+
+<!-- .element: class="fit-image" -->
+
+
+
+
+
+
+
+
+
+</div> 
+
+
+
+<div class="footer-course" style="position: absolute; left: 0%; top: 85%; height: 5%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+ENVN 4320 Human Health & the Environment
+</div>
+
+
+
+</div> 
+
+<div class="footer-copyrite" style="position: absolute; left: 74%; top: 85%; height: 5%; width: 25%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+ © 2026 Alicia M. Rich, Ph.D.
+ 
+</div>
+</div>
+
+<aside class="notes"><p>Title: Classifying Toxins. Subtitle: Orthogonal Dimensions of Agents in Ecotoxicology. The slide presents a conceptual diagram with a large purple circle on the left labeled &quot;Toxin Dimensions&quot; from which three colored curved segments extend outward to the right. The segments are colored yellow (top), orange (middle), and red (bottom). The yellow segment at the top connects to a yellow rounded square box containing a molecule icon. Next to this box is a label reading &quot;Origin or Entry Context&quot; followed by explanatory text: &quot;Where a toxin comes from or how it enters the system.&quot; The orange segment in the middle connects to an orange rounded square box containing a hexagonal molecular structure icon. Next to this box is a label reading &quot;Intrinsic Chemical/Physical Class&quot; followed by explanatory text: &quot;What is the element/compound involved.&quot; The red segment at the bottom connects to a red rounded square box containing a DNA double helix icon. Next to this box is a label reading &quot;Biological Mode(s) of Action&quot; followed by explanatory text: &quot;How does the toxin harm health?&quot; The overall design indicates that toxin classification involves three independent orthogonal dimensions: origin or entry context, intrinsic chemical or physical class, and biological mode of action.</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 700px; width: 960px; min-height: 700px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="slide-image" style="position: absolute; left: 0%; top: 0%; height: 90%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+<div class="block">
+
+<img src="2_Areas/24_Teaching/ENVN4320_Human_Health_the_Environment/canva_slides/toxicology/15.png" alt="" style="object-fit: scale-down">
+
+
+</div>
+
+<!-- .element: class="fit-image" -->
+
+
+
+
+
+
+
+
+
+</div> 
+
+
+
+<div class="footer-course" style="position: absolute; left: 0%; top: 85%; height: 5%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+ENVN 4320 Human Health & the Environment
+</div>
+
+
+
+</div> 
+
+<div class="footer-copyrite" style="position: absolute; left: 74%; top: 85%; height: 5%; width: 25%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+ © 2026 Alicia M. Rich, Ph.D.
+ 
+</div>
+</div>
+
+<aside class="notes"><p>Title: Classifying Toxins. Subtitle: Orthogonal Dimensions of Agents in Ecotoxicology. The slide presents a conceptual diagram with a large purple circle on the left labeled &quot;Toxin Dimensions&quot; from which three colored curved segments extend outward to the right. The segments are colored yellow (top), orange (middle), and red (bottom). The yellow segment at the top connects to a yellow rounded square box containing a molecule icon. Next to this box is a label reading &quot;Origin or Entry Context&quot; followed by explanatory text: &quot;Where a toxin comes from or how it enters the system.&quot; The orange segment in the middle connects to an orange rounded square box containing a hexagonal molecular structure icon. Next to this box is a label reading &quot;Intrinsic Chemical/Physical Class&quot; followed by explanatory text: &quot;What is the element/compound involved.&quot; The red segment at the bottom connects to a red rounded square box containing a DNA double helix icon. Next to this box is a label reading &quot;Biological Mode(s) of Action&quot; followed by explanatory text: &quot;How does the toxin harm health?&quot; The overall design indicates that toxin classification involves three independent orthogonal dimensions: origin or entry context, intrinsic chemical or physical class, and biological mode of action.</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 700px; width: 960px; min-height: 700px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="slide-image" style="position: absolute; left: 0%; top: 0%; height: 90%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+<div class="block">
+
+<img src="2_Areas/24_Teaching/ENVN4320_Human_Health_the_Environment/canva_slides/toxicology/16.png" alt="" style="object-fit: scale-down">
+
+
+</div>
+
+<!-- .element: class="fit-image" -->
+
+
+
+
+
+
+
+
+
+</div> 
+
+
+
+<div class="footer-course" style="position: absolute; left: 0%; top: 85%; height: 5%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+ENVN 4320 Human Health & the Environment
+</div>
+
+
+
+</div> 
+
+<div class="footer-copyrite" style="position: absolute; left: 74%; top: 85%; height: 5%; width: 25%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+ © 2026 Alicia M. Rich, Ph.D.
+ 
+</div>
+</div>
+
+<aside class="notes"><p>Title: Chemical/Physical Class. Subtitle: Physical Contaminants. The slide contains two photographs on the left side and text on the right side. The left photograph shows a close-up of asbestos-containing pipes or tubes stacked together, displaying the gray metallic exterior and dark hollow interior of the cylindrical structures. The middle photograph shows a gloved hand (wearing a blue latex glove) holding white granular pellets or beads, likely representing microplastics or similar particulate material. On the right side of the slide, the heading &quot;PHYSICAL CONTAMINANTS&quot; appears in large black capital letters. Below the heading is a line of descriptive text that reads: &quot;Asbestos fibers, dust, soot, particulate matter (PM10, PM2.5).&quot; This text defines the types of physical contaminants being discussed on the slide.</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 700px; width: 960px; min-height: 700px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="slide-image" style="position: absolute; left: 0%; top: 0%; height: 90%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+<div class="block">
+
+<img src="2_Areas/24_Teaching/ENVN4320_Human_Health_the_Environment/canva_slides/toxicology/17.png" alt="" style="object-fit: scale-down">
+
+
+</div>
+
+<!-- .element: class="fit-image" -->
+
+
+
+
+
+
+
+
+
+</div> 
+
+
+
+<div class="footer-course" style="position: absolute; left: 0%; top: 85%; height: 5%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+ENVN 4320 Human Health & the Environment
+</div>
+
+
+
+</div> 
+
+<div class="footer-copyrite" style="position: absolute; left: 74%; top: 85%; height: 5%; width: 25%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+ © 2026 Alicia M. Rich, Ph.D.
+ 
+</div>
+</div>
+
+<aside class="notes"><p>Title: Chemical/Physical Class. The slide shows two photographs on the left side and text on the right side. The left photograph displays metal pipes stacked together, showing gray metallic exteriors and dark hollow interiors of cylindrical structures. The middle photograph shows a gloved hand wearing a blue latex glove holding white granular pellets or beads. On the right side of the slide, the heading &quot;INORGANIC&quot; appears in large black capital letters. Below the heading are three bullet points: &quot;Heavy metals and metalloids (Pb, Hg, Cd, As).&quot; &quot;Anions / cations (nitrates, cyanides).&quot; &quot;Radionuclides.&quot;</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 700px; width: 960px; min-height: 700px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="slide-image" style="position: absolute; left: 0%; top: 0%; height: 90%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+<div class="block">
+
+<img src="2_Areas/24_Teaching/ENVN4320_Human_Health_the_Environment/canva_slides/toxicology/18.png" alt="" style="object-fit: scale-down">
+
+
+</div>
+
+<!-- .element: class="fit-image" -->
+
+
+
+
+
+
+
+
+
+</div> 
+
+
+
+<div class="footer-course" style="position: absolute; left: 0%; top: 85%; height: 5%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+ENVN 4320 Human Health & the Environment
+</div>
+
+
+
+</div> 
+
+<div class="footer-copyrite" style="position: absolute; left: 74%; top: 85%; height: 5%; width: 25%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+ © 2026 Alicia M. Rich, Ph.D.
+ 
+</div>
+</div>
+
+<aside class="notes"><p>Title: Chemical/Physical Class. The slide heading reads &quot;ORGANIC&quot; in large black capital letters on the left side. On the right side of the slide, there is a legend describing four categories of organic chemical pollutants, each marked with a black square bullet point. The first category is &quot;VOCs (Volatile Organic Compounds)&quot; with examples listed as &quot;benzene, toluene, formaldehyde.&quot; The second category is &quot;SVOCs (Semi-volatile organic compounds)&quot; with examples listed as &quot;PAHs, PCBs, dioxins.&quot; The third category is &quot;POPs (Persistent organic pollutants)&quot; with examples listed as &quot;DDT, aldrin, dioxins, PCBs.&quot; The fourth category is &quot;Synthetic polymers / perfluorinated compounds&quot; with examples listed as &quot;PFAS, microplastics.&quot; Each category is separated by a horizontal black line.</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 700px; width: 960px; min-height: 700px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="slide-image" style="position: absolute; left: 0%; top: 0%; height: 90%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+<div class="block">
+
+<img src="2_Areas/24_Teaching/ENVN4320_Human_Health_the_Environment/canva_slides/toxicology/19.png" alt="" style="object-fit: scale-down">
+
+
+</div>
+
+<!-- .element: class="fit-image" -->
+
+
+
+
+
+
+
+
+
+</div> 
+
+
+
+<div class="footer-course" style="position: absolute; left: 0%; top: 85%; height: 5%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+ENVN 4320 Human Health & the Environment
+</div>
+
+
+
+</div> 
+
+<div class="footer-copyrite" style="position: absolute; left: 74%; top: 85%; height: 5%; width: 25%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+ © 2026 Alicia M. Rich, Ph.D.
+ 
+</div>
+</div>
+
+<aside class="notes"><p>Title: Classifying Toxins. Subtitle: Orthogonal Dimensions of Agents in Ecotoxicology. The slide features a central purple circle labeled &quot;Toxin Dimensions&quot; with three colored curved segments extending from it like a pie chart or wheel diagram. The top segment is yellow, the right segment is orange, and the bottom segment is red. The orange segment connects to an orange rounded square box on the right side of the slide. Inside this box is a molecular structure icon (showing a hexagonal ring with atoms and bonds). Next to the box, the label reads &quot;Intrinsic Chemical/Physical Class&quot; with the description &quot;What is the element/compound involved.&quot; The yellow and red segments extend toward the left side of the slide but do not have visible labels or connecting boxes in this image. The diagram illustrates that toxin classification involves multiple orthogonal (independent) dimensions, with the chemical/physical class being one of these dimensions.</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 700px; width: 960px; min-height: 700px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="slide-image" style="position: absolute; left: 0%; top: 0%; height: 90%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+<div class="block">
+
+<img src="2_Areas/24_Teaching/ENVN4320_Human_Health_the_Environment/canva_slides/toxicology/20.png" alt="" style="object-fit: scale-down">
+
+
+</div>
+
+<!-- .element: class="fit-image" -->
+
+
+
+
+
+
+
+
+
+</div> 
+
+
+
+<div class="footer-course" style="position: absolute; left: 0%; top: 85%; height: 5%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+ENVN 4320 Human Health & the Environment
+</div>
+
+
+
+</div> 
+
+<div class="footer-copyrite" style="position: absolute; left: 74%; top: 85%; height: 5%; width: 25%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+ © 2026 Alicia M. Rich, Ph.D.
+ 
+</div>
+</div>
+
+<aside class="notes"><p>Title: Classifying Toxins. Subtitle: Orthogonal Dimensions of Agents in Ecotoxicology. The slide features a central purple circle labeled &quot;Toxin Dimensions&quot; with three colored curved segments extending from it. The top segment is yellow, the middle-right segment is orange, and the bottom segment is red. Each segment connects to a labeled box on the right side of the slide. The yellow segment connects to a yellow rounded square box labeled &quot;Origin or Entry Context&quot; with the description &quot;Where a toxin comes from or how it enters the system.&quot; The orange segment connects to an orange rounded square box labeled &quot;Intrinsic Chemical/Physical Class&quot; with a molecular structure icon (hexagonal ring with atoms and bonds) and the description &quot;What is the element/compound involved.&quot; The red segment connects to a red rounded square box labeled &quot;Biological Mode(s) of Action&quot; with a DNA double helix icon and the description &quot;How does the toxin harm health?&quot; The diagram illustrates that toxin classification involves three independent orthogonal dimensions: origin/entry context, chemical/physical class, and biological mode of action.</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 700px; width: 960px; min-height: 700px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="slide-image" style="position: absolute; left: 0%; top: 0%; height: 90%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+<div class="block">
+
+<img src="2_Areas/24_Teaching/ENVN4320_Human_Health_the_Environment/canva_slides/toxicology/21.png" alt="" style="object-fit: scale-down">
+
+
+</div>
+
+<!-- .element: class="fit-image" -->
+
+
+
+
+
+
+
+
+
+</div> 
+
+
+
+<div class="footer-course" style="position: absolute; left: 0%; top: 85%; height: 5%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+ENVN 4320 Human Health & the Environment
+</div>
+
+
+
+</div> 
+
+<div class="footer-copyrite" style="position: absolute; left: 74%; top: 85%; height: 5%; width: 25%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+ © 2026 Alicia M. Rich, Ph.D.
+ 
+</div>
+</div>
+
+<aside class="notes"><p>Title: Classifying Toxins. Subtitle: Orthogonal Dimensions of Agents in Ecotoxicology. The slide features a central purple circle labeled &quot;Toxin Dimensions&quot; with three colored curved segments extending from it. The top segment is yellow, the middle-right segment is orange, and the bottom segment is red. Each segment connects to a labeled box on the right side of the slide. The yellow segment connects to a yellow rounded square box labeled &quot;Origin or Entry Context&quot; with the description &quot;Where a toxin comes from or how it enters the system.&quot; The orange segment connects to an orange rounded square box labeled &quot;Intrinsic Chemical/Physical Class&quot; with a molecular structure icon and the description &quot;What is the element/compound involved.&quot; The red segment connects to a red rounded square box labeled &quot;Biological Mode(s) of Action&quot; with a DNA double helix icon and the description &quot;How does the toxin harm health?&quot; The diagram illustrates that toxin classification involves three independent orthogonal dimensions: origin/entry context, chemical/physical class, and biological mode of action.</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 700px; width: 960px; min-height: 700px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="slide-image" style="position: absolute; left: 0%; top: 0%; height: 90%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+<div class="block">
+
+<img src="2_Areas/24_Teaching/ENVN4320_Human_Health_the_Environment/canva_slides/toxicology/22.png" alt="" style="object-fit: scale-down">
+
+
+</div>
+
+<!-- .element: class="fit-image" -->
+
+
+
+
+
+
+
+
+
+</div> 
+
+
+
+<div class="footer-course" style="position: absolute; left: 0%; top: 85%; height: 5%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+ENVN 4320 Human Health & the Environment
+</div>
+
+
+
+</div> 
+
+<div class="footer-copyrite" style="position: absolute; left: 74%; top: 85%; height: 5%; width: 25%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+ © 2026 Alicia M. Rich, Ph.D.
+ 
+</div>
+</div>
+
+<aside class="notes"><p>Title: Biological Mode(s) of Action. Subtitle: Defines how a toxin interacts with biology — compounds may occupy multiple bins here. The slide presents a legend describing five categories of biological modes of action, each marked with a black square icon. Receptor-mediated endocrine mimics, neuroreceptor agonists/antagonists is the first category. Enzymatic Inhibition, with the example organophosphates inhibiting acetylcholinesterase, is the second category. Covalent binding / adduct formation, with the example PAHs forming DNA adducts, is the third category. Oxidative / electrophilic stress, with examples of metals, quinones, ozone, is the fourth category. Physical Interference, with examples of particulates clogging gills and microplastics disrupting feeding, is the fifth category. Each category is separated by a horizontal line and includes a brief description or examples of toxins that operate through that mode of action.</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 700px; width: 960px; min-height: 700px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="slide-image" style="position: absolute; left: 0%; top: 0%; height: 90%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+<div class="block">
+
+<img src="2_Areas/24_Teaching/ENVN4320_Human_Health_the_Environment/canva_slides/toxicology/23.png" alt="" style="object-fit: scale-down">
+
+
+</div>
+
+<!-- .element: class="fit-image" -->
+
+
+
+
+
+
+
+
+
+</div> 
+
+
+
+<div class="footer-course" style="position: absolute; left: 0%; top: 85%; height: 5%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+ENVN 4320 Human Health & the Environment
+</div>
+
+
+
+</div> 
+
+<div class="footer-copyrite" style="position: absolute; left: 74%; top: 85%; height: 5%; width: 25%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+ © 2026 Alicia M. Rich, Ph.D.
+ 
+</div>
+</div>
+
+<aside class="notes"><p>Title: Biological Mode(s) of Action. Subtitle: Defines how a toxin interacts with biology — compounds may occupy multiple bins here. The slide displays a legend showing one category of biological modes of action marked with a black square icon. The category shown is &quot;Receptor-mediated endocrine mimics, neuroreceptor agonists/antagonists.&quot; This text appears in the upper right portion of the slide, with a horizontal line extending below it. The left side of the slide contains large text reading &quot;MOLECULAR INTERACTION&quot; followed by explanatory text stating &quot;Defines how a toxin interacts with biology — compounds may occupy multiple bins here.&quot;</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 700px; width: 960px; min-height: 700px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="slide-image" style="position: absolute; left: 0%; top: 0%; height: 90%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+<div class="block">
+
+<img src="2_Areas/24_Teaching/ENVN4320_Human_Health_the_Environment/canva_slides/toxicology/24.png" alt="" style="object-fit: scale-down">
+
+
+</div>
+
+<!-- .element: class="fit-image" -->
+
+
+
+
+
+
+
+
+
+</div> 
+
+
+
+<div class="footer-course" style="position: absolute; left: 0%; top: 85%; height: 5%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+ENVN 4320 Human Health & the Environment
+</div>
+
+
+
+</div> 
+
+<div class="footer-copyrite" style="position: absolute; left: 74%; top: 85%; height: 5%; width: 25%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+ © 2026 Alicia M. Rich, Ph.D.
+ 
+</div>
+</div>
+
+<aside class="notes"><p>Title: CELLULAR COMMUNICATION. The slide begins with explanatory text stating &quot;Our endocrine system uses the bloodstream to send signals to the most distance reaches of our body, communicating across organs and transmitting messages from our environment.&quot; Below this is a diagram showing three types of cellular communication: Synaptic, Paracrine, and Endocrine. On the left side of the diagram is a legend with five labeled components: Signaling cell (tan box), Signaling molecule (green box), Receptor (blue box), Effector molecule (pink box), and Response (purple box). The Synaptic panel shows a presynaptic cell at the top releasing signaling molecules (green dots) that bind to activated receptors (blue shapes) on a postsynaptic cell below, triggering activated effector molecules (pink and purple dots) as the response. The Paracrine panel depicts a signaling cell releasing signaling molecules that diffuse to neighboring cells nearby, which have receptors that bind these molecules and produce responses. The Endocrine panel shows a signaling cell releasing signaling molecules into a capillary (illustrated as a red blood vessel), which transports these molecules throughout the body to bind receptors on distant cells, triggering responses. At the bottom of the slide is a caption reading &quot;Image: diagram of synaptic, paracrine, and endocrine cellular communication types.&quot;</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 700px; width: 960px; min-height: 700px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="slide-image" style="position: absolute; left: 0%; top: 0%; height: 90%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+<div class="block">
+
+<img src="2_Areas/24_Teaching/ENVN4320_Human_Health_the_Environment/canva_slides/toxicology/25.png" alt="" style="object-fit: scale-down">
+
+
+</div>
+
+<!-- .element: class="fit-image" -->
+
+
+
+
+
+
+
+
+
+</div> 
+
+
+
+<div class="footer-course" style="position: absolute; left: 0%; top: 85%; height: 5%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+ENVN 4320 Human Health & the Environment
+</div>
+
+
+
+</div> 
+
+<div class="footer-copyrite" style="position: absolute; left: 74%; top: 85%; height: 5%; width: 25%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+ © 2026 Alicia M. Rich, Ph.D.
+ 
+</div>
+</div>
+
+<aside class="notes"><p>Title: RECEPTORS. The slide begins with explanatory text stating &quot;Once messages reach their target system, they only elicit a response by activating their target receptor. The ease of communication and strength of responses depend in part on the type of receptor waiting to recieve the signal.&quot; Below this text is a diagram showing four types of receptors: Channel-linked receptors, Enzyme-linked receptors, G-protein-coupled receptors, and Intracellular receptors. The Channel-linked receptors panel shows signaling molecules (orange circles) binding to a closed channel protein embedded in the cell membrane, causing it to open and allow ions (blue dots) to pass through. The Enzyme-linked receptors panel depicts signaling molecules binding to an inactive enzyme on the cell surface, which becomes activated and then processes a substrate into an effector (both labeled in green boxes). The G-protein-coupled receptors panel illustrates signaling molecules binding to a G-protein-coupled receptor in the cell membrane, which activates an associated G-protein complex (labeled with α, β/γ subunits). The Intracellular receptors panel shows signaling molecules binding to an inactive receptor inside the cell, transforming it into an activated receptor. At the bottom of the slide is a caption reading &quot;Image: diagrams of channel-linked receptors, enzyme-linked receptors, g-protein-coupled receptors, and intracellular receptors.&quot;</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 700px; width: 960px; min-height: 700px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="slide-image" style="position: absolute; left: 0%; top: 0%; height: 90%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+<div class="block">
+
+<img src="2_Areas/24_Teaching/ENVN4320_Human_Health_the_Environment/canva_slides/toxicology/26.png" alt="" style="object-fit: scale-down">
+
+
+</div>
+
+<!-- .element: class="fit-image" -->
+
+
+
+
+
+
+
+
+
+</div> 
+
+
+
+<div class="footer-course" style="position: absolute; left: 0%; top: 85%; height: 5%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+ENVN 4320 Human Health & the Environment
+</div>
+
+
+
+</div> 
+
+<div class="footer-copyrite" style="position: absolute; left: 74%; top: 85%; height: 5%; width: 25%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+ © 2026 Alicia M. Rich, Ph.D.
+ 
+</div>
+</div>
+
+<aside class="notes"><p>Title: RECEPTORS. The slide begins with explanatory text stating &quot;Intracellular receptors reside within cells and play a key role in regulating gene expression.&quot; Below this introductory statement are bullet points explaining the function and characteristics of intracellular receptors. The first bullet point states &quot;Intracellular receptors bind to ligands that are often small, hydrophobic molecules like steroid hormones, thyroid hormones, or fat-soluble vitamins.&quot; A sub-bullet clarifies &quot;Because these molecules can cross the lipid bilayer of the cell membrane, they can directly reach receptors inside the cell.&quot; The second main bullet point explains &quot;Once activated by their ligand, intracellular receptors often function as transcription factors.&quot; A sub-bullet elaborates &quot;They can directly bind to specific DNA sequences in the cell&#39;s nucleus to regulate gene expression.&quot; Another sub-bullet states &quot;This allows them to modulate the transcription of target genes and have a direct, lasting effect on cellular function.&quot; On the right side of the slide is a diagram labeled &quot;Intracellular Receptors&quot; showing the activation process of an intracellular receptor. The diagram depicts signaling molecules (orange circles) in the extracellular space crossing the cell membrane (shown as a dotted line) and entering the cytoplasm. Inside the cell, an orange circle representing a signaling molecule binds to an inactive receptor (shown as a blue blob-like shape), which then transforms into an activated receptor (shown as a similar blue shape with the orange circle attached). An arrow indicates the progression from inactive to activated receptor. The diagram is labeled with &quot;Extracellular space&quot; at the top and &quot;Cytoplasm&quot; at the bottom. At the bottom of the diagram is a caption reading &quot;Image: Intracellular receptor diagram from previous slide.&quot;</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 700px; width: 960px; min-height: 700px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="slide-image" style="position: absolute; left: 0%; top: 0%; height: 90%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+<div class="block">
+
+<img src="2_Areas/24_Teaching/ENVN4320_Human_Health_the_Environment/canva_slides/toxicology/27.png" alt="" style="object-fit: scale-down">
+
+
+</div>
+
+<!-- .element: class="fit-image" -->
+
+
+
+
+
+
+
+
+
+</div> 
+
+
+
+<div class="footer-course" style="position: absolute; left: 0%; top: 85%; height: 5%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+ENVN 4320 Human Health & the Environment
+</div>
+
+
+
+</div> 
+
+<div class="footer-copyrite" style="position: absolute; left: 74%; top: 85%; height: 5%; width: 25%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+ © 2026 Alicia M. Rich, Ph.D.
+ 
+</div>
+</div>
+
+<aside class="notes"><p>Title: Class I: Steroid Receptors (SR), Class II: Retinoid X Receptor (RXR) Heterodimers, Class III: Dimeric Orphan Receptors (DOR), Class IV: Monomeric Orphan Receptors (MOR). The slide presents four classes of nuclear receptors organized in a grid layout, each with accompanying diagrams showing their DNA-binding configurations. Class I: Steroid Receptors (SR) section lists the following receptor types: Glucocorticoid, Mineralocorticoid, Progesterone, Androgen, Estrogen. The diagram shows two identical blue oval shapes labeled SR, each with a red dot representing a ligand, binding to DNA. The DNA binding domains are labeled DR (direct repeat) and IR (inverted repeat), with the IR shown in gold/tan color. Class II: Retinoid X Receptor (RXR) Heterodimers section lists: Thyroid hormone, PPAR(α,β,γ), RAR(α,β,γ), EcR, VDR. The diagram depicts two receptor proteins—one orange oval labeled RXR with a red dot, and one tan/brown oval labeled X with a red dot—both binding to DNA. Both receptors bind to DNA domains labeled DR (direct repeat). Class III: Dimeric Orphan Receptors (DOR) section lists: RXR (usp), HNF-4, COUP/ARP. The diagram shows two identical teal/green oval shapes labeled DOR, each with a red dot, binding to DNA domains labeled DR (direct repeat). Class IV: Monomeric Orphan Receptors (MOR) section lists: NGFI-B (CEB-1&#39;), ELP/SF-1 (Ftz-F1). The diagram shows a single purple oval shape labeled MOR with a red dot binding to a single DNA domain labeled DR (direct repeat). At the bottom of the slide is a caption: &quot;Image: Diagrams of class 1, 2, 3, and 4 receptors (steroid, retinoid x receptor heterodimers, dimeric orphan receptors, monomeric orphan receptors.&quot;</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 700px; width: 960px; min-height: 700px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="slide-image" style="position: absolute; left: 0%; top: 0%; height: 90%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+<div class="block">
+
+<img src="2_Areas/24_Teaching/ENVN4320_Human_Health_the_Environment/canva_slides/toxicology/28.png" alt="" style="object-fit: scale-down">
+
+
+</div>
+
+<!-- .element: class="fit-image" -->
+
+
+
+
+
+
+
+
+
+</div> 
+
+
+
+<div class="footer-course" style="position: absolute; left: 0%; top: 85%; height: 5%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+ENVN 4320 Human Health & the Environment
+</div>
+
+
+
+</div> 
+
+<div class="footer-copyrite" style="position: absolute; left: 74%; top: 85%; height: 5%; width: 25%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+ © 2026 Alicia M. Rich, Ph.D.
+ 
+</div>
+</div>
+
+<aside class="notes"><p>Title: TARGET SYSTEMS. The slide presents a human physiological diagram showing seven categories of toxins and their effects on different body systems. A central anatomical illustration of a human body in beige/tan coloring shows the major organ systems affected by toxins, with labeled arrows pointing to different regions. On the left side of the diagram, seven toxin categories are listed in orange text with their associated health effects: Neurotoxins (Memory loss, tremors, developmental delays, cognitive impairment) pointing to the brain; Respiratory Irritants (Asthma, tissue damage, respiratory infections) pointing to the lungs; Endocrine Disruptors (Diabetes, metabolic disorders, cancers, obesity, developmental disruption, bone loss, hair loss) pointing to the endocrine system organs; Carcinogens, Genotoxins (Cancers, mutations) pointing to a magnified circular inset showing DNA strands; Hepatotoxins (Reduced detoxification capacity, liver disease) pointing to the liver; Nephrotoxins (Reduced filtration, kidney disease) pointing to the kidneys; Reproductive Toxins (Fertility issues, endometriosis, PCOS, uterine fibroids) pointing to the reproductive organs; and Immunotoxicants (Immune suppression, autoimmune disease, increased infection risk) pointing to the immune system. On the right side of the slide, a legend provides definitions for six toxin categories in black text: Neurotoxicants affect synaptic transmission (lead, mercury, organophosphates); Endocrine Disruptors mimic or block hormones (BPA, DDT, phthalates); Hepato-/nephrotoxicants damage liver/kidney (chloroform, cadmium); Immunotoxins suppress or hyperactivate immune response (dioxins); Carcinogens/mutagens cause genetic damage or developmental defects. At the bottom of the slide is a source citation: &quot;Image: human physiology infographic summarizing toxins by system impacted (neurotoxins, hepatotoxins, respiratory irritants, nephrotoxins, endocrine disruptors, reproductive toxins, carcinogens, immunotoxicants.&quot;</p>
+</aside></script></section></div>
+    </div>
+
+    <script src="dist/reveal.js"></script>
+    <script src="plugin/notes/notes.js"></script>
+    <script src="plugin/markdown/markdown.js"></script>
+    <script src="plugin/obsidian-markdown.js"></script>
+    <script src="plugin/highlight/highlight.js"></script>
+
+    <script src="plugin/zoom/zoom.js"></script>
+    <script src="plugin/math/math.js"></script>
+    <script src="plugin/mermaid/mermaid.js"></script>
+    <script src="plugin/chart/chart.umd.js"></script>
+    <script src="plugin/chart/plugin.js"></script>
+    <script src="plugin/menu/menu.js"></script>
+    <script src="plugin/customcontrols/plugin.js"></script>
+    <script src="plugin/chalkboard/plugin.js"></script>
+    <script src="plugin/reveal-pointer/pointer.js"></script>
+    <script src="plugin/elapsed-time-bar/elapsed-time-bar.js"></script>
+
+
+    <script>
+        function extend() {
+            const target = {};
+            for (let i = 0; i < arguments.length; i++) {
+                const source = arguments[i];
+                for (const key in source) {
+                    if (source.hasOwnProperty(key)) {
+                        target[key] = source[key];
+                    }
+                }
+            }
+            return target;
+        }
+
+        function isLight(color) {
+            // normalize to rgb(a)
+            const optionEl = document.createElement("option");
+            optionEl.style.color = color;
+            const normalizedColor = optionEl.style.color;
+
+            const match = normalizedColor.match(/(\d+), (\d+), (\d+)/);
+            if (!match) return false;
+            const [, c_r, c_g, c_b] = match;
+
+            const brightness = ((c_r * 299) + (c_g * 587) + (c_b * 114)) / 1000;
+            return brightness > 155;
+        }
+
+        const bgColor = getComputedStyle(document.documentElement).getPropertyValue('--r-background-color').trim();
+
+        if (isLight(bgColor)) {
+            document.body.classList.add('has-light-background');
+        } else {
+            document.body.classList.add('has-dark-background');
+        }
+
+        // default options to init reveal.js
+        const defaultOptions = {
+            controls: true,
+            progress: true,
+            history: true,
+            center: true,
+            transition: 'default', // none/fade/slide/convex/concave/zoom
+            plugins: [
+                ObsidianMarkdown,
+                RevealHighlight,
+                RevealZoom,
+                RevealNotes,
+                RevealMath.KaTeX,
+                RevealMermaid,
+                RevealChart,
+                RevealCustomControls,
+                RevealMenu,
+                RevealPointer,
+                RevealChalkboard,
+                ElapsedTimeBar
+            ],
+            allottedTime: "120",
+
+            katex: {
+                local: 'plugin/math/katex',
+                extensions: ["mhchem"],
+            },
+            markdown: {
+                gfm: true,
+            },
+            mermaid: {
+                theme: isLight(bgColor) ? 'default' : 'dark',
+            },
+            customcontrols: {
+                controls: [
+                    {
+                        id: 'toggle-overview',
+                        title: 'Toggle overview (O)',
+                        icon: '<i class="fa fa-th"></i>',
+                        action: 'Reveal.toggleOverview();'
+                    },
+                    {
+                        icon: '<i class="fa fa-pen-square"></i>',
+                        title: 'Toggle chalkboard (B)',
+                        action: 'RevealChalkboard.toggleChalkboard();'
+                    },
+                    {
+                        icon: '<i class="fa fa-pen"></i>',
+                        title: 'Toggle notes canvas (C)',
+                        action: 'RevealChalkboard.toggleNotesCanvas();'
+                    },
+                ]
+            },
+            menu: {
+                loadIcons: false
+            },
+        };
+
+        if ( pageInIframe() ) {
+            defaultOptions.scrollActivationWidth = 5;
+        }
+
+        // options from URL query string
+        const queryOptions = Reveal().getQueryHash() || {};
+
+        const options = extend(defaultOptions, {"controls":true,"progress":true,"slideNumber":false,"center":false,"transition":"slide","transitionSpeed":"normal","width":960,"height":700,"margin":0,"maxScale":4}, queryOptions);
+    </script>
+
+    <script>
+      /**
+       * KaTeX Equation Numbering Note
+       *
+       * KaTeX maintains a global equation counter for \begin{equation} environments.
+       * When navigating between slides, reveal.js math plugin may re-render math, causing
+       * equation numbers to change randomly.
+       *
+       * Note: Regular $$ blocks don't have equation numbers - only \begin{equation} does.
+       *
+       * If you experience issues with equation numbers changing:
+       * Use manual \tag{} commands: \begin{equation}\tag{1} ... \end{equation}
+       */
+
+      Reveal.initialize(options);
+    </script>
+    <!-- created with Slides Extended reveal.html template -->
+</body>
+</html>

@@ -1,0 +1,18 @@
+---
+title: "No Class - Dr. Rich Travelling"
+date: "2026-11-10T16:00:00"
+date-modified: "2026-08-29T11:15:01"
+profile:
+  - "topic"
+  - "hhe"
+categories:
+  - "topic"
+  - "ENVN4320"
+listing:
+  template: "resources.ejs.md"
+  contents: "No Class - Dr. Rich Travelling_resources.yaml"
+---
+
+## Class Meetings
+
+**Dates:** 2026-11-10T16:00:00, 2026-11-12T16:00:00

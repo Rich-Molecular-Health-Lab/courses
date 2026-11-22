@@ -249,8 +249,47 @@ W10:
     date: "2026-10-29"
     themes: "Toxins"
     topics:
+      - title: "Toxicology"
+        path: "topics/Toxicology.qmd"
+    slides:
+      - "slides/Intro to Toxicology/index.html"
+W11:
+  D1:
+    date: "2026-11-03"
+    themes: "Breaks ENVN4320"
+    topics:
+      - title: "No Class - VOTE!"
+        path: "topics/No Class - VOTE!.qmd"
+  D2:
+    date: "2026-11-05"
+    themes: "Toxins"
+    topics:
+      - title: "Toxicology"
+        path: "topics/Toxicology.qmd"
+    slides:
+      - "slides/Intro to Toxicology/index.html"
+W12:
+  D1:
+    date: "2026-11-10"
+    themes: "Breaks ENVN4320"
+    topics:
+      - title: "No Class - Dr. Rich Travelling"
+        path: "topics/No Class - Dr. Rich Travelling.qmd"
+  D2:
+    date: "2026-11-12"
+    themes: "Breaks ENVN4320"
+    topics:
+      - title: "No Class - Dr. Rich Travelling"
+        path: "topics/No Class - Dr. Rich Travelling.qmd"
+W13:
+  D1:
+    date: "2026-11-17"
+    themes: "Toxins"
+    topics:
       - title: "Heavy Metals"
         path: "topics/Heavy Metals.qmd"
+    slides:
+      - "slides/Heavy Metals Slides/index.html"
     background:
       - title: "Lead Poisoning - Heavy Metal Episode"
         type: "podcast"
@@ -265,22 +304,17 @@ W10:
         duration_string: "00:06:58"
         released: "2026-08-12"
         series: "WBUR"
-W11:
-  D1:
-    date: "2026-11-03"
-    themes: "Breaks ENVN4320"
-    topics:
-      - title: "No Class - VOTE!"
-        path: "topics/No Class - VOTE!.qmd"
   D2:
-    date: "2026-11-05"
+    date: "2026-11-19"
     themes: "Toxins"
     topics:
       - title: "Heavy Metals"
         path: "topics/Heavy Metals.qmd"
-W12:
+    slides:
+      - "slides/Heavy Metals Slides/index.html"
+W14:
   D1:
-    date: "2026-11-10"
+    date: "2026-11-24"
     themes: "Toxins"
     topics:
       - title: "Synthetic Chemicals & Pollutants"
@@ -296,14 +330,14 @@ W12:
         released: "2023-02-22"
         series: "Ologies with Alie Ward"
   D2:
-    date: "2026-11-12"
-    themes: "Toxins"
+    date: "2026-11-26"
+    themes: "Breaks ENVN4320"
     topics:
-      - title: "Synthetic Chemicals & Pollutants"
-        path: "topics/Synthetic Chemicals & Pollutants.qmd"
-W13:
+      - title: "Thanksgiving Break ENVN4320"
+        path: "topics/Thanksgiving Break ENVN4320.qmd"
+W15:
   D1:
-    date: "2026-11-17"
+    date: "2026-12-01"
     themes: "Pathogens"
     topics:
       - title: "Vectors"
@@ -338,31 +372,13 @@ W13:
         released: "2026-06-17"
         series: "Public Health On Call"
   D2:
-    date: "2026-11-19"
-    themes: "Pathogens"
-    topics:
-      - title: "Vectors"
-        path: "topics/Vectors.qmd"
-W14:
-  D1:
-    date: "2026-11-24"
-    themes: "Breaks ENVN4320"
-    topics:
-      - title: "Thanksgiving Break ENVN4320"
-        path: "topics/Thanksgiving Break ENVN4320.qmd"
-  D2:
-    date: "2026-11-26"
-    themes: "Breaks ENVN4320"
-    topics:
-      - title: "Thanksgiving Break ENVN4320"
-        path: "topics/Thanksgiving Break ENVN4320.qmd"
-W15:
-  D1:
-    date: "2026-12-01"
+    date: "2026-12-03"
     themes: "Pathogens"
     topics:
       - title: "Infectious Disease"
         path: "topics/Infectious Disease.qmd"
+      - title: "Vectors"
+        path: "topics/Vectors.qmd"
     background:
       - title: "Animal Diseases and Human Health - The Sloth and Screwworm Episode"
         type: "podcast"
@@ -378,12 +394,6 @@ W15:
         duration_string: "01:16:29"
         released: "2011-11-14"
         series: "Radiolab"
-  D2:
-    date: "2026-12-03"
-    themes: "Pathogens"
-    topics:
-      - title: "Infectious Disease"
-        path: "topics/Infectious Disease.qmd"
 W16:
   D1:
     date: "2026-12-08"
