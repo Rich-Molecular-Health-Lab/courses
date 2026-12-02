@@ -10,6 +10,7 @@ project:
   render:
     - "*/other/*.qmd"
     - "*/case_convos/*.qmd"
+    - "*/assignment/*.qmd"
     - "*/literature/*.qmd"
     - "*/textbook/*.qmd"
     - "*/podcast/*.qmd"

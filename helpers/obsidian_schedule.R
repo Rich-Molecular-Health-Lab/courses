@@ -43,6 +43,7 @@ get_icon <- function(x, size = NULL) {
     "film"       = "fa-solid fa-film",
     "video"      = "fa-brands fa-youtube",
     "case_convo" = "fa-solid fa-comments",
+    "assignment" = "fa-solid fa-clipboard-list",
     "link"       = "fa-solid fa-link",
     "pdf"        = "fa-solid fa-file-pdf",
     "topic"      = "fa-solid fa-arrow-up-right-from-square",
@@ -85,8 +86,9 @@ blank_rows <- function(x) {
   topics <- if ("topics" %in% names(x) && length(pluck(x, "topics")) > 0) pluck(x, "topics") else ""
   unit <- if ("unit" %in% names(x) && length(pluck(x, "unit")) > 0)       pluck(x, "unit"  ) else ""
   background <- if ("background" %in% names(x) && length(pluck(x, "background")) > 0)       pluck(x, "background"  ) else ""
+  assignments <- if ("assignments" %in% names(x) && length(pluck(x, "assignments")) > 0) pluck(x, "assignments") else ""
 
-  return(list_assign(x, cases = cases, slides = slides, topics = topics, unit = unit, background = background))
+  return(list_assign(x, cases = cases, slides = slides, topics = topics, unit = unit, background = background, assignments = assignments))
 }
 
 
@@ -110,12 +112,17 @@ populate_schedule <- function(course = str_remove(params$course, "_.+$")) {
     ) %>%
     map_depth(
       2,
+      \(x) modify_at(x, "assignments", content_assignments)
+    ) %>%
+    map_depth(
+      2,
       \(x) list_assign(
         x,
         background = flatten_background(x),
         topics     = flatten_content(x, "topics"),
         slides     = flatten_content(x, "slides"),
-        cases      = flatten_content(x, "case_convo")
+        cases      = flatten_content(x, "case_convo"),
+        assignments = flatten_content(x, "assignments")
       )
     ) %>%
     map_depth(2, blank_rows)
@@ -164,6 +171,18 @@ content_slides <- function(slides) {
 
 
 
+# Assignment documents (instructions, rubric, etc.) for a class day: one
+# list item with a link per document, styled like the Slides row.
+content_assignments <- function(assignments) {
+  if (is.null(assignments) || length(assignments) < 1) return(NA_character_)
+  links <- map_chr(assignments, \(a) as.character(str_glue(
+    "<a href='{pluck(a, \"path\")}' class='d-block text-warning-emphasis'>{pluck(a, \"title\")} {get_icon(\"assignment\")}</a>"
+  ))) %>%
+    str_flatten()
+  return(str_glue("<li class='list-group-item list-group-item-warning d-flex justify-content-between align-items-center'><span class='badge bg-warning text-dark me-1 float-start'>Assignment</span><div class='d-flex flex-column text-end'>{links}</div></li>"))
+}
+
+
 content_background <- function(x) {
   if (is.null(x) || length(x) < 1) return(NA_character_)
   type <- pluck(x, "type")
@@ -200,7 +219,7 @@ content_background <- function(x) {
 }
 
 day_card <- function(x) {
-  str_glue_data(x, "<div class='list-group-item card {class} m-1 p-1 w-50'><div class='card-header'>{date}</div><div class='card-body'><h5 class='card-title'>{topics}</h5><h6 class='card-subtitle text-muted mb-3'>{unit}</h6><ul class='list-group my-3'>{background}{cases}{slides}</ul></div></div>")
+  str_glue_data(x, "<div class='list-group-item card {class} m-1 p-1 w-50'><div class='card-header'>{date}</div><div class='card-body'><h5 class='card-title'>{topics}</h5><h6 class='card-subtitle text-muted mb-3'>{unit}</h6><ul class='list-group my-3'>{background}{cases}{slides}{assignments}</ul></div></div>")
 }
 
 accord_week <- function(x, idx) {
