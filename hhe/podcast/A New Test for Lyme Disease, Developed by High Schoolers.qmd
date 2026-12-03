@@ -17,7 +17,7 @@ categories:
 
 **Series:** Public Health On Call
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/5N8msWH12wFtnygV2LaKah)
 

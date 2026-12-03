@@ -24,7 +24,7 @@ listing:
 
 **Series:** 1A
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/4Up6LGnlGwm3f23Fsb5MtV)
 
@@ -43,7 +43,7 @@ With over [2,500 deaths and more than 5,000 confirmed cases,](https://www.aljaze
 
 What do we know about why this outbreak is moving so quickly?
 
-::: {.callout-examples title="Guests"}
+::: {.callout-note title="Guests"}
 
 - infectious disease specialist and epidemiologist; editor-at-large for public health, KFF Health News
 - East Africa bureau chief, The New York Times
@@ -56,8 +56,11 @@ What do we know about why this outbreak is moving so quickly?
 
 <a href="https://the1a.org/segments/the-drc-ebola-outbreak-is-spreading-at-a-rapid-pace-why/"><button style="cursor: pointer;transition-duration: 0.4s;width:200px;color:white;background:#660066;font-size:18px;font-weight:800;padding:20px 40px;border-radius: 4px;box-shadow:0 8px 16px 0 rgba(0,0,0,0.6)">Visit Source</button></a>
 
->[!view-source]- View Here
-><iframe height=700 src=https://the1a.org/segments/the-drc-ebola-outbreak-is-spreading-at-a-rapid-pace-why/></iframe>
+::: {.callout-note collapse="true" title="View Here"}
+
+<iframe height=700 src=https://the1a.org/segments/the-drc-ebola-outbreak-is-spreading-at-a-rapid-pace-why/></iframe>
+
+:::
 
 ### Preventing Future Pandemics
 
@@ -69,7 +72,7 @@ What do we know about why this outbreak is moving so quickly?
 
 **Series:** Big Picture Science
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/5VIUXP2GLfOITKOogyXgHv)
 
@@ -80,6 +83,8 @@ We may not want to think about another pandemic, but, as epidemiologists say, it
 :::
 
 ## Optional Material (Dive Deeper)
+
+::::: {.panel-tabset}
 
 ### Podcasts
 
@@ -93,7 +98,7 @@ We may not want to think about another pandemic, but, as epidemiologists say, it
 
 **Series:** This Podcast Will Kill You
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/4trCxTuisNsBCs35gtUICh)
 
@@ -113,7 +118,7 @@ Why do we believe what we believe? Is what we believe the truth? How can we conv
 
 **Series:** Public Health On Call
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/1rN5vT4MBt9QsCbVRQsEPP)
 
@@ -133,7 +138,7 @@ About this episode:   West Nile virus is the most common mosquito-borne illnes
 
 **Series:** Public Health On Call
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/1NDf1SuWcFmYKhZW8wHMiS)
 
@@ -153,7 +158,7 @@ About this episode: A deadly Ebola outbreak in the Democratic Republic of the Co
 
 **Series:** Public Health On Call
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/4V0aoyBiprLCm4B6F4wAfT)
 
@@ -176,7 +181,7 @@ About this episode:   Headlines about sick sloths in Florida and the reemergen
 
 **Series:** Science Vs
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/5qnSNMFmQk1nKHP0ZxUrPi)
 
@@ -198,7 +203,7 @@ Bird flu has been in the headlines for ages, with scientists warning that we cou
 
 **Series:** This Podcast Will Kill You
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/0beMU5Az2zuFnHf0rim4fl)
 
@@ -220,7 +225,7 @@ In the first years of the COVID pandemic, a debate raged: was the virus transmit
 
 **Series:** Science Friday
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/1h8Soc1I5ErLYH2AwmJMTD)
 
@@ -240,7 +245,7 @@ Global temperature increases are slowing, electric vehicle sales are growing, an
 
 **Series:** Big Picture Science
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/7r8BwkebbqH5UV2T4N8LFC)
 
@@ -260,7 +265,7 @@ The powerful gene editing tool CRISPR is already being tested on animal and plan
 
 **Series:** This Podcast Will Kill You
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/0dJph65xpSIikwCluEaM8p)
 
@@ -280,7 +285,7 @@ You’ve seen the headlines: a food-borne parasite is infecting people across th
 
 **Series:** Short Wave
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/7EP3BRxM78QjbVaIcY3vwk)
 
@@ -300,7 +305,7 @@ Mosquitoes are the deadliest animal on the planet, and some of them may be on th
 
 **Series:** Gastropod
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/0l6w33WVJG5elmigane0ku)
 
@@ -320,7 +325,7 @@ It's a safe bet that your recent media diet has included the words "wet market,"
 
 **Series:** Ologies with Alie Ward
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/65hcxkx37F5P6Y3YYEiW48)
 
@@ -340,7 +345,7 @@ Oh boy. This episode may seeeeem crappy but it is certainly not a waste of your 
 
 **Series:** Ologies with Alie Ward
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/32behi1ZWZQ4NmOm3VgEe5)
 
@@ -360,7 +365,7 @@ TWO epidemiologists-named-Erin -- and hosts of the stellar This Podcast Will Kil
 
 **Series:** This Podcast Will Kill You
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/3CeyFIU4cehu91Mt9uWmdT)
 
@@ -380,7 +385,7 @@ What do Korea, Slovenia, Finland, and the southwestern US all have in common? If
 
 **Series:** 1A
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/5usoJNWvrcY40ssFFzBJJq)
 
@@ -400,7 +405,7 @@ You may have heard of a parasite that’s causing some gastrointestinal distress
 
 **Series:** Are We Doomed?
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/6dAAP04Bekkn7sLeTUdc0u)
 
@@ -420,7 +425,7 @@ Mosquitoes are little jerks. They suck your blood to make more mosquitoes, sprea
 
 **Series:** This Podcast Will Kill You
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/3bPKxm30619vA4J4Wr2zyx)
 
@@ -440,7 +445,7 @@ Tuberculosis, or consumption as it was once known, might conjure up images of hu
 
 **Series:** This Podcast Will Kill You
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/2gMpVAg7vdjJ2Y9a8xaZ5F)
 
@@ -460,7 +465,7 @@ Though discovered relatively recently, Oropouche virus has been making headlines
 
 **Series:** Radiolab
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/1kLUeg9jURyuJTJ6qctukc)
 
@@ -472,7 +477,7 @@ The greatest mysteries have a shadowy figure at the center—someone who sets th
 
 <iframe frameborder="0" scrolling="no" height="130" width="100%" src="https://www.wnyc.org/widgets/ondemand_player/wnycstudios/#file=/audio/json/1541748/&share=1"></iframe>
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
 Patient Zero
 
@@ -1830,6 +1835,8 @@ Patient Zero
 
 *New York Public Radio transcripts are created on a rush deadline, often by contractors. This text may not be in its final form and may be updated or revised in the future. Accuracy and availability may vary. The authoritative record of programming is the audio record.*
 
+:::
+
 #### Preventing Future Pandemics
 
 ![Preventing Future Pandemics](https://i.scdn.co/image/ab67656300005f1f9ef19db5e40020cbb9f1c79d)
@@ -1840,7 +1847,7 @@ Patient Zero
 
 **Series:** Big Picture Science
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/5VIUXP2GLfOITKOogyXgHv)
 
@@ -1860,7 +1867,7 @@ We may not want to think about another pandemic, but, as epidemiologists say, it
 
 **Series:** This Podcast Will Kill You
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/40Oqk2CCeakS4MRJXxYxcY)
 
@@ -1880,7 +1887,7 @@ Hemorrhagic virus? Check. Deadly disease? Check. Mosquito-borne? Check. Affected
 
 **Series:** Short Wave
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/4pXSr8F6Z539jrtjxdMGy3)
 
@@ -1893,7 +1900,7 @@ The most ferocious predator for us humans is actually quite small: the mosquito.
 
 <iframe src="https://www.npr.org/player/embed/nx-s1-5806598/nx-s1-mx-5806598-1" width="100%" height="290" frameborder="0" scrolling="no" title="NPR embedded audio player"></iframe>
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
 SPEAKER: You're listening to Short Wave from NPR.
 
@@ -2053,6 +2060,8 @@ BRADFORD: Thank you for having me.
 
 KWONG: Check out the show. It's really good. You can find it all the places you typically get your podcasts. And also, if you haven't already, download the NPR app. My bosses really want you to do it, and you will honestly get great journalism from it. Thank you. This episode was produced by Rachel Carlson and edited by our showrunner Rebecca Ramirez. Tyler Jones checked the facts. Kwesi Lee was the audio engineer. I'm Emily Kwong. Thank you for listening to Short Wave from NPR.
 
+:::
+
 #### The DRC Ebola Outbreak Is Spreading At A Rapid Pace. Why?
 
 ![Health: The DRC Ebola Outbreak Is Spreading At A Rapid Pace. Why?](https://i.scdn.co/image/ab67656300005f1f38c4ce95a15f0b393934e602)
@@ -2063,7 +2072,7 @@ KWONG: Check out the show. It's really good. You can find it all the places you 
 
 **Series:** 1A
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/4Up6LGnlGwm3f23Fsb5MtV)
 
@@ -2082,7 +2091,7 @@ With over [2,500 deaths and more than 5,000 confirmed cases,](https://www.aljaze
 
 What do we know about why this outbreak is moving so quickly?
 
-::: {.callout-examples title="Guests"}
+::: {.callout-note title="Guests"}
 
 - infectious disease specialist and epidemiologist; editor-at-large for public health, KFF Health News
 - East Africa bureau chief, The New York Times
@@ -2095,8 +2104,11 @@ What do we know about why this outbreak is moving so quickly?
 
 <a href="https://the1a.org/segments/the-drc-ebola-outbreak-is-spreading-at-a-rapid-pace-why/"><button style="cursor: pointer;transition-duration: 0.4s;width:200px;color:white;background:#660066;font-size:18px;font-weight:800;padding:20px 40px;border-radius: 4px;box-shadow:0 8px 16px 0 rgba(0,0,0,0.6)">Visit Source</button></a>
 
->[!view-source]- View Here
-><iframe height=700 src=https://the1a.org/segments/the-drc-ebola-outbreak-is-spreading-at-a-rapid-pace-why/></iframe>
+::: {.callout-note collapse="true" title="View Here"}
+
+<iframe height=700 src=https://the1a.org/segments/the-drc-ebola-outbreak-is-spreading-at-a-rapid-pace-why/></iframe>
+
+:::
 
 #### The Latest On Bird Flu
 
@@ -2108,7 +2120,7 @@ What do we know about why this outbreak is moving so quickly?
 
 **Series:** Short Wave
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/2kUcnoam1pHpE80KOhPysA)
 
@@ -2128,7 +2140,7 @@ Bird flu, or avian influenza, is spreading among livestock and other mammals in 
 
 **Series:** Public Health On Call
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/4YEuObtIxHApZ32NwK1V0y)
 
@@ -2148,7 +2160,7 @@ About this episode:   Vaccines for the Zaire ebolavirus have been licensed sin
 
 **Series:** Better Off
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/24OkXjfenUqkVqpIf4xKYW)
 
@@ -2168,7 +2180,7 @@ When Aaron (Ari) Bernstein met his first pediatric patient infected with COVID-1
 
 **Series:** Better Off
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/2i7gH29fiXfQOKvAo7aDpp)
 
@@ -2188,7 +2200,7 @@ The technology that is helping us combat COVID-19 is also poised to help us tack
 
 **Series:** Public Health On Call
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/78QC0hgWHx6pTOvCY02SVb)
 
@@ -2208,7 +2220,7 @@ About this episode: A new vaccine shows 70% efficacy in preventing Lyme disease,
 
 **Series:** MinuteEarth
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/4WdGc9Ml5ZaMETo0Sgv2To)
 
@@ -2228,7 +2240,7 @@ To learn more about this topic, start your googling with these keywords:    Zoon
 
 **Series:** Short Wave
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/6zE2c5ve6avXZAmWDilyqO)
 
@@ -2248,7 +2260,7 @@ A few weeks ago, raw data gathered in Janaury 2020 from Huanan Seafood Wholesale
 
 **Series:** Short Wave
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/75rGqYq7dfOsu2wThTlmuA)
 
@@ -2257,3 +2269,5 @@ A few weeks ago, raw data gathered in Janaury 2020 from Huanan Seafood Wholesale
 The phenomenon of zoonotic spillover — of viruses jumping from animals to people —  is incredibly common. The question is: which one will start the next pandemic? NPR science desk correspondent Michaeleen Doucleff brings us her reporting on Influenza D, an emerging virus spreading among cows and other livestock in the United States. See pcm.adswizz.com for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.NPR Privacy Policy
 
 :::
+
+:::::

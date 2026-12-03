@@ -17,7 +17,7 @@ categories:
 
 **Series:** The Excerpt
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/1yl8QT0Cibhi22f1s4PQYx)
 

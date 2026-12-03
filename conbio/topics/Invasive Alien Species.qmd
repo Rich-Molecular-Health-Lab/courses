@@ -1,6 +1,5 @@
 ---
 title: "Invasive Alien Species"
-date: "2026-11-09T16:00:00"
 date-modified: "2026-08-29T11:15:01"
 profile:
   - "topic"
@@ -12,10 +11,6 @@ listing:
   template: "resources.ejs.md"
   contents: "Invasive Alien Species_resources.yaml"
 ---
-
-## Class Meetings
-
-**Dates:** 2026-11-09T16:00:00, 2026-11-11T16:00:00
 
 ## Assigned Background
 
@@ -33,7 +28,7 @@ listing:
 
 **Textbook:** Conservation biology for all *(see details below)*
 
-**Days Covered:** BIOL4120_W9D2, BIOL4120_W10D1, BIOL4120_W11D1, BIOL4120_W11D2, BIOL4120_W12D1
+**Days Covered:** BIOL4120_W9D2, BIOL4120_W10D1, BIOL4120_W11D1, BIOL4120_W11D2, BIOL4120_W12D1, BIOL4120_W12D2, BIOL4120_W15D1
 
 :::
 
@@ -56,6 +51,8 @@ listing:
 :::
 
 ## Optional Material (Dive Deeper)
+
+::::: {.panel-tabset}
 
 ### Readings
 
@@ -99,7 +96,7 @@ listing:
 
 **Textbook:** Conservation biology for all *(see details below)*
 
-**Days Covered:** BIOL4120_W9D2, BIOL4120_W10D1, BIOL4120_W11D1, BIOL4120_W11D2, BIOL4120_W12D1
+**Days Covered:** BIOL4120_W9D2, BIOL4120_W10D1, BIOL4120_W11D1, BIOL4120_W11D2, BIOL4120_W12D1, BIOL4120_W12D2, BIOL4120_W15D1
 
 :::
 
@@ -137,7 +134,7 @@ The story of Sargassum stretches from the Congo to the Amazon, from soybean farm
 
 Additional photographs and footage in this film were provided by Drake Lee-Patterson, Gary Marshall, Joseph Weekes, Driven Visual Media, Kerwin Noel,  Nick Hurley, Akeisha Clark, Sargassum Information Hub, NASA, Chuanmin Hu, Jeff Davis's team, Hazel Oxenford, Caroline Juang, Melvina Walsh, Morgan Lewis, Kerton Jobe, P McConney, Markel Gomez Letona and Nico Frohberg who were mistakenly missed off the film credits.
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
 **0:03** · VOICE OVER: The Great Atlantic Sargassum Belt is the largest seaweed bloom in the world, and it's expanding.
 
@@ -293,6 +290,8 @@ Additional photographs and footage in this film were provided by Drake Lee-Patte
 
 **10:15** · But I just think that things would move a lot faster if everyone could like work together.
 
+:::
+
 #### Giant Pythons Have Overrun Florida. Here’s Why
 
 **PBS Terra**, *08 08, 2023*
@@ -313,7 +312,7 @@ Human Footprint is a show that delves into the impact of humans on the planet. J
 PBS Member Stations rely on viewers like you. To support your local station, go to: http://to.pbs.org/DonateTerra
 *****
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
 **0:07** · Another monster gone!
 
@@ -703,6 +702,96 @@ PBS Member Stations rely on viewers like you. To support your local station, go 
 
 **13:23** · Check out the link in the description to watch a full episode and to find out more about the show.
 
+:::
+
+#### Greenback cutthroat trout are making a comeback in Colorado
+
+**Rocky Mountain PBS**, *2026-11-02*
+
+##### Video (00:03:47)
+
+<iframe width="560" height="315" src=https://www.youtube.com/embed/6yg1hVWPv3w title="Greenback cutthroat trout are making a comeback in Colorado" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+##### Description
+
+Like a boxer rising from the floor after repeated uppercuts to the chin, Colorado’s red-jawed state fish is mounting a comeback. 
+
+The fish — greenback cutthroat trout — occupy only half a percent of their native habitat. The species is so rare that most anglers today have never felt the tug of a greenback’s bite on their line, though not for a lack of trying.
+
+“To tell you the truth, I would like to catch one,” said Guy Turenne, a fisherman and volunteer for the Rocky Flycasters chapter of Trout Unlimited.
+
+Turenne and Phil Wright, another angler, have tried for years to catch the elusive greenback cutthroat trout at Zimmerman Lake northwest of Rocky Mountain National Park, where wildlife experts reintroduced the fish in 2014. 
+
+“I could never catch one at Zimmerman Lake,” Wright said. “I know lots of people who could not catch them at Zimmerman Lake … They were there, but I could just never get them to eat a fly.”
+
+With the Poudre Headwaters Project (PHP) underway, Colorado fishermen may soon get their wish. 
+
+The project, a shared effort led by a coalition of government agencies, will eradicate non-native trout from 37 miles of stream and 200 acres of lake in the headwaters of the Cache la Poudre River — the state’s only federally designated “wild and scenic river” — in Colorado’s northern mountains. Greenback cutthroat trout will then be reintroduced to the same waters, where the protected population will have the chance to grow in a large habitat.
+
+Produced by Lucas Boland
+
+Subscribe to our YouTube channel: https://bit.ly/3zeF6Ch
+
+
+
+Follow Rocky Mountain PBS on our other platforms, too.
+
+• Newsletter: https://www.rmpbs.org/newsletters 
+
+• Facebook: https://www.facebook.com/rmpbs
+
+• Instagram: https://www.instagram.com/rmpbs
+
+• LinkedIn: https://www.linkedin.com/company/rocky-mountain-pbs
+
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
+
+**0:02** · The Poudre Headwaters project is the cornerstone of our efforts to recover greenback cutthroat trout.
+
+**0:09** · It's our state fish. It's also threatened under the Endangered Species Act.
+
+**0:14** · Greenbacks occupy half of a percent of their native range.
+
+**0:19** · That is the result of stocking practices and harmful mining and pollution and and things from the late 1800s, early 1900s.
+
+**0:29** · This project is an effort to eradicate non-native trout from 37 mi of stream and 200 acres of lake so that we can then restore the native greenback cutthroat trout in those same waters.
+
+**0:43** · This project is taking place in the headwaters of the Cache la Poudre River.
+
+**0:49** · It's one of, if not, the largest project of its kind to be carried out in the west.
+
+**0:56** · The majority of that cover area is in Rocky Mountain National Park within our borders. However, we can't do this by ourselves at all. It's a huge undertaking.
+
+**1:08** · This project really highlights different government agencies working in partnership and doing so really effectively and efficiently. This project ultimately will have four to six phases. We're here implementing one phase of it. We have 80 people here today. They're here all week camping out late nights.
+
+**1:32** · There's always challenges when you're working above 10,000 ft. You have weather events that come in, afternoon rainstorm.
+
+**1:41** · They're here because they're passionate about native species conservation and their habitat.
+
+**1:46** · They're native, but not to this drainage.
+
+**1:48** · To efficiently and effectively eradicate non-native trout, we use an EPA certified pesticide called rotenone, uh, which is derived from, uh, plants in the legume family.
+
+**2:00** · Bottles go in the trash can.
+
+**2:02** · That very low concentrations, it's effective at lethally removing fish. Yet, mammals can drink the water, can feed on the the dead fish, and have no negative consequences.
+
+**2:15** · There's always that question of like, are there alternatives to this chemical?
+
+**2:21** · That's mechanical removal. That's using electrofishers. It takes decades, maybe of electrofishing to remove all of the fish out of an area. We can do this at a fraction of the price and effort.
+
+**2:38** · The passion I have, and I think Guy shares is is for native trout. You know, it it's I wouldn't want to see an African lion roaming through here uh hunting giraffes or something. That's kind of what brook trout are. In my mind, they're a non-native species. Greenback cutthroat trout have been shown not to be compatible with the existence of brook trout.
+
+**2:58** · So, that's why the project here is aimed at removing non-native brook trout and replacing it with native Colorado greenback cutthroat trout.
+
+**3:09** · To tell you the truth, I would like to catch one.
+
+**3:13** · It's definitely an incredible part of Colorado's shared natural heritage that we have this unique species that feels like it gets knocked down and just gets brought back from the dead again and again and again.
+
+**3:28** · These fish persisted on our North American landscape for tens of thousands, if not millions, of years, and yet it only took about 100 years of human settlement to almost wipe them off the face of the earth. These fish were here long before we were. They should be here long after we are.
+
+:::
+
 #### Pablo Escobar's 'Cocaine Hippos' Might Finally Need to Be Killed
 
 **VICE News**, *06 03, 2021*
@@ -733,7 +822,11 @@ More videos from the VICE network: https://www.fb.com/vicevideo
 
 
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
+
+
+
+:::
 
 #### The Florida River Becoming a Refuge for Manatees  WILD HOPE
 
@@ -761,7 +854,7 @@ Get our newsletter: http://eepurl.com/irGMng
 
 Share this with a friend!
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
 **0:01** · LISA: Crystal River was perfect for the manatees.
 
@@ -1025,6 +1118,128 @@ Share this with a friend!
 
 **15:31** · ♪ ♪ ♪
 
+:::
+
+#### What's Eating Invasive Mussels
+
+**Great Lakes Now**, *2026-08-03*
+
+##### Video (00:07:51)
+
+<iframe width="560" height="315" src=https://www.youtube.com/embed/Kus-_Mxs3c0 title="What's Eating Invasive Mussels" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+##### Description
+
+Zebra mussels and round goby invaded the Great Lakes decades ago. Since then, these non-native species have impacted the existing ecosystem. But now scientists are finding native species are benefiting in some ways from their presence.
+
+
+
+===========================================
+
+Website: https://greatlakesnow.org
+
+Facebook:  https://www.facebook.com/greatlakesnow
+
+X: https://www.x.com/greatlakesnow 
+
+Instagram: https://www.instagram.com/greatlakesnoworg
+
+Newsletter: https://www.greatlakesnow.org/great-lakes-now-newsletter/
+
+To learn more about supporting Detroit PBS and Great Lakes Now, visit https://www.detroitpbs.org/
+
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
+
+**Invasive species arrival**
+
+
+**0:02** · [Narrator] Three of the best known invasive species in the Great Lakes arrived from the same place. Zebra mussels, quagga mussels, and round gobies all came here from halfway across the world, carried in ballast water by ocean-going freighters.
+
+**0:17** · We kinda got a transplanted ecosystem from the Black and Caspian Seas. And actually around 1988, the first zebra mussels were picked up in the St. Clair River.
+
+**0:28** · [Narrator] Zebra mussels quickly multiplied and began causing problems by clogging intakes at water treatment plants and power plants. It was anybody's guess how the ecosystem would respond.
+
+**0:39** · [David] They come into a system, explode.
+
+**0:42** · And then you have all the different forces of predators, parasites, limiting food supplies, they all come to act on the population.
+
+**0:53** · [Narrator] But even before native species could adapt to the presence of zebra mussels, a new aquatic invader showed up and changed things again, the quagga mussel. Harvey Bootsma is a Professor and Associate Dean at the University of Wisconsin, Milwaukee School of Freshwater Sciences.
+
+**Controlling mussel spread**
+
+
+**1:10** · Initially, the zebra mussels really took off but they were confined to the edges of the lakes because they live on hard substrate. But a little bit later, the quagga mussel came in. And the quagga mussel can live in colder water and it can live on soft bottom, so it spread much more widely than the zebra mussels did. And it replaced the zebra mussels.
+
+**1:31** · [Narrator] Bootsma and a team of researchers have discovered something surprising about mussels in Lake Michigan.
+
+**1:38** · We wanted to see if there was any potential for controlling mussels at least at a small scale in Lake Michigan. So in 2016, with support from the National Park Service in the Great Lakes Restoration Initiative, we decided to start a mussel removal project.
+
+**1:58** · [Narrator] The research was done on a rocky reef in Good Harbor Bay between Leland, Michigan, and Sleeping Bear National Lakeshore. There, a team of volunteer divers spent weeks scraping mussels off of rocks.
+
+**2:12** · [Harvey] The number of volunteer divers working with us, spent several weeks that summer just going down diving and scraping the mussels off of rocks trying to create a significantly large area that was mussel free. And then after that, the objective was to monitor that to see what happened to that patch of rock.
+
+**2:31** · [Narrator] Surprisingly, four years later, there are still almost no mussels in the area. The research team suspected round gobies might be responsible.
+
+**Impact on the food web**
+
+
+**2:41** · [Harvey] We think what's happening is the mussel larva or what are called veligers, settle on surfaces where they grow into hard-shelled mussels. If mussels try to recolonize these rocks, the gobies are eating them before they can grow to any significant size.
+
+**2:58** · [Narrator] To test that hypothesis, the researchers put in devices called Hester Dendi Traps, which have spaces in them that are big enough for mussels but too small for gobies.
+
+**3:09** · And sure enough, we're seeing mussels in those traps now. So it does seem like the gobies are instrumental in keeping the mussels from recolonizing the rocks that we cleared some time ago.
+
+**3:21** · [Narrator] And taking the mussels away had other effects too.
+
+**3:24** · Where we remove the mussels, we've also seen a huge drop in other invertebrates because they just don't have anywhere to hide anymore. So arthropods are a big one. Another one is isopods. Fish love to eat them if they can get at them. There's actually more of them now than there used to be because the mussel beds provide lots of food for them and they provide hiding places for them.
+
+**3:47** · [Narrator] But once the mussel beds were gone, the fish could gobble up the invertebrates, while the gobies munched on small mussels.
+
+**3:54** · [Harvey] Ironically, an invasive species, the round goby, it may be helping to control another invasive species, the quagga mussel, by feeding on them.
+
+**Goby population explosion**
+
+
+**4:04** · [Narrator] Round gobies come from the same place as zebra mussels. And arrived in the Great Lakes around at the same time. Gobies can displace native fish partly because of their spawning habits.
+
+**4:15** · [David] One of their successes is that males guard the nest. As a result of that, they get a high fertility rate. And females can spawn I think every two weeks. And so, they start in May and they spawn all the way to September. Most fish, they spawn in the spring. If they get a bad spring, they lose the whole larval fish cohort for that particular time, but not round gobies.
+
+**4:38** · If they're spawning for four months, one of those times, they're gonna hit the perfect storm of good conditions for their survival, and produce a lot of larval round gobies. And then the second big reason is, quagga and zebra mussels and that's a tremendously huge food supply for them.
+
+**5:00** · [Narrator] For years, native species ignored the gobies but things have changed. Today, natives across the basin are adjusting to their presence in surprising ways, and round goby have become a daily special on the Great Lakes menu.
+
+**Adapting to the new normal**
+
+
+**5:14** · [David] Once they became abundant, fish walleyes, northern pike and smallmouth bass, smallmouth bass particularly really zeroed in on them. They're well-known for eating crayfish. Their diet's really full of crayfish and other benthic fish like darters. So the gobies were a natural for them. It took a while but they figured out how to catch 'em.
+
+**5:39** · [Narrator] Native species like sculpin hide from bass by freezing and blending in. So that's what the bass are used to. But gobies have a different way to avoid being eaten, and it took the bass by surprise.
+
+**5:51** · [David] Because they have this strange behavior that when you scare 'em, they just kinda shoot out in one direction or another. That's one of the interesting things, that there was definitely a learning curve for these predators in how to catch these round gobies, and they learned how to do it.
+
+**6:10** · [Narrator] And smallmouth bass aren't the only native predator to start feeding on gobies.
+
+**6:15** · The other one that has recently been found to eat a lot of round gobies are the lake trout. We've been seeing some really big changes in their diets as they're shifting from fish like mottled sculpins and the alewives to round gobies.
+
+**6:30** · Another interesting story is the Lake Erie water snake, which previously was endangered. And they've made a real comeback because they love to eat gobies as well. So those are really interesting questions as we're going forward.
+
+**6:44** · What's the new Lake Michigan going to look like?
+
+**6:47** · And are there fish that are able to actually take advantage of this new situation?
+
+**6:52** · [Narrator] The story of the mussel and goby invasion of the Great Lakes is still unfolding, but the impact has already been huge. The mussels have filtered the lakes, removing algae and absorbing industrial waste, making the waters clearer.
+
+**The evolving Great Lakes**
+
+
+**7:06** · [David] They're shifting back to more of the state they were before man interfered and changed everything. And so, we're certainly getting close to that state.
+
+**7:20** · [Narrator] What it all means for the lakes is still unknown.
+
+**7:24** · Lake Michigan is like a moving target right now. We're trying to understand it. But the way the lake works is changing while we're trying to understand how the lake works.
+
+:::
+
 #### Wild Horses America's Most Beloved Invasive Species
 
 **PBS Terra**, *10 22, 2020*
@@ -1051,14 +1266,14 @@ Hosted by Joe Hanson from It's Okay to be Smart, Overview uses incredible 4k dro
 PBS Member Stations rely on viewers like you. To support your local station, go to: http://to.pbs.org/DonateTerra
 *****
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
-###### The wild horses debate
+**The wild horses debate**
 
 
 **0:01** · [Narrator] Thank you to Target for supporting PBS. These are the wild horses of the Outer Banks. Locals call them Banker horses. They've managed to survive here for more than five centuries, but they're not technically supposed to be here. Some view these horses as symbols of the American spirit, others as a beloved landmark of the local community. But many view them as an invasive pest, and one that's damaging a fragile landscape.
 
-###### Survival on the coast
+**Survival on the coast**
 
 **0:33** · So what do we do when an invasive species becomes an Instagram star?
 
@@ -1068,11 +1283,11 @@ PBS Member Stations rely on viewers like you. To support your local station, go 
 
 **1:01** · Horses have a curious origin story. Fossils tell us their ancestors actually originated in North America around 30 million years ago and spread to other continents over the Bering land bridge. But then the ancestors of horses died out in North America. The modern day species only returned to the continent thousands of years later when European colonizers brought them back.
 
-###### Origins and ecology
+**Origins and ecology**
 
 **1:25** · Europeans also brought with them pigs, cattle, and rats, along with a host of dangerous germs, none of which were native to the continent. Over the past five centuries these species have wreaked havoc on the landscapes, ecosystems, and people that were already here. But the way we treat wild horses is very different from the way we treat wild pigs, for example. Okay, you are very cute, but you're also a scourge and a nuisance.
 
-###### Famous feral animals
+**Famous feral animals**
 
 **1:57** · Wild horses and wild pigs are both feral, meaning they were once domesticated animals that broke free to live in the wild. And they can both cause a lot of destruction to landscapes when there's too many of them. On the Outer Banks, wildlife officials shoot feral pigs from helicopters to control their numbers. In contrast, these horses all have names and are famous on Instagram.
 
@@ -1086,7 +1301,7 @@ PBS Member Stations rely on viewers like you. To support your local station, go 
 
 **2:46** · [Meg] You sorta have to stop and ask yourself at what point does a species become, maybe not native, but they're not invasive.
 
-###### Environmental impact
+**Environmental impact**
 
 
 **2:54** · [Narrator] Meg Puckett manages the Corolla herd, one of three large herds that roam the Outer Banks. It's her job to decide what happens to these horses. Horses pose a unique challenge on barrier islands. Barrier islands are the first line of defense against hurricanes, but they're increasingly threatened by sea level rise and human development. Some of these islands are only a mile wide, yet population growth around here is twice the national average.
@@ -1095,13 +1310,13 @@ PBS Member Stations rely on viewers like you. To support your local station, go 
 
 **3:48** · Too many horses can mean serious damage to the vegetation, and that makes the island more vulnerable to erosion and storms. There's a cautionary tale out West, where a different population of problematic ponies, the beloved wild mustangs, have gotten so numerous that they're gobbling up resources from other species, and costing the federal government more than $80 million to manage every year. Here in the islands, the herds are smaller, but there's another problem. More horses attract more tourists.
 
-###### The human-horse conflict
+**The human-horse conflict**
 
 **4:20** · And humans really want to get close to them. It's illegal to approach a wild horse because if a horse feels threatened, well, I don't know if you've ever seen a horse kick, but it's not a fun time. You could get seriously hurt. And humans put the horses in danger too. Almost every summer, a wild horse is either hit by a car, or fed something that makes them seriously ill.
 
 **4:45** · [Meg] I got sent a tech TikTok video yesterday of a girl sitting crouched down in front of a horse with her hands around his head. I really doubt that she meant anything bad by it. I don't think, you know, she didn't realize that she was being harmful, but she was.
 
-###### Managing the herd
+**Managing the herd**
 
 
 **5:00** · [Narrator] Social media has fueled the public's fascination with wild animals, not just here, but around the world. On one hand, it raises awareness of potentially threatened or endangered species, but it also creates pressure to exploit or sometimes even remove animals from their habitat to serve as props for selfies. This desire to be close to wild animals has led to injury and death for some of these very horses. Meg's challenge is to manage both horses and people.
@@ -1112,7 +1327,7 @@ PBS Member Stations rely on viewers like you. To support your local station, go 
 
 **6:07** · [Meg] We're seeing so many more people visit the north beaches that have never been here before. And so they don't know the history, they don't really know the rules, and the reasons why we have those rules, and why they're so important. So our education and public outreach efforts have really been stepped up the past couple years.
 
-###### Future sustainability
+**Future sustainability**
 
 
 **6:25** · [Narrator] Unlike feral pigs or rats, humans have decided it's worth the effort to keep these sort of wild horses around. The solution is essentially to keep them from being too wild.
@@ -1126,3 +1341,165 @@ PBS Member Stations rely on viewers like you. To support your local station, go 
 **7:36** · PBS is asking you to share your stories, experiences, and ideas on your life in America today. PBS American Portrait is a nationwide storytelling project, a chance to be seen, heard, and give a glimpse into your own life. Everyone has a story. Share yours at pbs.org/americanportrait. [dynamic music] Hey guys, thanks so much for watching this episode of "Overview". We'd love to know what you thought, so leave us a comment down below.
 
 **8:05** · And if there's something cool in your backyard that we should come film with drones, well, let us know in a comment too. All right, see ya next time.
+
+:::
+
+#### Your Cat’s Secret Life (as a Deadly Predator) 🐈
+
+**PBS Terra**, *2023-08-31*
+
+##### Video (00:10:48)
+
+<iframe width="560" height="315" src=https://www.youtube.com/embed/S0N1BKZS0Rc title="Your Cat’s Secret Life (as a Deadly Predator) 🐈" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+##### Description
+
+Watch the full first episode of Human Footprint here: https://youtu.be/m36E3n7y3mY
+
+Cats have been winning the hearts of humans since ancient times – millions around the world are living proof! But our adorable companions are also extremely efficient hunters, with the ability to devastate ecosystems and decimate wild prey populations. Get the full scoop when Shane Campbell-Staton meets the scientists behind the world’s largest animal tracking study that is hoping to curb this problem - and meet a few charming felines along the way in this episode of Human Footprint.
+
+Human Footprint is a show that delves into the impact of humans on the planet. Join Shane as he travels from farms to restaurants, from high-tech labs to street markets, and from forests to cities to uncover the consequences of our unique history. Are you ready to explore our past, present, and future as a species?
+
+*****
+PBS Member Stations rely on viewers like you. To support your local station, go to: http://to.pbs.org/DonateTerra
+*****
+
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
+
+**Intro**
+
+**0:00** · I am NOT a cat person, but I gotta say, cats are kinda crushing it out there. All over the world, cat populations continue to grow while most wild predators are in steep decline.
+
+**0:12** · Apart from dogs, cats are the most abundant predatory mammals the world has ever seen. There are between 600 million and a BILLION domestic cats in the world.
+
+**0:23** · But here’s the thing: we actually have no idea what cats are doing when we are not around.
+
+**0:29** · Which is a pretty typical cat thing, right? So I met up with some scientists conducting not only the biggest study of cat movement in the world, but the largest tracking study of any species - to find out what exactly cats are doing out there.
+
+**0:44** · I’m Shane Campbell-Staton, and this is Human Footprint.
+
+**The Science of Cats**
+
+**0:57** · You actually own cats. I– We have four cats here in the house.
+
+**1:01** · I'm not sure own is the proper verb. Okay, hahaha.
+
+**1:03** · But they live here. And they run the show, put it that way.
+
+**1:11** · In the biology world, Jonathan is a legend for his research on lizards.
+
+**1:16** · But outside the lab, cats are his passion. I’ve always been into cats, but it never occurred to me to do anything professionally with them, because they’re just cats!
+
+**1:27** · But he just couldn’t help himself. And now, he’s written a whole book on the science of cats.
+
+**1:34** · So how do we get from the truly wild cat to these guys that are running around your house?
+
+**1:41** · The idea is this: that when humans adopted an agricultural lifestyle, we started raising crops and storing them; and that of course attracted rodents, and this was in the native range of the African Wild Cat. These wild cats started hanging around human settlements. The less afraid of us they were, the better they did. Over time, cats evolved to be friendlier, or at least more tolerant of human company.
+
+**2:09** · We started appreciating them too, and soon, we were bringing them with us around the world.
+
+**2:17** · Let me see one of these cats. All right. I'll go get one right here.
+
+**2:19** · He's in his little basket over here. It's showtime, Nelson.
+
+**2:26** · This is Nelson. He's the one on your mug.
+
+**2:31** · Let me see what all this noise is about. Now if I look uncomfortable here, it’s because I'm very allergic to cats. A key phase in domestication, in general, is when humans take over the breeding process. Cats became semi-domestic simply by hanging around and catching mice. It’s only for the last few hundred years that we've controlled who mated with whom, producing dozens of distinct breeds…like the American Burmese in my lap.
+
+**3:01** · Here you go Nelson, I’ll put you back in your basket.
+
+**3:04** · I know I'm going to pay for that later. So you mentioned that a couple of your cats are inside/outside cats. When they're out cruising, do you have any idea what they're doing out there? Well, mostly no.
+
+**3:15** · He says, "None of your business is what I'm doing out there."
+
+**Tracking Cats**
+
+**3:22** · Cats would be appalled to know that researchers are working hard to uncover their secret lives outdoors. Roland Kays knows more about animal tracking than almost anyone on the planet. What he gets up to in his own time… that’s his business.
+
+**3:54** · Hey, welcome. Hey, how's it going?
+
+**3:56** · Thank the good Lord for antihistamines. ‘Cause this was not in my contract.
+
+**4:01** · Is this not the perfect place to talk about cats?
+
+**4:04** · There's definitely a lot of cats in here. It's a cat coffee shop. And if you want to, you can walk out of here with your very own cat. Okay. I… will pass, but I appreciate the sentiment. You know you’ve got too many cats when you start giving them away for free. When cats go out, cats hunt, right? I mean this is why we domesticated them in the first place.
+
+**4:23** · One cat catching a few things isn't a big deal, it's when you magnify that by 600 million, then all of a sudden, maybe it is a big deal… The problem is, scientists know next to nothing about what cats do in the wild, or what their impact might be. Roland’s answer? Track cats the way we track wild predators – by fitting them with GPS-enabled collars.
+
+**4:52** · Several of those cats were right here in Raleigh, including a cat named Kraken.
+
+**4:57** · Hello. Hey, how are you?
+
+**4:59** · Good, how are you? Come on in.
+
+**5:02** · So she came to us as a stray in the summer, before we decided to … bring her inside.
+
+**5:06** · Is it like a mystery to you what her life is like out there?
+
+**5:10** · Oh, yeah. Absolutely. I found out about Mohammed's study, and so we signed her up.
+
+**5:15** · So this is the tracker that we are using on the cats. What we have here is the microchip that has both the accelerometer and the GPS. The accelerometer measures the cat's movement - left-right, forward-reverse. And the GPS tells us where the cat is.
+
+**5:34** · We save the data on the collar, then we retrieve it from the animal. Then connect it to a computer to download the saved data here. So a cat has to bring you the data back?
+
+**5:47** · Yeah. With this study, what will we know about the lives of these cats that we didn't know before?
+
+**5:55** · Well, one of the things that we're hoping the more detailed data will show us is, where exactly they're going and what habitats they're using, how often they're crossing streets, for example.
+
+**6:06** · And if they're going into the natural areas where they might on one hand encounter a coyote or something scary, but also could potentially be hunting native species that would be more concerned about out in a more natural area than compared to the more neighborhood urban area.
+
+**6:22** · So understanding exactly where the cats go and also what their behavior is.
+
+**6:26** · Cool. So should we release the Kraken? I'm so glad I got to say that.
+
+**Impact of Cats**
+
+**6:46** · I think this is Kraken right here… It went down here to this house, and then it came back, and you can see one trek way over there. That was a bit of a surprise.
+
+**6:54** · Roland’s study isn’t just the biggest study of cat movement in the world - it's the largest tracking study of any species. Roland sent GPS collars to collaborators all over the world.
+
+**7:05** · So this is just a map of the earth, and I've got pink dots anywhere that we were tracking cats. So, we've got Allie, Aley, Amber Rose, Amelia, just A to Z probably we've got all kinds of different ones.
+
+**7:18** · It turns out, most cats don’t stray too far from home.
+
+**7:22** · Our average across all 900 cats was 3.5 hectares.
+
+**7:26** · That’s about six or seven football fields. The next thing we had to figure out is, how do we put that into perspective? Roland compared data from domestic cats to their closest wild relatives. What we found was that the domestic cats have a four to ten times more ecological impact on their prey than do wild species, but that's going to be concentrated within basically 100 meters of someone's house.
+
+**7:51** · One of their biggest footprints can be seen on migrating bird populations.
+
+**7:55** · There are some estimates in the United States that cats kill sort of one to three billion birds a year. Billion.
+
+**8:03** · Yes. But it’s even more small mammals. It’s like 7-10 billion small mammals.
+
+**8:07** · And the impacts of cats in places like Australia, New Zealand, and oceanic islands have been devastating. There are examples of animals that have been completely hunted to extinction by cats. Some biologists consider them the worst invasive species alive. But Roland’s got a plan to curb the impact of these cuddly killers. It could start by adding an accelerometer to our cats’ collars. The accelerometer basically measures the orientation and the movement of the collar in three dimensions.
+
+**8:38** · So now, here's the three axes, X, Y, and Z axis, and you can see they're very flat. That means the animal's resting. So here, you can see, see how rhythmic this is.
+
+**8:47** · Choo-choo-choo-choo-choo-choo-choo-choo-choo. So that's a walking or running cat.
+
+**8:50** · If the accelerometer can recognize a walking or running cat, what else can it tell us?
+
+**8:55** · And so what our goal is, is to get artificial intelligence algorithms on the collar recognizing, this cat's about to hunt. One of the amazing things, so birds have alarm calls, and they listen to each other. So they know, like a chickadee knows the alarm call of the titmouse. So we could have basically a bird alarm call go off on the cat's collars and all the birds would be alerted, "Look out, predator here."
+
+**9:21** · It seems an ingenious solution, but the flip side is that also, cats learn.
+
+**9:28** · Is it possible that cats will just learn to hunt a different way?
+
+**9:31** · I'd say it's highly possible that I would be outsmarted by a cat, yes.
+
+**9:38** · Because cats learn. If you give a cat a bell, it learns how to walk without triggering the bell. And so, it’s possible that it could figure out that when it does a certain thing, there’s this noise that comes from its collar.
+
+**9:51** · I don’t know. We'll have to wait and see. But I guess the difference is that the bell doesn't have the ability to adapt to the cat. Exactly. Exactly.
+
+**9:58** · But an AI potentially has the ability to adapt and learn along with the cat.
+
+**10:04** · Yup, yeah. That's brilliant. That’s really cool.
+
+**10:10** · We’ve made a pact with cats. Even as they deplete the natural world around us, they seem to enrich another part of our lives. Sure, their modern existence can be pretty bizarre, and damn do they make my eyes itch… But compared to their wild relatives, one thing’s for sure: cats are evolutionary winners. If you want more Human Footprint, you can tune in to the full length series on the PBS App or on your local PBS station.
+
+**10:39** · Check out the link in the description to watch a full episode and to find out more about the show.
+
+:::
+
+:::::

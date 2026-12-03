@@ -14,6 +14,8 @@ listing:
 
 ## Optional Material (Dive Deeper)
 
+::::: {.panel-tabset}
+
 ### Podcasts
 
 #### An Expert Vegetable Breeder On Innovating Crops For The Future
@@ -26,7 +28,7 @@ listing:
 
 **Series:** Science Friday
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/396ZL4TkV6YWWwFcpc0X8r)
 
@@ -46,7 +48,7 @@ It’s become clear to farmers and home gardeners alike that climate change is a
 
 **Series:** Gastropod
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/2BcL2DPcmYXF885UA95eC2)
 
@@ -68,7 +70,7 @@ Move over, beef: there’s a new burger in town. Plant-based meats are sizzling 
 
 **Series:** Gastropod
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/3F0eADjetCdFyx0j87toeU)
 
@@ -88,7 +90,7 @@ For a few weeks in 1987, trash was temporarily headline news: a barge filled wit
 
 **Series:** Veritasium
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/1x1BbOUAJGK7QxxltLyw6X)
 
@@ -108,7 +110,7 @@ This is the history of Monsanto’s herbicides…▀▀▀You'll find our full b
 
 **Series:** Gastropod
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/52TfOnwPmdlGv1aocs0zsV)
 
@@ -128,7 +130,7 @@ For most of us, when we sit on the porcelain throne to drop the deuce, priority 
 
 **Series:** Humans in Public Health
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/3tyf25x764LPstSdko1fSb)
 
@@ -148,7 +150,7 @@ In this episode, we sit down with Professor Meredith Niles to explore how climat
 
 **Series:** Science Friday
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/0OVGW9cAhw6Ucw9qdoOqLN)
 
@@ -159,7 +161,7 @@ Climate change is having a profound effect on agriculture. Farmers over the past
 :::
 
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
 IRA FLATOW: This is Science Friday. I’m Ira Flatow. Climate change is having a profound effect on agriculture. Farmers are facing intensifying drought and heat stress on crops, leading many to wonder what will agriculture look like 50 years from now.
 
@@ -391,6 +393,8 @@ PATRICK SCHNABEL: Thank you.
 
 *Copyright © 2024 Science Friday Initiative. All rights reserved. Science Friday transcripts are produced on a tight deadline by 3Play Media. Fidelity to the original aired/published audio or video file might vary, and text might be updated or amended in the future. For the authoritative record of Science Friday’s programming, please visit the original aired/published recording. For terms of use and more information, visit our policies pages at* [***http://www.sciencefriday.com/about/policies/***](https://www.sciencefriday.com/about/policies/)
 
+:::
+
 ##### Meet the Producers and Host
 
 ###### About Dee Peterschmidt
@@ -411,7 +415,7 @@ Ira Flatow is the founder and host of Science Friday*.* His green thumb has revi
 
 **Series:** Science Friday
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/57pJiLQmXOQB3ZBqG99GDi)
 
@@ -431,7 +435,7 @@ Last year, almost half of the honeybee colonies in the U.S. died, making it the 
 
 **Series:** Gastropod
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/60Ee7eB8owB4xjaWC7pMvf)
 
@@ -451,7 +455,7 @@ A chemical that kills the plants you don’t want—weeds—and keeps the plants
 
 **Series:** Short Wave
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/3WPVimeIQd7Oh8CWqoqYj5)
 
@@ -471,7 +475,7 @@ In Senegal, rice farmers are trying to kill three birds with one stone – er, f
 
 **Series:** Gastropod
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/7DzONV2oDbp9S4NbzjAAsp)
 
@@ -491,7 +495,7 @@ Your pantry's sweetest ingredient has an extremely bitter history. The sap-produ
 
 **Series:** Gastropod
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/0m9sv5UynG1iQcvNXR3Ut7)
 
@@ -511,7 +515,7 @@ Here’s a little riddle for you: What’s all around you, but can’t be seen, 
 
 **Series:** TED Radio Hour
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/60Q77NnwBNNLC3F6r9bCCM)
 
@@ -531,7 +535,7 @@ From the farm, to the lab, to our tables, what we eat and how it's grown is chan
 
 **Series:** Gastropod
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/0N5e0iYYjljEDWnT4CLY0r)
 
@@ -540,3 +544,5 @@ From the farm, to the lab, to our tables, what we eat and how it's grown is chan
 It's not your imagination, food allergies are really on the rise. One recent study found that severe allergic reactions to food have increased by more than 300 percent over the past decade. And they don't just affect Americans or kids—they're on the rise in adults around the world. Even pets are getting food allergies. So what's going on? Why would your body decide that food—something that's actually essential to keeping you alive—needs to be attacked like a dangerous invader? And why would we evolve a defense mechanism that can end up killing us? This episode, we've got the history and the latest scientist on food allergies: what they are, what causes them, how they're different from food intolerance and sensitivity, and what we can do about them. Join us on a wild journey from ancient Pharoahs to the future of medicine, via jellyfish, Calvin Coolidge, and "rose fever," as we figure this all out. Learn more about your ad choices. Visit podcastchoices.com/adchoices
 
 :::
+
+:::::

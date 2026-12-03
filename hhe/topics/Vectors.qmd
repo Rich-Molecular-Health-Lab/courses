@@ -1,6 +1,6 @@
 ---
 title: "Vectors"
-date: "2026-12-01T16:00:00"
+date: "2026-12-03T16:00:00"
 date-modified: "2026-08-29T11:15:01"
 profile:
   - "topic"
@@ -15,7 +15,7 @@ listing:
 
 ## Class Meetings
 
-**Dates:** 2026-12-01T16:00:00, 2026-12-03T16:00:00
+**Dates:** 2026-12-03T16:00:00
 
 ## Assigned Background
 
@@ -29,7 +29,7 @@ listing:
 
 **Series:** Today, Explained
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/4vRcV7xGs5aSMJWLKxJrUL)
 
@@ -39,7 +39,7 @@ Ticks are exponentially expanding their territory, using us for their next blood
 
 :::
 
-#### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
 **SEAN RAMESWARAM (host): Every summer we accept that we’re gonna get bit by mosquitoes. 
 
@@ -487,6 +487,8 @@ SEAN: Thanks, Jonathan! And thanks Meg! And thanks Danielle Hewitt, for producin
 
 Be careful out there, friends!**
 
+:::
+
 ### Ticks are a growing problem, no matter where you live
 
 ![Ticks are a growing problem, no matter where you live](https://i.scdn.co/image/ab67656300005f1fd6dfd33952fcc32f38efadc1)
@@ -497,7 +499,7 @@ Be careful out there, friends!**
 
 **Series:** Short Wave
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/5m5WghWyi9qJIZcvJej9cs)
 
@@ -517,7 +519,7 @@ In the grand scheme of things, Lyme disease is a fairly new scientific discovery
 
 **Series:** Short Wave
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/4pXSr8F6Z539jrtjxdMGy3)
 
@@ -530,7 +532,7 @@ The most ferocious predator for us humans is actually quite small: the mosquito.
 
 <iframe src="https://www.npr.org/player/embed/nx-s1-5806598/nx-s1-mx-5806598-1" width="100%" height="290" frameborder="0" scrolling="no" title="NPR embedded audio player"></iframe>
 
-#### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
 SPEAKER: You're listening to Short Wave from NPR.
 
@@ -690,6 +692,8 @@ BRADFORD: Thank you for having me.
 
 KWONG: Check out the show. It's really good. You can find it all the places you typically get your podcasts. And also, if you haven't already, download the NPR app. My bosses really want you to do it, and you will honestly get great journalism from it. Thank you. This episode was produced by Rachel Carlson and edited by our showrunner Rebecca Ramirez. Tyler Jones checked the facts. Kwesi Lee was the audio engineer. I'm Emily Kwong. Thank you for listening to Short Wave from NPR.
 
+:::
+
 ### A New Test for Lyme Disease, Developed by High Schoolers
 
 ![A New Test for Lyme Disease, Developed by High Schoolers](https://i.scdn.co/image/ab67656300005f1fc1c64c85fdbadf1d805af5c4)
@@ -700,7 +704,7 @@ KWONG: Check out the show. It's really good. You can find it all the places you 
 
 **Series:** Public Health On Call
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/5N8msWH12wFtnygV2LaKah)
 
@@ -714,6 +718,8 @@ About this episode:   A group of students from suburban Atlanta has developed 
 
 ## Optional Material (Dive Deeper)
 
+::::: {.panel-tabset}
+
 ### Podcasts
 
 #### A new approach to fighting malaria
@@ -726,7 +732,7 @@ About this episode:   A group of students from suburban Atlanta has developed 
 
 **Series:** Better Off
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/3jHcEROSL3r8U1MtHJSwzc)
 
@@ -746,7 +752,7 @@ Each year, more than 200 million people around the world are infected with malar
 
 **Series:** Public Health On Call
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/5N8msWH12wFtnygV2LaKah)
 
@@ -770,7 +776,7 @@ About this episode:   A group of students from suburban Atlanta has developed 
 
 **Series:** Ologies with Alie Ward
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/2BLaAYJ1noUkrnLPtuOotq)
 
@@ -790,7 +796,7 @@ It’s 2-for-1! Ticks AND Lyme: together in one helpful, disgusting, gossipy, em
 
 **Series:** Public Health On Call
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/1rN5vT4MBt9QsCbVRQsEPP)
 
@@ -810,7 +816,7 @@ About this episode:   West Nile virus is the most common mosquito-borne illnes
 
 **Series:** Short Wave
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/0HHswbjb0s0vA4fc4Xv2bi)
 
@@ -830,7 +836,7 @@ This week, New York City crowned Kathleen Corradi its first rat czar. The new po
 
 **Series:** Big Picture Science
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/7r8BwkebbqH5UV2T4N8LFC)
 
@@ -852,7 +858,7 @@ The powerful gene editing tool CRISPR is already being tested on animal and plan
 
 **Series:** Ologies with Alie Ward
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/35RVV3c2ybXMK63ylbuSyS)
 
@@ -872,7 +878,7 @@ Lyme Disease! Powassan virus! That Lonestar tick meat allergy! Paralysis ticks! 
 
 **Series:** Short Wave
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/7EP3BRxM78QjbVaIcY3vwk)
 
@@ -892,7 +898,7 @@ Mosquitoes are the deadliest animal on the planet, and some of them may be on th
 
 **Series:** Short Wave
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/6UQsPw4kXHEI2voes766kh)
 
@@ -912,7 +918,7 @@ On May 2, the World Health Organization got an alarming report: People aboard a 
 
 **Series:** Are We Doomed?
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/6dAAP04Bekkn7sLeTUdc0u)
 
@@ -932,7 +938,7 @@ Mosquitoes are little jerks. They suck your blood to make more mosquitoes, sprea
 
 **Series:** Science Friday
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/57pJiLQmXOQB3ZBqG99GDi)
 
@@ -952,7 +958,7 @@ Last year, almost half of the honeybee colonies in the U.S. died, making it the 
 
 **Series:** This Podcast Will Kill You
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/2gMpVAg7vdjJ2Y9a8xaZ5F)
 
@@ -972,7 +978,7 @@ Though discovered relatively recently, Oropouche virus has been making headlines
 
 **Series:** Today, Explained
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/4vRcV7xGs5aSMJWLKxJrUL)
 
@@ -982,7 +988,7 @@ Ticks are exponentially expanding their territory, using us for their next blood
 
 :::
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
 **SEAN RAMESWARAM (host): Every summer we accept that we’re gonna get bit by mosquitoes. 
 
@@ -1430,6 +1436,8 @@ SEAN: Thanks, Jonathan! And thanks Meg! And thanks Danielle Hewitt, for producin
 
 Be careful out there, friends!**
 
+:::
+
 #### Parasitic Bugs Are Making Combacks Across The Country
 
 ![Science: Parasitic Bugs Are Making Combacks Across The Country](https://i.scdn.co/image/ab67656300005f1fc26403737b5cdf5fba559b7c)
@@ -1440,7 +1448,7 @@ Be careful out there, friends!**
 
 **Series:** 1A
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/0t1KduppfOB2QGqCV6gT5s)
 
@@ -1460,7 +1468,7 @@ In 1966, the United States declared victory over a destructive flesh-eating para
 
 **Series:** Radiolab
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/3k70ez6iqTMJLZ5Of0qX7g)
 
@@ -1480,7 +1488,7 @@ Tuck your napkin under your chin.  We’re about to serve up a tale of love, lo
 
 **Series:** This Podcast Will Kill You
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/40Oqk2CCeakS4MRJXxYxcY)
 
@@ -1500,7 +1508,7 @@ Hemorrhagic virus? Check. Deadly disease? Check. Mosquito-borne? Check. Affected
 
 **Series:** Short Wave
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/4pXSr8F6Z539jrtjxdMGy3)
 
@@ -1513,7 +1521,7 @@ The most ferocious predator for us humans is actually quite small: the mosquito.
 
 <iframe src="https://www.npr.org/player/embed/nx-s1-5806598/nx-s1-mx-5806598-1" width="100%" height="290" frameborder="0" scrolling="no" title="NPR embedded audio player"></iframe>
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
 SPEAKER: You're listening to Short Wave from NPR.
 
@@ -1673,6 +1681,8 @@ BRADFORD: Thank you for having me.
 
 KWONG: Check out the show. It's really good. You can find it all the places you typically get your podcasts. And also, if you haven't already, download the NPR app. My bosses really want you to do it, and you will honestly get great journalism from it. Thank you. This episode was produced by Rachel Carlson and edited by our showrunner Rebecca Ramirez. Tyler Jones checked the facts. Kwesi Lee was the audio engineer. I'm Emily Kwong. Thank you for listening to Short Wave from NPR.
 
+:::
+
 #### Ticks are a growing problem, no matter where you live
 
 ![Ticks are a growing problem, no matter where you live](https://i.scdn.co/image/ab67656300005f1fd6dfd33952fcc32f38efadc1)
@@ -1683,7 +1693,7 @@ KWONG: Check out the show. It's really good. You can find it all the places you 
 
 **Series:** Short Wave
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/5m5WghWyi9qJIZcvJej9cs)
 
@@ -1703,7 +1713,7 @@ In the grand scheme of things, Lyme disease is a fairly new scientific discovery
 
 **Series:** Public Health On Call
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/78QC0hgWHx6pTOvCY02SVb)
 
@@ -1727,7 +1737,7 @@ About this episode: A new vaccine shows 70% efficacy in preventing Lyme disease,
 
 The piles of nuts first began appearing outside a Lincoln Park home a few years ago, attracting a swarm of squirrels. Since then, workers carrying matching shoulder bags have been spotted dumping piles of nuts a few blocks away in the park, and no one can figure out why. WGN's Ben Bradley has the full story.
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
 **0:07** · MICAH MATERRE: WGN INVESTIGATES SOMETHING IS HAPPENING IN LINCOLN PARK. RESIDENTS REACH OUT TO INVESTIGATIVE REPORTER BEN BRADLEY FOR HELP AFTER CITY FINDS FAILED TO SOLVE A SQUIRRELLY SITUATION.
 
@@ -1775,6 +1785,8 @@ The piles of nuts first began appearing outside a Lincoln Park home a few years 
 
 **4:10** · THEY'D LAUGH IF IT WEREN'T FOR ALL THE RATS AND DAMAGE IN THE PARK AFTER THE CITY ISSUED A FINAL WARNING LATE LAST MONTH, WE DID SEE A WORKER'S SWEEPING UP OUTSIDE THE PA RK THE HOU
 
+:::
+
 #### Chicago trials rat birth control in Lincoln Park alleys to curb rat population
 
 **WGN News**, *09 09, 2026*
@@ -1789,7 +1801,7 @@ Chicago has spent decades trying to get rid of rats.
 
 Traps, poison, you name it. None of it has changed our title as the rattiest city in America, but in the alleys of Lincoln Park, a new experiment is asking a very different question: What is, instead of trying to kill the rats, we get them to stop making more?
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
 **0:05** · TRAFFIC UPDATE TO CHICAGO HAS SPENT DECADES TRYING TO GET RID OF RATS. THEY'VE USED WRAPS POISON. YOU NAME IT.
 
@@ -1820,6 +1832,8 @@ Traps, poison, you name it. None of it has changed our title as the rattiest cit
 **3:28** · THE REAL TEST FOR THE BIRTH CONTROL PROJECT COMES THIS SPRING WHEN RENT NUMBERS BEGAN CLIMBING AGAIN BECAUSE AFTER DECADES OF TRYING TO MAKE THREATS DISAPPEAR, THIS EXPERIMENT IS TRYING SOMETHING DECIDEDLY LESS DRAMATIC. IF YOU ARE RATS IN THE FIRST PLACE.
 
 **3:48** · AND RESEARCHERS WILL BE COMPARING THE FIVE-BLOCK AREA WITH THE CONTROL AREA WHERE CONTRACEPTIVE IS NOT BEING USED. THE LONG GAME IS NOT JUST THESE LOWER NUMBERS, BUT HERE WE GO FAR LESS
+
+:::
 
 #### City Hall's plans to put out new trash bins may impact street parking
 
@@ -1864,7 +1878,7 @@ About WABC-TV: https://abc7ny.com/about/
 
 
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
 **0:06** · BEANS WILL SOON BE HITTING THE STREETS OF NEW YORK CITY AS PART OF THE ADMINISTRATION'S PUSH TO KEEP BAGS OF TRASH OFF THE SIDEWALKS.
 
@@ -1885,6 +1899,8 @@ About WABC-TV: https://abc7ny.com/about/
 **2:19** · NOW LET'S ■TAKE A LOOK AT WHERE THESE EMPIRE BINS WILL BE DISTRIBUTED. FIRST, THEY'RE GOING TO BE THREE NEIGHBORHOODS IN BROOKLYN. YOU SEE HERE, THE SIX NEIGHBORHOODS IN THE BRONX.
 
 **2:29** · THERE ARE FIVE NEIGHBORHOODS IN MANHATTAN, THREE IN QUEENS AND THE NORTH SHORE OF STATEN ISLAND. NOW, AGAIN, THIS APPLIES TO LOW DENSITY APARTMENT BUILDINGS WITH 30 OR MORE UNITS AND MAY IMPACT SOME APARTMENT BUILDINGS WITH 10 TO 30 UNITS. BUT THE PLAN, THE GOAL HERE IS TO KICK THIS TRASH BAGS OFF THE CURB AND ALL RESIDENTIAL BUILDINGS BY 2031.
+
+:::
 
 #### Inside NYC's hidden RV communities
 
@@ -1918,9 +1934,9 @@ The News Movement’s Dan Ming drove around the five boroughs, knocking on motor
 
 7:09 - Accessing affordable housing
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
-###### Who is living in RVs in NYC?
+**Who is living in RVs in NYC?**
 
 **0:00** · Three people live in here? Yes.
 
@@ -1942,7 +1958,7 @@ The News Movement’s Dan Ming drove around the five boroughs, knocking on motor
 
 **0:36** · A lot of people did want to talk to me about their lives, and some even agreed to go on camera.
 
-###### NYC’s housing & homelessness crisis
+**NYC’s housing & homelessness crisis**
 
 **0:42** · Hey, Nate.
 
@@ -1976,7 +1992,7 @@ The News Movement’s Dan Ming drove around the five boroughs, knocking on motor
 
 **1:46** · The challenge is finding a place where you could have your RV and not have to worry about law enforcement coming at you, but I see that being by interstates and being around where tractor trailer drivers usually park to rest, you have no problems.
 
-###### Legal risks of living in RVs
+**Legal risks of living in RVs**
 
 **2:02** · RV living in New York City comes with risks though.
 
@@ -2000,7 +2016,7 @@ The News Movement’s Dan Ming drove around the five boroughs, knocking on motor
 
 **2:47** · And New York's working class— rideshare drivers, delivery workers and mechanics— who keep the city running are finding themselves increasingly priced out.
 
-###### Rent-free living for NYC’s working class
+**Rent-free living for NYC’s working class**
 
 **2:57** · For some, RVs offer an alternative to street homelessness or the city's overburdened shelter system.
 
@@ -2010,10 +2026,10 @@ The News Movement’s Dan Ming drove around the five boroughs, knocking on motor
 
 **3:37** · The city tells you you're homeless?
 
-###### An alternative to unaffordable rent
+**An alternative to unaffordable rent**
 
 
-###### NYC’s homeless shelters vs. RVs
+**NYC’s homeless shelters vs. RVs**
 
 **4:29** · Most of the people I met live full time in their mobile homes, but others, like Nate, go between their RVs and homeless shelters in the city.
 
@@ -2033,7 +2049,7 @@ The News Movement’s Dan Ming drove around the five boroughs, knocking on motor
 
 **5:07** · And then hopefully, you know, with the shelter system and getting through with that, we’ll have somewhere that we can really call home.
 
-###### Why asylum seekers are living in RVs
+**Why asylum seekers are living in RVs**
 
 **5:17** · One thing that struck me while driving around and meeting people in RVs, is how many of them are asylum seekers from Venezuela.
 
@@ -2063,7 +2079,7 @@ The News Movement’s Dan Ming drove around the five boroughs, knocking on motor
 
 **6:44** · As an asylum seeker, do you feel safer in New York than you would in another part of the country?
 
-###### Accessing affordable housing
+**Accessing affordable housing**
 
 **7:11** · Each one, I believe, is going to be like 300 units. Wow.
 
@@ -2103,6 +2119,8 @@ The News Movement’s Dan Ming drove around the five boroughs, knocking on motor
 
 **8:33** · And if you like this video, subscribe to the news movement's YouTube channel for more in-depth on the ground reporting.
 
+:::
+
 #### Nonprofit turns vacant lots into urban farms
 
 **WBAL-TV 11 Baltimore**, *09 30, 2026*
@@ -2119,7 +2137,7 @@ WBAL-TV is your home for Baltimore breaking news and weather. For your latest Ba
 
 For licensing inquiries: https://www.wbaltv.com/licensing
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
 **0:00** · HOW THE SIXTH BRANCH IS MAKING A DIFFERENCE.
 
@@ -2169,6 +2187,8 @@ For licensing inquiries: https://www.wbaltv.com/licensing
 
 **2:29** · HOPE PLANTED ONE SEED AT TIME
 
+:::
+
 #### Trash containers making a difference in NYC's war on rats
 
 **CBS New York**, *08 06, 2026*
@@ -2183,7 +2203,7 @@ There have been fewer complaints about rats to 311, which appears to show trash 
 
 For video licensing inquiries, contact: licensing@veritone.com
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
 **0:04** · CALL IT A TRASHY TRIUMPH FOR CITY LEADERS IN THEIR WAR AGAINST RATS. AS DAVE CARLIN REPORTS, FEWER COMPLAINTS ABOUT RATS TO 311 APPEAR TO SHOW THOSE CONTAINER EFFORTS ARE WORKING.
 
@@ -2221,6 +2241,8 @@ For video licensing inquiries, contact: licensing@veritone.com
 
 **1:53** · LOOK FOR THE PARTS OF BROOKLYN TO BE COMPLETELY CONTAINE
 
+:::
+
 ### Films
 
 #### The Urban Jungle
@@ -2239,7 +2261,7 @@ For video licensing inquiries, contact: licensing@veritone.com
 
 Shane explores three thriving urban species and envisions a wilder future for our cities.
 
-###### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
 Shane, voice-over: Once upon a time, the Lenape called this place "Manahatta."
 
@@ -3536,3 +3558,7 @@ Shane, voice-over: That's why cities aren't going anywhere and why we need to ma
 With a little creativity and vision, they can deliver that connection-- to each other and maybe to the rest of our incredible planet, too.
 
 Human Footprint is available with PBS Passport and on Amazon Prime Video.
+
+:::
+
+:::::

@@ -1,6 +1,7 @@
-- title: "Assignment_Instructions"
+- title: "Final Poster Instructions"
   docs:
     - "Poster_Rubric_ENVN4320"
+    - "Poster_PeerReview_ENVN4320"
   course_prefix: "ENVN"
   course_number: 4320
   class_days:
@@ -17,8 +18,24 @@
   course_name: "Human Health & the Environment"
   profile: "assignment"
   attachments:
-    []
-- title: "Poster_Rubric_ENVN4320"
+    - "canva_01.png"
+    - "canva_02.png"
+    - "ppt_01.png"
+    - "ppt_02.png"
+    - "gslides_01.png"
+    - "gslides_02.png"
+    - "gslides_03.png"
+    - "biorender_01.png"
+    - "biorender_02.png"
+    - "biorender_03.png"
+    - "canva_04.png"
+    - "canva_05.png"
+    - "canva_06.png"
+    - "ppt_03.png"
+    - "ppt_04.png"
+    - "biorender_04.png"
+    - "biorender_05.png"
+- title: "Final Poster Rubric"
   total_possible: 60
   course_prefix: "ENVN"
   course_number: 4320

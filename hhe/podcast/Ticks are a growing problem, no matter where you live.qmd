@@ -17,7 +17,7 @@ categories:
 
 **Series:** Short Wave
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/5m5WghWyi9qJIZcvJej9cs)
 

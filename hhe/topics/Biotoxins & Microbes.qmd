@@ -14,6 +14,8 @@ listing:
 
 ## Optional Material (Dive Deeper)
 
+::::: {.panel-tabset}
+
 ### Podcasts
 
 #### 10 Years After Flint, The Fight To Replace Lead Pipes Continues
@@ -26,7 +28,7 @@ listing:
 
 **Series:** Short Wave
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/5fBemzah4FHvkn47E3foox)
 
@@ -38,7 +40,7 @@ Ten years ago, Flint, Mich. switched water sources to the Flint River. The lack 
 
 <iframe src="https://www.npr.org/player/embed/1198909905/1247376748" width="100%" height="290" frameborder="0" scrolling="no" title="NPR embedded audio player"></iframe>
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
 EMILY KWONG, HOST:
 
@@ -228,6 +230,8 @@ Copyright © 2024 NPR. All rights reserved. Visit our website [terms of use](\"h
 
 "\]
 
+:::
+
 #### Abel Wolman, 'Friend of the Thirsty' - A Life and Legacy of Water Sanitization
 
 ##### Abel Wolman, "Friend of the Thirsty": A Life and Legacy of Water Sanitization
@@ -240,7 +244,7 @@ Copyright © 2024 NPR. All rights reserved. Visit our website [terms of use](\"h
 
 **Series:** Public Health On Call
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/1TMgLMOgS7p93d6QBo0Tud)
 
@@ -260,7 +264,7 @@ About this episode:   At the turn of the 20th century, waterborne diseases lik
 
 **Series:** Public Health On Call
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/24zYdlARUyJkKsINVaxbiQ)
 
@@ -280,7 +284,7 @@ About this episode:   Cooling towers rife with Legionella bacteria are fueling
 
 **Series:** Public Health On Call
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/4kaFTj3tMj9mi7xNQ6V5io)
 
@@ -302,7 +306,7 @@ About this episode:   New research has identified massive fungal blooms in Nor
 
 **Series:** Gastropod
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/3F0eADjetCdFyx0j87toeU)
 
@@ -322,7 +326,7 @@ For a few weeks in 1987, trash was temporarily headline news: a barge filled wit
 
 **Series:** Public Health On Call
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/1L7W2QN16bsE8lv4xcq7Y2)
 
@@ -342,7 +346,7 @@ About this episode: Biosolids created by the wastewater treatment process are us
 
 **Series:** This Podcast Will Kill You
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/0dJph65xpSIikwCluEaM8p)
 
@@ -362,7 +366,7 @@ You’ve seen the headlines: a food-borne parasite is infecting people across th
 
 **Series:** Ologies with Alie Ward
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/65hcxkx37F5P6Y3YYEiW48)
 
@@ -382,7 +386,7 @@ Oh boy. This episode may seeeeem crappy but it is certainly not a waste of your 
 
 **Series:** Radiolab
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/2oShwZuOUsJ64ElWTYZIc5)
 
@@ -408,7 +412,7 @@ The story of Sargassum stretches from the Congo to the Amazon, from soybean farm
 
 Additional photographs and footage in this film were provided by Drake Lee-Patterson, Gary Marshall, Joseph Weekes, Driven Visual Media, Kerwin Noel,  Nick Hurley, Akeisha Clark, Sargassum Information Hub, NASA, Chuanmin Hu, Jeff Davis's team, Hazel Oxenford, Caroline Juang, Melvina Walsh, Morgan Lewis, Kerton Jobe, P McConney, Markel Gomez Letona and Nico Frohberg who were mistakenly missed off the film credits.
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
 **0:03** · VOICE OVER: The Great Atlantic Sargassum Belt is the largest seaweed bloom in the world, and it's expanding.
 
@@ -564,6 +568,8 @@ Additional photographs and footage in this film were provided by Drake Lee-Patte
 
 **10:15** · But I just think that things would move a lot faster if everyone could like work together.
 
+:::
+
 #### Mexico’s Caribbean beaches overwhelmed by record sargassum influx I Inside Latin America
 
 **Al Jazeera English**, *09 05, 2026*
@@ -600,7 +606,7 @@ Check out our Instagram page: https://www.instagram.com/aljazeeraenglish/
 
 Download AJE Mobile App: https://aje.news/AJEMobile
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
 **0:04** · [music] Welcome to Inside Latin America and to Mexico's Riviera Maya. For the last decade, growing amounts of algae called sargassum have been washing up on beaches across the Caribbean, transforming once pristine coastlines and threatening the communities that depend on them.
 
@@ -686,6 +692,8 @@ Download AJE Mobile App: https://aje.news/AJEMobile
 
 **9:58** · Still ahead on Al Jazeera, from buried underpants. Yes, you heard that
 
+:::
+
 #### There’s Something Living in Wildfire Smoke
 
 **NOVA PBS Official**, *01 13, 2025*
@@ -710,7 +718,7 @@ Instagram: https://www.instagram.com/novapbs
 
 TikTok: https://www.tiktok.com/@novapbs
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
 **0:01** · [Narrator] Wildfire smoke is loaded with harmful particles like charred plant matter, incinerated materials, and noxious gases. But it's also carrying stuff that's alive, thousands of teeny-tiny microorganisms like bacteria and fungi.
 
@@ -729,6 +737,8 @@ TikTok: https://www.tiktok.com/@novapbs
 **1:34** · [Narrator] Though there are still many unknowns, risk is growing for more people.
 
 **1:40** · We would expect that we're all just gonna become exposed on a regular basis. We'd have to look out for that in places that we wouldn't normally be on the lookout. (gentle music)
+
+:::
 
 #### When Mold in the Home Is a Problem
 
@@ -750,15 +760,15 @@ To view this story with audio descriptions go to – https://youdescribe.org/vid
 
 If you need additional information, or are having difficulty accessing this content, please contact askehib@cdph.ca.gov to request this information in an alternate format
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
-###### Intro
+**Intro**
 
 **0:06** · Mold is in the air everywhere but you can't see it It is not an issue until mold in your home finds water and starts to grow.
 
 **0:15** · Water can come into the home through roofing problems, plumbing leaks, bathroom moisture, and air gaps around windows and doors.
 
-###### Signs of Mold Problem
+**Signs of Mold Problem**
 
 **0:26** · You have a problem when mold appears near a leak or other dampness in the home.
 
@@ -774,7 +784,7 @@ If you need additional information, or are having difficulty accessing this cont
 
 **0:56** · This is because the water problem causing mold to grow is not fixed.
 
-###### Prevention of Mold
+**Prevention of Mold**
 
 **1:04** · Mold is common around bathroom tiles, windows, showers, and sinks.
 
@@ -783,3 +793,7 @@ If you need additional information, or are having difficulty accessing this cont
 **1:21** · For more information, see the next videos in this series.
 
 **1:25** · Visit the CA Department of Public Health's website cdph.ca.gov/Mold for information about mold in the home.
+
+:::
+
+:::::

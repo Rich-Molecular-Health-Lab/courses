@@ -1,6 +1,6 @@
 ---
 title: "Synthetic Chemicals & Pollutants"
-date: "2026-11-24T16:00:00"
+date: "2026-12-01T16:00:00"
 date-modified: "2026-08-29T11:15:01"
 profile:
   - "topic"
@@ -15,9 +15,12 @@ listing:
 
 ## Class Meetings
 
-**Dates:** 2026-11-24T16:00:00
+**Dates:** 2026-12-01T16:00:00
 
-### Videos or Films Watched
+<a class='btn btn-outline-primary p-3 m-2' href='../slides/Synthetic Chemicals &amp; Pollutants Slides/index.html'>Synthetic Chemicals &amp; Pollutants Slides <i class='fa-solid fa-link'></i></a>
+<a class='btn btn-outline-secondary p-3 m-2' href='../slides/Synthetic Chemicals &amp; Pollutants Slides/index.html?print-pdf' target='_blank' rel='noopener'>Printable PDF <i class='fa-solid fa-file-pdf'></i></a>
+
+## Videos or Films Watched
 
 ### Cancer is falling nationwide. Except in Iowa.
 
@@ -29,7 +32,7 @@ listing:
 
 **Series:** The Excerpt
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/1yl8QT0Cibhi22f1s4PQYx)
 
@@ -47,9 +50,9 @@ Read more: https://tinyurl.com/4zj9fkaf
 
 Sign up for our newsletter for the day's top stories, from sports to movies to politics to world events: https://profile.usatoday.com/newsletters/daily-briefing/
 
-#### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
-##### Iowa's rising cancer crisis
+**Iowa's rising cancer crisis**
 
 **0:04** · Most of us think about cancer risk in terms of genetics or lifestyle [music] choices, but how much could your zip code matter? In Iowa, that question is no longer abstract. It's being asked in hospitals, in farm towns, and by families who are looking for answers.
 
@@ -67,7 +70,7 @@ Sign up for our newsletter for the day's top stories, from sports to movies to p
 
 **1:23** · Iowa has really become one of the country's biggest cancer outliers. It not only ranks second in the nation for cancer incidence, but it is one of only three states where incidence is still rising. We're talking about 21,700 Iowans who are expected to be diagnosed with cancer in 2026 alone. And about 6,400 Iowans who will die from cancer. And that's because Kentucky is getting better while Iowa is getting worse.
 
-##### Statewide impact and scale
+**Statewide impact and scale**
 
 **2:14** · And you can see that pressure on the ground. Cass Health quadrupled the size of its cancer center in 2022. Four years later, in 2026, they are already struggling to meet demand again. And people are again having to wait for months to see a specialist.
 
@@ -77,7 +80,7 @@ Sign up for our newsletter for the day's top stories, from sports to movies to p
 
 **3:09** · Yeah, they're not You know, Iowans, from my experience, especially farmers and and rural Iowans, can often be very stoic in nature. They take things in stride. They push and persevere. But sitting around kitchen tables in in some of these rural communities, there becomes evident this seismic shift in how cancer is being perceived. For years, cancer was almost treated as as a way of life.
 
-##### Community perspective
+**Community perspective**
 
 **3:46** · But now the toll and the suffering have become too overwhelming and too visible to ignore. And there is real pain and there's a real anger and hunger and demand for answers. I spoke with Maureen Reeves Horsley, a nurse in Palo Alto County, Iowa, which is the county with the second highest rate in the state. It used to have the highest in the state.
 
@@ -87,7 +90,7 @@ Sign up for our newsletter for the day's top stories, from sports to movies to p
 
 **5:03** · Well, a big focus here is on water quality.
 
-##### Environmental factors
+**Environmental factors**
 
 **5:07** · Why have nitrates become such a major concern?
 
@@ -109,7 +112,7 @@ Sign up for our newsletter for the day's top stories, from sports to movies to p
 
 **7:57** · That begs the question, why is it so difficult to prove that a specific environmental exposure caused someone's cancer?
 
-##### Challenges in research
+**Challenges in research**
 
 
 **8:05** · Cancer can be and is so overwhelming.
@@ -128,7 +131,7 @@ Sign up for our newsletter for the day's top stories, from sports to movies to p
 
 **9:29** · Nicky spoke to a lot of families who still want answers.
 
-##### Personal stories of survival
+**Personal stories of survival**
 
 **9:33** · What struck you the most in these conversations?
 
@@ -141,6 +144,8 @@ Sign up for our newsletter for the day's top stories, from sports to movies to p
 **11:04** · My pleasure. Thank you for having me, Dana.
 
 **11:07** · Our stories come from USA Today journalists across the country. I'm Dana Taylor. Tap subscribe for more [music] from The Excerpt.
+
+:::
 
 ### How PFAS harm our health — and why they’re everywhere
 
@@ -178,7 +183,7 @@ Instagram: http://www.instagram.com/newshour
 
 Facebook: http://www.pbs.org/newshour
 
-#### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
 **0:00** · I'm William Brangham and this is "Horizons."
 
@@ -542,6 +547,8 @@ Facebook: http://www.pbs.org/newshour
 
 **26:32** · ♪ You're watching PBS.
 
+:::
+
 ### Why decades-old, toxic PFAS foam is still contaminating northern Michigan waterways
 
 **PBS NewsHour**, *11 23, 2024*
@@ -578,9 +585,9 @@ PBS NewsHour podcasts: https://www.pbs.org/newshour/podcasts
 
 Newsletters: https://www.pbs.org/newshour/subscribe
 
-#### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
-##### Intro
+**Intro**
 
 **0:00** · home of the pbs news hour weeknights on pbs.
 
@@ -612,7 +619,7 @@ Newsletters: https://www.pbs.org/newshour/subscribe
 
 **1:50** · There used to be a big concree ball out here with simulated aircraft on it and they would bring the fire trucks in and let people practice.
 
-##### What is PFAS
+**What is PFAS**
 
 
 **2:03** · Practice putting out jet fuel fire is dowsing the burning planes with a special military foam used in the military since the 1970's made from a chemical called p-fas. Courtney Carrigan is an environmental epidemiologist at Michigan state university who studies human exposure to chemicals.
@@ -623,7 +630,7 @@ Newsletters: https://www.pbs.org/newshour/subscribe
 
 **2:49** · They are often called forever chemicals because they are so persistent in the environment. They do not break down naturally. They move easily into water and groundwater and end up in fish and drinking water.
 
-##### The scale of the problem
+**The scale of the problem**
 
 
 **3:04** · Today about 50% of the nation's drinking water supply has p-fas in it and nearly every American has some level of p-fas in their blood. The military is one of the biggest p-fas polluters in the U.S. But the problem is only now becoming known. In 2000 a colleague of mark Henry's made the discovery and it sounded the alarm. Today the Pentagon confirms or suspects pfas concomitant -- contamination at almost 700 other sites.
@@ -640,7 +647,7 @@ Newsletters: https://www.pbs.org/newshour/subscribe
 
 **4:04** · A politically connected attorney, he was so alarmed he teamed up to launch "Need our water" and call attention to the environmental Carla -- calamity. They gave pbs a tour of the areas most affected by the pfas.
 
-##### The plume
+**The plume**
 
 
 **4:30** · This is a ymca camp owned by Detroit.
@@ -657,7 +664,7 @@ Newsletters: https://www.pbs.org/newshour/subscribe
 
 **5:58** · They spent the last seven years lobbying congress and the Pentagon to clean up the mess. > They can stop the flow of all the plumes of the property now.
 
-##### Air Force delays
+**Air Force delays**
 
 
 **6:12** · Fort Smith is one of the first places and in a country where that pfas of the pollution is treated. At air force recently announced delays in cleaning the rest. Some systems won't be operating for another four or five years.
@@ -690,6 +697,516 @@ Newsletters: https://www.pbs.org/newshour/subscribe
 
 **8:16** · For pbs news weekend.
 
+:::
+
+### As cancer rates fall nationally, Iowa sees a troubling rise in diagnoses
+
+**PBS News**, *2026-06-16*
+
+[***More details on pbs.org***](https://www.pbs.org/newshour/show/as-cancer-rates-fall-nationally-iowa-sees-a-troubling-rise-in-diagnoses)
+
+#### Video (00:08:19)
+
+<iframe width="560" height="315" src=https://player.pbs.org/viralplayer/3111589187 title=As cancer rates fall nationally, Iowa sees a troubling rise in diagnoses frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+#### Description
+
+For years, national conversations about cancer have often focused on the so-called “Cancer Alley” in the Deep South or Appalachian states with high smoking rates. But recently, a different state has grabbed headlines. Iowa has the second-highest cancer incidence in the country and is one of only three states where rates are rising. Special correspondent Fred de Sam Lazaro reports.
+
+#### Article
+
+For years, national conversations about cancer have often focused on the so-called “Cancer Alley” in the Deep South or Appalachian states with high smoking rates. But recently, a different state has grabbed headlines. Iowa has the second-highest cancer incidence in the country and is one of only three states where rates are rising. Special correspondent Fred de Sam Lazaro reports. Amna Nawaz: For years, national conversations about cancer often focused on the so-called Cancer Alley in the Deep South or Appalachian states with high smoking rates. But, recently, a different state has grabbed headlines. Iowa. It now has the second highest cancer incidence in the country, and is one of only three states where rates are rising. Special correspondent Fred De Sam Lazaro went to Iowa and has this report on the search for answers. Fred De Sam Lazaro: For 35-year-old Becca Mataloni, it started in 2019 with a crackling noise every time she inhaled. Becca Mataloni, Iowa Resident: Kind of like dial-up Internet, is how I always describe what it sounded like. Fred De Sam Lazaro: In 2022, she developed pneumonia, in 2024, another bout of pneumonia. Mataloni, who lives in the Des Moines area, had multiple scans and met with a pulmonologist, who delivered the diagnosis, a cancerous tumor on her lung. Becca Mataloni: It's really devastating to get a cancer diagnosis in your 30s. And even though my pulmonologist told me that I was going to be OK, it sucks, and hearing I'm going to lose two-thirds of my lung. Like, one of the first questions I asked was, am I still going to be able to do the things I love? Fred De Sam Lazaro: In rural Northern Iowa, Shelley Phelps lost her sister to breast cancer in 2015. Two years later, her husband, Michael, was diagnosed with stage four colon cancer. Shelley Phelps, Iowa Resident: You think, how can I go through this again? And how can my kids go through this again? Fred De Sam Lazaro: They had to drive at least an hour any time Michael needed treatment. In 2020, he died at the age of 50. Shelley Phelps: I have always said that, if it wasn't for my faith, I would not have gotten through this, because you're always waiting for that next shoe to fall. Who's going to be diagnosed next? Fred De Sam Lazaro: The stories represent a grim reality for Iowa, which was following national cancer trends until about 2013, when rates began to rise, driven by prostate, breast and lung cancer, as well as melanoma. Now, for the third year in a row, it's got the second highest cancer incidence in the country. Its rate among young people is also near the top. As Iowa's high cancer rates have persisted in recent years, there's been growing public concern, with key unanswered questions. What's to blame for them and what are state officials doing about it? Mary Charlton, Iowa Cancer Registry: As much as we would love to reduce it down to one thing and figure this out and change Iowa's rates, we would do that. But that's not how cancer works. Fred De Sam Lazaro: Mary Charlton leads the Iowa Cancer Registry, which has tracked the state's cancer data for over 50 years. Charlton and her staff have been traveling Iowa's 99 counties, meeting with residents. Mary Charlton: A lot of people that come to the meetings have had cancer, had a loved one diagnosed with cancer, and they want to know why. That's a really maddening thing about cancer too is, people can be exposed to the same things and their immune system might process them differently. It's not an excuse to not try to figure out what's causing the cancer and do something about it, but it kind of explains why it's kind of a slow slog to figure out what's causing our rates to be higher than the rest of the country. Fred De Sam Lazaro: Charlton does talk about some potential culprits and solutions. Iowa has among the nation's worst binge-drinking rates. It hasn't raised its cigarette tax, proven to reduce smoking, in almost 20 years. And the entire state is labeled high risk for radon, a radioactive gas found naturally in the earth that can seep into homes and cause lung cancer. Adam Shriver is the director of wellness and nutrition policy at The Harkin Institute of Drake University in Des Moines. Adam Shriver, The Harkin Institute, Drake University: We felt like a lot of the discussions in the state had been focusing on behavioral factors and genetic factors, but there was sort of this big elephant in the room in Iowa, which is the fact that we are one of the most intensively farmed states in the country. Fred De Sam Lazaro: Agriculture accounts for over 80 percent of Iowa's total land. The state produces more corn, eggs, and pork than anywhere else in the country. In March, Shriver and a team of researchers released a report that showed links between Iowa's most common cancers and certain environmental risk factors like pesticide use and nitrate run-off from fertilizers. Dan Voss is a fifth-generation corn and soybean farmer near Cedar Rapids. In 2012, Voss' wife, Susan, was having a routine checkup when doctors found a mass in her abdomen. It was liver cancer. She underwent treatment and surgery and is now cancer-free. In 2024, after experiencing some issues with his hands, Dan was diagnosed with non-Hodgkin's lymphoma. He's currently undergoing maintenance chemotherapy. Have you wrestled with the mystery of what -- you know, what got you here? Dan Voss, Iowa Farmer: Well in my case, could it be ag? Well, I think there's a chance. Can I say it is with 100 percent certainty? No. I think the state needs to have a good honest discussion about where we're at, what we can do. There are some things we can do on the ag side that would probably help. Fred De Sam Lazaro: For years, Voss has used farming techniques that reduce the amount of nitrates in the water. Dan Voss: Just because you talk about it, that's not an indictment of agriculture. Adam Shriver: I would definitely argue that, right now, public health is not part of the equation when we're deciding on agricultural policy. And it seems like it really should be. Fred De Sam Lazaro: You are convinced that the fertilizers that you use today and the insecticides are safe if applied as directed on the label? Steve Kuiper, Vice President, Iowa Corn Growers Association: Yes. Fred De Sam Lazaro: Steve Kuiper is vice president of the Iowa Corn Growers Association, a major industry group in the state. Steve Kuiper: Too many people are poking farmers in the chest and saying, you're polluting, you're polluting, you're polluting. Farmers are more than willing to make changes and make adjustments to their operations, but they need some data to support that. A lot of products have gone -- had years and years of testing before they ever went to market. So then, all of a sudden, everybody's like, well, this has got to be the problem. Fred De Sam Lazaro: Iowa Corn has joined a coalition mostly made up of health organizations working to solve the state's cancer crisis. Dr. Daniel Kollmorgen, Mahaska Health: When a patient comes to see me with a new cancer, they typically aren't asking about, why are the cancer rates in Iowa so high? They're asking about, what do I do for mine. It does pick up stuff. Fred De Sam Lazaro: Daniel Kollmorgen is the medical director of oncology at Mahaska Health in Oskaloosa, a city of about 12,000 about an hour east of Des Moines. Dr. Daniel Kollmorgen: Oftentimes, in a rural location, there can be delay from onset of symptoms to accessibility of diagnosis, getting a biopsy, getting scheduled. I try to move them off the bubble of not knowing what's going on, I have a cancer and I'm going crazy, but they don't know what comes next, and to reassure them that there is treatment, that there's a pathway forward. Fred De Sam Lazaro: Although the incidence of cancer in Iowa is high, mortality rates so far are in line with the rest of the country. It's one reason Kollmorgen says he'd like to see better cancer screening in rural areas, but also tighter regulation of farm chemicals and more water quality monitoring. Zach Lahn (R), Iowa Gubernatorial Candidate: It's about stopping the cancer crisis that is plaguing our state. Fred De Sam Lazaro: In November, Iowans will vote for a governor, U.S. senator and agriculture secretary. Tackling the state's cancer problem has already come up repeatedly on the campaign trail. And while many residents want more action from lawmakers, people like Shelley Phelps are filling in the gaps where they can. She's part of a foundation that's helped over 700 people in her county dealing with cancer. More requests come every week. For the "PBS News Hour," I'm Fred De Sam Lazaro in Iowa.
+
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
+
+\*Notice: Transcripts are machine and human generated and lightly edited for accuracy. They may contain errors.\* \*\*Amna Nawaz:\*\* For years, national conversations about cancer often focused on the so-called Cancer Alley in the Deep South or Appalachian states with high smoking rates. But, recently, a different state has grabbed headlines. Iowa. It now has the second highest cancer incidence in the country, and is one of only three states where rates are rising. Special correspondent Fred De Sam Lazaro went to Iowa and has this report on the search for answers. \*\*Fred De Sam Lazaro:\*\* For 35-year-old Becca Mataloni, it started in 2019 with a crackling noise every time she inhaled. \*\*Becca Mataloni, Iowa Resident:\*\* Kind of like dial-up Internet, is how I always describe what it sounded like. \*\*Fred De Sam Lazaro:\*\* In 2022, she developed pneumonia, in 2024, another bout of pneumonia. Mataloni, who lives in the Des Moines area, had multiple scans and met with a pulmonologist, who delivered the diagnosis, a cancerous tumor on her lung. \*\*Becca Mataloni:\*\* It's really devastating to get a cancer diagnosis in your 30s. And even though my pulmonologist told me that I was going to be OK, it sucks, and hearing I'm going to lose two-thirds of my lung. Like, one of the first questions I asked was, am I still going to be able to do the things I love? \*\*Fred De Sam Lazaro:\*\* In rural Northern Iowa, Shelley Phelps lost her sister to breast cancer in 2015. Two years later, her husband, Michael, was diagnosed with stage four colon cancer. \*\*Shelley Phelps, Iowa Resident:\*\* You think, how can I go through this again? And how can my kids go through this again? \*\*Fred De Sam Lazaro:\*\* They had to drive at least an hour any time Michael needed treatment. In 2020, he died at the age of 50. \*\*Shelley Phelps:\*\* I have always said that, if it wasn't for my faith, I would not have gotten through this, because you're always waiting for that next shoe to fall. Who's going to be diagnosed next? \*\*Fred De Sam Lazaro:\*\* The stories represent a grim reality for Iowa, which was following national cancer trends until about 2013, when rates began to rise, driven by prostate, breast and lung cancer, as well as melanoma. Now, for the third year in a row, it's got the second highest cancer incidence in the country. Its rate among young people is also near the top. As Iowa's high cancer rates have persisted in recent years, there's been growing public concern, with key unanswered questions. What's to blame for them and what are state officials doing about it? \*\*Mary Charlton, Iowa Cancer Registry:\*\* As much as we would love to reduce it down to one thing and figure this out and change Iowa's rates, we would do that. But that's not how cancer works. \*\*Fred De Sam Lazaro:\*\* Mary Charlton leads the Iowa Cancer Registry, which has tracked the state's cancer data for over 50 years. Charlton and her staff have been traveling Iowa's 99 counties, meeting with residents. \*\*Mary Charlton:\*\* A lot of people that come to the meetings have had cancer, had a loved one diagnosed with cancer, and they want to know why. That's a really maddening thing about cancer too is, people can be exposed to the same things and their immune system might process them differently. It's not an excuse to not try to figure out what's causing the cancer and do something about it, but it kind of explains why it's kind of a slow slog to figure out what's causing our rates to be higher than the rest of the country. \*\*Fred De Sam Lazaro:\*\* Charlton does talk about some potential culprits and solutions. Iowa has among the nation's worst binge-drinking rates. It hasn't raised its cigarette tax, proven to reduce smoking, in almost 20 years. And the entire state is labeled high risk for radon, a radioactive gas found naturally in the earth that can seep into homes and cause lung cancer. Adam Shriver is the director of wellness and nutrition policy at The Harkin Institute of Drake University in Des Moines. \*\*Adam Shriver, The Harkin Institute, Drake University:\*\* We felt like a lot of the discussions in the state had been focusing on behavioral factors and genetic factors, but there was sort of this big elephant in the room in Iowa, which is the fact that we are one of the most intensively farmed states in the country. \*\*Fred De Sam Lazaro:\*\* Agriculture accounts for over 80 percent of Iowa's total land. The state produces more corn, eggs, and pork than anywhere else in the country. In March, Shriver and a team of researchers released a report that showed links between Iowa's most common cancers and certain environmental risk factors like pesticide use and nitrate run-off from fertilizers. Dan Voss is a fifth-generation corn and soybean farmer near Cedar Rapids. In 2012, Voss' wife, Susan, was having a routine checkup when doctors found a mass in her abdomen. It was liver cancer. She underwent treatment and surgery and is now cancer-free. In 2024, after experiencing some issues with his hands, Dan was diagnosed with non-Hodgkin's lymphoma. He's currently undergoing maintenance chemotherapy. Have you wrestled with the mystery of what -- you know, what got you here? \*\*Dan Voss, Iowa Farmer:\*\* Well in my case, could it be ag? Well, I think there's a chance. Can I say it is with 100 percent certainty? No. I think the state needs to have a good honest discussion about where we're at, what we can do. There are some things we can do on the ag side that would probably help. \*\*Fred De Sam Lazaro:\*\* For years, Voss has used farming techniques that reduce the amount of nitrates in the water. \*\*Dan Voss:\*\* Just because you talk about it, that's not an indictment of agriculture. \*\*Adam Shriver:\*\* I would definitely argue that, right now, public health is not part of the equation when we're deciding on agricultural policy. And it seems like it really should be. \*\*Fred De Sam Lazaro:\*\* You are convinced that the fertilizers that you use today and the insecticides are safe if applied as directed on the label? \*\*Steve Kuiper, Vice President, Iowa Corn Growers Association:\*\* Yes. \*\*Fred De Sam Lazaro:\*\* Steve Kuiper is vice president of the Iowa Corn Growers Association, a major industry group in the state. \*\*Steve Kuiper:\*\* Too many people are poking farmers in the chest and saying, you're polluting, you're polluting, you're polluting. Farmers are more than willing to make changes and make adjustments to their operations, but they need some data to support that. A lot of products have gone -- had years and years of testing before they ever went to market. So then, all of a sudden, everybody's like, well, this has got to be the problem. \*\*Fred De Sam Lazaro:\*\* Iowa Corn has joined a coalition mostly made up of health organizations working to solve the state's cancer crisis. \*\*Dr. Daniel Kollmorgen, Mahaska Health:\*\* When a patient comes to see me with a new cancer, they typically aren't asking about, why are the cancer rates in Iowa so high? They're asking about, what do I do for mine. It does pick up stuff. \*\*Fred De Sam Lazaro:\*\* Daniel Kollmorgen is the medical director of oncology at Mahaska Health in Oskaloosa, a city of about 12,000 about an hour east of Des Moines. \*\*Dr. Daniel Kollmorgen:\*\* Oftentimes, in a rural location, there can be delay from onset of symptoms to accessibility of diagnosis, getting a biopsy, getting scheduled. I try to move them off the bubble of not knowing what's going on, I have a cancer and I'm going crazy, but they don't know what comes next, and to reassure them that there is treatment, that there's a pathway forward. \*\*Fred De Sam Lazaro:\*\* Although the incidence of cancer in Iowa is high, mortality rates so far are in line with the rest of the country. It's one reason Kollmorgen says he'd like to see better cancer screening in rural areas, but also tighter regulation of farm chemicals and more water quality monitoring. Zach Lahn (R), Iowa Gubernatorial Candidate: It's about stopping the cancer crisis that is plaguing our state. \*\*Fred De Sam Lazaro:\*\* In November, Iowans will vote for a governor, U.S. senator and agriculture secretary. Tackling the state's cancer problem has already come up repeatedly on the campaign trail. And while many residents want more action from lawmakers, people like Shelley Phelps are filling in the gaps where they can. She's part of a foundation that's helped over 700 people in her county dealing with cancer. More requests come every week. For the "PBS News Hour," I'm Fred De Sam Lazaro in Iowa.
+
+:::
+
+### Iowa’s Cancer Rate Is Skyrocketing. Our Tests Prove Why
+
+**More Perfect Union**, *2026-06-02*
+
+#### Video (00:13:58)
+
+<iframe width="560" height="315" src=https://www.youtube.com/embed/AmiwQoxFNJw title="Iowa’s Cancer Rate Is Skyrocketing. Our Tests Prove Why" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+#### Description
+
+Cancer rates in Iowa are rising faster than anywhere else in the country.
+
+Politicians blame individual choices, but the real villain is the industrial farming covering the state.
+
+We went, tested the water, and found cancer causing levels of chemicals running through Iowa.
+
+If you’d like to get a free nitrate testing kit, you can request one from Nitrate Watch:
+
+https://docs.google.com/forms/d/e/1FAIpQLSdEIxuBMNpe54z2yqvrTjCRvqlVuUx8_rYAlqDFt5mdW2Sa-Q/viewform
+
+Once you test your water, log your results in their database to build a publicly sourced dataset that can’t be covered up.
+
+Producer & Host: Katie Nixdorf
+
+Editor & Motion Graphics: Lewis Wilcox
+
+Videographers: Jack Davis, Jack Belisle
+
+Video Production Manager: Isabel Atalaya
+
+Video Production Coordinator: Jodi Clemens
+
+Video Production Fellow: Astrid Dong
+
+Supervising Producer: Meg Herschlein
+
+
+More Perfect Union is an Emmy-winning, nonprofit newsroom whose mission is to build power for working people. Here’s what that means: We report on the real struggles and challenges of the working class from a working-class perspective. We attempt to connect those problems to potential solutions. We report on the abuses and wrongdoing of corporate power. And we seek to hold accountable the ultra-rich who have too much power over America’s political and economic systems.
+
+ To support our independent journalism, subscribe, donate, and follow our other pages through the links below:
+- Help fund our reporting: https://secure.actblue.com/donate/mpu-splash
+- Substack: https://substack.perfectunion.us/
+- TikTok: https://www.tiktok.com/@moreperfectunion
+- Twitter: https://twitter.com/MorePerfectUS
+- Bluesky: https://bsky.app/profile/moreperfectunion.bsky.social
+- Facebook: https://www.facebook.com/MorePerfectUS
+- Instagram: https://www.instagram.com/perfectunion/
+- Threads: https://www.threads.net/@perfectunion
+- Website: https://www.perfectunion.us
+
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
+
+**Iowa's cancer mystery**
+
+**0:00** · Look at this graph of cancer rates across the U.S.
+
+**0:02** · They're gradually falling.
+
+**0:04** · But look closer and you'll find a mystery.
+
+**0:06** · [Zach Lahn] We have the fastest rate of new cancer of anywhere in the history of human civilization.
+
+**0:10** · Iowa?
+
+**0:11** · [Zach] Iowa.
+
+**0:12** · Iowa.
+
+**0:12** · [Art Cullen] I and all but one of my brothers had prostate cancer and my sister had a radical form of breast cancer.
+
+**0:18** · [Katie] In Iowa, cancer is on the rise.
+
+**0:20** · And like any mystery, there is a list of suspects and theories about why.
+
+**0:24** · [Newscaster] People are dying from cancer due to alcohol.
+
+**0:27** · But Iowa isn't the only state with binge drinking.
+
+**0:29** · Cancer caused by smoking has reached an all-time high.
+
+**0:32** · [Jodi] Iowa isn’t the only state that has smoking.
+
+**0:37** · So what's really causing Iowa's cancer crisis?
+
+**0:40** · I spent the last few months trying to answer this question.
+
+**0:43** · [Art] We don’t want to know the answer to the question because it would indict our system.
+
+**0:47** · Some are taking a lot of money from the industry.
+
+**0:50** · They're getting paid a lot of money to keep their mouth shut and not talk about it.
+
+**0:54** · [Katie] It's a conspiracy that connects to some of the biggest corporations in America.
+
+**0:57** · [Art] Koch Enterprises, Monsanto, now Bayer.
+
+**1:01** · [Katie] We went to Iowa as this crisis is reaching a boiling point — and what happens in the next few months will determine whether it continues or if there's a way out of it.
+
+**1:09** · All right, let it rip.
+
+**1:15** · [Terry Langan] Reel it in.
+
+**1:19** · [Jodi Reese] It's a big catch.
+
+**1:22** · [Katie] This is Jodi and Terry.
+
+**Nitrate contamination**
+
+**1:24** · They live in Cass County, the part of the state with the highest cancer rates.
+
+**1:27** · They founded the Nishnabotna Water Defenders after a massive fertilizer spill in their local river.
+
+**1:33** · [Jodi] Fifteen miles from here, 265,000 gallons of nitrogen fertilizer spilled into the river and ended up killing 50 miles of the river — 800,000 fish.
+
+**1:46** · That case was sitting on the Attorney General of Iowa’s desk for one year with no response.
+
+**1:53** · It was kind of swept under the rug.
+
+**1:57** · [Katie] So Jodi and Terry took matters into their own hands and started testing the water themselves.
+
+**2:02** · [Jodi] So I'll set your timer whenever you're ready.
+
+**2:04** · Ok. Ready?
+
+**2:06** · Go.
+
+**2:07** · One one-thousand, start.
+
+**2:09** · [Katie] They're looking for nitrates, a chemical that comes from fertilizer and manure, and is increasingly being linked to Iowa's rising cancer rates.
+
+**2:16** · In a healthy river, the nitrate levels should be around one part per million.
+
+**2:20** · But we were seeing levels way higher than that.
+
+**2:23** · [Katie] Ok.
+
+**2:23** · I would say that's ten.
+
+**2:25** · [Jodi] Ten.
+
+**2:25** · [Terry] Shit, that might be darker than ten.
+
+**2:28** · [Katie] And that's because what's going on with Iowa's water is a lot bigger than just a fertilizer spill.
+
+**2:35** · [Art] Smell the shit?
+
+**2:36** · [Katie] I do.
+
+**2:36** · [Art] Yeah. It’s everywhere.
+
+**2:38** · [Katie] Is that what that is?
+
+**2:39** · [Art] Yeah.
+
+**The impact of industrial hog**
+
+**2:39** · [Katie] Northwest Iowa is the heart of one of the state's biggest and most polluting industries: hog production.
+
+**2:45** · It's an industry that saw explosive growth after the 1980s, according to Art Cullen, the editor of the Storm Lake Times Pilot.
+
+**2:52** · [Art] When I was growing up, there’d be a family on 160 acres of farmland.
+
+**2:58** · They’d have pigs, and chickens, and cattle, and dairy cows — the old MacDonald’s farm.
+
+**3:05** · That farm doesn't exist anymore.
+
+**3:08** · Wall Street noticed that Iowa farmers were making too much money.
+
+**3:12** · And so in 1998, they drove sow prices down to near zero and drove all the independent pork producers out of the business.
+
+**3:22** · [Katie] Now, just a handful of corporate giants dominate Iowa's hog industry.
+
+**3:26** · Instead of family farms, hogs are raised in concentrated animal feeding operations, or CAFOs.
+
+**3:31** · And that brings another problem.
+
+**3:33** · [Art] A research scientist named Chris Jones has estimated that the amount of manure produced by hogs in Iowa is equivalent to 125 million people.
+
+**3:44** · 125 million people's worth of crap.
+
+**3:48** · And it's got to go somewhere.
+
+**3:51** · [Katie] That somewhere is on farm fields, because hog manure is high in nitrates, which makes it an excellent fertilizer source.
+
+**3:57** · Half of Iowa's farmland is used to grow corn, mainly to feed hogs and produce ethanol.
+
+**4:02** · And corn uses the most fertilizer, either manure or synthetic nitrogen, of any crop.
+
+**4:08** · So there's a lot of fertilizer going into Iowa's soil — and it doesn’t stay there.
+
+**4:13** · [Art] Fertilizer that is applied to these fields drains into the river.
+
+**4:21** · It's a drainage ditch.
+
+**4:22** · It's not a river, whether people will admit it or not.
+
+**4:27** · [Katie] And that’s a problem, because water contaminated with nitrates is getting into people's homes.
+
+**4:33** · [Jodi] And so this is out of the tap.
+
+**4:35** · And we just wait for 30 seconds.
+
+**4:38** · [Katie] It’s already pretty dark.
+
+**4:39** · [Jodi] Yep.
+
+**4:40** · [Katie] Do you drink your tap water here?
+
+**4:42** · No.
+
+**4:44** · No way.
+
+**4:45** · [Katie] Shortly after Jodi and Terry started testing nitrate levels in rivers, they started measuring the levels in their home.
+
+**4:52** · [Jodi] All right, so what do you think?
+
+**4:54** · [Katie] Like somewhere between five and ten.
+
+**4:56** · [Jodi] Yeah, I was going to say like six, seven.
+
+**4:58** · [Katie] Yeah.
+
+**4:59** · [Jodi] So that's out of the tap.
+
+**5:01** · We know that nitrates are a carcinogen.
+
+**5:04** · It is settled science that it causes cancer.
+
+**5:08** · What are people doing here for water?
+
+**5:10** · We take five-gallon water jugs to a grocery store 15 miles from here.
+
+**5:15** · [Katie] If you’re wondering how it's even legal to have cancer-causing levels of nitrates in your home, I was too.
+
+**5:21** · [Chris Jones] It’s important to recognize that the standard doesn't necessarily mean safe.
+
+**Flawed safety standards**
+
+**5:27** · [Katie] This is Chris Jones, a research scientist who has spent his career studying water quality.
+
+**5:31** · The standard he is referring to is the EPA legal limit of ten parts per million for nitrates in drinking water.
+
+**5:37** · So the standard of ten was established in 1974.
+
+**5:41** · That standard was intended to be protective of infants.
+
+**5:45** · Infants are vulnerable to blue baby syndrome if they consume high nitrate.
+
+**5:49** · [Katie] The standard hasn’t changed since 1974, but the science has.
+
+**5:53** · Since that time, we've seen research that show consuming water below ten, down to about three parts per million nitrate, is associated with these various cancers.
+
+**6:04** · We have about a million people in Iowa drinking water with nitrate above the levels that are safe.
+
+**6:11** · And so the chickens are kind of coming home to roost now.
+
+**6:14** · [Katie] This is when I started to wonder, are we all just drinking water with high nitrate levels?
+
+**6:19** · I decided to run an experiment.
+
+**6:21** · You love drinking water from my cups.
+
+**6:24** · [Katie] I asked my coworkers in four states, plus Washington, D.C., to test their water for nitrates.
+
+**6:30** · [Coworker] Oh, Jesus.
+
+**6:31** · [Katie] You see on the side how it has this little color legend?
+
+**6:35** · That's what we're going to use to interpret our results.
+
+**6:37** · Ok, you're going to dip it in for one second and then I'll time us for 30 seconds, and then we'll look at the results.
+
+**6:45** · [Coworker] Maybe a one?
+
+**6:46** · [Coworker] I think I'm like a two.
+
+**6:47** · [Coworker] I think it's one.
+
+**6:48** · I think it looks like two to me.
+
+**6:50** · [Coworker] I want it to be one but it’s two.
+
+**6:52** · I think it's solidly two.
+
+**6:55** · [Coworker] It looks like zero, actually.
+
+**6:58** · [Katie] None of my coworkers had levels anywhere near as high as what I saw in Iowa.
+
+**7:02** · So if Iowa’s water is this bad, why hasn't anyone done anything about it?
+
+**7:06** · The answer is they've tried.
+
+**Industry influence and legal**
+
+**7:07** · It just didn't work.
+
+**7:10** · [Art] In 2015, the Des Moines Water Works sued three northwest Iowa counties over nitrate pollution of the Raccoon River.
+
+**7:21** · [Katie] Des Moines’ water utility was spending $10,000 per day to treat the city's water.
+
+**7:25** · They wanted more regulations over pollution coming from farms.
+
+**7:29** · But these rural counties had help to defend themselves.
+
+**7:32** · We went to them and said, how are you going to pay for this legal defense?
+
+**7:36** · And they said, we have friends.
+
+**7:39** · And we said, who are your friends?
+
+**7:40** · And they said, it's none of your business.
+
+**7:41** · That’s when we said, ok, let's find out who their friends are.
+
+**7:45** · And their friends are the Agribusiness Association of Iowa, the Farm Bureau, Koch Enterprises, Monsanto, now Bayer, and various other businesses associated with the seed, chemical and fertilizer industries.
+
+**8:00** · [Katie] These groups spent roughly $1 million helping the counties fight this lawsuit and prevent regulations.
+
+**8:06** · And so that's what kind of influence money buys.
+
+**8:12** · [Katie] What is the Iowa legislature doing right now to address the water quality issues in Iowa?
+
+**8:17** · Nothing meaningful from Democrats or Republicans.
+
+**8:21** · I'm a registered Republican, I see nothing.
+
+**8:23** · Nothing.
+
+**Defunding oversight**
+
+**8:25** · [Katie] Matt Bormann is a corn and soy farmer just north of Des Moines.
+
+**8:29** · If agriculture is a huge part of Iowa's cancer crisis, I wanted to know what could be done on farms to make it better.
+
+**8:34** · The way things work in Iowa, it's voluntary conservation.
+
+**8:37** · That's in large part thanks to the Farm Bureau, a group that spent $1.8 million on lobbying against regulations over the past decade.
+
+**8:45** · The Farm Bureau was the architect behind the state's voluntary nitrate reduction strategy, which encourages farmers to use less fertilizer but has no real consequences if they don't.
+
+**8:54** · I was in the Iowa Farm Bureau.
+
+**8:55** · No regrets about being a part of it.
+
+**8:58** · But what happened to me is that, “Let’s put Matt Bormann in a YouTube video and we'll show what he's doing on the farm.”
+
+**9:04** · [Katie] Some farmers, like Matt, are planting cover crops and grass in their fields to absorb nitrates and slow runoff.
+
+**9:11** · [Matt] Well, meanwhile, there's nobody else in the area doing this, so I guess I was starting to feel used.
+
+**9:18** · [Katie] Increasingly, evidence is showing that relying on a voluntary approach isn't doing enough to improve Iowa's water quality.
+
+**9:24** · But the Farm Bureau doesn't want people pointing that out.
+
+**9:27** · I had a blog at the University of Iowa — just honest assessments of what was going on with Iowa agriculture and water quality.
+
+**9:34** · [Katie] At the time, Chris worked on the state's network of nitrate sensors, which provided real-time water quality data to the public.
+
+**9:40** · [Chris] People in the legislature were complaining about me to my bosses, and there were some implicit threats about funding and other things.
+
+**9:50** · [Katie] In 2023, Republican lawmakers quietly cut $500,000 from the program that funded these sensors, effectively shutting them down.
+
+**9:57** · That blew my mind.
+
+**9:59** · Why wouldn't lawmakers want a way to monitor nitrates, something that could seriously harm their constituents?
+
+**10:04** · When the data doesn't align with what your worldview is, the objective isn't to change your worldview.
+
+**10:12** · It's to try to eliminate the data or hide the data.
+
+**10:16** · [Art] Again, you got to follow the money.
+
+**10:18** · And where's the money coming from?
+
+**10:19** · It's coming from corporate agribusiness.
+
+**10:21** · And that's what funds political campaigns in Iowa.
+
+**10:24** · And it's big money.
+
+**10:28** · [Katie] Dan Zumbach, the state senator who led the charge to defund the sensors, got $18,500 from the Farm Bureau in 2024.
+
+**10:37** · [Art] Now it’s getting to the point where people are beginning to demand answers.
+
+**10:41** · So the conversation is changing.
+
+**Seeking systemic change**
+
+**10:42** · The political conversation is changing, despite the funding.
+
+**10:49** · [Chris] Well, the time has come, I think.
+
+**10:50** · I think people in Iowa are fed up.
+
+**10:52** · We deserve to have clean water.
+
+**10:55** · [Katie] Chris Jones is running for Iowa's Secretary of Agriculture against the incumbent, former Monsanto lobbyist Mike Naig.
+
+**11:02** · [Chris] Why are we doing this corn-soy-CAFO-ethanol system?
+
+**11:06** · Who is getting the outcomes that they want?
+
+**11:09** · It's these big multinational agribusiness corporations.
+
+**11:13** · They always get the outcomes that they want.
+
+**11:16** · [Katie] He’s pushing for more regulations on agriculture, and it's resonating with people here.
+
+**11:21** · When you look at someone like Chris Jones, I mean, what do you think of his platform?
+
+**11:24** · Well, he's the first secretary of agriculture candidate that’s really calling a lot of the water quality stuff out.
+
+**11:31** · I'm seeing a guy that actually wants to do something.
+
+**11:35** · I don't know for sure what I think on the cancer thing, but I know that there's farming practices that we can do better.
+
+**11:42** · I'm a part of the problem and I'm trying to do something about it.
+
+**11:46** · [Katie] Matt is advocating for very simple solutions, things like incentives for farmers to apply less fertilizer.
+
+**11:52** · But solving the water crisis means reckoning with a hard truth: Corporations have turned agriculture into a profit engine instead of what it used to be — a way to produce food for people.
+
+**12:03** · [Jodi] Iowa has, like, the most wonderful soil.
+
+**12:06** · You can grow anything here. We don't — but we do import 95% of the food.
+
+**12:12** · Wow.
+
+**12:14** · Isn’t that shocking?
+
+**12:14** · Yes, it is shocking.
+
+**12:16** · So even though Iowa is like the farm capital of the U.S.— Right.
+
+**12:20** · —you're importing food from other places to eat.
+
+**12:22** · 95%.
+
+**12:23** · We need a greater assemblage of crops.
+
+**12:25** · We need crops like oats.
+
+**12:27** · We need vegetable crops.
+
+**12:29** · We need to return cattle to pasture.
+
+**12:31** · [Matt] Less, bigger structures and more smaller farms.
+
+**12:35** · [Chris] We know what the solutions are.
+
+**12:37** · We know how to correct this.
+
+**12:39** · The problem is the politics is so terrible.
+
+**12:42** · We know it's a risk.
+
+**12:44** · We know that drinking high nitrate water is a risk.
+
+**12:47** · And so if we can reduce that risk through policy, we should do that.
+
+**12:51** · It does not have to be this way.
+
+**12:53** · There's always a choice.
+
+**12:54** · There's always an option to choose the healthier path, but a lot of times that's not financially productive for just a few people.
+
+**13:02** · And that's all this system is getting us.
+
+**13:04** · It's getting an extrapolation of wealth in one direction and everyone else having to suffer the consequences for it.
+
+**13:13** · [Katie] The corporations that built this system have spent decades making sure no one in power would threaten it.
+
+**13:18** · And for a long time, it worked.
+
+**13:20** · But something is shifting in Iowa.
+
+**13:22** · Farmers, environmentalists, and scientists are looking at the water quality and the cancer rates, and arriving at the same conclusion: Something has to change.
+
+**13:31** · There’s no doubt that Big Ag will fight hard against any changes to the system.
+
+**13:35** · But for the first time in a long time, it doesn't feel inevitable that they'll win.
+
+:::
+
 ## Assigned Background
 
 ### Cancer is falling nationwide. Except in Iowa.  The Excerpt
@@ -708,9 +1225,9 @@ Read more: https://tinyurl.com/4zj9fkaf
 
 Sign up for our newsletter for the day's top stories, from sports to movies to politics to world events: https://profile.usatoday.com/newsletters/daily-briefing/
 
-#### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
-##### Iowa's rising cancer crisis
+**Iowa's rising cancer crisis**
 
 **0:04** · Most of us think about cancer risk in terms of genetics or lifestyle [music] choices, but how much could your zip code matter? In Iowa, that question is no longer abstract. It's being asked in hospitals, in farm towns, and by families who are looking for answers.
 
@@ -728,7 +1245,7 @@ Sign up for our newsletter for the day's top stories, from sports to movies to p
 
 **1:23** · Iowa has really become one of the country's biggest cancer outliers. It not only ranks second in the nation for cancer incidence, but it is one of only three states where incidence is still rising. We're talking about 21,700 Iowans who are expected to be diagnosed with cancer in 2026 alone. And about 6,400 Iowans who will die from cancer. And that's because Kentucky is getting better while Iowa is getting worse.
 
-##### Statewide impact and scale
+**Statewide impact and scale**
 
 **2:14** · And you can see that pressure on the ground. Cass Health quadrupled the size of its cancer center in 2022. Four years later, in 2026, they are already struggling to meet demand again. And people are again having to wait for months to see a specialist.
 
@@ -738,7 +1255,7 @@ Sign up for our newsletter for the day's top stories, from sports to movies to p
 
 **3:09** · Yeah, they're not You know, Iowans, from my experience, especially farmers and and rural Iowans, can often be very stoic in nature. They take things in stride. They push and persevere. But sitting around kitchen tables in in some of these rural communities, there becomes evident this seismic shift in how cancer is being perceived. For years, cancer was almost treated as as a way of life.
 
-##### Community perspective
+**Community perspective**
 
 **3:46** · But now the toll and the suffering have become too overwhelming and too visible to ignore. And there is real pain and there's a real anger and hunger and demand for answers. I spoke with Maureen Reeves Horsley, a nurse in Palo Alto County, Iowa, which is the county with the second highest rate in the state. It used to have the highest in the state.
 
@@ -748,7 +1265,7 @@ Sign up for our newsletter for the day's top stories, from sports to movies to p
 
 **5:03** · Well, a big focus here is on water quality.
 
-##### Environmental factors
+**Environmental factors**
 
 **5:07** · Why have nitrates become such a major concern?
 
@@ -770,7 +1287,7 @@ Sign up for our newsletter for the day's top stories, from sports to movies to p
 
 **7:57** · That begs the question, why is it so difficult to prove that a specific environmental exposure caused someone's cancer?
 
-##### Challenges in research
+**Challenges in research**
 
 
 **8:05** · Cancer can be and is so overwhelming.
@@ -789,7 +1306,7 @@ Sign up for our newsletter for the day's top stories, from sports to movies to p
 
 **9:29** · Nicky spoke to a lot of families who still want answers.
 
-##### Personal stories of survival
+**Personal stories of survival**
 
 **9:33** · What struck you the most in these conversations?
 
@@ -803,6 +1320,8 @@ Sign up for our newsletter for the day's top stories, from sports to movies to p
 
 **11:07** · Our stories come from USA Today journalists across the country. I'm Dana Taylor. Tap subscribe for more [music] from The Excerpt.
 
+:::
+
 ### Environmental Toxicology (POISONS + TRAIN DERAILMENT)  with Kimberly K Garrett
 
 #### Environmental Toxicology (POISONS + TRAIN DERAILMENT)  with Kimberly K. Garrett
@@ -815,7 +1334,7 @@ Sign up for our newsletter for the day's top stories, from sports to movies to p
 
 **Series:** Ologies with Alie Ward
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/1AItn0j70q8FPouz0FHdcr)
 
@@ -940,36 +1459,23 @@ Website by [Kelly R. Dwyer](https://www.kellyrdwyer.com/photo)
 
 Theme song by Nick Thorburn
 
->[!view-source]- View Here
-><iframe height=700 src=https://www.alieward.com/ologies/environmentaltoxicology></iframe>
+::: {.callout-note collapse="true" title="View Here"}
 
-##### Transcript
+<iframe height=700 src=https://www.alieward.com/ologies/environmentaltoxicology></iframe>
+
+:::
+
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
 ![Environmental Toxicology (POISONS + TRAIN DERAILMENT)  with Kimberly K Garrett.pdf](../attachments/Environmental Toxicology (POISONS + TRAIN DERAILMENT)  with Kimberly K Garrett.pdf)
 
+:::
+
 ## Optional Material (Dive Deeper)
 
+::::: {.panel-tabset}
+
 ### Podcasts
-
-#### Health - The Fight For The Health Of 9/11 First Responders
-
-![Health: The Fight For The Health Of 9/11 First Responders](https://i.scdn.co/image/ab67656300005f1f046a874e9d566354cf4e902e)
-
-**Duration:** 00:44:55
-
-**Released:** 2026
-
-**Series:** 1A
-
-::: {.callout-description collapse="true"}
-
-[Open Episode in Spotify](https://open.spotify.com/episode/60FtP3dFkEO2qhHWsVweWS)
-
-[Open Series in Spotify](https://open.spotify.com/show/5vBjKl7N8ZmfKrjjTvATeK)
-
-A quarter century after 9/11, the health of those who responded to the attacks continues to be affected.Some 3,000 people died across three locations that day. An estimated 400,000 people were exposed to toxic contaminants and risked physical injury in the hours and days that followed. That’s according to data from the Centers for Disease Control and Prevention.Since the dust and debris have settled, more than 96,000 have been diagnosed with physical and mental health conditions related to 9/11.In 2010, President Barack Obama signed the James Zadroga 9/11 Health and Compensation Act, establishing the World Trade Center Health Program and reopening the 9/11 Victims Compensation Fund. Today, more than 150,000 people are enrolled in the program.But that program wouldn’t exist without the advocacy of survivors and first responders who put their bodies and lives on the line following the attacks. How did that fight for care unfold?For more information about the Rutgers WTC Health Program, click here. And to learn more about applying, click here.Find more of our programs online. Listen to 1A sponsor-free by signing up for 1A+ at plus.npr.org/the1a.See pcm.adswizz.com for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences.NPR Privacy Policy
-
-:::
 
 #### A Brief History of How PFAS Poisoned the World
 
@@ -981,7 +1487,7 @@ A quarter century after 9/11, the health of those who responded to the attacks c
 
 **Series:** Forever Chemicals
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/4w8mCY3dHpYUJ0ISgTiUIT)
 
@@ -1001,7 +1507,7 @@ PFAS are a large class of chemicals that have been used since the late 1930s. Wh
 
 **Series:** Big Picture Science
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/0bpiZqWWYpU1CvHmn7vyzQ)
 
@@ -1021,7 +1527,7 @@ Runny nose. Itchy, watery eyes. Sneezing. If you don’t have allergies, you pro
 
 **Series:** Forever Chemicals
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/3Uc6vkjo5rh7JVGvtapDSL)
 
@@ -1041,7 +1547,7 @@ It seems that many brands are moving in the right direction in terms of phasing 
 
 **Series:** Life Kit
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/3GacuidNphLNnCt5oYKgVc)
 
@@ -1061,7 +1567,7 @@ According to the CDC, virtually all Americans have PFAS, or "forever chemicals,"
 
 **Series:** The Excerpt
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/1yl8QT0Cibhi22f1s4PQYx)
 
@@ -1079,9 +1585,9 @@ Read more: https://tinyurl.com/4zj9fkaf
 
 Sign up for our newsletter for the day's top stories, from sports to movies to politics to world events: https://profile.usatoday.com/newsletters/daily-briefing/
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
-###### Iowa's rising cancer crisis
+**Iowa's rising cancer crisis**
 
 **0:04** · Most of us think about cancer risk in terms of genetics or lifestyle [music] choices, but how much could your zip code matter? In Iowa, that question is no longer abstract. It's being asked in hospitals, in farm towns, and by families who are looking for answers.
 
@@ -1099,7 +1605,7 @@ Sign up for our newsletter for the day's top stories, from sports to movies to p
 
 **1:23** · Iowa has really become one of the country's biggest cancer outliers. It not only ranks second in the nation for cancer incidence, but it is one of only three states where incidence is still rising. We're talking about 21,700 Iowans who are expected to be diagnosed with cancer in 2026 alone. And about 6,400 Iowans who will die from cancer. And that's because Kentucky is getting better while Iowa is getting worse.
 
-###### Statewide impact and scale
+**Statewide impact and scale**
 
 **2:14** · And you can see that pressure on the ground. Cass Health quadrupled the size of its cancer center in 2022. Four years later, in 2026, they are already struggling to meet demand again. And people are again having to wait for months to see a specialist.
 
@@ -1109,7 +1615,7 @@ Sign up for our newsletter for the day's top stories, from sports to movies to p
 
 **3:09** · Yeah, they're not You know, Iowans, from my experience, especially farmers and and rural Iowans, can often be very stoic in nature. They take things in stride. They push and persevere. But sitting around kitchen tables in in some of these rural communities, there becomes evident this seismic shift in how cancer is being perceived. For years, cancer was almost treated as as a way of life.
 
-###### Community perspective
+**Community perspective**
 
 **3:46** · But now the toll and the suffering have become too overwhelming and too visible to ignore. And there is real pain and there's a real anger and hunger and demand for answers. I spoke with Maureen Reeves Horsley, a nurse in Palo Alto County, Iowa, which is the county with the second highest rate in the state. It used to have the highest in the state.
 
@@ -1119,7 +1625,7 @@ Sign up for our newsletter for the day's top stories, from sports to movies to p
 
 **5:03** · Well, a big focus here is on water quality.
 
-###### Environmental factors
+**Environmental factors**
 
 **5:07** · Why have nitrates become such a major concern?
 
@@ -1141,7 +1647,7 @@ Sign up for our newsletter for the day's top stories, from sports to movies to p
 
 **7:57** · That begs the question, why is it so difficult to prove that a specific environmental exposure caused someone's cancer?
 
-###### Challenges in research
+**Challenges in research**
 
 
 **8:05** · Cancer can be and is so overwhelming.
@@ -1160,7 +1666,7 @@ Sign up for our newsletter for the day's top stories, from sports to movies to p
 
 **9:29** · Nicky spoke to a lot of families who still want answers.
 
-###### Personal stories of survival
+**Personal stories of survival**
 
 **9:33** · What struck you the most in these conversations?
 
@@ -1174,6 +1680,8 @@ Sign up for our newsletter for the day's top stories, from sports to movies to p
 
 **11:07** · Our stories come from USA Today journalists across the country. I'm Dana Taylor. Tap subscribe for more [music] from The Excerpt.
 
+:::
+
 #### Chemical Contaminants and Fungal Fixes in Wastewater and Agriculture
 
 ![1033 - Chemical Contaminants and Fungal Fixes in Wastewater and Agriculture](https://i.scdn.co/image/ab67656300005f1fefaffe37a746200f9af25327)
@@ -1184,7 +1692,7 @@ Sign up for our newsletter for the day's top stories, from sports to movies to p
 
 **Series:** Public Health On Call
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/1L7W2QN16bsE8lv4xcq7Y2)
 
@@ -1206,7 +1714,7 @@ About this episode: Biosolids created by the wastewater treatment process are us
 
 **Series:** This Podcast Will Kill You
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/3lZXFc11ca7XxCIGh6PhvO)
 
@@ -1228,7 +1736,7 @@ The widespread use of leaded gasoline in the 20th century led to one of the worl
 
 **Series:** Ologies with Alie Ward
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/1AItn0j70q8FPouz0FHdcr)
 
@@ -1353,12 +1861,17 @@ Website by [Kelly R. Dwyer](https://www.kellyrdwyer.com/photo)
 
 Theme song by Nick Thorburn
 
->[!view-source]- View Here
-><iframe height=700 src=https://www.alieward.com/ologies/environmentaltoxicology></iframe>
+::: {.callout-note collapse="true" title="View Here"}
 
-###### Transcript
+<iframe height=700 src=https://www.alieward.com/ologies/environmentaltoxicology></iframe>
+
+:::
+
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
 ![Environmental Toxicology (POISONS + TRAIN DERAILMENT)  with Kimberly K Garrett.pdf](../attachments/Environmental Toxicology (POISONS + TRAIN DERAILMENT)  with Kimberly K Garrett.pdf)
+
+:::
 
 #### European Companies Are Far Ahead
 
@@ -1370,7 +1883,7 @@ Theme song by Nick Thorburn
 
 **Series:** Forever Chemicals
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/55GGrbQdk3TSreS08GHuBw)
 
@@ -1390,7 +1903,7 @@ The goal of this series is to provide useful information for consumers regarding
 
 **Series:** Veritasium
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/1x1BbOUAJGK7QxxltLyw6X)
 
@@ -1410,7 +1923,7 @@ This is the history of Monsanto’s herbicides…▀▀▀You'll find our full b
 
 **Series:** Humans in Public Health
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/31bRWez4FgvAisOjeroPkq)
 
@@ -1430,7 +1943,7 @@ They’re not just in your nail polish. Per- and polyfluoroalkyl chemicals are e
 
 **Series:** Forever Chemicals
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/4LTrdNPbk2iVlD4nLk99YS)
 
@@ -1450,7 +1963,7 @@ In the first episode of this ten-part series, we explore where PFAS came from an
 
 **Series:** Forever Chemicals
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/4kb6tieYMJDR8KtuCcs90L)
 
@@ -1472,7 +1985,7 @@ As more regulations come into play, many outdoor brands have moved the needle an
 
 **Series:** Science Friday
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/4lOTnPBGyzttWA4ojN93EC)
 
@@ -1492,7 +2005,7 @@ The University of Hawaiʻi study will be the largest of its kind to investigate 
 
 **Series:** State of the World from NPR
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/78rsZkuKg0iE8uHbA6l49w)
 
@@ -1512,7 +2025,7 @@ Beneath the shattered villages and scorched fields of southern Lebanon lies a qu
 
 **Series:** Science Friday
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/0OVGW9cAhw6Ucw9qdoOqLN)
 
@@ -1523,7 +2036,7 @@ Climate change is having a profound effect on agriculture. Farmers over the past
 :::
 
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
 IRA FLATOW: This is Science Friday. I’m Ira Flatow. Climate change is having a profound effect on agriculture. Farmers are facing intensifying drought and heat stress on crops, leading many to wonder what will agriculture look like 50 years from now.
 
@@ -1755,6 +2268,8 @@ PATRICK SCHNABEL: Thank you.
 
 *Copyright © 2024 Science Friday Initiative. All rights reserved. Science Friday transcripts are produced on a tight deadline by 3Play Media. Fidelity to the original aired/published audio or video file might vary, and text might be updated or amended in the future. For the authoritative record of Science Friday’s programming, please visit the original aired/published recording. For terms of use and more information, visit our policies pages at* [***http://www.sciencefriday.com/about/policies/***](https://www.sciencefriday.com/about/policies/)
 
+:::
+
 ##### Meet the Producers and Host
 
 ###### About Dee Peterschmidt
@@ -1775,7 +2290,7 @@ Ira Flatow is the founder and host of Science Friday*.* His green thumb has revi
 
 **Series:** Veritasium
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/204aHC3qWedCvq6cf4Xz3A)
 
@@ -1795,7 +2310,7 @@ The history of Teflon and exposing the biggest chemical cover up in history - th
 
 **Series:** Science Friday
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/7LDqFCFm5vBE43iizFqPGU)
 
@@ -1827,7 +2342,7 @@ The Environmental Protection Agency spent millions of dollars cleaning up a mass
 
 **Series:** Better Off
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/00K6FuT1i5FIhiT2F1yYKe)
 
@@ -1847,7 +2362,7 @@ Guests:  Shruthi Mahalingaiah, assistant professor of environmental reproductiv
 
 **Series:** Short Wave
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/6Y6cWudaceUyFWexSZQvE9)
 
@@ -1867,7 +2382,7 @@ The U.S. generates 292 million tons of trash each year – and that trash has to
 
 **Series:** OMAPOD
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/3666jC1Q1QkSdgdfRWNM8z)
 
@@ -1887,7 +2402,7 @@ Leah Keinama is Director of Civic Journalism for Nebraska Journalism Trust. Chri
 
 **Series:** Agents of Change in Environmental Justice
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/4IumQTmTpiQoMsvvUJqEV8)
 
@@ -1907,7 +2422,7 @@ Marissa Chan joins the Agents of Change in Environmental Justice podcast to disc
 
 **Series:** Science Vs
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/4UoQrEKJzGSXgkyH2ED10O)
 
@@ -1927,7 +2442,7 @@ Microplastics have been turning up in our blood, our lungs, and even our balls! 
 
 **Series:** Gastropod
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/60Ee7eB8owB4xjaWC7pMvf)
 
@@ -1947,7 +2462,7 @@ A chemical that kills the plants you don’t want—weeds—and keeps the plants
 
 **Series:** Agents of Change in Environmental Justice
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/3ltX9dtDHJW1TLa4QsEKvj)
 
@@ -1959,7 +2474,7 @@ Nsilo Berry joins the Agents of Change in Environmental Justice podcast to discu
 
 <iframe width="100%" height="166" scrolling="no" frameborder="no" allow="autoplay; encrypted-media" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%253Atracks%253A1511087425&color=ff5500"></iframe><div style="font-size: 10px; color: #cccccc;line-break: anywhere;word-break: normal;overflow: hidden;white-space: nowrap;text-overflow: ellipsis; font-family: Interstate,Lucida Grande,Lucida Sans Unicode,Lucida Sans,Garuda,Verdana,Tahoma,sans-serif;font-weight: 100;"><a href="https://soundcloud.com/agents-of-change-justice" title="Agents of Change in Environmental Justice" target="_blank" style="color: #cccccc; text-decoration: none;">Agents of Change in Environmental Justice</a> · <a href="https://soundcloud.com/agents-of-change-justice/nsilo-berry-on-making-buildings-healthier" title="Nsilo Berry on making buildings healthier" target="_blank" style="color: #cccccc; text-decoration: none;">Nsilo Berry on making buildings healthier</a></div>
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
 **Brian Bienkowski**
 
@@ -2121,6 +2636,8 @@ Awesome. Well, thank you so much. It's been really great to hear more about your
 
 <iframe allow="clipboard-write; web-share" src="chrome-extension://cnjifjpddelmedmihgijeibhnjfabmlf/side-panel.html?context=iframe"></iframe>
 
+:::
+
 #### PFAS as a Cautionary Tale
 
 ![9. PFAS as a Cautionary Tale](https://i.scdn.co/image/ab67656300005f1f126dae4b658badb3e644df4d)
@@ -2131,7 +2648,7 @@ Awesome. Well, thank you so much. It's been really great to hear more about your
 
 **Series:** Forever Chemicals
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/5DNavCc3uVtc66Hyh2T2Ti)
 
@@ -2151,7 +2668,7 @@ Throughout this series, we’ve learned not only about how harmful PFAS is as a 
 
 **Series:** Forever Chemicals
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/5OVo4gKVr0ZmsTMy1gLJyd)
 
@@ -2171,7 +2688,7 @@ In episode three of the Forever Chemicals ten-part podcast series, we give an ov
 
 **Series:** Forever Chemicals
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/5f2F5yRGF6sAjiH4uWzLMx)
 
@@ -2191,7 +2708,7 @@ As we learned in earlier episodes, phase-out and regulatory efforts for PFAS wer
 
 **Series:** Stuff You Should Know
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/4QVQ8cmOnUNH3bUVH2U97z)
 
@@ -2211,7 +2728,7 @@ Are BPAs safe? Of course not. Does the FDA care? Of course not. Learn all about 
 
 **Series:** Big Picture Science
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/6GDIh3QhfvoK6mnnt9UPhK)
 
@@ -2249,8 +2766,11 @@ You can get early access to ad-free versions of every episode by joining us on [
 
 Big Picture Science is part of the [Airwave Media](http://airwavemedia.com/) podcast network. Please contact [advertising@airwavemedia.com](https://mail.google.com/mail/?view=cm&fs=1&tf=1&to=advertising@airwavemedia.com) to inquire about advertising on Big Picture Science.
 
->[!view-source]- View Here
-><iframe height=700 src=https://bigpicturescience.org/episodes/some-chemicals-are-forever></iframe>
+::: {.callout-note collapse="true" title="View Here"}
+
+<iframe height=700 src=https://bigpicturescience.org/episodes/some-chemicals-are-forever></iframe>
+
+:::
 
 #### The Canal (Love Canal)
 
@@ -2262,7 +2782,7 @@ Big Picture Science is part of the [Airwave Media](http://airwavemedia.com/) pod
 
 **Series:** Swindled
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/3K6AvsboR3d0TeGFlr7r6U)
 
@@ -2282,7 +2802,7 @@ Once envisioned as a model community, the neighborhood of Love Canal in Niagara 
 
 **Series:** The Poison Detectives
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/10zhQs0qgBsh9Boe94cRxA)
 
@@ -2302,7 +2822,7 @@ We learn about the contamination of military bases in the U.S. and Canada from P
 
 **Series:** Public Health On Call
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/05F47P2wjRYCCRxAKCdEap)
 
@@ -2322,7 +2842,7 @@ About this episode: In late 2025, the EPA approved two pesticides for agricultur
 
 **Series:** Forever Chemicals
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/10zP6Gyyd8g4Ils79B8kwH)
 
@@ -2342,7 +2862,7 @@ Throughout this ten-part series, scientists, lawyers, advocates, and product pro
 
 **Series:** Forever Chemicals
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/6X69IOnFQacxT5EJhzqXfB)
 
@@ -2362,7 +2882,7 @@ Regulatory efforts across the globe have been pushing for removing certain types
 
 **Series:** The Poison Detectives
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/0nmuxli2tXjqdFL38r3vaa)
 
@@ -2382,7 +2902,7 @@ For more than thirty years, scientists, regulators, and one of the world’s mos
 
 **Series:** Are We Doomed?
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/6a4uz45CcjiOxFLacfX0bY)
 
@@ -2402,7 +2922,7 @@ A dark blue wound across the bottom of the world — that’s what NASA images s
 
 **Series:** Science Friday
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/529FSErk9SjroIvEiJ0NVA)
 
@@ -2422,7 +2942,7 @@ Superfund sites are some of the most polluted areas in the country, containing h
 
 **Series:** Stuff You Should Know
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/3AA73Bm4G6graH6hwcLam6)
 
@@ -2437,8 +2957,11 @@ The EPA defines a brownfield as land that is abandoned because redevelopment is 
 
 <a href="https://stuffyoushouldknow.com/episode/whats-a-brownfield-remediation-project/"><button style="cursor: pointer;transition-duration: 0.4s;width:200px;color:white;background:#660066;font-size:18px;font-weight:800;padding:20px 40px;border-radius: 4px;box-shadow:0 8px 16px 0 rgba(0,0,0,0.6)">Visit Source</button></a>
 
->[!view-source]- View Here
-><iframe height=700 src=https://stuffyoushouldknow.com/episode/whats-a-brownfield-remediation-project/></iframe>
+::: {.callout-note collapse="true" title="View Here"}
+
+<iframe height=700 src=https://stuffyoushouldknow.com/episode/whats-a-brownfield-remediation-project/></iframe>
+
+:::
 
 ### Video Clips
 
@@ -2468,9 +2991,9 @@ Music:
 
 “Falcon Hood Tight” - Podington Bear
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
-###### Environmental justice concept
+**Environmental justice concept**
 
 **0:06** · Nationally the facilities where we dump our garbage and process dangerous chemicals tend to be located in poor and minority communities.
 
@@ -2486,7 +3009,7 @@ Music:
 
 **0:38** · So, let's lay out the ways the government has failed them.
 
-###### The fight for justice
+**The fight for justice**
 
 **0:42** · "We will not allow Warren County to become a dump site."
 
@@ -2498,7 +3021,7 @@ Music:
 
 **1:18** · Amid mounting proof, the federal government was forced to act.
 
-###### Government action and policy
+**Government action and policy**
 
 **1:23** · So, in 1992 President George H.W. Bush founded the Office of Environmental Justice inside the EPA.
 
@@ -2506,7 +3029,7 @@ Music:
 
 **1:42** · But Congress never passed a bill to make Clinton's executive order law.
 
-###### Political shifts and delays
+**Political shifts and delays**
 
 **1:47** · Then came George W. Bush.
 
@@ -2518,7 +3041,7 @@ Music:
 
 **2:11** · In 2009, after President Barack Obama's election, his administration recommitted to environmental justice.
 
-###### Congressional inaction
+**Congressional inaction**
 
 **2:18** · Generally speaking, in this country a lot of environmentally problematic facilities tend to be located in places where poor folks live.
 
@@ -2526,7 +3049,7 @@ Music:
 
 **2:40** · Passing major environmental legislation faded further when Republicans took control of Congress in the 2010 midterm elections.
 
-###### Current EPA threats
+**Current EPA threats**
 
 **2:47** · Now, President Donald J. Trump is making good on his vow to weaken the EPA.
 
@@ -2547,6 +3070,8 @@ Music:
 **3:18** · I'm Talia Buford. I'll be covering these communities and digging into systemic environmental injustice.
 
 **3:23** · If you have something to tell me, email me at Talia.Buford@ProPublica.org.
+
+:::
 
 #### America Made Its Most Toxic Lake. Now We Need What's Inside
 
@@ -2578,9 +3103,9 @@ Tiktok: https://www.tiktok.com/@pbsterra
 
 Instagram:  https://instagram.com/pbsterra
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
-###### The toxic Berkeley Pit
+**The toxic Berkeley Pit**
 
 
 **0:00** · This might be one of the most beautiful lakes in Montana. (bright music) (cannon booming) (birds squawking) So this is one of the propane cannons, that loud noise that birds don't like and scare 'em away.
@@ -2597,7 +3122,7 @@ Instagram:  https://instagram.com/pbsterra
 
 **1:19** · (bright music) Well, there's treasure in these waters. The Berkeley Pit sits above Butte, Montana, situated near the headwaters of the Clark Fork River. This area has been shaped by more than a century of mining. Diving into a lake this toxic seems like the last thing you want to do.
 
-###### Industrial legacy in Butte
+**Industrial legacy in Butte**
 
 
 **1:44** · All right.
@@ -2618,7 +3143,7 @@ Instagram:  https://instagram.com/pbsterra
 
 **3:27** · [Joe] Jackson is sampling this mining waste on the hunt for rare earth elements, valuable and critical minerals that may be hiding in these waters. The rocks here contain sulfide minerals, and when exposed to air and water, they react and form sulfuric acid. That acid dissolves metals trapped in the surrounding rock, a process called acid mine drainage.
 
-###### Seeking rare minerals
+**Seeking rare minerals**
 
 **3:54** · The Berkeley Pit is now a giant chemical reactor, highly acidic water loaded with dissolved metals, some at concentrations more than 5,000% above drinking water standards. Jackson and other scientists are hoping that those valuable rare earths are lurking here in this chemical soup. Because the Berkeley Pit is so polluted, in 1987, the Environmental Protection Agency designated it as a superfund site.
 
@@ -2642,7 +3167,7 @@ Instagram:  https://instagram.com/pbsterra
 
 **5:45** · [Jackson] We're trying to find where these critical minerals or rare earths might be.
 
-###### Extracting resources
+**Extracting resources**
 
 
 **5:49** · [Joe] These rare earth elements include a group of 17 metals that are critical to modern technology. Among them are elements like neodymium and praseodymium, used to make the powerful magnets that spin inside wind turbines and electric vehicle motors. Others, like dysprosium, help those magnets survive extreme heat. Without them, turbines would be heavier, electric cars less efficient. Global demand for these elements is expected to surge as countries build more renewable energy and buy more electric vehicles.
@@ -2671,7 +3196,7 @@ Instagram:  https://instagram.com/pbsterra
 
 **7:58** · Forbidden gravy.
 
-###### Environmental restoration
+**Environmental restoration**
 
 **8:01** · All right, well, I got my science helper, Joe.
 
@@ -2703,7 +3228,7 @@ Instagram:  https://instagram.com/pbsterra
 
 **10:26** · [Joe] It won't replace mining tomorrow, but it could reduce the need to dig new holes. If the Berkeley Pit represents how badly an environmental disaster can scar the earth, downstream, there's a place that shows us what's possible when it comes to cleaning up nature. Milltown Park, at the meeting of the Clark Fork and Blackfoot Rivers, was once home to a dam that trapped tons of contaminated sediment from mines upstream.
 
-###### Lessons from Miltown Park
+**Lessons from Miltown Park**
 
 **10:57** · This is Michael Kustudia, Milltown State Park manager, whose family ties to the area go back generations.
 
@@ -2723,7 +3248,7 @@ Instagram:  https://instagram.com/pbsterra
 
 **13:08** · [Joe] So we can't reverse all the damage of the past, but we can transform it into something better. At the Berkeley Pit, scientists focus not on erasing scars, but on asking what the damage can become.
 
-###### Looking toward the future
+**Looking toward the future**
 
 
 **13:25** · Butte has always been home and hopefully always will be. My great-grandfather started here as an underground miner. All my family worked underground all the way up until my grandfather, and to be able to work in the environment that he did is just the family legacy to me. It, yeah, puts a smile on my face. They call it the richest hill on earth, but I think it's my favorite place on earth.
@@ -2741,6 +3266,8 @@ Instagram:  https://instagram.com/pbsterra
 **15:02** · Happy Earth Month.
 
 **15:04** · PBS is celebrating by releasing a ton of great new episodes across all of our channels, diving deep into our amazing planet, like the latest episode of Nine PBS's "What Do I Do with This?", "Disc Junkies." This video explores how we consume media today. A super fun topic after a superfund video. You know, insert rim shot. All right, links to that video and the full Earth Month playlist are down in the description. (gentle music)
+
+:::
 
 #### America's Most TOXIC Site Could Be Worse Than CHERNOBYL
 
@@ -2774,9 +3301,9 @@ Tiktok: https://www.tiktok.com/@pbsterra
 
 Instagram:  https://instagram.com/pbsterra
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
-###### The toxic legacy of Hanford
+**The toxic legacy of Hanford**
 
 **0:00** · This is Hanford and though most people have never heard of it, this is probably the most toxic place in the entire western hemisphere.
 
@@ -2808,7 +3335,7 @@ Instagram:  https://instagram.com/pbsterra
 
 **1:11** · The force from which the sun draws its power has been loosed, and the end is not yet.
 
-###### Creation of a nuclear wasteland
+**Creation of a nuclear wasteland**
 
 **1:19** · In 1942, the US began a top secret race to develop the world's first nuclear weapon, unleashing a technology that the world continues to fear.
 
@@ -2868,7 +3395,7 @@ Instagram:  https://instagram.com/pbsterra
 
 **4:58** · Now, the question is, will they clean it up in time?
 
-###### Vitrification and cleanup
+**Vitrification and cleanup**
 
 **5:01** · That's where we decided let's vitrify it.
 
@@ -2896,7 +3423,7 @@ Instagram:  https://instagram.com/pbsterra
 
 **6:06** · We'll get to that story in a minute, but first, let's take a look at another technology that could transform the world and may once again prove more powerful than humans can handle.
 
-###### Nuclear power for the AI boom
+**Nuclear power for the AI boom**
 
 **6:21** · Data centers have been exploding across the country to drive the AI boom.
 
@@ -2934,7 +3461,7 @@ Instagram:  https://instagram.com/pbsterra
 
 **8:06** · So could this still radioactive site be the perfect place to help build out our clean energy future?
 
-###### Development versus remediation
+**Development versus remediation**
 
 **8:15** · Some say no.
 
@@ -2988,7 +3515,7 @@ Instagram:  https://instagram.com/pbsterra
 
 **11:01** · The cleanup has to come first.
 
-###### Paradox of land and future
+**Paradox of land and future**
 
 **11:04** · We have a pretty poor track record of fast tracking powerful technology that we don't fully understand as the radioactive waste at Hanford reminds us every day.
 
@@ -3038,6 +3565,8 @@ Instagram:  https://instagram.com/pbsterra
 
 **14:05** · If you would clean up the place to comply with the treaty of 1855, we'd protect all future generations, not just the Yakama.
 
+:::
+
 #### Army detonation of bomb-making chemicals in Iowa delayed indefinitely
 
 **NBC News**, *2026-11-20*
@@ -3074,7 +3603,7 @@ NBC News. Reporting for America.
 
 
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
 **0:04** · BACK NOW WITH THE ARMY'S CONTROVERSIAL PLAN TO DETONATE FIVE TONS OF BOMB MAKING CHEMICALS IN IOWA, A JUDGE HAS PUT IN PLACE AN ORDER NOW TO PAUSE THOSE PLANS INDEFINITELY.
 
@@ -3100,6 +3629,8 @@ NBC News. Reporting for America.
 
 **2:26** · THEY SAY THAT THERE'S A COLD SNAP THAT'S COMING, AND THEY COULD MAKE THOSE CHEMICALS EVEN MORE UNSTABLE. SO THIS BLAST COULD HAPPEN ON MONDAY IF THE COURT DECIDES TO GIVE THE GO AHEAD. BUT UNTIL THEN, THE ARMY CANNOT MOVE
 
+:::
+
 #### As cancer rates fall nationally, Iowa sees a troubling rise in diagnoses
 
 **PBS News**, *2026-06-16*
@@ -3118,9 +3649,11 @@ For years, national conversations about cancer have often focused on the so-call
 
 For years, national conversations about cancer have often focused on the so-called “Cancer Alley” in the Deep South or Appalachian states with high smoking rates. But recently, a different state has grabbed headlines. Iowa has the second-highest cancer incidence in the country and is one of only three states where rates are rising. Special correspondent Fred de Sam Lazaro reports. Amna Nawaz: For years, national conversations about cancer often focused on the so-called Cancer Alley in the Deep South or Appalachian states with high smoking rates. But, recently, a different state has grabbed headlines. Iowa. It now has the second highest cancer incidence in the country, and is one of only three states where rates are rising. Special correspondent Fred De Sam Lazaro went to Iowa and has this report on the search for answers. Fred De Sam Lazaro: For 35-year-old Becca Mataloni, it started in 2019 with a crackling noise every time she inhaled. Becca Mataloni, Iowa Resident: Kind of like dial-up Internet, is how I always describe what it sounded like. Fred De Sam Lazaro: In 2022, she developed pneumonia, in 2024, another bout of pneumonia. Mataloni, who lives in the Des Moines area, had multiple scans and met with a pulmonologist, who delivered the diagnosis, a cancerous tumor on her lung. Becca Mataloni: It's really devastating to get a cancer diagnosis in your 30s. And even though my pulmonologist told me that I was going to be OK, it sucks, and hearing I'm going to lose two-thirds of my lung. Like, one of the first questions I asked was, am I still going to be able to do the things I love? Fred De Sam Lazaro: In rural Northern Iowa, Shelley Phelps lost her sister to breast cancer in 2015. Two years later, her husband, Michael, was diagnosed with stage four colon cancer. Shelley Phelps, Iowa Resident: You think, how can I go through this again? And how can my kids go through this again? Fred De Sam Lazaro: They had to drive at least an hour any time Michael needed treatment. In 2020, he died at the age of 50. Shelley Phelps: I have always said that, if it wasn't for my faith, I would not have gotten through this, because you're always waiting for that next shoe to fall. Who's going to be diagnosed next? Fred De Sam Lazaro: The stories represent a grim reality for Iowa, which was following national cancer trends until about 2013, when rates began to rise, driven by prostate, breast and lung cancer, as well as melanoma. Now, for the third year in a row, it's got the second highest cancer incidence in the country. Its rate among young people is also near the top. As Iowa's high cancer rates have persisted in recent years, there's been growing public concern, with key unanswered questions. What's to blame for them and what are state officials doing about it? Mary Charlton, Iowa Cancer Registry: As much as we would love to reduce it down to one thing and figure this out and change Iowa's rates, we would do that. But that's not how cancer works. Fred De Sam Lazaro: Mary Charlton leads the Iowa Cancer Registry, which has tracked the state's cancer data for over 50 years. Charlton and her staff have been traveling Iowa's 99 counties, meeting with residents. Mary Charlton: A lot of people that come to the meetings have had cancer, had a loved one diagnosed with cancer, and they want to know why. That's a really maddening thing about cancer too is, people can be exposed to the same things and their immune system might process them differently. It's not an excuse to not try to figure out what's causing the cancer and do something about it, but it kind of explains why it's kind of a slow slog to figure out what's causing our rates to be higher than the rest of the country. Fred De Sam Lazaro: Charlton does talk about some potential culprits and solutions. Iowa has among the nation's worst binge-drinking rates. It hasn't raised its cigarette tax, proven to reduce smoking, in almost 20 years. And the entire state is labeled high risk for radon, a radioactive gas found naturally in the earth that can seep into homes and cause lung cancer. Adam Shriver is the director of wellness and nutrition policy at The Harkin Institute of Drake University in Des Moines. Adam Shriver, The Harkin Institute, Drake University: We felt like a lot of the discussions in the state had been focusing on behavioral factors and genetic factors, but there was sort of this big elephant in the room in Iowa, which is the fact that we are one of the most intensively farmed states in the country. Fred De Sam Lazaro: Agriculture accounts for over 80 percent of Iowa's total land. The state produces more corn, eggs, and pork than anywhere else in the country. In March, Shriver and a team of researchers released a report that showed links between Iowa's most common cancers and certain environmental risk factors like pesticide use and nitrate run-off from fertilizers. Dan Voss is a fifth-generation corn and soybean farmer near Cedar Rapids. In 2012, Voss' wife, Susan, was having a routine checkup when doctors found a mass in her abdomen. It was liver cancer. She underwent treatment and surgery and is now cancer-free. In 2024, after experiencing some issues with his hands, Dan was diagnosed with non-Hodgkin's lymphoma. He's currently undergoing maintenance chemotherapy. Have you wrestled with the mystery of what -- you know, what got you here? Dan Voss, Iowa Farmer: Well in my case, could it be ag? Well, I think there's a chance. Can I say it is with 100 percent certainty? No. I think the state needs to have a good honest discussion about where we're at, what we can do. There are some things we can do on the ag side that would probably help. Fred De Sam Lazaro: For years, Voss has used farming techniques that reduce the amount of nitrates in the water. Dan Voss: Just because you talk about it, that's not an indictment of agriculture. Adam Shriver: I would definitely argue that, right now, public health is not part of the equation when we're deciding on agricultural policy. And it seems like it really should be. Fred De Sam Lazaro: You are convinced that the fertilizers that you use today and the insecticides are safe if applied as directed on the label? Steve Kuiper, Vice President, Iowa Corn Growers Association: Yes. Fred De Sam Lazaro: Steve Kuiper is vice president of the Iowa Corn Growers Association, a major industry group in the state. Steve Kuiper: Too many people are poking farmers in the chest and saying, you're polluting, you're polluting, you're polluting. Farmers are more than willing to make changes and make adjustments to their operations, but they need some data to support that. A lot of products have gone -- had years and years of testing before they ever went to market. So then, all of a sudden, everybody's like, well, this has got to be the problem. Fred De Sam Lazaro: Iowa Corn has joined a coalition mostly made up of health organizations working to solve the state's cancer crisis. Dr. Daniel Kollmorgen, Mahaska Health: When a patient comes to see me with a new cancer, they typically aren't asking about, why are the cancer rates in Iowa so high? They're asking about, what do I do for mine. It does pick up stuff. Fred De Sam Lazaro: Daniel Kollmorgen is the medical director of oncology at Mahaska Health in Oskaloosa, a city of about 12,000 about an hour east of Des Moines. Dr. Daniel Kollmorgen: Oftentimes, in a rural location, there can be delay from onset of symptoms to accessibility of diagnosis, getting a biopsy, getting scheduled. I try to move them off the bubble of not knowing what's going on, I have a cancer and I'm going crazy, but they don't know what comes next, and to reassure them that there is treatment, that there's a pathway forward. Fred De Sam Lazaro: Although the incidence of cancer in Iowa is high, mortality rates so far are in line with the rest of the country. It's one reason Kollmorgen says he'd like to see better cancer screening in rural areas, but also tighter regulation of farm chemicals and more water quality monitoring. Zach Lahn (R), Iowa Gubernatorial Candidate: It's about stopping the cancer crisis that is plaguing our state. Fred De Sam Lazaro: In November, Iowans will vote for a governor, U.S. senator and agriculture secretary. Tackling the state's cancer problem has already come up repeatedly on the campaign trail. And while many residents want more action from lawmakers, people like Shelley Phelps are filling in the gaps where they can. She's part of a foundation that's helped over 700 people in her county dealing with cancer. More requests come every week. For the "PBS News Hour," I'm Fred De Sam Lazaro in Iowa.
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
 \*Notice: Transcripts are machine and human generated and lightly edited for accuracy. They may contain errors.\* \*\*Amna Nawaz:\*\* For years, national conversations about cancer often focused on the so-called Cancer Alley in the Deep South or Appalachian states with high smoking rates. But, recently, a different state has grabbed headlines. Iowa. It now has the second highest cancer incidence in the country, and is one of only three states where rates are rising. Special correspondent Fred De Sam Lazaro went to Iowa and has this report on the search for answers. \*\*Fred De Sam Lazaro:\*\* For 35-year-old Becca Mataloni, it started in 2019 with a crackling noise every time she inhaled. \*\*Becca Mataloni, Iowa Resident:\*\* Kind of like dial-up Internet, is how I always describe what it sounded like. \*\*Fred De Sam Lazaro:\*\* In 2022, she developed pneumonia, in 2024, another bout of pneumonia. Mataloni, who lives in the Des Moines area, had multiple scans and met with a pulmonologist, who delivered the diagnosis, a cancerous tumor on her lung. \*\*Becca Mataloni:\*\* It's really devastating to get a cancer diagnosis in your 30s. And even though my pulmonologist told me that I was going to be OK, it sucks, and hearing I'm going to lose two-thirds of my lung. Like, one of the first questions I asked was, am I still going to be able to do the things I love? \*\*Fred De Sam Lazaro:\*\* In rural Northern Iowa, Shelley Phelps lost her sister to breast cancer in 2015. Two years later, her husband, Michael, was diagnosed with stage four colon cancer. \*\*Shelley Phelps, Iowa Resident:\*\* You think, how can I go through this again? And how can my kids go through this again? \*\*Fred De Sam Lazaro:\*\* They had to drive at least an hour any time Michael needed treatment. In 2020, he died at the age of 50. \*\*Shelley Phelps:\*\* I have always said that, if it wasn't for my faith, I would not have gotten through this, because you're always waiting for that next shoe to fall. Who's going to be diagnosed next? \*\*Fred De Sam Lazaro:\*\* The stories represent a grim reality for Iowa, which was following national cancer trends until about 2013, when rates began to rise, driven by prostate, breast and lung cancer, as well as melanoma. Now, for the third year in a row, it's got the second highest cancer incidence in the country. Its rate among young people is also near the top. As Iowa's high cancer rates have persisted in recent years, there's been growing public concern, with key unanswered questions. What's to blame for them and what are state officials doing about it? \*\*Mary Charlton, Iowa Cancer Registry:\*\* As much as we would love to reduce it down to one thing and figure this out and change Iowa's rates, we would do that. But that's not how cancer works. \*\*Fred De Sam Lazaro:\*\* Mary Charlton leads the Iowa Cancer Registry, which has tracked the state's cancer data for over 50 years. Charlton and her staff have been traveling Iowa's 99 counties, meeting with residents. \*\*Mary Charlton:\*\* A lot of people that come to the meetings have had cancer, had a loved one diagnosed with cancer, and they want to know why. That's a really maddening thing about cancer too is, people can be exposed to the same things and their immune system might process them differently. It's not an excuse to not try to figure out what's causing the cancer and do something about it, but it kind of explains why it's kind of a slow slog to figure out what's causing our rates to be higher than the rest of the country. \*\*Fred De Sam Lazaro:\*\* Charlton does talk about some potential culprits and solutions. Iowa has among the nation's worst binge-drinking rates. It hasn't raised its cigarette tax, proven to reduce smoking, in almost 20 years. And the entire state is labeled high risk for radon, a radioactive gas found naturally in the earth that can seep into homes and cause lung cancer. Adam Shriver is the director of wellness and nutrition policy at The Harkin Institute of Drake University in Des Moines. \*\*Adam Shriver, The Harkin Institute, Drake University:\*\* We felt like a lot of the discussions in the state had been focusing on behavioral factors and genetic factors, but there was sort of this big elephant in the room in Iowa, which is the fact that we are one of the most intensively farmed states in the country. \*\*Fred De Sam Lazaro:\*\* Agriculture accounts for over 80 percent of Iowa's total land. The state produces more corn, eggs, and pork than anywhere else in the country. In March, Shriver and a team of researchers released a report that showed links between Iowa's most common cancers and certain environmental risk factors like pesticide use and nitrate run-off from fertilizers. Dan Voss is a fifth-generation corn and soybean farmer near Cedar Rapids. In 2012, Voss' wife, Susan, was having a routine checkup when doctors found a mass in her abdomen. It was liver cancer. She underwent treatment and surgery and is now cancer-free. In 2024, after experiencing some issues with his hands, Dan was diagnosed with non-Hodgkin's lymphoma. He's currently undergoing maintenance chemotherapy. Have you wrestled with the mystery of what -- you know, what got you here? \*\*Dan Voss, Iowa Farmer:\*\* Well in my case, could it be ag? Well, I think there's a chance. Can I say it is with 100 percent certainty? No. I think the state needs to have a good honest discussion about where we're at, what we can do. There are some things we can do on the ag side that would probably help. \*\*Fred De Sam Lazaro:\*\* For years, Voss has used farming techniques that reduce the amount of nitrates in the water. \*\*Dan Voss:\*\* Just because you talk about it, that's not an indictment of agriculture. \*\*Adam Shriver:\*\* I would definitely argue that, right now, public health is not part of the equation when we're deciding on agricultural policy. And it seems like it really should be. \*\*Fred De Sam Lazaro:\*\* You are convinced that the fertilizers that you use today and the insecticides are safe if applied as directed on the label? \*\*Steve Kuiper, Vice President, Iowa Corn Growers Association:\*\* Yes. \*\*Fred De Sam Lazaro:\*\* Steve Kuiper is vice president of the Iowa Corn Growers Association, a major industry group in the state. \*\*Steve Kuiper:\*\* Too many people are poking farmers in the chest and saying, you're polluting, you're polluting, you're polluting. Farmers are more than willing to make changes and make adjustments to their operations, but they need some data to support that. A lot of products have gone -- had years and years of testing before they ever went to market. So then, all of a sudden, everybody's like, well, this has got to be the problem. \*\*Fred De Sam Lazaro:\*\* Iowa Corn has joined a coalition mostly made up of health organizations working to solve the state's cancer crisis. \*\*Dr. Daniel Kollmorgen, Mahaska Health:\*\* When a patient comes to see me with a new cancer, they typically aren't asking about, why are the cancer rates in Iowa so high? They're asking about, what do I do for mine. It does pick up stuff. \*\*Fred De Sam Lazaro:\*\* Daniel Kollmorgen is the medical director of oncology at Mahaska Health in Oskaloosa, a city of about 12,000 about an hour east of Des Moines. \*\*Dr. Daniel Kollmorgen:\*\* Oftentimes, in a rural location, there can be delay from onset of symptoms to accessibility of diagnosis, getting a biopsy, getting scheduled. I try to move them off the bubble of not knowing what's going on, I have a cancer and I'm going crazy, but they don't know what comes next, and to reassure them that there is treatment, that there's a pathway forward. \*\*Fred De Sam Lazaro:\*\* Although the incidence of cancer in Iowa is high, mortality rates so far are in line with the rest of the country. It's one reason Kollmorgen says he'd like to see better cancer screening in rural areas, but also tighter regulation of farm chemicals and more water quality monitoring. Zach Lahn (R), Iowa Gubernatorial Candidate: It's about stopping the cancer crisis that is plaguing our state. \*\*Fred De Sam Lazaro:\*\* In November, Iowans will vote for a governor, U.S. senator and agriculture secretary. Tackling the state's cancer problem has already come up repeatedly on the campaign trail. And while many residents want more action from lawmakers, people like Shelley Phelps are filling in the gaps where they can. She's part of a foundation that's helped over 700 people in her county dealing with cancer. More requests come every week. For the "PBS News Hour," I'm Fred De Sam Lazaro in Iowa.
+
+:::
 
 #### Cancer is falling nationwide. Except in Iowa.  The Excerpt
 
@@ -3138,9 +3671,9 @@ Read more: https://tinyurl.com/4zj9fkaf
 
 Sign up for our newsletter for the day's top stories, from sports to movies to politics to world events: https://profile.usatoday.com/newsletters/daily-briefing/
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
-###### Iowa's rising cancer crisis
+**Iowa's rising cancer crisis**
 
 **0:04** · Most of us think about cancer risk in terms of genetics or lifestyle [music] choices, but how much could your zip code matter? In Iowa, that question is no longer abstract. It's being asked in hospitals, in farm towns, and by families who are looking for answers.
 
@@ -3158,7 +3691,7 @@ Sign up for our newsletter for the day's top stories, from sports to movies to p
 
 **1:23** · Iowa has really become one of the country's biggest cancer outliers. It not only ranks second in the nation for cancer incidence, but it is one of only three states where incidence is still rising. We're talking about 21,700 Iowans who are expected to be diagnosed with cancer in 2026 alone. And about 6,400 Iowans who will die from cancer. And that's because Kentucky is getting better while Iowa is getting worse.
 
-###### Statewide impact and scale
+**Statewide impact and scale**
 
 **2:14** · And you can see that pressure on the ground. Cass Health quadrupled the size of its cancer center in 2022. Four years later, in 2026, they are already struggling to meet demand again. And people are again having to wait for months to see a specialist.
 
@@ -3168,7 +3701,7 @@ Sign up for our newsletter for the day's top stories, from sports to movies to p
 
 **3:09** · Yeah, they're not You know, Iowans, from my experience, especially farmers and and rural Iowans, can often be very stoic in nature. They take things in stride. They push and persevere. But sitting around kitchen tables in in some of these rural communities, there becomes evident this seismic shift in how cancer is being perceived. For years, cancer was almost treated as as a way of life.
 
-###### Community perspective
+**Community perspective**
 
 **3:46** · But now the toll and the suffering have become too overwhelming and too visible to ignore. And there is real pain and there's a real anger and hunger and demand for answers. I spoke with Maureen Reeves Horsley, a nurse in Palo Alto County, Iowa, which is the county with the second highest rate in the state. It used to have the highest in the state.
 
@@ -3178,7 +3711,7 @@ Sign up for our newsletter for the day's top stories, from sports to movies to p
 
 **5:03** · Well, a big focus here is on water quality.
 
-###### Environmental factors
+**Environmental factors**
 
 **5:07** · Why have nitrates become such a major concern?
 
@@ -3200,7 +3733,7 @@ Sign up for our newsletter for the day's top stories, from sports to movies to p
 
 **7:57** · That begs the question, why is it so difficult to prove that a specific environmental exposure caused someone's cancer?
 
-###### Challenges in research
+**Challenges in research**
 
 
 **8:05** · Cancer can be and is so overwhelming.
@@ -3219,7 +3752,7 @@ Sign up for our newsletter for the day's top stories, from sports to movies to p
 
 **9:29** · Nicky spoke to a lot of families who still want answers.
 
-###### Personal stories of survival
+**Personal stories of survival**
 
 **9:33** · What struck you the most in these conversations?
 
@@ -3232,6 +3765,8 @@ Sign up for our newsletter for the day's top stories, from sports to movies to p
 **11:04** · My pleasure. Thank you for having me, Dana.
 
 **11:07** · Our stories come from USA Today journalists across the country. I'm Dana Taylor. Tap subscribe for more [music] from The Excerpt.
+
+:::
 
 #### Do You Live Near a Toxic Superfund Site  National Geographic
 
@@ -3277,7 +3812,11 @@ National Geographic
 
 https://www.youtube.com/natgeo
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
+
+
+
+:::
 
 #### How “forever chemicals” polluted America’s water
 
@@ -3311,9 +3850,9 @@ Follow Vox on Facebook: http://goo.gl/U2g06o
 
 Or Twitter: http://goo.gl/XFrZ5H
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
-###### The Cape Fear River Basin
+**The Cape Fear River Basin**
 
 **0:02** · The Cape Fear River runs down the eastern half of North Carolina, passing by major cities before emptying into the Atlantic Ocean.
 
@@ -3325,7 +3864,7 @@ Or Twitter: http://goo.gl/XFrZ5H
 
 **0:42** · A nationwide test of tap water recently ranked both Wilmington and neighboring Brunswick County in the top five for high levels of PFAS contamination — a group of chemicals found in many everyday products.
 
-###### Understanding PFAS
+**Understanding PFAS**
 
 **0:55** · Anything that has water repellant in it, stain resistance in it, fire retardant, popcorn bags ... popcorn bags and dental floss and pizza boxes...
 
@@ -3349,7 +3888,7 @@ Or Twitter: http://goo.gl/XFrZ5H
 
 **1:52** · ... prompting concerns about the drinking water in Southeastern North Carolina.
 
-###### The Legacy of C8
+**The Legacy of C8**
 
 **1:59** · It has a lot of different names.
 
@@ -3387,7 +3926,7 @@ Or Twitter: http://goo.gl/XFrZ5H
 
 **3:44** · But by then, PFAS contamination had cropped up elsewhere.
 
-###### Industrial Contamination
+**Industrial Contamination**
 
 **3:49** · The Cape Fear River Basin begins here, near the city of Greensboro.
 
@@ -3429,7 +3968,7 @@ Or Twitter: http://goo.gl/XFrZ5H
 
 **5:53** · A newer type of forever chemical called GenX.
 
-###### Community Impacts
+**Community Impacts**
 
 **5:57** · It came from here, at the Chemours chemical plant, located between the two sample sites.
 
@@ -3455,7 +3994,7 @@ Or Twitter: http://goo.gl/XFrZ5H
 
 **7:16** · I mean, I've got photos, and I go back and look at them, and I'm thinking to myself: “What were we wading in?"
 
-###### Regulatory Challenges
+**Regulatory Challenges**
 
 **7:26** · Millions of people depend on The Cape Fear River Basin for their water, but throughout the country other Americans are drinking forever chemicals.
 
@@ -3507,7 +4046,7 @@ Or Twitter: http://goo.gl/XFrZ5H
 
 **9:56** · When DuPont agreed to stop making the Teflon PFAS “C8” by 2015, C8 blood levels dropped for the average American.
 
-###### The Chemical 'Whack-a-Mole'
+**The Chemical 'Whack-a-Mole'**
 
 **10:03** · But in the meantime, DuPont introduced a new chemical in 2009 to replace C8, and in 2015 spun off a new company — Chemours — to produce it in North Carolina.
 
@@ -3530,6 +4069,8 @@ Or Twitter: http://goo.gl/XFrZ5H
 **11:10** · It stays out there forever, and it accumulates in us.
 
 **11:14** · So we all have a stake in this.
+
+:::
 
 #### How is Taiwan beating everyone at plastics recycling
 
@@ -3599,9 +4140,9 @@ We're destroying our environment at an alarming rate. But it doesn't need to be 
 
 Follow Planet A on TikTok: https://www.tiktok.com/@dw_planeta
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
-###### Intro
+**Intro**
 
 **0:00** · How did a country that used to look like this – now have one of the best recycling systems in the world?
 
@@ -3623,7 +4164,7 @@ Follow Planet A on TikTok: https://www.tiktok.com/@dw_planeta
 
 **0:42** · And within hours of being there, I discovered that something pretty important was missing.
 
-###### Trash in Taipei
+**Trash in Taipei**
 
 **0:47** · "So I just had my little snack, and look how much waste I already produced."
 
@@ -3661,7 +4202,7 @@ Follow Planet A on TikTok: https://www.tiktok.com/@dw_planeta
 
 **2:07** · Got on one of these myself, of course.
 
-###### On the recycling fleet
+**On the recycling fleet**
 
 **2:09** · "Ready, go!"
 
@@ -3693,7 +4234,7 @@ Follow Planet A on TikTok: https://www.tiktok.com/@dw_planeta
 
 **3:05** · "Recycling is great, but I am getting heat stroke!"
 
-###### What about AI arms?
+**What about AI arms?**
 
 **3:12** · To cool off, we went to another plant to hang out with some special robots, who have one of the most important jobs in the industry.
 
@@ -3789,7 +4330,7 @@ Follow Planet A on TikTok: https://www.tiktok.com/@dw_planeta
 
 **7:21** · I'm taking a free wok."
 
-###### Pellet magic
+**Pellet magic**
 
 **7:24** · The effort to AI upgrade everything isn't just for the sorting facility – Da Fon also wants to bring it to its regeneration plant, which is where all the good plastic goes to get a chance at a second chance at life: this time as pellets.
 
@@ -3807,7 +4348,7 @@ Follow Planet A on TikTok: https://www.tiktok.com/@dw_planeta
 
 **8:00** · This plant employs only 50 or so people, but the AI takeover isn't far in the future.
 
-###### The bigger picture
+**The bigger picture**
 
 **8:32** · So how good is Taiwan at plastics recycling?
 
@@ -3849,6 +4390,8 @@ Follow Planet A on TikTok: https://www.tiktok.com/@dw_planeta
 
 **10:10** · See you next time."
 
+:::
+
 #### How PFAS harm our health — and why they’re everywhere
 
 **PBS NewsHour**, *2026-01-30*
@@ -3885,7 +4428,7 @@ Instagram: http://www.instagram.com/newshour
 
 Facebook: http://www.pbs.org/newshour
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
 **0:00** · I'm William Brangham and this is "Horizons."
 
@@ -4249,6 +4792,8 @@ Facebook: http://www.pbs.org/newshour
 
 **26:32** · ♪ You're watching PBS.
 
+:::
+
 #### Hundreds of toxic sites await cleanup under Superfund program
 
 **PBS NewsHour**, *2018-08-05*
@@ -4261,9 +4806,9 @@ Facebook: http://www.pbs.org/newshour
 
 In 1980, the Congress approved the Superfund program, generating money to clean up the country’s most hazardous toxic sites by imposing a tax on industries that polluted the most. Since 2000, the program’s purchasing power has declined by 40 percent and over 1,300 sites still need to be cleaned up. Katherine Probst, who has analyzed the program, joins Megan Thompson for more.
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
-###### Intro
+**Intro**
 
 
 **0:00** · Thompson: IN DECEMBER OF 1980, TWO YEARS AFTER PRESIDENT CARTER DECLARED THE FIRST EMERGENCY AT LOVE CANAL, CONGRESS PASSED THE COMPREHENSIVE ENVIRONMENTAL RESPONSE, COMPENSATION, AND LIABILITY ACT, KNOWN TODAY AS "SUPERFUND." THE LAW IMPOSED A TAX ON INDUSTRIES THAT POLLUTE THE MOST, LIKE CHEMICAL AND PETROLEUM BUSINESSES. THAT TAX GENERATED A $1.6 BILLION TRUST FUND FOR CLEANING UP THE NATION'S MOST HAZARDOUS WASTE SITES.
@@ -4272,7 +4817,7 @@ In 1980, the Congress approved the Superfund program, generating money to clean 
 
 **0:29** · JOINING ME NOW IS KATHERINE PROBST. SHE'S AN INDEPENDENT CONSULTANT WHO'S SPENT MORE THAN 20 YEARS RESEARCHING AND ANALYZING THE SUPERFUND PROGRAM.
 
-###### Is the Superfund program working
+**Is the Superfund program working**
 
 **0:37** · SO KATHERINE, HOW ABOUT THAT?
 
@@ -4286,7 +4831,7 @@ In 1980, the Congress approved the Superfund program, generating money to clean 
 
 **1:11** · NO, THE SUPERFUND TAX EXPIRED AT THE END OF 1995 AND THERE WAS STILL SOME MONEY IN THE TRUST FUND AND FOR SOME YEARS CONGRESS COULD APPROPRIATE MONEYS FROM THOSE TRUST FUNDS. THIS YEAR THEY GOT ABOUT $1.1 BILLION, THAT MONEY COMES PREDOMINANTLY FROM GENERAL REVENUES, SO FROM ALL OF OUR TAXES AND THE REAL PURCHASING POWER OF SUPERFUND IS NOW DOWN 40% FROM WHAT IT WAS IN THE YEAR 2000.
 
-###### The pace of cleanup
+**The pace of cleanup**
 
 
 **1:33** · Thompson: CAN YOU TALK A LITTLE BIT MORE ABOUT THE PACE AT WHICH THESE SITES HAVE BEEN CLEANED UP OVER THE YEARS?
@@ -4297,7 +4842,7 @@ In 1980, the Congress approved the Superfund program, generating money to clean 
 
 **1:48** · IS IT LACK OF FUNDING, LACK OF ENFORCEMENT, TECHNICALLY CHALLENGING SITES, WHAT IS THE REASON WHY SOME CLEANUPS ARE TAKING SO LONG?
 
-###### The Superfund Task Force
+**The Superfund Task Force**
 
 
 **1:56** · Thompson: THE TRUMP ADMINISTRATION HAS LAUNCHED SOMETHING CALLED THE SUPERFUND TASK FORCE.
@@ -4306,7 +4851,7 @@ In 1980, the Congress approved the Superfund program, generating money to clean 
 
 **2:02** · SO WHEN THE ADMINISTRATOR CAME IN, WHEN ADMINISTRATOR PRUITT CAME IN, HE STARTED A 30-DAY TASK FORCE, THEY ISSUED A REPORT. THAT REPORT HAS 42 RECOMMENDATIONS, WHICH FRANKLY IS WAY TOO MANY. IT LOOKS AT A BROAD SWATH OF THE PROGRAM. AND THE RECOMMENDATIONS ARE IN THEORY TO ACCELERATE CLEANUP AND ALSO TO STIMULATE REUSE AND REVITALIZATION OF CONTAMINATED SITES.
 
-###### Are we seeing more cleanup
+**Are we seeing more cleanup**
 
 
 **2:24** · Thompson: ARE WE SEEING THESE SITES GETTING CLEANED UP MORE QUICKLY NOW?
@@ -4315,7 +4860,7 @@ In 1980, the Congress approved the Superfund program, generating money to clean 
 
 **2:28** · THE ADMINISTRATION JUST ISSUED THEIR ONE-YEAR REPORT OF THE PROGRESS IMPLEMENTING THE 42 RECOMMENDATIONS, AND WHILE THEY HAVE IMPLEMENTED SOME OF THEIR RECOMMENDATIONS, IT IS REALLY TOO SOON TO TELL WHETHER CLEANUP HAS BEEN ACCELERATED. IN TERMS OF RECOMMENDATIONS THAT WOULD SPEED CLEANUP ACROSS THE BOARD, I DON'T THINK THAT THEY REALLY DID THAT.
 
-###### Peter Wright
+**Peter Wright**
 
 
 **2:45** · Thompson: PETER WRIGHT IS THE PRESIDENT'S NOMINEE TO RUN THE SUPERFUND PROGRAM, HE SPENT NEARLY 20 YEARS AT DOW CHEMICAL, WHICH RECENTLY MERGED WITH DUPONT, A COMPANY THAT WAS ACTUALLY RESPONSIBLE FOR POLLUTING MANY OF THESE SUPERFUND SITES.
@@ -4333,6 +4878,492 @@ In 1980, the Congress approved the Superfund program, generating money to clean 
 **3:56** · Thompson: ALL RIGHT, KATHERINE PROBST THANK YOU SO MUCH FOR JOINING ME.
 
 **3:59** · THANK YOU VERY MUCH.
+
+:::
+
+#### Iowa’s Cancer Rate Is Skyrocketing. Our Tests Prove Why
+
+**More Perfect Union**, *2026-06-02*
+
+##### Video (00:13:58)
+
+<iframe width="560" height="315" src=https://www.youtube.com/embed/AmiwQoxFNJw title="Iowa’s Cancer Rate Is Skyrocketing. Our Tests Prove Why" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+##### Description
+
+Cancer rates in Iowa are rising faster than anywhere else in the country.
+
+Politicians blame individual choices, but the real villain is the industrial farming covering the state.
+
+We went, tested the water, and found cancer causing levels of chemicals running through Iowa.
+
+If you’d like to get a free nitrate testing kit, you can request one from Nitrate Watch:
+
+https://docs.google.com/forms/d/e/1FAIpQLSdEIxuBMNpe54z2yqvrTjCRvqlVuUx8_rYAlqDFt5mdW2Sa-Q/viewform
+
+Once you test your water, log your results in their database to build a publicly sourced dataset that can’t be covered up.
+
+Producer & Host: Katie Nixdorf
+
+Editor & Motion Graphics: Lewis Wilcox
+
+Videographers: Jack Davis, Jack Belisle
+
+Video Production Manager: Isabel Atalaya
+
+Video Production Coordinator: Jodi Clemens
+
+Video Production Fellow: Astrid Dong
+
+Supervising Producer: Meg Herschlein
+
+
+More Perfect Union is an Emmy-winning, nonprofit newsroom whose mission is to build power for working people. Here’s what that means: We report on the real struggles and challenges of the working class from a working-class perspective. We attempt to connect those problems to potential solutions. We report on the abuses and wrongdoing of corporate power. And we seek to hold accountable the ultra-rich who have too much power over America’s political and economic systems.
+
+ To support our independent journalism, subscribe, donate, and follow our other pages through the links below:
+- Help fund our reporting: https://secure.actblue.com/donate/mpu-splash
+- Substack: https://substack.perfectunion.us/
+- TikTok: https://www.tiktok.com/@moreperfectunion
+- Twitter: https://twitter.com/MorePerfectUS
+- Bluesky: https://bsky.app/profile/moreperfectunion.bsky.social
+- Facebook: https://www.facebook.com/MorePerfectUS
+- Instagram: https://www.instagram.com/perfectunion/
+- Threads: https://www.threads.net/@perfectunion
+- Website: https://www.perfectunion.us
+
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
+
+**Iowa's cancer mystery**
+
+**0:00** · Look at this graph of cancer rates across the U.S.
+
+**0:02** · They're gradually falling.
+
+**0:04** · But look closer and you'll find a mystery.
+
+**0:06** · [Zach Lahn] We have the fastest rate of new cancer of anywhere in the history of human civilization.
+
+**0:10** · Iowa?
+
+**0:11** · [Zach] Iowa.
+
+**0:12** · Iowa.
+
+**0:12** · [Art Cullen] I and all but one of my brothers had prostate cancer and my sister had a radical form of breast cancer.
+
+**0:18** · [Katie] In Iowa, cancer is on the rise.
+
+**0:20** · And like any mystery, there is a list of suspects and theories about why.
+
+**0:24** · [Newscaster] People are dying from cancer due to alcohol.
+
+**0:27** · But Iowa isn't the only state with binge drinking.
+
+**0:29** · Cancer caused by smoking has reached an all-time high.
+
+**0:32** · [Jodi] Iowa isn’t the only state that has smoking.
+
+**0:37** · So what's really causing Iowa's cancer crisis?
+
+**0:40** · I spent the last few months trying to answer this question.
+
+**0:43** · [Art] We don’t want to know the answer to the question because it would indict our system.
+
+**0:47** · Some are taking a lot of money from the industry.
+
+**0:50** · They're getting paid a lot of money to keep their mouth shut and not talk about it.
+
+**0:54** · [Katie] It's a conspiracy that connects to some of the biggest corporations in America.
+
+**0:57** · [Art] Koch Enterprises, Monsanto, now Bayer.
+
+**1:01** · [Katie] We went to Iowa as this crisis is reaching a boiling point — and what happens in the next few months will determine whether it continues or if there's a way out of it.
+
+**1:09** · All right, let it rip.
+
+**1:15** · [Terry Langan] Reel it in.
+
+**1:19** · [Jodi Reese] It's a big catch.
+
+**1:22** · [Katie] This is Jodi and Terry.
+
+**Nitrate contamination**
+
+**1:24** · They live in Cass County, the part of the state with the highest cancer rates.
+
+**1:27** · They founded the Nishnabotna Water Defenders after a massive fertilizer spill in their local river.
+
+**1:33** · [Jodi] Fifteen miles from here, 265,000 gallons of nitrogen fertilizer spilled into the river and ended up killing 50 miles of the river — 800,000 fish.
+
+**1:46** · That case was sitting on the Attorney General of Iowa’s desk for one year with no response.
+
+**1:53** · It was kind of swept under the rug.
+
+**1:57** · [Katie] So Jodi and Terry took matters into their own hands and started testing the water themselves.
+
+**2:02** · [Jodi] So I'll set your timer whenever you're ready.
+
+**2:04** · Ok. Ready?
+
+**2:06** · Go.
+
+**2:07** · One one-thousand, start.
+
+**2:09** · [Katie] They're looking for nitrates, a chemical that comes from fertilizer and manure, and is increasingly being linked to Iowa's rising cancer rates.
+
+**2:16** · In a healthy river, the nitrate levels should be around one part per million.
+
+**2:20** · But we were seeing levels way higher than that.
+
+**2:23** · [Katie] Ok.
+
+**2:23** · I would say that's ten.
+
+**2:25** · [Jodi] Ten.
+
+**2:25** · [Terry] Shit, that might be darker than ten.
+
+**2:28** · [Katie] And that's because what's going on with Iowa's water is a lot bigger than just a fertilizer spill.
+
+**2:35** · [Art] Smell the shit?
+
+**2:36** · [Katie] I do.
+
+**2:36** · [Art] Yeah. It’s everywhere.
+
+**2:38** · [Katie] Is that what that is?
+
+**2:39** · [Art] Yeah.
+
+**The impact of industrial hog**
+
+**2:39** · [Katie] Northwest Iowa is the heart of one of the state's biggest and most polluting industries: hog production.
+
+**2:45** · It's an industry that saw explosive growth after the 1980s, according to Art Cullen, the editor of the Storm Lake Times Pilot.
+
+**2:52** · [Art] When I was growing up, there’d be a family on 160 acres of farmland.
+
+**2:58** · They’d have pigs, and chickens, and cattle, and dairy cows — the old MacDonald’s farm.
+
+**3:05** · That farm doesn't exist anymore.
+
+**3:08** · Wall Street noticed that Iowa farmers were making too much money.
+
+**3:12** · And so in 1998, they drove sow prices down to near zero and drove all the independent pork producers out of the business.
+
+**3:22** · [Katie] Now, just a handful of corporate giants dominate Iowa's hog industry.
+
+**3:26** · Instead of family farms, hogs are raised in concentrated animal feeding operations, or CAFOs.
+
+**3:31** · And that brings another problem.
+
+**3:33** · [Art] A research scientist named Chris Jones has estimated that the amount of manure produced by hogs in Iowa is equivalent to 125 million people.
+
+**3:44** · 125 million people's worth of crap.
+
+**3:48** · And it's got to go somewhere.
+
+**3:51** · [Katie] That somewhere is on farm fields, because hog manure is high in nitrates, which makes it an excellent fertilizer source.
+
+**3:57** · Half of Iowa's farmland is used to grow corn, mainly to feed hogs and produce ethanol.
+
+**4:02** · And corn uses the most fertilizer, either manure or synthetic nitrogen, of any crop.
+
+**4:08** · So there's a lot of fertilizer going into Iowa's soil — and it doesn’t stay there.
+
+**4:13** · [Art] Fertilizer that is applied to these fields drains into the river.
+
+**4:21** · It's a drainage ditch.
+
+**4:22** · It's not a river, whether people will admit it or not.
+
+**4:27** · [Katie] And that’s a problem, because water contaminated with nitrates is getting into people's homes.
+
+**4:33** · [Jodi] And so this is out of the tap.
+
+**4:35** · And we just wait for 30 seconds.
+
+**4:38** · [Katie] It’s already pretty dark.
+
+**4:39** · [Jodi] Yep.
+
+**4:40** · [Katie] Do you drink your tap water here?
+
+**4:42** · No.
+
+**4:44** · No way.
+
+**4:45** · [Katie] Shortly after Jodi and Terry started testing nitrate levels in rivers, they started measuring the levels in their home.
+
+**4:52** · [Jodi] All right, so what do you think?
+
+**4:54** · [Katie] Like somewhere between five and ten.
+
+**4:56** · [Jodi] Yeah, I was going to say like six, seven.
+
+**4:58** · [Katie] Yeah.
+
+**4:59** · [Jodi] So that's out of the tap.
+
+**5:01** · We know that nitrates are a carcinogen.
+
+**5:04** · It is settled science that it causes cancer.
+
+**5:08** · What are people doing here for water?
+
+**5:10** · We take five-gallon water jugs to a grocery store 15 miles from here.
+
+**5:15** · [Katie] If you’re wondering how it's even legal to have cancer-causing levels of nitrates in your home, I was too.
+
+**5:21** · [Chris Jones] It’s important to recognize that the standard doesn't necessarily mean safe.
+
+**Flawed safety standards**
+
+**5:27** · [Katie] This is Chris Jones, a research scientist who has spent his career studying water quality.
+
+**5:31** · The standard he is referring to is the EPA legal limit of ten parts per million for nitrates in drinking water.
+
+**5:37** · So the standard of ten was established in 1974.
+
+**5:41** · That standard was intended to be protective of infants.
+
+**5:45** · Infants are vulnerable to blue baby syndrome if they consume high nitrate.
+
+**5:49** · [Katie] The standard hasn’t changed since 1974, but the science has.
+
+**5:53** · Since that time, we've seen research that show consuming water below ten, down to about three parts per million nitrate, is associated with these various cancers.
+
+**6:04** · We have about a million people in Iowa drinking water with nitrate above the levels that are safe.
+
+**6:11** · And so the chickens are kind of coming home to roost now.
+
+**6:14** · [Katie] This is when I started to wonder, are we all just drinking water with high nitrate levels?
+
+**6:19** · I decided to run an experiment.
+
+**6:21** · You love drinking water from my cups.
+
+**6:24** · [Katie] I asked my coworkers in four states, plus Washington, D.C., to test their water for nitrates.
+
+**6:30** · [Coworker] Oh, Jesus.
+
+**6:31** · [Katie] You see on the side how it has this little color legend?
+
+**6:35** · That's what we're going to use to interpret our results.
+
+**6:37** · Ok, you're going to dip it in for one second and then I'll time us for 30 seconds, and then we'll look at the results.
+
+**6:45** · [Coworker] Maybe a one?
+
+**6:46** · [Coworker] I think I'm like a two.
+
+**6:47** · [Coworker] I think it's one.
+
+**6:48** · I think it looks like two to me.
+
+**6:50** · [Coworker] I want it to be one but it’s two.
+
+**6:52** · I think it's solidly two.
+
+**6:55** · [Coworker] It looks like zero, actually.
+
+**6:58** · [Katie] None of my coworkers had levels anywhere near as high as what I saw in Iowa.
+
+**7:02** · So if Iowa’s water is this bad, why hasn't anyone done anything about it?
+
+**7:06** · The answer is they've tried.
+
+**Industry influence and legal**
+
+**7:07** · It just didn't work.
+
+**7:10** · [Art] In 2015, the Des Moines Water Works sued three northwest Iowa counties over nitrate pollution of the Raccoon River.
+
+**7:21** · [Katie] Des Moines’ water utility was spending $10,000 per day to treat the city's water.
+
+**7:25** · They wanted more regulations over pollution coming from farms.
+
+**7:29** · But these rural counties had help to defend themselves.
+
+**7:32** · We went to them and said, how are you going to pay for this legal defense?
+
+**7:36** · And they said, we have friends.
+
+**7:39** · And we said, who are your friends?
+
+**7:40** · And they said, it's none of your business.
+
+**7:41** · That’s when we said, ok, let's find out who their friends are.
+
+**7:45** · And their friends are the Agribusiness Association of Iowa, the Farm Bureau, Koch Enterprises, Monsanto, now Bayer, and various other businesses associated with the seed, chemical and fertilizer industries.
+
+**8:00** · [Katie] These groups spent roughly $1 million helping the counties fight this lawsuit and prevent regulations.
+
+**8:06** · And so that's what kind of influence money buys.
+
+**8:12** · [Katie] What is the Iowa legislature doing right now to address the water quality issues in Iowa?
+
+**8:17** · Nothing meaningful from Democrats or Republicans.
+
+**8:21** · I'm a registered Republican, I see nothing.
+
+**8:23** · Nothing.
+
+**Defunding oversight**
+
+**8:25** · [Katie] Matt Bormann is a corn and soy farmer just north of Des Moines.
+
+**8:29** · If agriculture is a huge part of Iowa's cancer crisis, I wanted to know what could be done on farms to make it better.
+
+**8:34** · The way things work in Iowa, it's voluntary conservation.
+
+**8:37** · That's in large part thanks to the Farm Bureau, a group that spent $1.8 million on lobbying against regulations over the past decade.
+
+**8:45** · The Farm Bureau was the architect behind the state's voluntary nitrate reduction strategy, which encourages farmers to use less fertilizer but has no real consequences if they don't.
+
+**8:54** · I was in the Iowa Farm Bureau.
+
+**8:55** · No regrets about being a part of it.
+
+**8:58** · But what happened to me is that, “Let’s put Matt Bormann in a YouTube video and we'll show what he's doing on the farm.”
+
+**9:04** · [Katie] Some farmers, like Matt, are planting cover crops and grass in their fields to absorb nitrates and slow runoff.
+
+**9:11** · [Matt] Well, meanwhile, there's nobody else in the area doing this, so I guess I was starting to feel used.
+
+**9:18** · [Katie] Increasingly, evidence is showing that relying on a voluntary approach isn't doing enough to improve Iowa's water quality.
+
+**9:24** · But the Farm Bureau doesn't want people pointing that out.
+
+**9:27** · I had a blog at the University of Iowa — just honest assessments of what was going on with Iowa agriculture and water quality.
+
+**9:34** · [Katie] At the time, Chris worked on the state's network of nitrate sensors, which provided real-time water quality data to the public.
+
+**9:40** · [Chris] People in the legislature were complaining about me to my bosses, and there were some implicit threats about funding and other things.
+
+**9:50** · [Katie] In 2023, Republican lawmakers quietly cut $500,000 from the program that funded these sensors, effectively shutting them down.
+
+**9:57** · That blew my mind.
+
+**9:59** · Why wouldn't lawmakers want a way to monitor nitrates, something that could seriously harm their constituents?
+
+**10:04** · When the data doesn't align with what your worldview is, the objective isn't to change your worldview.
+
+**10:12** · It's to try to eliminate the data or hide the data.
+
+**10:16** · [Art] Again, you got to follow the money.
+
+**10:18** · And where's the money coming from?
+
+**10:19** · It's coming from corporate agribusiness.
+
+**10:21** · And that's what funds political campaigns in Iowa.
+
+**10:24** · And it's big money.
+
+**10:28** · [Katie] Dan Zumbach, the state senator who led the charge to defund the sensors, got $18,500 from the Farm Bureau in 2024.
+
+**10:37** · [Art] Now it’s getting to the point where people are beginning to demand answers.
+
+**10:41** · So the conversation is changing.
+
+**Seeking systemic change**
+
+**10:42** · The political conversation is changing, despite the funding.
+
+**10:49** · [Chris] Well, the time has come, I think.
+
+**10:50** · I think people in Iowa are fed up.
+
+**10:52** · We deserve to have clean water.
+
+**10:55** · [Katie] Chris Jones is running for Iowa's Secretary of Agriculture against the incumbent, former Monsanto lobbyist Mike Naig.
+
+**11:02** · [Chris] Why are we doing this corn-soy-CAFO-ethanol system?
+
+**11:06** · Who is getting the outcomes that they want?
+
+**11:09** · It's these big multinational agribusiness corporations.
+
+**11:13** · They always get the outcomes that they want.
+
+**11:16** · [Katie] He’s pushing for more regulations on agriculture, and it's resonating with people here.
+
+**11:21** · When you look at someone like Chris Jones, I mean, what do you think of his platform?
+
+**11:24** · Well, he's the first secretary of agriculture candidate that’s really calling a lot of the water quality stuff out.
+
+**11:31** · I'm seeing a guy that actually wants to do something.
+
+**11:35** · I don't know for sure what I think on the cancer thing, but I know that there's farming practices that we can do better.
+
+**11:42** · I'm a part of the problem and I'm trying to do something about it.
+
+**11:46** · [Katie] Matt is advocating for very simple solutions, things like incentives for farmers to apply less fertilizer.
+
+**11:52** · But solving the water crisis means reckoning with a hard truth: Corporations have turned agriculture into a profit engine instead of what it used to be — a way to produce food for people.
+
+**12:03** · [Jodi] Iowa has, like, the most wonderful soil.
+
+**12:06** · You can grow anything here. We don't — but we do import 95% of the food.
+
+**12:12** · Wow.
+
+**12:14** · Isn’t that shocking?
+
+**12:14** · Yes, it is shocking.
+
+**12:16** · So even though Iowa is like the farm capital of the U.S.— Right.
+
+**12:20** · —you're importing food from other places to eat.
+
+**12:22** · 95%.
+
+**12:23** · We need a greater assemblage of crops.
+
+**12:25** · We need crops like oats.
+
+**12:27** · We need vegetable crops.
+
+**12:29** · We need to return cattle to pasture.
+
+**12:31** · [Matt] Less, bigger structures and more smaller farms.
+
+**12:35** · [Chris] We know what the solutions are.
+
+**12:37** · We know how to correct this.
+
+**12:39** · The problem is the politics is so terrible.
+
+**12:42** · We know it's a risk.
+
+**12:44** · We know that drinking high nitrate water is a risk.
+
+**12:47** · And so if we can reduce that risk through policy, we should do that.
+
+**12:51** · It does not have to be this way.
+
+**12:53** · There's always a choice.
+
+**12:54** · There's always an option to choose the healthier path, but a lot of times that's not financially productive for just a few people.
+
+**13:02** · And that's all this system is getting us.
+
+**13:04** · It's getting an extrapolation of wealth in one direction and everyone else having to suffer the consequences for it.
+
+**13:13** · [Katie] The corporations that built this system have spent decades making sure no one in power would threaten it.
+
+**13:18** · And for a long time, it worked.
+
+**13:20** · But something is shifting in Iowa.
+
+**13:22** · Farmers, environmentalists, and scientists are looking at the water quality and the cancer rates, and arriving at the same conclusion: Something has to change.
+
+**13:31** · There’s no doubt that Big Ag will fight hard against any changes to the system.
+
+**13:35** · But for the first time in a long time, it doesn't feel inevitable that they'll win.
+
+:::
 
 #### PFAS The secret toxins in your body
 
@@ -4370,9 +5401,9 @@ Video editor: Cem Adam Springer
 
 Supervising editor: Joanna Gottschalk
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
-###### Intro
+**Intro**
 
 **0:00** · What do pizza boxes, your outdoor gear, skis, carpets and photo paper have in common?
 
@@ -4388,7 +5419,7 @@ Supervising editor: Joanna Gottschalk
 
 **0:35** · And they have an impact on practically all of us.
 
-###### What are PFAS
+**What are PFAS**
 
 **0:44** · Per- and polyfluoroalkyl substances or PFAS is an umbrella term for over 4000 different chemicals.
 
@@ -4408,7 +5439,7 @@ Supervising editor: Joanna Gottschalk
 
 **2:01** · Studies showed the presence of PFAS in almost all breast milk samples taken from women in India, Indonesia and the Philippines.
 
-###### Are you affected
+**Are you affected**
 
 **2:11** · So does that mean I myself am affected too?
 
@@ -4454,7 +5485,7 @@ Supervising editor: Joanna Gottschalk
 
 **4:13** · The characteristics that make PFAS so great for products from food packaging to waterproof footwear is also what makes them so dangerous.
 
-###### So dangerous
+**So dangerous**
 
 **4:23** · Forever chemicals is no exaggeration.
 
@@ -4554,6 +5585,8 @@ Supervising editor: Joanna Gottschalk
 
 **10:02** · If you liked the story give us a like or comment here below or subscribe to our channel. We come up with new videos every friday.
 
+:::
+
 #### Plastic Makers Have A Big Secret They’re Experimenting On You
 
 **More Perfect Union**, *2024-10-10*
@@ -4582,9 +5615,9 @@ We're an independent, nonprofit newsroom. To support our work:
 - Threads: https://www.threads.net/@perfectunion
 - Website: https://www.perfectunion.us
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
-###### The microplastic epidemic
+**The microplastic epidemic**
 
 **0:00** · Run. Run run run run.
 
@@ -4628,7 +5661,7 @@ We're an independent, nonprofit newsroom. To support our work:
 
 **1:32** · And why the corporations largely responsible face no repercussions.
 
-###### History of plastic industry
+**History of plastic industry**
 
 **1:41** · Plastic was invented in the early 20th century, but didn't become mass produced until World War II, when America needed to manufacture armaments quickly.
 
@@ -4678,7 +5711,7 @@ We're an independent, nonprofit newsroom. To support our work:
 
 **4:10** · From 1950 to today, plastic production went from 2 million tons a year to 450 million tons.
 
-###### Industrial pollution sources
+**Industrial pollution sources**
 
 **4:17** · Along the way, we see something familiar pop up: in a 1965 Congressional hearing...
 
@@ -4768,7 +5801,7 @@ We're an independent, nonprofit newsroom. To support our work:
 
 **7:34** · To make things worse, these things aren't considered hazardous waste by the government, and that's an important distinction.
 
-###### Regulation and lobbying
+**Regulation and lobbying**
 
 **7:40** · They are barely regulated, meaning companies can kind of do whatever they want.
 
@@ -4796,7 +5829,7 @@ We're an independent, nonprofit newsroom. To support our work:
 
 **8:46** · That's a lot of nurdles.
 
-###### Citizen activism in Texas
+**Citizen activism in Texas**
 
 **8:49** · So I headed to Point Comfort, Texas, where Formosa Plastics is headquartered to find out more.
 
@@ -4894,7 +5927,7 @@ We're an independent, nonprofit newsroom. To support our work:
 
 **13:12** · so what does this all mean for you?
 
-###### Health impacts and solutions
+**Health impacts and solutions**
 
 **13:14** · Well, it could be making all of us sick.
 
@@ -4950,6 +5983,8 @@ We're an independent, nonprofit newsroom. To support our work:
 
 **15:25** · Let us know in the comments. We'll try to make a video about it.
 
+:::
+
 #### Study links petrochemical plants in Louisiana to premature and low-weight births
 
 **PBS NewsHour**, *2024-04-16*
@@ -4984,9 +6019,9 @@ Instagram: http://www.instagram.com/newshour
 
 Facebook: http://www.pbs.org/newshour
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
-###### Health risks in cancer alley
+**Health risks in cancer alley**
 
 **0:00** · GEOFF BENNETT: About a fifth of America's total petrochemical production is concentrated on a stretch of land along the Mississippi River in Southeastern Louisiana.
 
@@ -4996,7 +6031,7 @@ Facebook: http://www.pbs.org/newshour
 
 **0:32** · TEESHA, Mother: All right.
 
-###### Impact on infant health
+**Impact on infant health**
 
 **0:33** · WILLIAM BRANGHAM: Not long ago, Teesha couldn't imagine making memories like this with her son, Cairo (ph).
 
@@ -5018,7 +6053,7 @@ Facebook: http://www.pbs.org/newshour
 
 **1:59** · WILLIAM BRANGHAM: Last month, researchers at Tulane University found that, in Louisiana's most polluted areas, pregnant women had a 25 percent higher risk of low birth weights and a 36 percent higher risk of premature births.
 
-###### Study links pollution to births
+**Study links pollution to births**
 
 **2:13** · Prematurity is the leading cause of death among infants in the U.S. Black and low-income women in those areas face the highest risks.
 
@@ -5030,7 +6065,7 @@ Facebook: http://www.pbs.org/newshour
 
 **3:06** · STATE SEN. EDDIE LAMBERT (R-LA): The Mississippi River is full of petrochemical plants, as well as grain elevators, because they are truly the gateway to the world.
 
-###### Political and economic debate
+**Political and economic debate**
 
 **3:14** · WILLIAM BRANGHAM: Louisiana Republican state Senator Eddie Lambert chairs the Environmental Quality Committee, which oversees the agency that regulates the chemical industry.
 
@@ -5062,7 +6097,7 @@ Facebook: http://www.pbs.org/newshour
 
 **5:34** · WILLIAM BRANGHAM: A recent report from Human Rights Watch found that, for decades, the Louisiana department of environmental quality, or LDEQ, has repeatedly failed to enforce the minimum standard set by the federal government and to protect the environment and human health.
 
-###### Regulatory failures and bias
+**Regulatory failures and bias**
 
 **5:50** · And Terrell says that agency still hasn't acknowledged the racial disparities in who gets exposed to pollution. From 2019 to 2021, the department allowed industrial emissions of pollution that were seven to 21 times higher in mostly Black communities compared to mostly white ones. In an e-mail to the "NewsHour," the department declined to comment.
 
@@ -5076,7 +6111,7 @@ Facebook: http://www.pbs.org/newshour
 
 **7:07** · ASHLEY GAIGNARD, Rural Roots Louisiana: We're going to focus on mitigation with climate change.
 
-###### Community fights for change
+**Community fights for change**
 
 **7:11** · WILLIAM BRANGHAM: In Ascension Parish, another community with concentrated petrochemical plants, Ashley Gaignard is counting on a younger generation to enact change. She founded the organization Rural Roots Louisiana to teach kids about environmental issues.
 
@@ -5100,6 +6135,8 @@ Facebook: http://www.pbs.org/newshour
 
 **8:43** · WILLIAM BRANGHAM: For the "PBS NewsHour," I'm William Brangham in Southeastern Louisiana.
 
+:::
+
 #### The northern Wisconsin town of Stella demands action on PFAS  Here & Now
 
 **PBS Wisconsin**, *2025-10-24*
@@ -5114,9 +6151,9 @@ Residents of a rural lake community in Oneida County are advised to limit consum
 
 Watch more "Here & Now" at https://pbswisconsin.org/news/ and on the PBS app, streaming devices, phones, tablets and smart TVs!
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
-###### Introduction to Stella
+**Introduction to Stella**
 
 **0:02** · this new initiative, but promised to return to our set and talk about athletics at a future date.
 
@@ -5134,7 +6171,7 @@ Watch more "Here & Now" at https://pbswisconsin.org/news/ and on the PBS app, st
 
 **0:45** · It's a very caring community.
 
-###### Community Seeks Answers
+**Community Seeks Answers**
 
 **0:49** · locals never leave. >> When somebody needs something out here, everybody shows up. Obviously, it's a good turnout.
 
@@ -5154,13 +6191,13 @@ Watch more "Here & Now" at https://pbswisconsin.org/news/ and on the PBS app, st
 
 **2:16** · How can we find out about that?
 
-###### Contamination and Risks
+**Contamination and Risks**
 
 **2:22** · three times the recommended levels. The town is in the early assessment phase of being designated a federal Superfund site. Superfund status would mean federal funds and an expedited cleanup process. Behind Town Hall sits one of many EPA and DNR groundwater testing sites. Water samples taken from various wells like this are part of the lengthy assessment process, which could take decades. For now, the DNR tells people within five miles of Stella to limit their consumption of deer meat to one meal per month, and they've been told not to eat deer liver at all.
 
 **2:51** · And they shouldn't eat any fish from almost a dozen different lakes in the area, which includes fish and all of the lakes that make up the heavily populated and popular Moen Lake Chain. Nearby. Snowden Lake is on the list, too. At the edge of the highway, 50 yards from shore, you'll find a wooden gate that leads down towards the lake with a sign that warns people about the contaminated lake water and the risks of being exposed to it from swimming, fishing, or ingesting it. levels stay the same or are they getting worse or getting better?
 
-###### Identifying the Source
+**Identifying the Source**
 
 **3:26** · panel takes questions from people who have written them on index cards. >> The rumor is that there were some illegal dumping that caused this. Is that true or not true? >> From the third row, retired nurse Jean Peterson, who lives on the first lake portion of the Moen Lake Chain, pushes for the answers she needs. >> I just believe knowledge is power. >> The DNR confirms that former owners of the paper mill, now called Ahlstrom and Wausau Paper, are the primary PFAS polluters in the area.
 
@@ -5168,7 +6205,7 @@ Watch more "Here & Now" at https://pbswisconsin.org/news/ and on the PBS app, st
 
 **4:07** · With the recent site inspection report. The statement goes on to say, we continue to actively engage as a partner with the DNR, EPA and other agencies. Less than a mile from Jean Peterson's home on the shores of Third Lake and the other lakes, all is pretty quiet on shore and on the water. Aside from a few boaters fishing and cruising the lake.
 
-###### Health and Property Concerns
+**Health and Property Concerns**
 
 **4:29** · One day after that community meeting, I meet Jean Peterson at the Oneida County Courthouse in Rhinelander. a matter of time before it was us. >> She candidly tells me she worries about how PFAS contamination will impact her health, and when the time comes, the potential resale value of her home. >> We had our well tested about 12 months ago, had never heard of PFAS at that time, but we had our well tested just in general and it came back fine. And we drink bottled water.
 
@@ -5178,7 +6215,7 @@ Watch more "Here & Now" at https://pbswisconsin.org/news/ and on the PBS app, st
 
 **5:39** · Jean Peterson and others learned there are thousands of types of man made PFAS in things like nonstick cookware, plastic wrappings, microwave popcorn bags, waterproof clothing and foam commonly used in airport fire trucks.
 
-###### Future Action and Cleanup
+**Future Action and Cleanup**
 
 
 **5:52** · I have a spring on my land. What do I need to do to get it tested. >> At that community town hall? At times, each answer leads to more questions.
@@ -5200,6 +6237,8 @@ Watch more "Here & Now" at https://pbswisconsin.org/news/ and on the PBS app, st
 **7:23** · You don't have to treat the water, to do your laundry, to do your dishes, to flush your toilet. But you should be treating the water that you're using for food preparation and for drinking water.
 
 **7:34** · situation, the state is footing the bill to test and redrill some private wells. People are already drinking bottled water and some are paying for the testing of their own wells, something Casey Crump believes his small community might have to do if they want the water quality here to get better before it gets worse. >> We're willing to step up and we're willing to do and we're willing to do
+
+:::
 
 #### What are forever chemicals, and how do they impact our health
 
@@ -5225,15 +6264,15 @@ For more news, analysis and features visit: www.bbc.com/news
  
 
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
-###### The threat of forever chemicals
+**The threat of forever chemicals**
 
 **0:00** · Now, they've been found in homes, food, and drinking water and have been linked to serious harms such as cancer and infertility. A group of chemicals known as PFAS, also referred to as forever chemicals, are in many of our family household items. And it's part of a new BBC Panorama investigation. Journalist Katherine Nye took a test for the chemicals with worrying results.
 
 **0:22** · Teflon Silverstone, the tough non-stick surface with a heart of stone. Their discovery 60 years ago led to a revolutionary new product, Teflon, used to make non-stick pans. But these days, PAS or forever chemicals are not just found in kitchen wear. They're used to make things durable, waterproof, and greaseroof, and can be found in clothes and electronics, medical equipment, and solar panels.
 
-###### PFAS in products and health
+**PFAS in products and health**
 
 **0:53** · Despite most being legal, once they make it into the human body, the chemicals can stay for a long time and have been linked to serious health consequences.
 
@@ -5241,7 +6280,7 @@ For more news, analysis and features visit: www.bbc.com/news
 
 **1:16** · These chemicals can make their way into our food and drink. They've been found in fish, fruit, and tap water.
 
-###### Testing blood for contamination
+**Testing blood for contamination**
 
 
 **1:26** · Afternoon, Katherine.
@@ -5268,7 +6307,7 @@ For more news, analysis and features visit: www.bbc.com/news
 
 **2:24** · You will be able to to reduce that over the next 2 three years with a strategy. In Barkshire, Pam and Paul Kavanaire are preparing for the birth of their first baby. They're keen to minimize its exposure to PAS. They've invited Dr. Federica Amarti.
 
-###### Reducing exposure in the home
+**Reducing exposure in the home**
 
 
 **2:41** · Hi, nice to meet you.
@@ -5285,12 +6324,12 @@ For more news, analysis and features visit: www.bbc.com/news
 
 **3:27** · The European Commission is currently consulting on a blanket ban of forever chemicals. The UK government says it's working with regulators to inform its approach to policy and regulation. The Chemical Industries Association says regulators and industry need to work together in setting transition periods for bringing alternatives to market. Katherine Nye, BBC News.
 
-###### Policy and industry response
+**Policy and industry response**
 
 
 **3:51** · And Katherine is with us now. Honestly, Katherine, your face when you got the results back was quite something. But take us through the process why you decided to be part of the experiment around this as it were and to get your blood tested.
 
-###### Implications and next steps
+**Implications and next steps**
 
 
 **4:04** · Yeah, it was to try and put a number and some more detail on what I had learned during the investigation was that studies show that most of us have PAS in our blood. Most people will have some.
@@ -5318,6 +6357,8 @@ For more news, analysis and features visit: www.bbc.com/news
 **6:32** · How do you find that out? Is it easy to get a test?
 
 **6:36** · Well, mine was a private test. It's not something that's really easy to get. People can of course pay for it if they wish to, but it's not something that's really easy and it's quite new. This is these chemicals are something that we are learning more about all the time and even in the health world, it's a fairly new thing to be going and having yourself tested for. It's quite a niche market at the moment.
+
+:::
 
 #### What we know about toxic ‘forever chemicals’ and how to reduce our exposure
 
@@ -5351,9 +6392,9 @@ PBS NewsHour podcasts: https://www.pbs.org/newshour/podcasts
 
 Newsletters: https://www.pbs.org/newshour/subscribe
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
-###### Intro
+**Intro**
 
 **0:01** · home of the pbs newshour, weeknights on pbs.
 
@@ -5361,7 +6402,7 @@ Newsletters: https://www.pbs.org/newshour/subscribe
 
 **0:13** · Earlier this month, the EPA proposed the first-ever regulatory standard to limit the quantity allowed in drinking water.
 
-###### What are Forever Chemicals
+**What are Forever Chemicals**
 
 **0:20** · Ali rogin looks at the growing health concerns about these chemicals.
 
@@ -5409,7 +6450,7 @@ Newsletters: https://www.pbs.org/newshour/subscribe
 
 **2:37** · But this is a situation that we're still working on in terms of making sure there's coverage for people to get tested if they wish to know what their levels are.
 
-###### EPA Proposal
+**EPA Proposal**
 
 **2:48** · Ali: Now, the EPA, as we mentioned in the introduction, is proposing a new regulation pertaining to pfas in water.
 
@@ -5421,7 +6462,7 @@ Newsletters: https://www.pbs.org/newshour/subscribe
 
 **3:16** · And if they were above a certain level, that those levels be monitored for and companies be required to reduce their exposure in the water utility.
 
-###### Are we missing something
+**Are we missing something**
 
 **3:29** · Ali: Now six out of 12,000 doesn't sound like a lot.
 
@@ -5445,7 +6486,7 @@ Newsletters: https://www.pbs.org/newshour/subscribe
 
 **4:03** · There is concern in the scientific community that we will never catch up in terms of understanding what the health effects are for the much larger group of pfas's.
 
-###### How is it that these companies are able to continue
+**How is it that these companies are able to continue**
 
 **4:16** · Ali: How is it that these companies are able to continue to manufacture products with these dangerous chemicals in them?
 
@@ -5459,7 +6500,7 @@ Newsletters: https://www.pbs.org/newshour/subscribe
 
 **4:51** · So they're still being used because we have not regulated them and we still require them in the manufacturing process.
 
-###### Reducing our exposure
+**Reducing our exposure**
 
 **4:56** · And until those rules and laws change, then that will be allowed to happen.
 
@@ -5490,6 +6531,8 @@ Newsletters: https://www.pbs.org/newshour/subscribe
 **6:07** · And as you replace them with things that are nonstick with that don't have the nonstick chemicals or have the other types of coatings on them that would potentially have these chemicals.
 
 **6:14** · Ali: Erin bell with suny Albany, thank you so much for your time.
+
+:::
 
 #### What's a Superfund Site and Why Should You Know About Them
 
@@ -5524,9 +6567,9 @@ Twitter: https://twitter.com/pbsds
 
 Instagram: https://www.instagram.com/pbsds
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
-###### Climate effects in SC
+**Climate effects in SC**
 
 
 **0:00** · So we're going to add 10 drops to our 10 milliliters, right?
@@ -5547,7 +6590,7 @@ Instagram: https://www.instagram.com/pbsds
 
 **1:42** · I'm KJ Kearney, and this is "Citizen Better." (upbeat music) South Carolina is home to 28 of the country's 1,300+ Superfund sites, land contaminated with toxic waste that can infiltrate our water systems, especially during floods, and sometimes waste gets dumped directly into the rivers. As recently as 2010, South Carolina's DHEC determined that a former manufactured gas plant had been discharging coal waste, which was found in the Congaree River sediment.
 
-###### Water contamination
+**Water contamination**
 
 **2:18** · The $20 million cleanup efforts were only completed in 2023. In the meantime, everywhere the Congaree flood waters went, coal tar pollution followed it. So I'm out here in Congaree National Park with Beata Dewitt. She's close to the problem and she's close to the solution because she's teaching the next generation of lower Richland residents how to monitor the quality of their water.
 
@@ -5561,7 +6604,7 @@ Instagram: https://www.instagram.com/pbsds
 
 **3:17** · Things like rising sea levels and temperatures, heavy rains, toxic waste sites, and pollution in river ways may seem like separate issues from environmental degradation, but they're deeply intertwined. And like many other civic issues we face, they impact vulnerable populations first.
 
-###### Environmental racism
+**Environmental racism**
 
 
 **3:34** · I work a lot in the energy space, and one thing that we found is that when it comes to energy and when it's where they place these fossil fuel facilities and coal plants and gas plants, it's almost exclusively in communities of color, so black and brown communities.
@@ -5574,7 +6617,7 @@ Instagram: https://www.instagram.com/pbsds
 
 **5:08** · Other organizations, including the United Church of Christ Commission for Racial Justice, launched their own investigations. The group found that communities next to at least one hazardous site were on average, 24% people of color, where communities without a waste site, were only 12% non-White. Dr. Benjamin Chavis Jr, who worked on this report, coined the term "environmental racism" to describe this concerning pattern that environmental justice advocates like Beata and Paul are still trying to unravel today.
 
-###### Taking action
+**Taking action**
 
 
 **5:43** · One of the real world consequences of the climate change is local flooding. And here in the Midlands, it's been a little bit insane. We can have flood events in Five Points area if it rains more than an inch at any given time. And not only does it have an impact, like with a car that might be floating, it also impacts communities down river as well. So the Lower Richland community is right beside Congaree National Park.
@@ -5590,6 +6633,8 @@ Instagram: https://www.instagram.com/pbsds
 **7:38** · So what solutions will you create in your community?
 
 **7:42** · Happy Earth Month, everybody. All this month, PBS is dropping new episodes, celebrating our amazing planet, like the new video from Sovereign Innovations, all about the history of the buffalo and indigenous foods. Links to that video and the full Earth Month playlist are in the description. I'm KJ Kearney and thanks for watching "Citizen Better." (upbeat music)
+
+:::
 
 #### Why decades-old, toxic PFAS foam is still contaminating northern Michigan waterways
 
@@ -5627,9 +6672,9 @@ PBS NewsHour podcasts: https://www.pbs.org/newshour/podcasts
 
 Newsletters: https://www.pbs.org/newshour/subscribe
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
-###### Intro
+**Intro**
 
 **0:00** · home of the pbs news hour weeknights on pbs.
 
@@ -5661,7 +6706,7 @@ Newsletters: https://www.pbs.org/newshour/subscribe
 
 **1:50** · There used to be a big concree ball out here with simulated aircraft on it and they would bring the fire trucks in and let people practice.
 
-###### What is PFAS
+**What is PFAS**
 
 
 **2:03** · Practice putting out jet fuel fire is dowsing the burning planes with a special military foam used in the military since the 1970's made from a chemical called p-fas. Courtney Carrigan is an environmental epidemiologist at Michigan state university who studies human exposure to chemicals.
@@ -5672,7 +6717,7 @@ Newsletters: https://www.pbs.org/newshour/subscribe
 
 **2:49** · They are often called forever chemicals because they are so persistent in the environment. They do not break down naturally. They move easily into water and groundwater and end up in fish and drinking water.
 
-###### The scale of the problem
+**The scale of the problem**
 
 
 **3:04** · Today about 50% of the nation's drinking water supply has p-fas in it and nearly every American has some level of p-fas in their blood. The military is one of the biggest p-fas polluters in the U.S. But the problem is only now becoming known. In 2000 a colleague of mark Henry's made the discovery and it sounded the alarm. Today the Pentagon confirms or suspects pfas concomitant -- contamination at almost 700 other sites.
@@ -5689,7 +6734,7 @@ Newsletters: https://www.pbs.org/newshour/subscribe
 
 **4:04** · A politically connected attorney, he was so alarmed he teamed up to launch "Need our water" and call attention to the environmental Carla -- calamity. They gave pbs a tour of the areas most affected by the pfas.
 
-###### The plume
+**The plume**
 
 
 **4:30** · This is a ymca camp owned by Detroit.
@@ -5706,7 +6751,7 @@ Newsletters: https://www.pbs.org/newshour/subscribe
 
 **5:58** · They spent the last seven years lobbying congress and the Pentagon to clean up the mess. > They can stop the flow of all the plumes of the property now.
 
-###### Air Force delays
+**Air Force delays**
 
 
 **6:12** · Fort Smith is one of the first places and in a country where that pfas of the pollution is treated. At air force recently announced delays in cleaning the rest. Some systems won't be operating for another four or five years.
@@ -5738,6 +6783,8 @@ Newsletters: https://www.pbs.org/newshour/subscribe
 **8:13** · It is a critical battle we are fighting here.
 
 **8:16** · For pbs news weekend.
+
+:::
 
 #### Why decades-old, toxic PFAS foam is still contaminating northern Michigan waterways
 
@@ -5775,15 +6822,15 @@ PBS NewsHour podcasts: https://www.pbs.org/newshour/podcasts
 
 Newsletters: https://www.pbs.org/newshour/subscribe
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
-###### Toxic foam contamination
+**Toxic foam contamination**
 
 **0:00** · home of the pbs news hour weeknights on pbs.
 
 **0:07** · Earlier this fall, the defense department missed a deadline to stop using a firefighting foam that caused widespread contamination across the country. While the military continues its transition away from the toxic foam, it is also beginning a massive cleanup which will take decades and billions of dollars. In the small town of Estrada, Michigan a group of citizens has been fighting to hold the air force accountable for contaminating their waterways.
 
-###### A Michigan town's fight
+**A Michigan town's fight**
 
 **0:34** · In the first of a two part series, special correspondent Megan Thompson brings us their story.
 
@@ -5797,7 +6844,7 @@ Newsletters: https://www.pbs.org/newshour/subscribe
 
 **1:18** · He learned his tapwater, the lake, and the bright, white foam were all contaminated with toxic man-made chemicals.
 
-###### Understanding PFAS
+**Understanding PFAS**
 
 
 **1:30** · It is sensitive to a different place.
@@ -5824,7 +6871,7 @@ Newsletters: https://www.pbs.org/newshour/subscribe
 
 **3:04** · Today about 50% of the nation's drinking water supply has p-fas in it and nearly every American has some level of p-fas in their blood. The military is one of the biggest p-fas polluters in the U.S. But the problem is only now becoming known. In 2000 a colleague of mark Henry's made the discovery and it sounded the alarm. Today the Pentagon confirms or suspects pfas concomitant -- contamination at almost 700 other sites.
 
-###### Widespread environmental damage
+**Widespread environmental damage**
 
 
 **3:40** · There is almost no place you can dig a hole on the base and not find pfas in the groundwater even to this day 50 years after the release.
@@ -5845,7 +6892,7 @@ Newsletters: https://www.pbs.org/newshour/subscribe
 
 **4:39** · Tests found pfas levels more than 50 times higher than allowed by Michigan law. Today we visited dozens were swimming and boating nearby. About one mile away is a wildlife area called Clarks marsh where birds have been found with some of the highest levels of pfas contamination ever documented. There are five health advisory for the area warning to not eat any fish you catch or animals you hunt.
 
-###### Cleanup delays and frustration
+**Cleanup delays and frustration**
 
 
 **5:08** · This lake is highly contaminated on the surface. When the wind agitates the surface of the water the foam can build up.
@@ -5864,7 +6911,7 @@ Newsletters: https://www.pbs.org/newshour/subscribe
 
 **6:38** · A citizens advisory board meets with the air force every three months to provide input. The meetings have become increasingly contentious.
 
-###### Demanding accountability
+**Demanding accountability**
 
 
 **6:47** · We feel abandoned.
@@ -5888,6 +6935,8 @@ Newsletters: https://www.pbs.org/newshour/subscribe
 **8:13** · It is a critical battle we are fighting here.
 
 **8:16** · For pbs news weekend.
+
+:::
 
 #### Why PFAS are so impervious, and who is most at risk from the forever chemicals
 
@@ -5921,9 +6970,9 @@ PBS NewsHour podcasts: https://www.pbs.org/newshour/podcasts
 
 Newsletters: https://www.pbs.org/newshour/subscribe
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
-###### Intro
+**Intro**
 
 **0:00** · JUDY WOODRUFF: The infrastructure legislation signed by President Biden last month contains $10 billion for cleaning up drinking water that has been contaminated by a specific group of manmade chemicals.
 
@@ -5933,7 +6982,7 @@ Newsletters: https://www.pbs.org/newshour/subscribe
 
 **0:29** · MILES O'BRIEN: Not far from her home in Rye, New Hampshire, Mindi Messmer and I are standing on a bridge over some troubled waters.
 
-###### Whats in the creek
+**Whats in the creek**
 
 **0:40** · So, what's in here?
 
@@ -5955,7 +7004,7 @@ Newsletters: https://www.pbs.org/newshour/subscribe
 
 **2:12** · MILES O'BRIEN: Invented in the 1940s, PFAS became popular in an era when chemicals were widely celebrated as modern marvels.
 
-###### History of PFAS
+**History of PFAS**
 
 **2:23** · This was the entertainment in the DuPont exhibit at the 1964 World's Fair.
 
@@ -5967,7 +7016,7 @@ Newsletters: https://www.pbs.org/newshour/subscribe
 
 **3:00** · MILES O'BRIEN: A big part of the problem is, the same stout chemical bonds that make PFAS so impervious also make them practically indestructible.
 
-###### Who is most at risk
+**Who is most at risk**
 
 **3:10** · They stubbornly persist in the environment and in our bodies, so much so, they are called forever chemicals. Dr. Sunderland is working hard to figure out who is most at risk.
 
@@ -5995,7 +7044,7 @@ Newsletters: https://www.pbs.org/newshour/subscribe
 
 **5:21** · ROGER WALTON: And when it was detected there in may Of 2014, the well was immediately shut off, and that set all of these gears in motion for the PFAS treatment.
 
-###### Whats next
+**Whats next**
 
 **5:32** · MILES O'BRIEN: The Air Force built an elaborate system of pumps, pipes, and tanks to remove PFAS from the groundwater.
 
@@ -6025,6 +7074,8 @@ Newsletters: https://www.pbs.org/newshour/subscribe
 
 **7:11** · For the "PBS NewsHour," I'm Miles O'Brien in Portsmouth, New Hampshire.
 
+:::
+
 ### Films
 
 #### Contaminated - The Carpet Industry's Toxic Legacy
@@ -6051,7 +7102,11 @@ IMDb 7.6/10 2026 53min
 
 "
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
+
+
+
+:::
 
 #### Plastic Wars (full documentary)  FRONTLINE
 
@@ -6085,9 +7140,9 @@ FRONTLINE is streaming more than 200 documentaries online, for free, here: http:
 
 Funding for FRONTLINE is provided through the support of PBS viewers and by the Corporation for Public Broadcasting. Major funding for FRONTLINE is provided by the John D. and Catherine T. MacArthur Foundation and the Ford Foundation. Additional funding is provided by the Abrams Foundation, the Park Foundation, The John and Helen Glessner Family Trust, the Heising-Simons Foundation, and the FRONTLINE Journalism Fund with major support from Jon and Jo Ann Hagler on behalf of the Jon L. Hagler Foundation.
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
-###### Intro
+**Intro**
 
 
 **0:02** · The world is flooded with plastic garbage.
@@ -6112,7 +7167,7 @@ Funding for FRONTLINE is provided through the support of PBS viewers and by the 
 
 **0:28** · NARRATOR: Now, “Plastic Wars”.
 
-###### Plastic Wars
+**Plastic Wars**
 
 **0:34** · (water burbling) LAURA SULLIVAN: In 2015, a marine biologist came across a sea turtle in distress.
 
@@ -6192,7 +7247,7 @@ Funding for FRONTLINE is provided through the support of PBS viewers and by the 
 
 **2:26** · SULLIVAN: I wanted to understand how we came to this moment, how the plastic industry has been able to thrive all these years in the face of a growing crisis, and opposition that's now stronger than it's ever been. ♪ ♪ ♪ ♪ For decades, the national response to the growing plastic-waste problem has focused on one solution: recycling. And few places have pursued recycling more aggressively than Oregon.
 
-###### Recycling
+**Recycling**
 
 **3:11** · What we put in our recycling bins ends up in sorting plants like this one, outside of Portland.
 
@@ -6320,7 +7375,7 @@ Funding for FRONTLINE is provided through the support of PBS viewers and by the 
 
 **7:43** · SULLIVAN: This confusion about what can and can't be recycled, and where plastic ultimately ends up, is no accident. Over the past year, we've been investigating the plastic crisis and found that many of the problems we face today were set in motion decades ago by the very companies who make plastic in the first place. ♪ ♪ One of those companies is DuPont, and on the grounds of the first DuPont family home, I found the Hagley Library.
 
-###### Plastics Town USA
+**Plastics Town USA**
 
 **8:17** · (old movie score playing) It holds one of the world's largest collections of industrial history.
 
@@ -6398,7 +7453,7 @@ Funding for FRONTLINE is provided through the support of PBS viewers and by the 
 
 **11:48** · (voiceover): ...about this period of time, when the industry was in the crosshairs of the environmental movement, and plastics were under attack. As we continued reporting, we found even more internal documents and court filings, and spoke with over a dozen industry insiders, including three top executives who represented the big plastic producers and agreed to talk publicly for the first time. Back then, one of the vice presidents at the Society of the Plastics Industry was Lew Freeman.
 
-###### Internal Plastic Industry Documents
+**Internal Plastic Industry Documents**
 
 **12:19** · He now heads a local environmental coalition, but he remembers a pivotal board meeting in the late '80s, when the industry was worried about its public image.
 
@@ -6408,7 +7463,7 @@ Funding for FRONTLINE is provided through the support of PBS viewers and by the 
 
 **12:49** · "If we had five million dollars, we could, we could, we could solve this problem."
 
-###### Plastic Bans
+**Plastic Bans**
 
 
 **12:54** · SULLIVAN: They created the Council for Solid Waste Solutions, drawn from their ranks of big oil and petrochemical companies that made plastic, like Amoco, Chevron, Dow, and Exxon. The group had a plan and turned to a veteran of the industry, Ron Liesemer, to execute it.
@@ -6473,7 +7528,7 @@ Funding for FRONTLINE is provided through the support of PBS viewers and by the 
 
 **15:09** · It's a win-win situation. You get recycling going, that has its benefits, and it improves the image of the material.
 
-###### The Numbering Code
+**The Numbering Code**
 
 
 **15:19** · SULLIVAN: The industry found another way to promote plastic using recycling. Responding to pressure from states and environmentalists to better identify the many types of plastic, it created a code to tell them apart. That code was a numbering system put inside the well-known symbol for recycling, the chasing arrows. The problem, recyclers said, is that it left the impression that all those kinds of plastics were actually being recycled.
@@ -6526,7 +7581,7 @@ Funding for FRONTLINE is provided through the support of PBS viewers and by the 
 
 **18:23** · I don't think so, because when I looked at them, at the arrows, I thought, "This is a way to identify the products so that recycling, the early stages of recycling can take place."
 
-###### Industry Doubt
+**Industry Doubt**
 
 
 **18:38** · SULLIVAN: But even as Liesemer and his colleagues were publicly promoting recycling, privately, the industry had long expressed doubt it was ever going to happen on a broad scale. One internal document from the Society of the Plastics Industry cautioned, "The techniques of cleaning and separating the mixed plastics... has not been developed for large-scale economic application." Another said, "There are no effective market mechanisms for mixed plastic."
@@ -6583,7 +7638,7 @@ Funding for FRONTLINE is provided through the support of PBS viewers and by the 
 
 **22:05** · SULLIVAN: Favorability.
 
-###### Recycling China
+**Recycling China**
 
 
 **22:06** · Mm-hmm.
@@ -6694,7 +7749,7 @@ Funding for FRONTLINE is provided through the support of PBS viewers and by the 
 
 **25:18** · Are we damaging the environment more in the name of recycling?"
 
-###### Recycling Indonesia
+**Recycling Indonesia**
 
 **25:22** · ♪ ♪ SULLIVAN: When the recycling market in China went away, Bagaria and other brokers scrambled to find a new home for their plastic. And countries like Indonesia saw a business opportunity. Last fall, I met up with Bagaria there. He was checking out a recycling company that he sells his plastic to.
 
@@ -6736,7 +7791,7 @@ Funding for FRONTLINE is provided through the support of PBS viewers and by the 
 
 **27:06** · SULLIVAN: ...were contaminated with trash and plastic that can't be recycled. ♪ ♪ We wanted to see for ourselves what was happening to the plastic coming here.
 
-###### New Harvest
+**New Harvest**
 
 **27:16** · Oh, it's here, right there?
 
@@ -6866,7 +7921,7 @@ Funding for FRONTLINE is provided through the support of PBS viewers and by the 
 
 **34:07** · Yeah, so, if the California market changes, we know it's going to put pressure on kind of, the kind of products that are out there. ♪ ♪ SULLIVAN: Amid the backlash, I headed to the Texas Gulf Coast, where oil and gas companies are under pressure from climate change and increasingly turning to plastics, now their biggest growth market. We reached out to more than a dozen major plastic makers.
 
-###### Chevron
+**Chevron**
 
 **34:33** · The only one that would sit down with us was Chevron Phillips. Jim Becker is the vice president of sustainability. You've seen California, the legislation...
 
@@ -6934,7 +7989,7 @@ Funding for FRONTLINE is provided through the support of PBS viewers and by the 
 
 **37:33** · It's not going to happen this month or by the end of the year, but we're moving now. Old types of recycling need to be modernized, and new types of recycling need to be brought on board. The good news is they're coming. ♪ ♪ SULLIVAN: Back in Oregon, I found one of these new technologies. In South Portland, the plastic industry was showcasing a demonstration project.
 
-###### Oregon
+**Oregon**
 
 
 **37:58** · Has everybody got their gear?
@@ -7017,7 +8072,7 @@ Funding for FRONTLINE is provided through the support of PBS viewers and by the 
 
 **41:06** · We're covered in plastic-based gear from head to toe. (commercial music playing) (commercial music playing) This is the world we see.
 
-###### Deja vu
+**Deja vu**
 
 
 **41:25** · Let's be the ones...
@@ -7068,7 +8123,7 @@ Funding for FRONTLINE is provided through the support of PBS viewers and by the 
 
 **44:23** · Let's put these away.
 
-###### Consumers
+**Consumers**
 
 **44:26** · And let me show you another recycling label.
 
@@ -7249,3 +8304,7 @@ Funding for FRONTLINE is provided through the support of PBS viewers and by the 
 **51:51** · ♪ ♪ Captioned by Media Access Group at WGBH access.wgbh.org For more on this and other "Frontline" programs, visit our website at pbs.org/frontline. ♪ ♪ FRONTLINE's, "Plastic Wars" is available on Amazon Prime Video.
 
 **52:56** · ♪ ♪
+
+:::
+
+:::::

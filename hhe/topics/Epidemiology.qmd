@@ -20,7 +20,7 @@ listing:
 <a class='btn btn-outline-primary p-3 m-2' href='../slides/Evidence and Hypothesis-Testing in Epidemiology/index.html'>Evidence and Hypothesis-Testing in Epidemiology <i class='fa-solid fa-link'></i></a>
 <a class='btn btn-outline-secondary p-3 m-2' href='../slides/Evidence and Hypothesis-Testing in Epidemiology/index.html?print-pdf' target='_blank' rel='noopener'>Printable PDF <i class='fa-solid fa-file-pdf'></i></a>
 
-### Videos or Films Watched
+## Videos or Films Watched
 
 ### Trump makes announcement on autism and links condition to paracetamol
 
@@ -60,7 +60,7 @@ https://play.google.com/store/apps/details?id=com.bskyb.skynews.android&hl=en_GB
 
 To enquire about licensing Sky News content, you can find more information here: https://news.sky.com/info/library-sales
 
-#### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
 **0:00** · Autism is among the most alarming public health developments in history. There's never been anything like this.
 
@@ -104,7 +104,11 @@ To enquire about licensing Sky News content, you can find more information here:
 
 **4:00** · All pregnant women should talk to their doctors for more information about limiting the use of this medication while pregnant. So, ideally, you don't take it at all, but if you have to if you can't tough it out, if there's a problem, you're going to end up doing it.
 
+:::
+
 ## Optional Material (Dive Deeper)
+
+::::: {.panel-tabset}
 
 ### Podcasts
 
@@ -118,7 +122,7 @@ To enquire about licensing Sky News content, you can find more information here:
 
 **Series:** Better Off
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/3jHcEROSL3r8U1MtHJSwzc)
 
@@ -138,7 +142,7 @@ Each year, more than 200 million people around the world are infected with malar
 
 **Series:** Public Health On Call
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/5N8msWH12wFtnygV2LaKah)
 
@@ -162,7 +166,7 @@ About this episode:   A group of students from suburban Atlanta has developed 
 
 **Series:** Ologies with Alie Ward
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/2BLaAYJ1noUkrnLPtuOotq)
 
@@ -182,7 +186,7 @@ It’s 2-for-1! Ticks AND Lyme: together in one helpful, disgusting, gossipy, em
 
 **Series:** This Podcast Will Kill You
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/4trCxTuisNsBCs35gtUICh)
 
@@ -202,7 +206,7 @@ Why do we believe what we believe? Is what we believe the truth? How can we conv
 
 **Series:** 1A
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/5wTsq0Cx1wwAR5l2OvjuDi)
 
@@ -212,9 +216,9 @@ Extreme heat isn’t just an inconvenience. It’s a growing public health threa
 
 :::
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
-###### DISCLAIMER
+**DISCLAIMER**
 
 Transcripts of WAMU programs are available for personal use. Transcripts are provided "As Is" without warranties of any kind, either express or implied. WAMU does not warrant that the transcript is error-free. For all WAMU programs, the broadcast audio should be considered the authoritative version. Transcripts are owned by WAMU 88.5 FM American University Radio and are protected by laws in both the United States and international law. You may not sell or modify transcripts or reproduce, display, distribute, or otherwise use the transcript, in whole or in part, in any way for any public or commercial purpose without the express written permission of WAMU. All requests for uses beyond personal and noncommercial use should be referred to [(202) 885-1200](tel:2028851200).
 
@@ -494,6 +498,8 @@ Transcripts of WAMU programs are available for personal use. Transcripts are pro
     
     That was Emerita Nuri Sarma. She's an environmental epidemiologist and assistant professor of environmental health and population sciences at the Harvard T. H. Chan School of Public Health. I wanna thank Jeeva Lang as well for joining us, a staff writer at Heatmap News. Remember, the one a podcast is a great way to catch up on anything you might have missed. It's where you'll find our best guests and stories every day. Today's producers were Arfy Geddie and Thomas Lu. This program comes to you from WAMU, part of American University in Washington, distributed by NPR. I'm Nyla Budou in for Jen White. Jen's out for a few weeks. Join me tomorrow for the Friday news roundup. This is one a.
 
+:::
+
 #### Daniel Stone & American Poison
 
 ##### Special Episode: Daniel Stone & American Poison
@@ -506,7 +512,7 @@ Transcripts of WAMU programs are available for personal use. Transcripts are pro
 
 **Series:** This Podcast Will Kill You
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/3lZXFc11ca7XxCIGh6PhvO)
 
@@ -528,7 +534,7 @@ The widespread use of leaded gasoline in the 20th century led to one of the worl
 
 **Series:** Ologies with Alie Ward
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/35RVV3c2ybXMK63ylbuSyS)
 
@@ -548,7 +554,7 @@ Lyme Disease! Powassan virus! That Lonestar tick meat allergy! Paralysis ticks! 
 
 **Series:** Ologies with Alie Ward
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/65hcxkx37F5P6Y3YYEiW48)
 
@@ -568,7 +574,7 @@ Oh boy. This episode may seeeeem crappy but it is certainly not a waste of your 
 
 **Series:** Ologies with Alie Ward
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/32behi1ZWZQ4NmOm3VgEe5)
 
@@ -588,7 +594,7 @@ TWO epidemiologists-named-Erin -- and hosts of the stellar This Podcast Will Kil
 
 **Series:** Short Wave
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/6UQsPw4kXHEI2voes766kh)
 
@@ -608,7 +614,7 @@ On May 2, the World Health Organization got an alarming report: People aboard a 
 
 **Series:** Humans in Public Health
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/11jOKNYB29mSDE2aVyjj66)
 
@@ -628,7 +634,7 @@ A special live Commencement & Reunion Weekend episode of Humans in Public Health
 
 **Series:** Humans in Public Health
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/7KjnyAINVTwY6ySnpO0Rgh)
 
@@ -648,7 +654,7 @@ In a world teeming with health data—from smart watch accelerometry to millions
 
 **Series:** Today, Explained
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/4vRcV7xGs5aSMJWLKxJrUL)
 
@@ -658,7 +664,7 @@ Ticks are exponentially expanding their territory, using us for their next blood
 
 :::
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
 **SEAN RAMESWARAM (host): Every summer we accept that we’re gonna get bit by mosquitoes. 
 
@@ -1106,6 +1112,8 @@ SEAN: Thanks, Jonathan! And thanks Meg! And thanks Danielle Hewitt, for producin
 
 Be careful out there, friends!**
 
+:::
+
 #### Patient Zero
 
 ![Patient Zero](https://i.scdn.co/image/ab67656300005f1ff1b1f82410984c39826c27e4)
@@ -1116,7 +1124,7 @@ Be careful out there, friends!**
 
 **Series:** Radiolab
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/1kLUeg9jURyuJTJ6qctukc)
 
@@ -1128,7 +1136,7 @@ The greatest mysteries have a shadowy figure at the center—someone who sets th
 
 <iframe frameborder="0" scrolling="no" height="130" width="100%" src="https://www.wnyc.org/widgets/ondemand_player/wnycstudios/#file=/audio/json/1541748/&share=1"></iframe>
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
 Patient Zero
 
@@ -2486,6 +2494,8 @@ Patient Zero
 
 *New York Public Radio transcripts are created on a rush deadline, often by contractors. This text may not be in its final form and may be updated or revised in the future. Accuracy and availability may vary. The authoritative record of programming is the audio record.*
 
+:::
+
 #### Rift Valley Fever - Ruminating on ruminants
 
 ![Ep 164 Rift Valley Fever: Ruminating on ruminants](https://i.scdn.co/image/ab67656300005f1f64e30177c9c99e8f03afcf6f)
@@ -2496,7 +2506,7 @@ Patient Zero
 
 **Series:** This Podcast Will Kill You
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/40Oqk2CCeakS4MRJXxYxcY)
 
@@ -2516,7 +2526,7 @@ Hemorrhagic virus? Check. Deadly disease? Check. Mosquito-borne? Check. Affected
 
 **Series:** This Podcast Will Kill You
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/40X2YCZSivRvQMSMSb0652)
 
@@ -2536,7 +2546,7 @@ Some things just go together: peanut butter and jelly, bacon and eggs, milk and 
 
 **Series:** Short Wave
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/5m5WghWyi9qJIZcvJej9cs)
 
@@ -2556,7 +2566,7 @@ In the grand scheme of things, Lyme disease is a fairly new scientific discovery
 
 **Series:** Better Off
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/3OZgqcV9eRgDzusvO0dgvt)
 
@@ -2576,7 +2586,7 @@ This spring, public health officials have been laser-focused on getting more Ame
 
 **Series:** Gastropod
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/0N5e0iYYjljEDWnT4CLY0r)
 
@@ -2600,7 +2610,7 @@ It's not your imagination, food allergies are really on the rise. One recent stu
 
 The piles of nuts first began appearing outside a Lincoln Park home a few years ago, attracting a swarm of squirrels. Since then, workers carrying matching shoulder bags have been spotted dumping piles of nuts a few blocks away in the park, and no one can figure out why. WGN's Ben Bradley has the full story.
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
 **0:07** · MICAH MATERRE: WGN INVESTIGATES SOMETHING IS HAPPENING IN LINCOLN PARK. RESIDENTS REACH OUT TO INVESTIGATIVE REPORTER BEN BRADLEY FOR HELP AFTER CITY FINDS FAILED TO SOLVE A SQUIRRELLY SITUATION.
 
@@ -2647,6 +2657,8 @@ The piles of nuts first began appearing outside a Lincoln Park home a few years 
 **3:50** · I'D SAY MY GOAL IS TO GET RID OF THE RATS. I MEAN, I WANT TO FEEL COMFORTABLE HAVING MY KIDS PLAY IN THE PARK TOGETHER RIGHT NOW. IT'S AN ALL YOU CAN EAT BUFFET FOR THE RATS AND SQUIRRELS. MY BEN BRADLEY: NEIGHBORS SAY THEY HAVE NO PROBLEM WITH THE PROVERBIAL OLD MAN FEEDS PIGEONS IN THE PARK. BUT THEY SAY THIS. HE'S GOTTEN SO STRANGE.
 
 **4:10** · THEY'D LAUGH IF IT WEREN'T FOR ALL THE RATS AND DAMAGE IN THE PARK AFTER THE CITY ISSUED A FINAL WARNING LATE LAST MONTH, WE DID SEE A WORKER'S SWEEPING UP OUTSIDE THE PA RK THE HOU
+
+:::
 
 #### 5 Tiny Pests That Could Be In Your Home Right Now  Deep Look
 
@@ -2820,7 +2832,7 @@ Funding for Deep Look is provided in part by PBS Digital Studios and the members
 
 
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
 **0:00** · Dread them.
 
@@ -2830,7 +2842,7 @@ Funding for Deep Look is provided in part by PBS Digital Studios and the members
 
 **0:08** · In fact, you’ve probably got them in your home right now making themselves comfortable.
 
-###### Dust mites
+**Dust mites**
 
 **0:14** · Let’s start with the tiny dust mite.
 
@@ -2926,7 +2938,7 @@ Funding for Deep Look is provided in part by PBS Digital Studios and the members
 
 **3:19** · It really helps us reach more people, and we truly appreciate your support!
 
-###### Bed bugs
+**Bed bugs**
 
 **3:24** · These bed bugs are after your blood and they go for it while you’re sleeping.
 
@@ -2996,7 +3008,7 @@ Funding for Deep Look is provided in part by PBS Digital Studios and the members
 
 **7:12** · Spot them early and maybe you can get them before they get you.
 
-###### Termites
+**Termites**
 
 **7:19** · Termites can infiltrate your home without being seen, and the results can be catastrophic.
 
@@ -3078,7 +3090,7 @@ Funding for Deep Look is provided in part by PBS Digital Studios and the members
 
 **10:39** · Link in the description.
 
-###### Drain flies
+**Drain flies**
 
 **10:42** · These cuties are experts in making their way into your house through some secret and slimy passageways.
 
@@ -3158,7 +3170,7 @@ Funding for Deep Look is provided in part by PBS Digital Studios and the members
 
 **14:21** · So, if they want it, why not let ‘em have it?
 
-###### Cockroaches
+**Cockroaches**
 
 **14:26** · Are cockroaches – those disgusting disease-spreading roommates – good for anything at all?
 
@@ -3224,6 +3236,8 @@ Funding for Deep Look is provided in part by PBS Digital Studios and the members
 
 **17:50** · Or see if you can survive these five bloodsuckers.
 
+:::
+
 #### Trump makes announcement on autism and links condition to paracetamol
 
 **Sky News**, *09 22, 2025*
@@ -3262,7 +3276,7 @@ https://play.google.com/store/apps/details?id=com.bskyb.skynews.android&hl=en_GB
 
 To enquire about licensing Sky News content, you can find more information here: https://news.sky.com/info/library-sales
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
 **0:00** · Autism is among the most alarming public health developments in history. There's never been anything like this.
 
@@ -3306,6 +3320,8 @@ To enquire about licensing Sky News content, you can find more information here:
 
 **4:00** · All pregnant women should talk to their doctors for more information about limiting the use of this medication while pregnant. So, ideally, you don't take it at all, but if you have to if you can't tough it out, if there's a problem, you're going to end up doing it.
 
+:::
+
 #### WHO Preventing disease through healthy environments
 
 **World Health Organization (WHO)**, *04 20, 2016*
@@ -3320,9 +3336,9 @@ An estimated 12.6 million people died as a result of living or working in an unh
  
 For more information visit: http://who.int/quantifying_ehimpacts/publications/preventing-disease/en/
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
-###### Environmental health impacts
+**Environmental health impacts**
 
 **0:03** · wherever you live your health is impacted by the environment around the world more than 50 million people die every year from disease and nearly one quarter of those deaths are directly caused by environmental factors can you imagine that's 1,400 deaths every hour
 
@@ -3330,10 +3346,14 @@ For more information visit: http://who.int/quantifying_ehimpacts/publications/pr
 
 **0:51** · sector under dangerous dirty and demeaning conditions we all face the impact of chemicals and poisons radiation and poor farming practices and climate change means our very uncertain future so now we are at a crossroads
 
-###### The critical crossroads
+**The critical crossroads**
 
 **1:09** · things can continue getting worse or we can work together to improve our world simple measures can be taken immediately to protect our health and the environment we can reduce our consumption and clean our air by using sustainable fuels and walking or cycling more we can safely store toxic substances in
 
-###### Call to action for health
+**Call to action for health**
 
 **1:32** · our homes and workplaces we can protect our water resources by disposing of waste appropriately and introduce clean energy technologies we can bring multiple government sectors together to ensure all policies actively support health let us all work together to improve our health and well-being
+
+:::
+
+:::::

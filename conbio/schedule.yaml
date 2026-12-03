@@ -206,11 +206,40 @@ W11:
   D1:
     date: "2026-11-02"
     themes: "Threats to Biodiversity"
+    case_convo:
+      - number: 4
+        topic: "Invasive Alien Species"
+        path: "case_convos/Case Conversation 4 - Invasive Alien Species.qmd"
+  D2:
+    date: "2026-11-04"
+    themes: "Breaks BIOL4120"
+    topics:
+      - title: "No Class - Dr. Rich Appointment"
+        path: "topics/No Class - Dr. Rich Appointment.qmd"
+W12:
+  D1:
+    date: "2026-11-09"
+    themes: "Threats to Biodiversity"
+    topics:
+      - title: "Habitat Loss and Degradation"
+        path: "topics/Habitat Loss and Degradation.qmd"
+    slides:
+      - "slides/Habitat Loss and Degradation Slides/index.html"
+  D2:
+    date: "2026-11-11"
+    themes: "Breaks BIOL4120"
+    topics:
+      - title: "No Class - Dr. Rich Out of Town"
+        path: "topics/No Class - Dr. Rich Out of Town.qmd"
+W13:
+  D1:
+    date: "2026-11-16"
+    themes: "Threats to Biodiversity"
     topics:
       - title: "Habitat Fragmentation"
         path: "topics/Habitat Fragmentation.qmd"
     slides:
-      - "slides/Habitat Fragmentation and Metapopulations/index.html"
+      - "slides/Habitat Fragmentation & Metapopulations/index.html"
     background:
       - title: "Habitat fragmentation and landscape change"
         type: "textbook"
@@ -219,80 +248,21 @@ W11:
         chapter: 5
         duration_string: "18 pages"
     case_convo:
-      - number: 4
-        topic: "Invasive Alien Species (REMOTE ASYNCHRONOUS)"
-        path: "case_convos/Case Conversation 4 - Invasive Alien Species.qmd"
-  D2:
-    date: "2026-11-04"
-    themes: "Threats to Biodiversity"
-    topics:
-      - title: "Overexploitation"
-        path: "topics/Overexploitation.qmd"
-    background:
-      - title: "Overharvesting"
-        type: "textbook"
-        path_pdf: "attachments/peres_2010.pdf"
-        path_external: "https://conbio.org/publications/free-textbook/"
-        chapter: 6
-        duration_string: "23 pages"
-W12:
-  D1:
-    date: "2026-11-09"
-    themes: "Threats to Biodiversity"
-    topics:
-      - title: "Overexploitation"
-        path: "topics/Overexploitation.qmd"
-    case_convo:
       - number: 5
         topic: "Climate Change & Biodiversity"
         path: "case_convos/Case Conversation 5 - Climate Change.qmd"
   D2:
-    date: "2026-11-11"
-    themes: "Threats to Biodiversity"
-    topics:
-      - title: "Invasive Alien Species (REMOTE ASYNCHRONOUS)"
-        path: "topics/Invasive Alien Species (REMOTE ASYNCHRONOUS).qmd"
-    background:
-      - title: "Invasive Species"
-        type: "textbook"
-        path_pdf: "attachments/simberloff_2010.pdf"
-        path_external: "https://conbio.org/publications/free-textbook/"
-        chapter: 7
-        duration_string: "21 pages"
-W13:
-  D1:
-    date: "2026-11-16"
-    themes: "Threats to Biodiversity"
-    topics:
-      - title: "Climate Change & Biodiversity"
-        path: "topics/Climate Change & Biodiversity.qmd"
-    background:
-      - title: "Climate Change"
-        type: "textbook"
-        path_pdf: "attachments/lovejoy_2010.pdf"
-        path_external: "https://conbio.org/publications/free-textbook/"
-        chapter: 8
-        duration_string: "9 pages"
-  D2:
     date: "2026-11-18"
     themes: "Threats to Biodiversity"
     topics:
-      - title: "Climate Change & Biodiversity"
-        path: "topics/Climate Change & Biodiversity.qmd"
+      - title: "Habitat Fragmentation"
+        path: "topics/Habitat Fragmentation.qmd"
+    slides:
+      - "slides/Habitat Fragmentation & Metapopulations/index.html"
 W14:
   D1:
     date: "2026-11-23"
     themes: "Approaches to Conservation"
-    topics:
-      - title: "Ex Situ Conservation"
-        path: "topics/Ex Situ Conservation.qmd"
-    background:
-      - title: "The Role of Zoos and Aquariums in a Changing World"
-        type: "literature"
-        path_pdf: "attachments/miranda_etal_2023a.pdf"
-        path_external: "https://www.annualreviews.org/content/journals/10.1146/annurev-animal-050622-104306"
-        author_display: "Mirandaet al."
-        year: "2023"
     case_convo:
       - number: 6
         topic: "Species-Level Approaches"
@@ -308,25 +278,27 @@ W14:
 W15:
   D1:
     date: "2026-11-30"
-    themes: "Approaches to Conservation"
+    themes: "Threats to Biodiversity"
     topics:
-      - title: "Ex Situ Conservation"
-        path: "topics/Ex Situ Conservation.qmd"
-      - title: "Species-Level Approaches"
-        path: "topics/Species-Level Approaches.qmd"
+      - title: "Overexploitation"
+        path: "topics/Overexploitation.qmd"
+    slides:
+      - "slides/Overexploitation Slides/index.html"
     background:
-      - title: "Endangered species management: the US experience"
+      - title: "Overharvesting"
         type: "textbook"
-        path_pdf: "attachments/wilcove_2010.pdf"
+        path_pdf: "attachments/peres_2010.pdf"
         path_external: "https://conbio.org/publications/free-textbook/"
-        chapter: 12
-        duration_string: "15 pages"
+        chapter: 6
+        duration_string: "23 pages"
   D2:
     date: "2026-12-02"
-    themes: "Approaches to Conservation"
+    themes: "Approaches to Conservation, Threats to Biodiversity"
     topics:
-      - title: "Species-Level Approaches"
-        path: "topics/Species-Level Approaches.qmd"
+      - title: "Overexploitation"
+        path: "topics/Overexploitation.qmd"
+    slides:
+      - "slides/Overexploitation Slides/index.html"
     case_convo:
       - number: 7
         topic: "Community & Ecosystem Approaches"
@@ -347,24 +319,12 @@ W16:
         path_external: "https://conbio.org/publications/free-textbook/"
         chapter: 11
         duration_string: "20 pages"
-      - title: "From conservation theory to practice: crossing the divide"
-        type: "textbook"
-        path_pdf: "attachments/rao_ginsberg_2010.pdf"
-        path_external: "https://conbio.org/publications/free-textbook/"
-        chapter: 15
-        duration_string: "28 pages"
-      - title: "Conservation in human‐modified landscapes"
-        type: "textbook"
-        path_pdf: "attachments/koh_gardner_2010.pdf"
-        path_external: "https://conbio.org/publications/free-textbook/"
-        chapter: 13
-        duration_string: "25 pages"
   D2:
     date: "2026-12-09"
     themes: "Approaches to Conservation"
     topics:
-      - title: "Landscape-Scale Approaches"
-        path: "topics/Landscape-Scale Approaches.qmd"
+      - title: "Community & Ecosystem Approaches"
+        path: "topics/Community & Ecosystem Approaches.qmd"
     case_convo:
       - number: 8
         topic: "Landscape-Scale Approaches"

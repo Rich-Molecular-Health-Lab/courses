@@ -54,6 +54,8 @@
       "/hhe/video/Hundreds of toxic sites await cleanup under Superfund program.html",
       "/hhe/topics/Infectious Disease.html",
       "/hhe/video/Inside a Category 5 Hurricane Simulator.html",
+      "/hhe/video/Iowa’s Cancer Rate Is Skyrocketing. Our Tests Prove Why.html",
+      "/hhe/topics/Lead Azide Detonation.html",
       "/hhe/video/Lead remediation underway at five Omaha Public Schools.html",
       "/hhe/video/Living in Omaha's Lead superfund site.html",
       "/hhe/video/Neighborhood Walkability, Weight, and Diabetes.html",
@@ -87,6 +89,7 @@
       "/hhe/video/Zoning Matters How Land-Use Policies Shape Our Lives.html",
       "/hhe/topics/Zoonoses.html",
       "/hhe/schedule.html",
+      "/conbio/video/America's wilderness is for sale.html",
       "/conbio/video/Are We Living In the Sixth Extinction.html",
       "/conbio/topics/Biodiversity Concepts & Measurement.html",
       "/conbio/case_convos/Case Conversation 1 - Extinction.html",
@@ -100,6 +103,7 @@
       "/conbio/topics/Climate Change.html",
       "/conbio/topics/Climate Change & Biodiversity.html",
       "/conbio/topics/Community & Ecosystem Approaches.html",
+      "/conbio/video/Community outraged after barn owl nest was destroyed on Upper West Side.html",
       "/conbio/index.html",
       "/syllabi/conbio.html",
       "/conbio/video/Earth Day 1970.html",
@@ -115,24 +119,35 @@
       "/conbio/video/How Wolves Change Rivers.html",
       "/conbio/video/How one scientist took on the chemical industry.html",
       "/conbio/video/How poaching is changing the face of African elephants.html",
+      "/conbio/video/How to train giant rats to fight wildlife trafficking.html",
+      "/conbio/video/In Uganda procuring responsibly with FSC.html",
+      "/conbio/video/Introduction to CITES.html",
       "/conbio/topics/Invasive Alien Species.html",
       "/conbio/topics/Invasive Alien Species (REMOTE ASYNCHRONOUS).html",
       "/conbio/topics/Labor Day.html",
       "/conbio/topics/Landscape-Scale Approaches.html",
+      "/conbio/video/Maximum Sustainable Yield (MSY) - EXPLAINED.html",
+      "/conbio/topics/No Class - Dr. Rich Appointment.html",
+      "/conbio/topics/No Class - Dr. Rich Out of Town.html",
       "/conbio/topics/No Class BIOL4120.html",
       "/conbio/topics/Overexploitation.html",
       "/conbio/topics/Overview & Syllabus BIOL4120.html",
       "/conbio/video/Parts of the Marshall Islands just as radioactive as Chernobyl and Fukushima.html",
+      "/conbio/film/Shark Hunters.html",
       "/conbio/video/Shrimp Farming in Extensive to Intensive Ponds.html",
       "/conbio/topics/Species-Level Approaches.html",
+      "/conbio/video/Sustainable Logging.html",
       "/conbio/topics/Thanksgiving Break BIOL4120.html",
       "/conbio/video/The Cuyahoga River Fire Don't Fall in the River.html",
       "/conbio/video/The Everyday Ingredient Destroying the Planet.html",
+      "/conbio/video/The Prisoner's Dilemma - Caroline and Sam.html",
       "/conbio/topics/The Rise of Conservation Biology.html",
+      "/conbio/video/The salmon dilemma.html",
       "/conbio/video/This Is Martha, the World's Last-Known Passenger Pigeon.html",
       "/conbio/film/Vanishing Act.html",
       "/conbio/video/What Causes Desertification, and How Can We Restore Land.html",
       "/conbio/video/What's a Superfund Site and Why Should You Know About Them.html",
+      "/conbio/video/Why This Unusual Pattern May Save the Rainforests.html",
       "/conbio/video/World Weather Attribution — understanding climate change and extreme weather.html",
       "/conbio/schedule.html"
     ]
@@ -140,6 +155,7 @@
   {
     "listing": "/conbio/index.html",
     "items": [
+      "/conbio/video/America's wilderness is for sale.html",
       "/conbio/units/Approaches to Conservation.html",
       "/conbio/video/Are We Living In the Sixth Extinction.html",
       "/conbio/textbook/Biodiversity.html",
@@ -173,6 +189,7 @@
       "/conbio/topics/Community & Ecosystem Approaches.html",
       "/conbio/other/Community and Ecosystem Conservation.html",
       "/conbio/textbook/Community and Ecosystem Conservation.html",
+      "/conbio/video/Community outraged after barn owl nest was destroyed on Upper West Side.html",
       "/conbio/textbook/Conservation biology - past and present.html",
       "/conbio/textbook/Conservation biology - past and present 1.html",
       "/conbio/textbook/Conservation in human‐modified landscapes.html",
@@ -204,6 +221,9 @@
       "/conbio/video/How Wolves Change Rivers.html",
       "/conbio/video/How one scientist took on the chemical industry.html",
       "/conbio/video/How poaching is changing the face of African elephants.html",
+      "/conbio/video/How to train giant rats to fight wildlife trafficking.html",
+      "/conbio/video/In Uganda procuring responsibly with FSC.html",
+      "/conbio/video/Introduction to CITES.html",
       "/conbio/other/Invasive Alien Species.html",
       "/conbio/textbook/Invasive Alien Species.html",
       "/conbio/topics/Invasive Alien Species.html",
@@ -213,6 +233,9 @@
       "/conbio/topics/Landscape-Scale Approaches.html",
       "/conbio/other/Landscape-Scale Conservation.html",
       "/conbio/textbook/Landscape-Scale Conservation.html",
+      "/conbio/video/Maximum Sustainable Yield (MSY) - EXPLAINED.html",
+      "/conbio/topics/No Class - Dr. Rich Appointment.html",
+      "/conbio/topics/No Class - Dr. Rich Out of Town.html",
       "/conbio/topics/No Class BIOL4120.html",
       "/conbio/other/Overexploitation.html",
       "/conbio/textbook/Overexploitation.html",
@@ -221,25 +244,30 @@
       "/conbio/topics/Overview & Syllabus BIOL4120.html",
       "/conbio/units/Overview BIOL4120.html",
       "/conbio/video/Parts of the Marshall Islands just as radioactive as Chernobyl and Fukushima.html",
+      "/conbio/film/Shark Hunters.html",
       "/conbio/video/Shrimp Farming in Extensive to Intensive Ponds.html",
       "/conbio/topics/Species-Level Approaches.html",
       "/conbio/other/Species-Level Conservation.html",
       "/conbio/textbook/Species-Level Conservation.html",
+      "/conbio/video/Sustainable Logging.html",
       "/conbio/topics/Thanksgiving Break BIOL4120.html",
       "/conbio/podcast/The Canal (Love Canal).html",
       "/conbio/video/The Cuyahoga River Fire Don't Fall in the River.html",
       "/conbio/video/The Everyday Ingredient Destroying the Planet.html",
+      "/conbio/video/The Prisoner's Dilemma - Caroline and Sam.html",
       "/conbio/other/The Rise of Conservation Biology.html",
       "/conbio/textbook/The Rise of Conservation Biology.html",
       "/conbio/topics/The Rise of Conservation Biology.html",
       "/conbio/literature/miranda_etal_2023a.html",
       "/conbio/textbook/The conservation biologist's toolbox – principles for the design and analysis of conservation studies.html",
+      "/conbio/video/The salmon dilemma.html",
       "/conbio/video/This Is Martha, the World's Last-Known Passenger Pigeon.html",
       "/conbio/units/Threats to Biodiversity.html",
       "/conbio/film/Vanishing Act.html",
       "/conbio/other/What Are Wild Coyotes Doing in the Big City.html",
       "/conbio/video/What Causes Desertification, and How Can We Restore Land.html",
       "/conbio/video/What's a Superfund Site and Why Should You Know About Them.html",
+      "/conbio/video/Why This Unusual Pattern May Save the Rainforests.html",
       "/conbio/video/World Weather Attribution — understanding climate change and extreme weather.html",
       "/conbio/schedule.html"
     ]
@@ -277,167 +305,7 @@
     "items": []
   },
   {
-    "listing": "/hhe/topics/Heavy Metals.html",
-    "items": []
-  },
-  {
-    "listing": "/hhe/topics/Healthy Housing.html",
-    "items": []
-  },
-  {
-    "listing": "/hhe/topics/Fires.html",
-    "items": []
-  },
-  {
-    "listing": "/hhe/topics/Final Exam ENVN4320.html",
-    "items": []
-  },
-  {
-    "listing": "/hhe/topics/Exam 1 ENVN4320.html",
-    "items": []
-  },
-  {
-    "listing": "/hhe/topics/Epidemics & Pandemics.html",
-    "items": []
-  },
-  {
-    "listing": "/hhe/topics/Endocrine Disrupting Chemicals.html",
-    "items": []
-  },
-  {
-    "listing": "/hhe/topics/Crops.html",
-    "items": []
-  },
-  {
-    "listing": "/hhe/topics/Cattle.html",
-    "items": []
-  },
-  {
-    "listing": "/hhe/topics/Air Pollution.html",
-    "items": []
-  },
-  {
-    "listing": "/conbio/topics/The Rise of Conservation Biology.html",
-    "items": []
-  },
-  {
-    "listing": "/conbio/topics/Species-Level Approaches.html",
-    "items": []
-  },
-  {
-    "listing": "/conbio/topics/Overexploitation.html",
-    "items": []
-  },
-  {
-    "listing": "/conbio/topics/Landscape-Scale Approaches.html",
-    "items": []
-  },
-  {
-    "listing": "/conbio/topics/Invasive Alien Species.html",
-    "items": []
-  },
-  {
-    "listing": "/conbio/topics/Habitat Loss, Fragmentation, and Degradation.html",
-    "items": []
-  },
-  {
-    "listing": "/conbio/topics/Habitat Fragmentation.html",
-    "items": []
-  },
-  {
-    "listing": "/conbio/topics/Fall Break BIOL4120.html",
-    "items": []
-  },
-  {
-    "listing": "/conbio/topics/Exam 1 BIOL4120.html",
-    "items": []
-  },
-  {
-    "listing": "/conbio/topics/Community & Ecosystem Approaches.html",
-    "items": []
-  },
-  {
-    "listing": "/conbio/topics/Climate Change & Biodiversity.html",
-    "items": []
-  },
-  {
-    "listing": "/conbio/topics/Biodiversity Concepts & Measurement.html",
-    "items": []
-  },
-  {
-    "listing": "/conbio/topics/Climate Change.html",
-    "items": []
-  },
-  {
-    "listing": "/conbio/topics/Ex Situ Conservation.html",
-    "items": []
-  },
-  {
-    "listing": "/conbio/topics/Extinction.html",
-    "items": []
-  },
-  {
-    "listing": "/conbio/topics/Final Exam BIOL4120.html",
-    "items": []
-  },
-  {
-    "listing": "/conbio/topics/Habitat Loss and Degradation.html",
-    "items": []
-  },
-  {
-    "listing": "/conbio/topics/Invasive Alien Species (REMOTE ASYNCHRONOUS).html",
-    "items": []
-  },
-  {
-    "listing": "/conbio/topics/Labor Day.html",
-    "items": []
-  },
-  {
-    "listing": "/conbio/topics/No Class BIOL4120.html",
-    "items": []
-  },
-  {
-    "listing": "/conbio/topics/Overview & Syllabus BIOL4120.html",
-    "items": []
-  },
-  {
-    "listing": "/conbio/topics/Thanksgiving Break BIOL4120.html",
-    "items": []
-  },
-  {
-    "listing": "/hhe/topics/Agricultural Pollution.html",
-    "items": []
-  },
-  {
-    "listing": "/hhe/topics/Biotoxins & Microbes.html",
-    "items": []
-  },
-  {
-    "listing": "/hhe/topics/Climate Change & Extreme Weather.html",
-    "items": []
-  },
-  {
-    "listing": "/hhe/topics/Drought.html",
-    "items": []
-  },
-  {
-    "listing": "/hhe/topics/Environmental Justice.html",
-    "items": []
-  },
-  {
-    "listing": "/hhe/topics/Epidemiology.html",
-    "items": []
-  },
-  {
-    "listing": "/hhe/topics/Fall Break.html",
-    "items": []
-  },
-  {
-    "listing": "/hhe/topics/Final Exam.html",
-    "items": []
-  },
-  {
-    "listing": "/hhe/topics/Floods.html",
+    "listing": "/hhe/topics/Infectious Disease.html",
     "items": []
   },
   {
@@ -445,7 +313,179 @@
     "items": []
   },
   {
-    "listing": "/hhe/topics/Infectious Disease.html",
+    "listing": "/hhe/topics/Floods.html",
+    "items": []
+  },
+  {
+    "listing": "/hhe/topics/Final Exam.html",
+    "items": []
+  },
+  {
+    "listing": "/hhe/topics/Fall Break.html",
+    "items": []
+  },
+  {
+    "listing": "/hhe/topics/Epidemiology.html",
+    "items": []
+  },
+  {
+    "listing": "/hhe/topics/Environmental Justice.html",
+    "items": []
+  },
+  {
+    "listing": "/hhe/topics/Drought.html",
+    "items": []
+  },
+  {
+    "listing": "/hhe/topics/Climate Change & Extreme Weather.html",
+    "items": []
+  },
+  {
+    "listing": "/hhe/topics/Biotoxins & Microbes.html",
+    "items": []
+  },
+  {
+    "listing": "/hhe/topics/Agricultural Pollution.html",
+    "items": []
+  },
+  {
+    "listing": "/conbio/topics/Thanksgiving Break BIOL4120.html",
+    "items": []
+  },
+  {
+    "listing": "/conbio/topics/Overview & Syllabus BIOL4120.html",
+    "items": []
+  },
+  {
+    "listing": "/conbio/topics/No Class BIOL4120.html",
+    "items": []
+  },
+  {
+    "listing": "/conbio/topics/No Class - Dr. Rich Appointment.html",
+    "items": []
+  },
+  {
+    "listing": "/conbio/topics/Labor Day.html",
+    "items": []
+  },
+  {
+    "listing": "/conbio/topics/Invasive Alien Species (REMOTE ASYNCHRONOUS).html",
+    "items": []
+  },
+  {
+    "listing": "/conbio/topics/Habitat Loss and Degradation.html",
+    "items": []
+  },
+  {
+    "listing": "/conbio/topics/Final Exam BIOL4120.html",
+    "items": []
+  },
+  {
+    "listing": "/conbio/topics/Extinction.html",
+    "items": []
+  },
+  {
+    "listing": "/conbio/topics/Ex Situ Conservation.html",
+    "items": []
+  },
+  {
+    "listing": "/conbio/topics/Climate Change.html",
+    "items": []
+  },
+  {
+    "listing": "/conbio/topics/Biodiversity Concepts & Measurement.html",
+    "items": []
+  },
+  {
+    "listing": "/conbio/topics/Climate Change & Biodiversity.html",
+    "items": []
+  },
+  {
+    "listing": "/conbio/topics/Community & Ecosystem Approaches.html",
+    "items": []
+  },
+  {
+    "listing": "/conbio/topics/Exam 1 BIOL4120.html",
+    "items": []
+  },
+  {
+    "listing": "/conbio/topics/Fall Break BIOL4120.html",
+    "items": []
+  },
+  {
+    "listing": "/conbio/topics/Habitat Fragmentation.html",
+    "items": []
+  },
+  {
+    "listing": "/conbio/topics/Habitat Loss, Fragmentation, and Degradation.html",
+    "items": []
+  },
+  {
+    "listing": "/conbio/topics/Invasive Alien Species.html",
+    "items": []
+  },
+  {
+    "listing": "/conbio/topics/Landscape-Scale Approaches.html",
+    "items": []
+  },
+  {
+    "listing": "/conbio/topics/No Class - Dr. Rich Out of Town.html",
+    "items": []
+  },
+  {
+    "listing": "/conbio/topics/Overexploitation.html",
+    "items": []
+  },
+  {
+    "listing": "/conbio/topics/Species-Level Approaches.html",
+    "items": []
+  },
+  {
+    "listing": "/conbio/topics/The Rise of Conservation Biology.html",
+    "items": []
+  },
+  {
+    "listing": "/hhe/topics/Air Pollution.html",
+    "items": []
+  },
+  {
+    "listing": "/hhe/topics/Cattle.html",
+    "items": []
+  },
+  {
+    "listing": "/hhe/topics/Crops.html",
+    "items": []
+  },
+  {
+    "listing": "/hhe/topics/Endocrine Disrupting Chemicals.html",
+    "items": []
+  },
+  {
+    "listing": "/hhe/topics/Epidemics & Pandemics.html",
+    "items": []
+  },
+  {
+    "listing": "/hhe/topics/Exam 1 ENVN4320.html",
+    "items": []
+  },
+  {
+    "listing": "/hhe/topics/Final Exam ENVN4320.html",
+    "items": []
+  },
+  {
+    "listing": "/hhe/topics/Fires.html",
+    "items": []
+  },
+  {
+    "listing": "/hhe/topics/Healthy Housing.html",
+    "items": []
+  },
+  {
+    "listing": "/hhe/topics/Heavy Metals.html",
+    "items": []
+  },
+  {
+    "listing": "/hhe/topics/Lead Azide Detonation.html",
     "items": []
   },
   {
@@ -552,6 +592,8 @@
       "/hhe/video/Inside a Category 5 Hurricane Simulator.html",
       "/hhe/units/Introduction.html",
       "/hhe/podcast/Investigation finds toxic levels of lead in Nebraska yards, despite expensive cleanup effort.html",
+      "/hhe/video/Iowa’s Cancer Rate Is Skyrocketing. Our Tests Prove Why.html",
+      "/hhe/topics/Lead Azide Detonation.html",
       "/hhe/podcast/Lead Poisoning - Heavy Metal Episode.html",
       "/hhe/video/Lead remediation underway at five Omaha Public Schools.html",
       "/hhe/video/Living in Omaha's Lead superfund site.html",

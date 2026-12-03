@@ -44,21 +44,23 @@
     - "Ocean With David Attenborough"
     - "Rebuilding The Herd Rewilding The Future"
     - "Some Animals Are More Equal than Others Keystone Species and Trophic Cascades"
-    - "Vanishing Act"
   videos_possible:
     - "AI-powered camera traps are protecting Gabon wildlife from poachers"
-    - "Are We Living In the Sixth Extinction"
     - "Camera Trapping at American Prairie Reserve"
     - "How eDNA helps strengthen marine biodiversity monitoring across Africa"
     - "How Otters Are Saving Earth’s Underwater Forests"
+    - "How to Save Our Grasslands"
     - "How Wolves Change Rivers"
     - "Is “Environmental DNA” the Future of Conservation  Wild Hope Explains"
     - "Is “Environmental DNA” the Future of Conservation  Wild Hope Explains 1"
     - "Measuring biodiversity made easy  short version"
     - "Ocean Habitat Loss"
     - "Pablo Escobar's 'Cocaine Hippos' Might Finally Need to Be Killed"
+    - "Qotzuñi People of the Lake  Award-Winning Documentary (2025)"
+    - "The Lost Forest  Nobel Peace Prize documentary"
     - "The Surprising Species That Everything Else Depends On  IN OUR NATURE"
     - "They recorded a rainforest in Indonesia before it changed forever"
+    - "This Island Has Been A Science Experiment for 100 Years"
   keyword: "biodiversity"
   background_duration: 0
   background_duration_string: "00:00:00"
@@ -76,9 +78,7 @@
     - "26f"
   course_prefix: "BIOL"
   course_number: "4120"
-  class_days:
-    - "BIOL4120_W13D1"
-    - "BIOL4120_W13D2"
+  class_days: null
   projects:
     - "Conservation Biology Fall 2026"
   background:
@@ -97,34 +97,37 @@
   created: "2026-08-29"
   datetimeModified: "Saturday 29th August 2026 11:15:01"
   dates:
-    - "2026-11-16T16:00:00"
-    - "2026-11-18T16:00:00"
+    []
   course_name: "Conservation Biology"
-  class_start: "BIOL4120_W13D1"
-  date_start: "2026-11-16T16:00:00"
-  week_start: 13
-  class_end: "BIOL4120_W13D2"
-  date_end: "2026-11-18T16:00:00"
-  week_end: 13
+  class_start: null
+  date_start: null
+  week_start: null
+  class_end: null
+  date_end: null
+  week_end: null
   background_possible:
     - "Ch 12 Climate Change"
     - "Climate Change"
   films_possible:
     - "Ocean With David Attenborough"
   videos_possible:
-    - "Are We Living In the Sixth Extinction"
-    - "Climate change can money stop deforestation"
     - "Climate change the trouble with trees"
     - "Inside the monarch butterfly migration mystery flying to Mexico from Canada, the U.S"
+    - "Is this how to get lithium without ruining the planet"
     - "New Trees Won’t Solve Global Warming"
     - "One fifth of the Amazon rainforest lost to deforestation  BBC News"
+    - "Researchers say Washington will likely see effects of super El Nino on marine life"
+    - "The Arctic Has a Hidden Leak"
+    - "The Lost Forest  Nobel Peace Prize documentary"
     - "The salmon dilemma"
+    - "This Island Has Been A Science Experiment for 100 Years"
   background_duration: 0
   background_duration_string: "00:00:00"
   video_duration: 0
   video_duration_string: "00:00:00"
   film_duration: 0
   film_duration_string: "00:00:00"
+  skip: true
 - title: "Community & Ecosystem Approaches"
   unit:
     - "Approaches to Conservation"
@@ -137,11 +140,11 @@
   course_number: "4120"
   class_days:
     - "BIOL4120_W16D1"
+    - "BIOL4120_W16D2"
   projects:
     - "Conservation Biology Fall 2026"
   background:
     - "Conservation planning and priorities"
-    - "From conservation theory to practice - crossing the divide"
   quizzes: null
   slides: null
   videos: null
@@ -157,12 +160,13 @@
   datetimeModified: "Saturday 29th August 2026 11:15:01"
   dates:
     - "2026-12-07T16:00:00"
+    - "2026-12-09T16:00:00"
   course_name: "Conservation Biology"
   class_start: "BIOL4120_W16D1"
   date_start: "2026-12-07T16:00:00"
   week_start: 16
-  class_end: "BIOL4120_W16D1"
-  date_end: "2026-12-07T16:00:00"
+  class_end: "BIOL4120_W16D2"
+  date_end: "2026-12-09T16:00:00"
   week_end: 16
   background_possible:
     - "Ch 14 Community and Ecosystem Conservation"
@@ -172,22 +176,51 @@
     - "Knowledge Keepers"
     - "Ocean With David Attenborough"
     - "Rebuilding The Herd Rewilding The Future"
-    - "Some Animals Are More Equal than Others Keystone Species and Trophic Cascades"
-    - "Vanishing Act"
+    - "The Last Tourist"
   videos_possible:
+    - "Callum Roberts Explains The Importance Of Marine Protected Areas"
+    - "Can eco-tourism help save the ocean"
+    - "Celebrating 10 years of the KBA Partnership"
+    - "Clearing Everest's Trash"
     - "Climate change can money stop deforestation"
+    - "Crowded Out The Story of Overtourism"
     - "Four years ago we flooded a forest - the results are insane"
+    - "Has Instagram Ruined Nature"
+    - "He Became a Lawyer to Fight for his Alaska Native Tribe  American Creed"
+    - "How Do Humans and Wildlife Coexist The Pardamat Conservation Model in Maasai Mara"
+    - "How Ecotourism Can Save Both Gabon’s Forests and its Gorillas"
+    - "How Hawaiian Rebels are Restoring an Ancient Food Paradise"
     - "How Otters Are Saving Earth’s Underwater Forests"
-    - "How Wolves Change Rivers"
+    - "How sustainable logging in well-managed forests can help protect wildlife"
+    - "How to help communities thrive through ecotourism"
+    - "How to Save Our Grasslands"
+    - "In Uganda procuring responsibly with FSC"
+    - "Instagrammers Are Killing This Field Of Poppies (HBO)"
+    - "Introducing the Forest Stewardship Council (FSC)"
+    - "Overtourism How to be a responsible tourist - The Global Story podcast, BBC World Service"
+    - "Prosperous Communities, Sustainable Forests"
+    - "Protected areas for all Ensuring better outcomes for people and the environment"
+    - "Qotzuñi People of the Lake  Award-Winning Documentary (2025)"
+    - "Stewardship and Conservation on the Oregon Coast"
+    - "Sustainable Thailand Community-Based Tourism and Conservation"
+    - "Sustainable Wood from Sustainable Forests"
     - "The Florida River Becoming a Refuge for Manatees  WILD HOPE"
+    - "The Future of Forests with Dr. Jerry Franklin"
+    - "The Lost Forest"
     - "The story of Knepp A rewilding success  Field Studies"
     - "The Surprising Species That Everything Else Depends On  IN OUR NATURE"
+    - "The truth behind wildlife tourism"
+    - "The war for the Amazon's most valuable trees"
+    - "This Island Has Been A Science Experiment for 100 Years"
+    - "Tourist Arrested After Harassing Endangered Monk Seal In Hawaii  The Dodo"
     - "We Built a Wildlife Corridor Through a City"
     - "We Let Beavers Transform an Old Farm"
+    - "What Happens To Mount Everest's Over 110,000 Pounds Of Waste"
+    - "What happens when nature goes viral"
     - "What happens when you set a river free  BBC News"
     - "What Is Rewilding"
-    - "Why This Unusual Pattern May Save the Rainforests 1"
-    - "Why we should be destroying more dams"
+    - "When Wildlife Tourism Hurts Animals"
+    - "Why Are Marine Protected Areas Important"
   background_duration: 0
   background_duration_string: "00:00:00"
   video_duration: 0
@@ -204,9 +237,7 @@
     - "26f"
   course_prefix: "BIOL"
   course_number: "4120"
-  class_days:
-    - "BIOL4120_W14D1"
-    - "BIOL4120_W15D1"
+  class_days: null
   projects:
     - "Conservation Biology Fall 2026"
   background:
@@ -225,15 +256,14 @@
   created: "2026-08-29"
   datetimeModified: "Saturday 29th August 2026 11:15:01"
   dates:
-    - "2026-11-23T16:00:00"
-    - "2026-11-30T16:00:00"
+    []
   course_name: "Conservation Biology"
-  class_start: "BIOL4120_W14D1"
-  date_start: "2026-11-23T16:00:00"
-  week_start: 14
-  class_end: "BIOL4120_W15D1"
-  date_end: "2026-11-30T16:00:00"
-  week_end: 15
+  class_start: null
+  date_start: null
+  week_start: null
+  class_end: null
+  date_end: null
+  week_end: null
   background_possible:
     - "Ch 16 Ex Situ Conservation"
     - "miranda_etal_2023a"
@@ -248,13 +278,14 @@
     - "Thornforest Restoring the Wildlands of South Texas"
     - "We Let Beavers Transform an Old Farm"
     - "We’re Building a Continent-Wide Wildlife Corridor - Differently"
-    - "Why This Unusual Pattern May Save the Rainforests"
+    - "Wildlife Tourism Right or wrong"
   background_duration: 0
   background_duration_string: "00:00:00"
   video_duration: 0
   video_duration_string: "00:00:00"
   film_duration: 0
   film_duration_string: "00:00:00"
+  skip: true
 - title: "Exam 1 BIOL4120"
   unit:
     - "Exams BIOL4120"
@@ -364,13 +395,17 @@
     - "Giant Pythons Have Overrun Florida. Here’s Why"
     - "How Otters Are Saving Earth’s Underwater Forests"
     - "How poaching is changing the face of African elephants"
+    - "Museum official Lead azide explosions could harm wildlife"
+    - "On the brink The Endangered Species Act"
     - "Pablo Escobar's 'Cocaine Hippos' Might Finally Need to Be Killed"
     - "Project aims to count Africa's shrinking elephant population"
+    - "Qotzuñi People of the Lake  Award-Winning Documentary (2025)"
     - "Search ongoing for extinct Tasmanian tiger amid efforts to revive species  60 Minutes"
     - "Selection for Tuskless Elephants  HHMI BioInteractive Video"
     - "Should zoos exist  BBC Ideas"
     - "The salmon dilemma"
     - "This Is Martha, the World's Last-Known Passenger Pigeon"
+    - "Why some lawmakers want to reform the Endangered Species Act"
   lecture_archive:
     - "8-1_extinction_patterns"
     - "8-3_extinction_risk"
@@ -379,8 +414,8 @@
   keyword: "extinction"
   background_duration: 0
   background_duration_string: "00:00:00"
-  video_duration: 874
-  video_duration_string: "00:14:34"
+  video_duration: 1043
+  video_duration_string: "00:17:23"
   film_duration: 3339
   film_duration_string: "00:55:39"
 - title: "Fall Break BIOL4120"
@@ -491,14 +526,16 @@
   course_prefix: "BIOL"
   course_number: "4120"
   class_days:
-    - "BIOL4120_W11D1"
+    - "BIOL4120_W13D1"
+    - "BIOL4120_W13D2"
   projects:
     - "Conservation Biology Fall 2026"
   background:
     - "Habitat fragmentation and landscape change"
   slides:
-    - "Habitat Fragmentation and Metapopulations"
-  videos: null
+    - "Habitat Fragmentation & Metapopulations"
+  videos:
+    - "Why This Unusual Pattern May Save the Rainforests"
   area: "teaching"
   tags:
     - "teaching"
@@ -506,30 +543,46 @@
   created: "2026-08-29"
   datetimeModified: "Saturday 29th August 2026 11:15:01"
   dates:
-    - "2026-11-02T16:00:00"
+    - "2026-11-16T16:00:00"
+    - "2026-11-18T16:00:00"
   course_name: "Conservation Biology"
-  class_start: "BIOL4120_W11D1"
-  date_start: "2026-11-02T16:00:00"
-  week_start: 11
-  class_end: "BIOL4120_W11D1"
-  date_end: "2026-11-02T16:00:00"
-  week_end: 11
+  class_start: "BIOL4120_W13D1"
+  date_start: "2026-11-16T16:00:00"
+  week_start: 13
+  class_end: "BIOL4120_W13D2"
+  date_end: "2026-11-18T16:00:00"
+  week_end: 13
   background_possible:
     - "Habitat fragmentation and landscape change"
   films_possible:
     []
   videos_possible:
-    []
+    - "Why This Unusual Pattern May Save the Rainforests"
   lecture_archive:
     - "habitat_fragmentation"
   background_duration: 0
   background_duration_string: "00:00:00"
-  video_duration: 0
-  video_duration_string: "00:00:00"
+  video_duration: 575
+  video_duration_string: "00:09:35"
   film_duration: 0
   film_duration_string: "00:00:00"
   keyword: "fragmentation"
-  question_bank: null
+  question_bank:
+    - "fragmentation_mc_9"
+    - "fragmentation_mc_10"
+    - "fragmentation_mc_11"
+    - "fragmentation_mc_12"
+    - "fragmentation_mc_13"
+    - "fragmentation_mc_14"
+    - "fragmentation_mc_15"
+    - "fragmentation_mc_16"
+    - "fragmentation_tf_5"
+    - "fragmentation_tf_6"
+    - "fragmentation_tf_7"
+    - "fragmentation_tf_8"
+  images:
+    - "00_Habitat_Fragmentation_Canva_Slides"
+    - "00_Habitat_Fragmentation_Loss_Graphics"
 - title: "Habitat Loss and Degradation"
   unit:
     - "Threats to Biodiversity"
@@ -544,6 +597,7 @@
     - "BIOL4120_W9D2"
     - "BIOL4120_W10D1"
     - "BIOL4120_W10D2"
+    - "BIOL4120_W12D1"
   projects:
     - "Conservation Biology Fall 2026"
   background:
@@ -558,6 +612,7 @@
     - "The Everyday Ingredient Destroying the Planet"
     - "What's a Superfund Site and Why Should You Know About Them"
     - "Parts of the Marshall Islands just as radioactive as Chernobyl and Fukushima"
+    - "Community outraged after barn owl nest was destroyed on Upper West Side"
   area: "teaching"
   tags:
     - "teaching"
@@ -568,13 +623,14 @@
     - "2026-10-21T16:00:00"
     - "2026-10-26T16:00:00"
     - "2026-10-28T16:00:00"
+    - "2026-11-09T16:00:00"
   course_name: "Conservation Biology"
   class_start: "BIOL4120_W9D2"
   date_start: "2026-10-21T16:00:00"
   week_start: 9
-  class_end: "BIOL4120_W10D2"
-  date_end: "2026-10-28T16:00:00"
-  week_end: 10
+  class_end: "BIOL4120_W12D1"
+  date_end: "2026-11-09T16:00:00"
+  week_end: 12
   background_possible:
     - "Ch 9 Habitat Loss, Fragmentation, and Degradation"
     - "Habitat destruction - death by a thousand cuts"
@@ -583,9 +639,8 @@
     - "Managing Moose Colorado's Most Dangerous Animal"
     - "Rebuilding The Herd Rewilding The Future"
   videos_possible:
-    - "Are We Living In the Sixth Extinction"
     - "Climate change can money stop deforestation"
-    - "Climate change the trouble with trees"
+    - "Community outraged after barn owl nest was destroyed on Upper West Side"
     - "Four years ago we flooded a forest - the results are insane"
     - "Game changer for small shrimp farmers"
     - "Giant Pythons Have Overrun Florida. Here’s Why"
@@ -613,15 +668,13 @@
     - "What happens when you set a river free  BBC News"
     - "What's a Superfund Site and Why Should You Know About Them"
     - "Why This Unusual Pattern May Save the Rainforests"
-    - "Why This Unusual Pattern May Save the Rainforests 1"
-    - "Why we should be destroying more dams"
     - "Wild Horses America's Most Beloved Invasive Species"
   lecture_archive:
     - "habitat_loss_degradation"
   background_duration: 0
   background_duration_string: "00:00:00"
-  video_duration: 2426
-  video_duration_string: "00:40:26"
+  video_duration: 2582
+  video_duration_string: "00:43:02"
   film_duration: 0
   film_duration_string: "00:00:00"
   keyword: "habitat"
@@ -638,7 +691,34 @@
     - "Habitat Loss and Degradation-9"
     - "Habitat Loss and Degradation-10"
     - "Habitat Loss and Degradation-11"
-- title: "Invasive Alien Species (REMOTE ASYNCHRONOUS)"
+    - "habitat_mc_11"
+    - "habitat_mc_12"
+    - "habitat_mc_13"
+    - "habitat_mc_14"
+    - "habitat_mc_15"
+    - "habitat_mc_16"
+    - "habitat_mc_17"
+    - "habitat_mc_18"
+    - "habitat_tf_8"
+    - "habitat_tf_9"
+    - "habitat_tf_10"
+    - "habitat_tf_11"
+    - "habitat_mc_19"
+    - "habitat_mc_20"
+    - "habitat_mc_21"
+    - "habitat_mc_22"
+    - "habitat_mc_23"
+    - "habitat_mc_24"
+    - "habitat_mc_25"
+    - "habitat_mc_26"
+    - "habitat_tf_12"
+    - "habitat_tf_13"
+    - "habitat_tf_14"
+    - "habitat_tf_15"
+  images:
+    - "00_Habitat_Loss_Canva_Slides"
+    - "00_Habitat_Fragmentation_Loss_Graphics"
+- title: "Invasive Alien Species"
   unit:
     - "Threats to Biodiversity"
   chapter: 3
@@ -648,8 +728,7 @@
     - "26f"
   course_prefix: "BIOL"
   course_number: "4120"
-  class_days:
-    - "BIOL4120_W12D2"
+  class_days: null
   projects:
     - "Conservation Biology Fall 2026"
   background:
@@ -668,14 +747,14 @@
   created: "2026-08-29"
   datetimeModified: "Saturday 29th August 2026 11:15:01"
   dates:
-    - "2026-11-11T16:00:00"
+    []
   course_name: "Conservation Biology"
-  class_start: "BIOL4120_W12D2"
-  date_start: "2026-11-11T16:00:00"
-  week_start: 12
-  class_end: "BIOL4120_W12D2"
-  date_end: "2026-11-11T16:00:00"
-  week_end: 12
+  class_start: null
+  date_start: null
+  week_start: null
+  class_end: null
+  date_end: null
+  week_end: null
   background_possible:
     - "Ch 11 Invasive Alien Species"
     - "Invasive Species"
@@ -684,15 +763,19 @@
   videos_possible:
     - "Drowning in seaweed How to stop invasive Sargassum"
     - "Giant Pythons Have Overrun Florida. Here’s Why"
+    - "Greenback cutthroat trout are making a comeback in Colorado"
     - "Pablo Escobar's 'Cocaine Hippos' Might Finally Need to Be Killed"
     - "The Florida River Becoming a Refuge for Manatees  WILD HOPE"
+    - "What's Eating Invasive Mussels"
     - "Wild Horses America's Most Beloved Invasive Species"
+    - "Your Cat’s Secret Life (as a Deadly Predator) 🐈"
   background_duration: 0
   background_duration_string: "00:00:00"
   video_duration: 0
   video_duration_string: "00:00:00"
   film_duration: 0
   film_duration_string: "00:00:00"
+  skip: true
 - title: "Labor Day"
   unit:
     - "Breaks BIOL4120"
@@ -754,18 +837,12 @@
   course_number: "4120"
   class_days:
     - "BIOL4120_W16D1"
-    - "BIOL4120_W16D2"
   projects:
     - "Conservation Biology Fall 2026"
-  background:
-    - "Conservation in human‐modified landscapes"
-  quizzes: null
+  background: null
   slides: null
   videos: null
   films: null
-  exercises: null
-  handouts: null
-  assignments: null
   area: "teaching"
   tags:
     - "teaching"
@@ -774,13 +851,12 @@
   datetimeModified: "Saturday 29th August 2026 11:15:01"
   dates:
     - "2026-12-07T16:00:00"
-    - "2026-12-09T16:00:00"
   course_name: "Conservation Biology"
   class_start: "BIOL4120_W16D1"
   date_start: "2026-12-07T16:00:00"
   week_start: 16
-  class_end: "BIOL4120_W16D2"
-  date_end: "2026-12-09T16:00:00"
+  class_end: "BIOL4120_W16D1"
+  date_end: "2026-12-07T16:00:00"
   week_end: 16
   background_possible:
     - "Ch 15 Landscape-Scale Conservation"
@@ -789,25 +865,119 @@
     - "Knowledge Keepers"
     - "Managing Moose Colorado's Most Dangerous Animal"
   videos_possible:
+    - "America's wilderness is for sale"
     - "Camera Trapping at American Prairie Reserve"
-    - "Climate change can money stop deforestation"
-    - "Climate change the trouble with trees"
+    - "Can Oregon's timber Industry make a comeback"
+    - "Celebrating 10 years of the KBA Partnership"
+    - "Colorado Bear Coalition plants berry plants to keep bear in the mountains"
+    - "Forest Harvest Methods Clearcutting"
     - "Four years ago we flooded a forest - the results are insane"
+    - "Greenback cutthroat trout are making a comeback in Colorado"
+    - "He Became a Lawyer to Fight for his Alaska Native Tribe  American Creed"
+    - "How Hawaiian Rebels are Restoring an Ancient Food Paradise"
+    - "How sustainable logging in well-managed forests can help protect wildlife"
+    - "How to Save Our Grasslands"
     - "How Wolves Change Rivers"
+    - "In Uganda procuring responsibly with FSC"
+    - "Introducing the Forest Stewardship Council (FSC)"
     - "New Trees Won’t Solve Global Warming"
+    - "Prosperous Communities, Sustainable Forests"
     - "Seed Dispersal and Habitat Fragmentation  HHMI BioInteractive Video"
-    - "The Everyday Ingredient Destroying the Planet"
+    - "Sustainable Wood from Sustainable Forests"
+    - "The Lost Forest  Nobel Peace Prize documentary"
     - "The story of Knepp A rewilding success  Field Studies"
     - "The Surprising Species That Everything Else Depends On  IN OUR NATURE"
+    - "The war for the Amazon's most valuable trees"
+    - "This Island Has Been A Science Experiment for 100 Years"
     - "Thornforest Restoring the Wildlands of South Texas"
     - "We Built a Wildlife Corridor Through a City"
     - "We’re Building a Continent-Wide Wildlife Corridor - Differently"
     - "We’re creating the world’s biggest wildlife corridor"
     - "What happens when you set a river free  BBC News"
     - "What Is Rewilding"
+    - "Why some lawmakers want to reform the Endangered Species Act"
     - "Why This Unusual Pattern May Save the Rainforests"
-    - "Why This Unusual Pattern May Save the Rainforests 1"
     - "Why we should be destroying more dams"
+  background_duration: 0
+  background_duration_string: "00:00:00"
+  video_duration: 0
+  video_duration_string: "00:00:00"
+  film_duration: 0
+  film_duration_string: "00:00:00"
+- title: "No Class - Dr. Rich Appointment"
+  unit:
+    - "Breaks BIOL4120"
+  chapter: null
+  section: null
+  semesters:
+    - "26f"
+  course_prefix: "BIOL"
+  course_number: 4120
+  projects:
+    - "Conservation Biology Fall 2026"
+  area: "teaching"
+  tags:
+    - "teaching"
+    - "lesson"
+  created: "2026-08-29"
+  datetimeModified: "Saturday 29th August 2026 11:15:01"
+  class_days:
+    - "BIOL4120_W11D2"
+  dates:
+    - "2026-11-04T16:00:00"
+  course_name: "Conservation Biology"
+  class_start: "BIOL4120_W11D2"
+  date_start: "2026-11-04T16:00:00"
+  week_start: 11
+  class_end: "BIOL4120_W11D2"
+  date_end: "2026-11-04T16:00:00"
+  week_end: 11
+  background_possible:
+    []
+  films_possible:
+    []
+  videos_possible:
+    []
+  background_duration: 0
+  background_duration_string: "00:00:00"
+  video_duration: 0
+  video_duration_string: "00:00:00"
+  film_duration: 0
+  film_duration_string: "00:00:00"
+- title: "No Class - Dr. Rich Out of Town"
+  unit:
+    - "Breaks BIOL4120"
+  chapter: null
+  section: null
+  semesters:
+    - "26f"
+  course_prefix: "BIOL"
+  course_number: 4120
+  projects:
+    - "Conservation Biology Fall 2026"
+  area: "teaching"
+  tags:
+    - "teaching"
+    - "lesson"
+  created: "2026-08-29"
+  datetimeModified: "Saturday 29th August 2026 11:15:01"
+  class_days:
+    - "BIOL4120_W12D2"
+  dates:
+    - "2026-11-11T16:00:00"
+  course_name: "Conservation Biology"
+  class_start: "BIOL4120_W12D2"
+  date_start: "2026-11-11T16:00:00"
+  week_start: 12
+  class_end: "BIOL4120_W12D2"
+  date_end: "2026-11-11T16:00:00"
+  week_end: 12
+  background_possible:
+    []
+  films_possible:
+    []
+  videos_possible:
+    []
   background_duration: 0
   background_duration_string: "00:00:00"
   video_duration: 0
@@ -876,19 +1046,23 @@
   course_prefix: "BIOL"
   course_number: "4120"
   class_days:
-    - "BIOL4120_W11D2"
-    - "BIOL4120_W12D1"
+    - "BIOL4120_W15D1"
+    - "BIOL4120_W15D2"
   projects:
     - "Conservation Biology Fall 2026"
   background:
     - "Overharvesting"
-  quizzes: null
-  slides: null
-  videos: null
-  films: null
-  exercises: null
-  handouts: null
-  assignments: null
+  slides:
+    - "Overexploitation Slides"
+  videos:
+    - "In Uganda procuring responsibly with FSC"
+    - "Sustainable Logging"
+    - "Introduction to CITES"
+    - "The salmon dilemma"
+    - "America's wilderness is for sale"
+    - "Maximum Sustainable Yield (MSY) - EXPLAINED"
+    - "How to train giant rats to fight wildlife trafficking"
+    - "The Prisoner's Dilemma - Caroline and Sam"
   area: "teaching"
   tags:
     - "teaching"
@@ -896,37 +1070,102 @@
   created: "2026-08-29"
   datetimeModified: "Saturday 29th August 2026 11:15:01"
   dates:
-    - "2026-11-04T16:00:00"
-    - "2026-11-09T16:00:00"
+    - "2026-11-30T16:00:00"
+    - "2026-12-02T16:00:00"
   course_name: "Conservation Biology"
-  class_start: "BIOL4120_W11D2"
-  date_start: "2026-11-04T16:00:00"
-  week_start: 11
-  class_end: "BIOL4120_W12D1"
-  date_end: "2026-11-09T16:00:00"
-  week_end: 12
+  class_start: "BIOL4120_W15D1"
+  date_start: "2026-11-30T16:00:00"
+  week_start: 15
+  class_end: "BIOL4120_W15D2"
+  date_end: "2026-12-02T16:00:00"
+  week_end: 15
   background_possible:
     - "Ch 10 Overexploitation"
     - "Overharvesting"
   films_possible:
     - "Knowledge Keepers"
+    - "Shark Hunters"
   videos_possible:
     - "AI-powered camera traps are protecting Gabon wildlife from poachers"
-    - "Are We Living In the Sixth Extinction"
-    - "Climate change can money stop deforestation"
-    - "Climate change the trouble with trees"
+    - "America's wilderness is for sale"
+    - "Can Oregon's timber Industry make a comeback"
+    - "CITES 101"
+    - "CITES at 50 years"
+    - "Coal Mining's Environmental Impact  From The Ashes"
+    - "Cobalt Mining Is Still a Dangerous Job in Congo  Vice News"
+    - "Fisheries Economics & Policy Intro to Fisheries Management"
+    - "Forest Harvest Methods Clearcutting"
+    - "Forest Harvest Methods Variable Retention Harvest"
+    - "Garbage Man - The Simpsons"
+    - "Greenback cutthroat trout are making a comeback in Colorado"
+    - "He Became a Lawyer to Fight for his Alaska Native Tribe  American Creed"
     - "How poaching is changing the face of African elephants"
+    - "How Seafood is Caught Dredging"
+    - "How Seafood is Caught Gillnetting"
+    - "How Seafood is Caught Longlining"
+    - "How sustainable logging in well-managed forests can help protect wildlife"
+    - "How The U.S. Went From Overfishing To Underfishing"
+    - "How to train giant rats to fight wildlife trafficking"
+    - "How to train giant rats to fight wildlife trafficking  Wild Targets"
+    - "How traditional fishing methods can prevent overfishing and reduce plastic waste  Focus on Europe"
+    - "In Uganda procuring responsibly with FSC"
+    - "Introducing the Forest Stewardship Council (FSC)"
+    - "Introduction to CITES"
+    - "Is this how to get lithium without ruining the planet"
+    - "Maximum Sustainable Yield (MSY) - EXPLAINED"
+    - "On the brink The Endangered Species Act"
+    - "Overfishing The worst and best fish you can eat"
     - "Project aims to count Africa's shrinking elephant population"
+    - "Prosperous Communities, Sustainable Forests"
     - "Selection for Tuskless Elephants  HHMI BioInteractive Video"
-    - "The Everyday Ingredient Destroying the Planet"
+    - "Sustainable Logging"
+    - "Sustainable Wood from Sustainable Forests"
+    - "The Book of Dougs"
+    - "The Disturbing Connection Between Your Phone And Violence In The Congo"
+    - "The Future of Forests with Dr. Jerry Franklin"
+    - "The Good Place - The Trolley Problem"
+    - "The Good Place - The Trolley Problem Version 1"
+    - "The Prisoner's Dilemma - Caroline and Sam"
+    - "The Prisoner's Dilemma - Gary and Nishad"
+    - "The race to mine the bottom of the ocean"
     - "The salmon dilemma"
+    - "The Soda Tax"
+    - "The Surplus"
+    - "The war for the Amazon's most valuable trees"
     - "This Is Martha, the World's Last-Known Passenger Pigeon"
+    - "Trash of the Titans"
+    - "Trophy Hunting In Africa - If You Don’t Know, Now You Know  The Daily Show"
+    - "Trophy hunting Killing or conservation"
+    - "Trump wins exemption for oil and gas drilling in Gulf from Endangered Species Act"
+    - "Water Last Week Tonight with John Oliver"
+    - "What is the impact of lithium mining  BBC News"
+    - "Why trophy hunting helps protect animals"
+    - "Why you should care about a helium shortage  60 Minutes"
+    - "Will the ocean ever run out of fish"
   background_duration: 0
   background_duration_string: "00:00:00"
-  video_duration: 0
-  video_duration_string: "00:00:00"
-  film_duration: 0
-  film_duration_string: "00:00:00"
+  video_duration: 2490
+  video_duration_string: "00:41:30"
+  film_duration: 2645
+  film_duration_string: "00:44:05"
+  lecture_archive:
+    - "10_overexploitation"
+  keyword: "overexploitation"
+  question_bank:
+    - "overexploitation_mc_1"
+    - "overexploitation_mc_2"
+    - "overexploitation_mc_3"
+    - "overexploitation_mc_4"
+    - "overexploitation_mc_5"
+    - "overexploitation_mc_6"
+    - "overexploitation_mc_7"
+    - "overexploitation_mc_8"
+    - "overexploitation_tf_1"
+    - "overexploitation_tf_2"
+    - "overexploitation_tf_3"
+    - "overexploitation_tf_4"
+  films:
+    - "Shark Hunters"
 - title: "Overview & Syllabus BIOL4120"
   unit:
     - "Overview BIOL4120"
@@ -986,9 +1225,7 @@
     - "26f"
   course_prefix: "BIOL"
   course_number: "4120"
-  class_days:
-    - "BIOL4120_W15D1"
-    - "BIOL4120_W15D2"
+  class_days: null
   projects:
     - "Conservation Biology Fall 2026"
   background:
@@ -1007,15 +1244,14 @@
   created: "2026-08-29"
   datetimeModified: "Saturday 29th August 2026 11:15:01"
   dates:
-    - "2026-11-30T16:00:00"
-    - "2026-12-02T16:00:00"
+    []
   course_name: "Conservation Biology"
-  class_start: "BIOL4120_W15D1"
-  date_start: "2026-11-30T16:00:00"
-  week_start: 15
-  class_end: "BIOL4120_W15D2"
-  date_end: "2026-12-02T16:00:00"
-  week_end: 15
+  class_start: null
+  date_start: null
+  week_start: null
+  class_end: null
+  date_end: null
+  week_end: null
   background_possible:
     - "Ch 13 Species-Level Conservation"
     - "Endangered species management - the US experience"
@@ -1027,12 +1263,20 @@
     - "Vanishing Act"
   videos_possible:
     - "AI-powered camera traps are protecting Gabon wildlife from poachers"
+    - "Colorado Bear Coalition plants berry plants to keep bear in the mountains"
+    - "Community outraged after barn owl nest was destroyed on Upper West Side"
+    - "Conservationists relocate famous seal so fans don't 'love him to death'  A Current Affair"
+    - "Greenback cutthroat trout are making a comeback in Colorado"
     - "How Otters Are Saving Earth’s Underwater Forests"
     - "How poaching is changing the face of African elephants"
+    - "How to train giant rats to fight wildlife trafficking  Wild Targets"
     - "Inside the monarch butterfly migration mystery flying to Mexico from Canada, the U.S"
     - "Is “Environmental DNA” the Future of Conservation  Wild Hope Explains"
     - "Is “Environmental DNA” the Future of Conservation  Wild Hope Explains 1"
+    - "Museum official Lead azide explosions could harm wildlife"
+    - "On the brink The Endangered Species Act"
     - "Project aims to count Africa's shrinking elephant population"
+    - "Researchers say Washington will likely see effects of super El Nino on marine life"
     - "Search ongoing for extinct Tasmanian tiger amid efforts to revive species  60 Minutes"
     - "Seed Dispersal and Habitat Fragmentation  HHMI BioInteractive Video"
     - "Selection for Tuskless Elephants  HHMI BioInteractive Video"
@@ -1040,14 +1284,21 @@
     - "The Florida River Becoming a Refuge for Manatees  WILD HOPE"
     - "The salmon dilemma"
     - "The Surprising Species That Everything Else Depends On  IN OUR NATURE"
+    - "The war for the Amazon's most valuable trees"
+    - "Trophy hunting Killing or conservation"
+    - "Trump looks to strip endangered species' protections by redefining harm"
+    - "Trump wins exemption for oil and gas drilling in Gulf from Endangered Species Act"
     - "We Let Beavers Transform an Old Farm"
     - "We’re Building a Continent-Wide Wildlife Corridor - Differently"
+    - "Why some lawmakers want to reform the Endangered Species Act"
+    - "Wildlife Tourism Right or wrong"
   background_duration: 0
   background_duration_string: "00:00:00"
   video_duration: 0
   video_duration_string: "00:00:00"
   film_duration: 0
   film_duration_string: "00:00:00"
+  skip: true
 - title: "Thanksgiving Break BIOL4120"
   unit:
     - "Breaks BIOL4120"
@@ -1143,7 +1394,8 @@
     - "Earth Day 1970"
     - "How one scientist took on the chemical industry"
     - "The Cuyahoga River Fire Don't Fall in the River"
-    - "This Is Martha, the World's Last-Known Passenger Pigeon"
+    - "The Lost Forest  Nobel Peace Prize documentary"
+    - "Trump looks to strip endangered species' protections by redefining harm"
     - "World Weather Attribution — understanding climate change and extreme weather"
   videos:
     - "The Canal (Love Canal)"

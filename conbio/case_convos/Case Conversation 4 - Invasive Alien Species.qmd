@@ -14,7 +14,7 @@ categories:
 
 **Date:** Monday, November 2, 2026
 
-<a class='btn btn-outline-primary p-3 m-2' href='../topics/Invasive Alien Species (REMOTE ASYNCHRONOUS).html'>Invasive Alien Species (REMOTE ASYNCHRONOUS) <i class='fa-solid fa-link'></i></a>
+<a class='btn btn-outline-primary p-3 m-2' href='../topics/Invasive Alien Species.html'>Invasive Alien Species <i class='fa-solid fa-link'></i></a>
 <a class='btn btn-outline-primary p-3 m-2' href='../units/Threats to Biodiversity.html'>Threats to Biodiversity <i class='fa-solid fa-link'></i></a>
 
 ## Assignment

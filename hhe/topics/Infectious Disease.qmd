@@ -1,6 +1,6 @@
 ---
 title: "Infectious Disease"
-date: "2026-12-03T16:00:00"
+date: "2026-12-08T16:00:00"
 date-modified: "2026-08-29T11:15:01"
 profile:
   - "topic"
@@ -15,7 +15,7 @@ listing:
 
 ## Class Meetings
 
-**Dates:** 2026-12-03T16:00:00, 2026-12-08T16:00:00
+**Dates:** 2026-12-08T16:00:00
 
 ## Assigned Background
 
@@ -29,7 +29,7 @@ listing:
 
 **Series:** Public Health On Call
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/4V0aoyBiprLCm4B6F4wAfT)
 
@@ -52,7 +52,7 @@ About this episode:   Headlines about sick sloths in Florida and the reemergen
 
 **Series:** Radiolab
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/1kLUeg9jURyuJTJ6qctukc)
 
@@ -64,7 +64,7 @@ The greatest mysteries have a shadowy figure at the center—someone who sets th
 
 <iframe frameborder="0" scrolling="no" height="130" width="100%" src="https://www.wnyc.org/widgets/ondemand_player/wnycstudios/#file=/audio/json/1541748/&share=1"></iframe>
 
-#### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
 Patient Zero
 
@@ -1422,7 +1422,11 @@ Patient Zero
 
 *New York Public Radio transcripts are created on a rush deadline, often by contractors. This text may not be in its final form and may be updated or revised in the future. Accuracy and availability may vary. The authoritative record of programming is the audio record.*
 
+:::
+
 ## Optional Material (Dive Deeper)
+
+::::: {.panel-tabset}
 
 ### Podcasts
 
@@ -1436,7 +1440,7 @@ Patient Zero
 
 **Series:** Better Off
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/3jHcEROSL3r8U1MtHJSwzc)
 
@@ -1456,7 +1460,7 @@ Each year, more than 200 million people around the world are infected with malar
 
 **Series:** Public Health On Call
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/5N8msWH12wFtnygV2LaKah)
 
@@ -1480,7 +1484,7 @@ About this episode:   A group of students from suburban Atlanta has developed 
 
 **Series:** Public Health On Call
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/1TMgLMOgS7p93d6QBo0Tud)
 
@@ -1502,7 +1506,7 @@ About this episode:   At the turn of the 20th century, waterborne diseases lik
 
 **Series:** Ologies with Alie Ward
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/2BLaAYJ1noUkrnLPtuOotq)
 
@@ -1522,7 +1526,7 @@ It’s 2-for-1! Ticks AND Lyme: together in one helpful, disgusting, gossipy, em
 
 **Series:** This Podcast Will Kill You
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/4trCxTuisNsBCs35gtUICh)
 
@@ -1542,7 +1546,7 @@ Why do we believe what we believe? Is what we believe the truth? How can we conv
 
 **Series:** Public Health On Call
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/24zYdlARUyJkKsINVaxbiQ)
 
@@ -1562,7 +1566,7 @@ About this episode:   Cooling towers rife with Legionella bacteria are fueling
 
 **Series:** Public Health On Call
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/1NDf1SuWcFmYKhZW8wHMiS)
 
@@ -1582,7 +1586,7 @@ About this episode: A deadly Ebola outbreak in the Democratic Republic of the Co
 
 **Series:** Public Health On Call
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/4V0aoyBiprLCm4B6F4wAfT)
 
@@ -1605,7 +1609,7 @@ About this episode:   Headlines about sick sloths in Florida and the reemergen
 
 **Series:** Public Health On Call
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/4kaFTj3tMj9mi7xNQ6V5io)
 
@@ -1625,7 +1629,7 @@ About this episode:   New research has identified massive fungal blooms in Nor
 
 **Series:** Short Wave
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/0HHswbjb0s0vA4fc4Xv2bi)
 
@@ -1645,7 +1649,7 @@ This week, New York City crowned Kathleen Corradi its first rat czar. The new po
 
 **Series:** Science Vs
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/5qnSNMFmQk1nKHP0ZxUrPi)
 
@@ -1667,7 +1671,7 @@ Bird flu has been in the headlines for ages, with scientists warning that we cou
 
 **Series:** This Podcast Will Kill You
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/0beMU5Az2zuFnHf0rim4fl)
 
@@ -1689,7 +1693,7 @@ In the first years of the COVID pandemic, a debate raged: was the virus transmit
 
 **Series:** Science Friday
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/1h8Soc1I5ErLYH2AwmJMTD)
 
@@ -1709,7 +1713,7 @@ Global temperature increases are slowing, electric vehicle sales are growing, an
 
 **Series:** This Podcast Will Kill You
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/0dJph65xpSIikwCluEaM8p)
 
@@ -1731,7 +1735,7 @@ You’ve seen the headlines: a food-borne parasite is infecting people across th
 
 **Series:** Ologies with Alie Ward
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/35RVV3c2ybXMK63ylbuSyS)
 
@@ -1751,7 +1755,7 @@ Lyme Disease! Powassan virus! That Lonestar tick meat allergy! Paralysis ticks! 
 
 **Series:** Gastropod
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/0l6w33WVJG5elmigane0ku)
 
@@ -1771,7 +1775,7 @@ It's a safe bet that your recent media diet has included the words "wet market,"
 
 **Series:** Ologies with Alie Ward
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/65hcxkx37F5P6Y3YYEiW48)
 
@@ -1791,7 +1795,7 @@ Oh boy. This episode may seeeeem crappy but it is certainly not a waste of your 
 
 **Series:** Ologies with Alie Ward
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/32behi1ZWZQ4NmOm3VgEe5)
 
@@ -1811,7 +1815,7 @@ TWO epidemiologists-named-Erin -- and hosts of the stellar This Podcast Will Kil
 
 **Series:** This Podcast Will Kill You
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/3CeyFIU4cehu91Mt9uWmdT)
 
@@ -1831,7 +1835,7 @@ What do Korea, Slovenia, Finland, and the southwestern US all have in common? If
 
 **Series:** Short Wave
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/6UQsPw4kXHEI2voes766kh)
 
@@ -1851,7 +1855,7 @@ On May 2, the World Health Organization got an alarming report: People aboard a 
 
 **Series:** 1A
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/5usoJNWvrcY40ssFFzBJJq)
 
@@ -1871,7 +1875,7 @@ You may have heard of a parasite that’s causing some gastrointestinal distress
 
 **Series:** This Podcast Will Kill You
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/3bPKxm30619vA4J4Wr2zyx)
 
@@ -1891,7 +1895,7 @@ Tuberculosis, or consumption as it was once known, might conjure up images of hu
 
 **Series:** BBC Inside Science
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/5LKdep1H4R7w09NbHAootU)
 
@@ -1911,7 +1915,7 @@ COVID19 is a chilling reminder of how pathogens from animals can jump into human
 
 **Series:** Short Wave
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/3WPVimeIQd7Oh8CWqoqYj5)
 
@@ -1931,7 +1935,7 @@ In Senegal, rice farmers are trying to kill three birds with one stone – er, f
 
 **Series:** This Podcast Will Kill You
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/2gMpVAg7vdjJ2Y9a8xaZ5F)
 
@@ -1951,7 +1955,7 @@ Though discovered relatively recently, Oropouche virus has been making headlines
 
 **Series:** Today, Explained
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/4vRcV7xGs5aSMJWLKxJrUL)
 
@@ -1961,7 +1965,7 @@ Ticks are exponentially expanding their territory, using us for their next blood
 
 :::
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
 **SEAN RAMESWARAM (host): Every summer we accept that we’re gonna get bit by mosquitoes. 
 
@@ -2409,6 +2413,8 @@ SEAN: Thanks, Jonathan! And thanks Meg! And thanks Danielle Hewitt, for producin
 
 Be careful out there, friends!**
 
+:::
+
 #### Parasitic Bugs Are Making Combacks Across The Country
 
 ![Science: Parasitic Bugs Are Making Combacks Across The Country](https://i.scdn.co/image/ab67656300005f1fc26403737b5cdf5fba559b7c)
@@ -2419,7 +2425,7 @@ Be careful out there, friends!**
 
 **Series:** 1A
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/0t1KduppfOB2QGqCV6gT5s)
 
@@ -2439,7 +2445,7 @@ In 1966, the United States declared victory over a destructive flesh-eating para
 
 **Series:** Radiolab
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/1kLUeg9jURyuJTJ6qctukc)
 
@@ -2451,7 +2457,7 @@ The greatest mysteries have a shadowy figure at the center—someone who sets th
 
 <iframe frameborder="0" scrolling="no" height="130" width="100%" src="https://www.wnyc.org/widgets/ondemand_player/wnycstudios/#file=/audio/json/1541748/&share=1"></iframe>
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
 Patient Zero
 
@@ -3809,6 +3815,8 @@ Patient Zero
 
 *New York Public Radio transcripts are created on a rush deadline, often by contractors. This text may not be in its final form and may be updated or revised in the future. Accuracy and availability may vary. The authoritative record of programming is the audio record.*
 
+:::
+
 #### Preventing Future Pandemics
 
 ![Preventing Future Pandemics](https://i.scdn.co/image/ab67656300005f1f9ef19db5e40020cbb9f1c79d)
@@ -3819,7 +3827,7 @@ Patient Zero
 
 **Series:** Big Picture Science
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/5VIUXP2GLfOITKOogyXgHv)
 
@@ -3839,7 +3847,7 @@ We may not want to think about another pandemic, but, as epidemiologists say, it
 
 **Series:** Radiolab
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/3k70ez6iqTMJLZ5Of0qX7g)
 
@@ -3859,7 +3867,7 @@ Tuck your napkin under your chin.  We’re about to serve up a tale of love, lo
 
 **Series:** This Podcast Will Kill You
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/40Oqk2CCeakS4MRJXxYxcY)
 
@@ -3879,7 +3887,7 @@ Hemorrhagic virus? Check. Deadly disease? Check. Mosquito-borne? Check. Affected
 
 **Series:** 1A
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/4Up6LGnlGwm3f23Fsb5MtV)
 
@@ -3898,7 +3906,7 @@ With over [2,500 deaths and more than 5,000 confirmed cases,](https://www.aljaze
 
 What do we know about why this outbreak is moving so quickly?
 
-::: {.callout-examples title="Guests"}
+::: {.callout-note title="Guests"}
 
 - infectious disease specialist and epidemiologist; editor-at-large for public health, KFF Health News
 - East Africa bureau chief, The New York Times
@@ -3911,8 +3919,11 @@ What do we know about why this outbreak is moving so quickly?
 
 <a href="https://the1a.org/segments/the-drc-ebola-outbreak-is-spreading-at-a-rapid-pace-why/"><button style="cursor: pointer;transition-duration: 0.4s;width:200px;color:white;background:#660066;font-size:18px;font-weight:800;padding:20px 40px;border-radius: 4px;box-shadow:0 8px 16px 0 rgba(0,0,0,0.6)">Visit Source</button></a>
 
->[!view-source]- View Here
-><iframe height=700 src=https://the1a.org/segments/the-drc-ebola-outbreak-is-spreading-at-a-rapid-pace-why/></iframe>
+::: {.callout-note collapse="true" title="View Here"}
+
+<iframe height=700 src=https://the1a.org/segments/the-drc-ebola-outbreak-is-spreading-at-a-rapid-pace-why/></iframe>
+
+:::
 
 #### The Latest On Bird Flu
 
@@ -3924,7 +3935,7 @@ What do we know about why this outbreak is moving so quickly?
 
 **Series:** Short Wave
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/2kUcnoam1pHpE80KOhPysA)
 
@@ -3944,7 +3955,7 @@ Bird flu, or avian influenza, is spreading among livestock and other mammals in 
 
 **Series:** Public Health On Call
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/4YEuObtIxHApZ32NwK1V0y)
 
@@ -3964,7 +3975,7 @@ About this episode:   Vaccines for the Zaire ebolavirus have been licensed sin
 
 **Series:** Short Wave
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/5m5WghWyi9qJIZcvJej9cs)
 
@@ -3984,7 +3995,7 @@ In the grand scheme of things, Lyme disease is a fairly new scientific discovery
 
 **Series:** Radiolab
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/2oShwZuOUsJ64ElWTYZIc5)
 
@@ -4004,7 +4015,7 @@ Two scenes. In the first, a doctor gets a call — the hospital she works at is 
 
 **Series:** Better Off
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/24OkXjfenUqkVqpIf4xKYW)
 
@@ -4024,7 +4035,7 @@ When Aaron (Ari) Bernstein met his first pediatric patient infected with COVID-1
 
 **Series:** Better Off
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/2i7gH29fiXfQOKvAo7aDpp)
 
@@ -4044,7 +4055,7 @@ The technology that is helping us combat COVID-19 is also poised to help us tack
 
 **Series:** Public Health On Call
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/78QC0hgWHx6pTOvCY02SVb)
 
@@ -4064,7 +4075,7 @@ About this episode: A new vaccine shows 70% efficacy in preventing Lyme disease,
 
 **Series:** MinuteEarth
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/4WdGc9Ml5ZaMETo0Sgv2To)
 
@@ -4084,7 +4095,7 @@ To learn more about this topic, start your googling with these keywords:    Zoon
 
 **Series:** Short Wave
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/6zE2c5ve6avXZAmWDilyqO)
 
@@ -4104,7 +4115,7 @@ A few weeks ago, raw data gathered in Janaury 2020 from Huanan Seafood Wholesale
 
 **Series:** Short Wave
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/75rGqYq7dfOsu2wThTlmuA)
 
@@ -4128,7 +4139,7 @@ The phenomenon of zoonotic spillover — of viruses jumping from animals to peop
 
 The piles of nuts first began appearing outside a Lincoln Park home a few years ago, attracting a swarm of squirrels. Since then, workers carrying matching shoulder bags have been spotted dumping piles of nuts a few blocks away in the park, and no one can figure out why. WGN's Ben Bradley has the full story.
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
 **0:07** · MICAH MATERRE: WGN INVESTIGATES SOMETHING IS HAPPENING IN LINCOLN PARK. RESIDENTS REACH OUT TO INVESTIGATIVE REPORTER BEN BRADLEY FOR HELP AFTER CITY FINDS FAILED TO SOLVE A SQUIRRELLY SITUATION.
 
@@ -4175,6 +4186,8 @@ The piles of nuts first began appearing outside a Lincoln Park home a few years 
 **3:50** · I'D SAY MY GOAL IS TO GET RID OF THE RATS. I MEAN, I WANT TO FEEL COMFORTABLE HAVING MY KIDS PLAY IN THE PARK TOGETHER RIGHT NOW. IT'S AN ALL YOU CAN EAT BUFFET FOR THE RATS AND SQUIRRELS. MY BEN BRADLEY: NEIGHBORS SAY THEY HAVE NO PROBLEM WITH THE PROVERBIAL OLD MAN FEEDS PIGEONS IN THE PARK. BUT THEY SAY THIS. HE'S GOTTEN SO STRANGE.
 
 **4:10** · THEY'D LAUGH IF IT WEREN'T FOR ALL THE RATS AND DAMAGE IN THE PARK AFTER THE CITY ISSUED A FINAL WARNING LATE LAST MONTH, WE DID SEE A WORKER'S SWEEPING UP OUTSIDE THE PA RK THE HOU
+
+:::
 
 #### 5 Tiny Pests That Could Be In Your Home Right Now  Deep Look
 
@@ -4348,7 +4361,7 @@ Funding for Deep Look is provided in part by PBS Digital Studios and the members
 
 
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
 **0:00** · Dread them.
 
@@ -4358,7 +4371,7 @@ Funding for Deep Look is provided in part by PBS Digital Studios and the members
 
 **0:08** · In fact, you’ve probably got them in your home right now making themselves comfortable.
 
-###### Dust mites
+**Dust mites**
 
 **0:14** · Let’s start with the tiny dust mite.
 
@@ -4454,7 +4467,7 @@ Funding for Deep Look is provided in part by PBS Digital Studios and the members
 
 **3:19** · It really helps us reach more people, and we truly appreciate your support!
 
-###### Bed bugs
+**Bed bugs**
 
 **3:24** · These bed bugs are after your blood and they go for it while you’re sleeping.
 
@@ -4524,7 +4537,7 @@ Funding for Deep Look is provided in part by PBS Digital Studios and the members
 
 **7:12** · Spot them early and maybe you can get them before they get you.
 
-###### Termites
+**Termites**
 
 **7:19** · Termites can infiltrate your home without being seen, and the results can be catastrophic.
 
@@ -4606,7 +4619,7 @@ Funding for Deep Look is provided in part by PBS Digital Studios and the members
 
 **10:39** · Link in the description.
 
-###### Drain flies
+**Drain flies**
 
 **10:42** · These cuties are experts in making their way into your house through some secret and slimy passageways.
 
@@ -4686,7 +4699,7 @@ Funding for Deep Look is provided in part by PBS Digital Studios and the members
 
 **14:21** · So, if they want it, why not let ‘em have it?
 
-###### Cockroaches
+**Cockroaches**
 
 **14:26** · Are cockroaches – those disgusting disease-spreading roommates – good for anything at all?
 
@@ -4752,6 +4765,8 @@ Funding for Deep Look is provided in part by PBS Digital Studios and the members
 
 **17:50** · Or see if you can survive these five bloodsuckers.
 
+:::
+
 #### City Hall's plans to put out new trash bins may impact street parking
 
 **Eyewitness News ABC7NY**, *04 17, 2026*
@@ -4795,7 +4810,7 @@ About WABC-TV: https://abc7ny.com/about/
 
 
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
 **0:06** · BEANS WILL SOON BE HITTING THE STREETS OF NEW YORK CITY AS PART OF THE ADMINISTRATION'S PUSH TO KEEP BAGS OF TRASH OFF THE SIDEWALKS.
 
@@ -4817,6 +4832,8 @@ About WABC-TV: https://abc7ny.com/about/
 
 **2:29** · THERE ARE FIVE NEIGHBORHOODS IN MANHATTAN, THREE IN QUEENS AND THE NORTH SHORE OF STATEN ISLAND. NOW, AGAIN, THIS APPLIES TO LOW DENSITY APARTMENT BUILDINGS WITH 30 OR MORE UNITS AND MAY IMPACT SOME APARTMENT BUILDINGS WITH 10 TO 30 UNITS. BUT THE PLAN, THE GOAL HERE IS TO KICK THIS TRASH BAGS OFF THE CURB AND ALL RESIDENTIAL BUILDINGS BY 2031.
 
+:::
+
 #### Trash containers making a difference in NYC's war on rats
 
 **CBS New York**, *08 06, 2026*
@@ -4831,7 +4848,7 @@ There have been fewer complaints about rats to 311, which appears to show trash 
 
 For video licensing inquiries, contact: licensing@veritone.com
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
 **0:04** · CALL IT A TRASHY TRIUMPH FOR CITY LEADERS IN THEIR WAR AGAINST RATS. AS DAVE CARLIN REPORTS, FEWER COMPLAINTS ABOUT RATS TO 311 APPEAR TO SHOW THOSE CONTAINER EFFORTS ARE WORKING.
 
@@ -4869,6 +4886,8 @@ For video licensing inquiries, contact: licensing@veritone.com
 
 **1:53** · LOOK FOR THE PARTS OF BROOKLYN TO BE COMPLETELY CONTAINE
 
+:::
+
 ### Films
 
 #### The Urban Jungle
@@ -4887,7 +4906,7 @@ For video licensing inquiries, contact: licensing@veritone.com
 
 Shane explores three thriving urban species and envisions a wilder future for our cities.
 
-###### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
 Shane, voice-over: Once upon a time, the Lenape called this place "Manahatta."
 
@@ -6184,3 +6203,7 @@ Shane, voice-over: That's why cities aren't going anywhere and why we need to ma
 With a little creativity and vision, they can deliver that connection-- to each other and maybe to the rest of our incredible planet, too.
 
 Human Footprint is available with PBS Passport and on Amazon Prime Video.
+
+:::
+
+:::::

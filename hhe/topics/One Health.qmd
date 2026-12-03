@@ -22,6 +22,8 @@ listing:
 
 ## Optional Material (Dive Deeper)
 
+::::: {.panel-tabset}
+
 ### Podcasts
 
 #### A Brief History of How PFAS Poisoned the World
@@ -34,7 +36,7 @@ listing:
 
 **Series:** Forever Chemicals
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/4w8mCY3dHpYUJ0ISgTiUIT)
 
@@ -54,7 +56,7 @@ PFAS are a large class of chemicals that have been used since the late 1930s. Wh
 
 **Series:** Better Off
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/3jHcEROSL3r8U1MtHJSwzc)
 
@@ -74,7 +76,7 @@ Each year, more than 200 million people around the world are infected with malar
 
 **Series:** Public Health On Call
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/5N8msWH12wFtnygV2LaKah)
 
@@ -98,7 +100,7 @@ About this episode:   A group of students from suburban Atlanta has developed 
 
 **Series:** Public Health On Call
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/1TMgLMOgS7p93d6QBo0Tud)
 
@@ -120,7 +122,7 @@ About this episode:   At the turn of the 20th century, waterborne diseases lik
 
 **Series:** Ologies with Alie Ward
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/2BLaAYJ1noUkrnLPtuOotq)
 
@@ -140,7 +142,7 @@ It’s 2-for-1! Ticks AND Lyme: together in one helpful, disgusting, gossipy, em
 
 **Series:** Public Health On Call
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/1rN5vT4MBt9QsCbVRQsEPP)
 
@@ -160,7 +162,7 @@ About this episode:   West Nile virus is the most common mosquito-borne illnes
 
 **Series:** Public Health On Call
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/1NDf1SuWcFmYKhZW8wHMiS)
 
@@ -180,7 +182,7 @@ About this episode: A deadly Ebola outbreak in the Democratic Republic of the Co
 
 **Series:** Public Health On Call
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/4V0aoyBiprLCm4B6F4wAfT)
 
@@ -203,7 +205,7 @@ About this episode:   Headlines about sick sloths in Florida and the reemergen
 
 **Series:** Science Vs
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/5qnSNMFmQk1nKHP0ZxUrPi)
 
@@ -223,7 +225,7 @@ Bird flu has been in the headlines for ages, with scientists warning that we cou
 
 **Series:** Better Off
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/54S3DCw8zBikR79FH4zLOA)
 
@@ -245,7 +247,7 @@ It’s estimated that half a million Americans are experiencing homelessness. Ev
 
 **Series:** Science Friday
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/1h8Soc1I5ErLYH2AwmJMTD)
 
@@ -265,7 +267,7 @@ Global temperature increases are slowing, electric vehicle sales are growing, an
 
 **Series:** 1A
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/5wTsq0Cx1wwAR5l2OvjuDi)
 
@@ -275,9 +277,9 @@ Extreme heat isn’t just an inconvenience. It’s a growing public health threa
 
 :::
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
-###### DISCLAIMER
+**DISCLAIMER**
 
 Transcripts of WAMU programs are available for personal use. Transcripts are provided "As Is" without warranties of any kind, either express or implied. WAMU does not warrant that the transcript is error-free. For all WAMU programs, the broadcast audio should be considered the authoritative version. Transcripts are owned by WAMU 88.5 FM American University Radio and are protected by laws in both the United States and international law. You may not sell or modify transcripts or reproduce, display, distribute, or otherwise use the transcript, in whole or in part, in any way for any public or commercial purpose without the express written permission of WAMU. All requests for uses beyond personal and noncommercial use should be referred to [(202) 885-1200](tel:2028851200).
 
@@ -557,6 +559,8 @@ Transcripts of WAMU programs are available for personal use. Transcripts are pro
     
     That was Emerita Nuri Sarma. She's an environmental epidemiologist and assistant professor of environmental health and population sciences at the Harvard T. H. Chan School of Public Health. I wanna thank Jeeva Lang as well for joining us, a staff writer at Heatmap News. Remember, the one a podcast is a great way to catch up on anything you might have missed. It's where you'll find our best guests and stories every day. Today's producers were Arfy Geddie and Thomas Lu. This program comes to you from WAMU, part of American University in Washington, distributed by NPR. I'm Nyla Budou in for Jen White. Jen's out for a few weeks. Join me tomorrow for the Friday news roundup. This is one a.
 
+:::
+
 #### CRISPR Mosquitoes
 
 ![CRISPR Mosquitoes](https://i.scdn.co/image/ab67656300005f1f3f7ea69d81852f00c6bbf64c)
@@ -567,7 +571,7 @@ Transcripts of WAMU programs are available for personal use. Transcripts are pro
 
 **Series:** Big Picture Science
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/7r8BwkebbqH5UV2T4N8LFC)
 
@@ -589,7 +593,7 @@ The powerful gene editing tool CRISPR is already being tested on animal and plan
 
 **Series:** Ologies with Alie Ward
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/35RVV3c2ybXMK63ylbuSyS)
 
@@ -609,7 +613,7 @@ Lyme Disease! Powassan virus! That Lonestar tick meat allergy! Paralysis ticks! 
 
 **Series:** Short Wave
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/7EP3BRxM78QjbVaIcY3vwk)
 
@@ -629,7 +633,7 @@ Mosquitoes are the deadliest animal on the planet, and some of them may be on th
 
 **Series:** Gastropod
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/0l6w33WVJG5elmigane0ku)
 
@@ -649,7 +653,7 @@ It's a safe bet that your recent media diet has included the words "wet market,"
 
 **Series:** Ologies with Alie Ward
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/32behi1ZWZQ4NmOm3VgEe5)
 
@@ -671,7 +675,7 @@ TWO epidemiologists-named-Erin -- and hosts of the stellar This Podcast Will Kil
 
 **Series:** Drilled: The Propagandist
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/09LxmqIpCIaTkrAjLCE4Uq)
 
@@ -691,7 +695,7 @@ Amid nationwide Black Lives Matter protests, some climate activists have been sa
 
 **Series:** Gastropod
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/52TfOnwPmdlGv1aocs0zsV)
 
@@ -711,7 +715,7 @@ For most of us, when we sit on the porcelain throne to drop the deuce, priority 
 
 **Series:** This Podcast Will Kill You
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/3CeyFIU4cehu91Mt9uWmdT)
 
@@ -731,7 +735,7 @@ What do Korea, Slovenia, Finland, and the southwestern US all have in common? If
 
 **Series:** Short Wave
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/6UQsPw4kXHEI2voes766kh)
 
@@ -753,7 +757,7 @@ On May 2, the World Health Organization got an alarming report: People aboard a 
 
 **Series:** Science Friday
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/4lOTnPBGyzttWA4ojN93EC)
 
@@ -773,7 +777,7 @@ The University of Hawaiʻi study will be the largest of its kind to investigate 
 
 **Series:** 1A
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/5usoJNWvrcY40ssFFzBJJq)
 
@@ -793,7 +797,7 @@ You may have heard of a parasite that’s causing some gastrointestinal distress
 
 **Series:** Are We Doomed?
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/6dAAP04Bekkn7sLeTUdc0u)
 
@@ -813,7 +817,7 @@ Mosquitoes are little jerks. They suck your blood to make more mosquitoes, sprea
 
 **Series:** Veritasium
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/204aHC3qWedCvq6cf4Xz3A)
 
@@ -833,7 +837,7 @@ The history of Teflon and exposing the biggest chemical cover up in history - th
 
 **Series:** Science Friday
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/7LDqFCFm5vBE43iizFqPGU)
 
@@ -853,7 +857,7 @@ For decades, residents of the small city of Newburgh, New York, were unknowingly
 
 **Series:** Science Friday
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/57pJiLQmXOQB3ZBqG99GDi)
 
@@ -873,7 +877,7 @@ Last year, almost half of the honeybee colonies in the U.S. died, making it the 
 
 **Series:** This Podcast Will Kill You
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/3bPKxm30619vA4J4Wr2zyx)
 
@@ -893,7 +897,7 @@ Tuberculosis, or consumption as it was once known, might conjure up images of hu
 
 **Series:** Agents of Change in Environmental Justice
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/3Km6oFa8iyvXRkW1V2wgHu)
 
@@ -913,7 +917,7 @@ Kevin Patterson joins the Agents of Change in Environmental Justice podcast to d
 
 **Series:** BBC Inside Science
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/5LKdep1H4R7w09NbHAootU)
 
@@ -933,7 +937,7 @@ COVID19 is a chilling reminder of how pathogens from animals can jump into human
 
 **Series:** Short Wave
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/3WPVimeIQd7Oh8CWqoqYj5)
 
@@ -953,7 +957,7 @@ In Senegal, rice farmers are trying to kill three birds with one stone – er, f
 
 **Series:** Agents of Change in Environmental Justice
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/3ltX9dtDHJW1TLa4QsEKvj)
 
@@ -965,7 +969,7 @@ Nsilo Berry joins the Agents of Change in Environmental Justice podcast to discu
 
 <iframe width="100%" height="166" scrolling="no" frameborder="no" allow="autoplay; encrypted-media" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%253Atracks%253A1511087425&color=ff5500"></iframe><div style="font-size: 10px; color: #cccccc;line-break: anywhere;word-break: normal;overflow: hidden;white-space: nowrap;text-overflow: ellipsis; font-family: Interstate,Lucida Grande,Lucida Sans Unicode,Lucida Sans,Garuda,Verdana,Tahoma,sans-serif;font-weight: 100;"><a href="https://soundcloud.com/agents-of-change-justice" title="Agents of Change in Environmental Justice" target="_blank" style="color: #cccccc; text-decoration: none;">Agents of Change in Environmental Justice</a> · <a href="https://soundcloud.com/agents-of-change-justice/nsilo-berry-on-making-buildings-healthier" title="Nsilo Berry on making buildings healthier" target="_blank" style="color: #cccccc; text-decoration: none;">Nsilo Berry on making buildings healthier</a></div>
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
 **Brian Bienkowski**
 
@@ -1127,6 +1131,8 @@ Awesome. Well, thank you so much. It's been really great to hear more about your
 
 <iframe allow="clipboard-write; web-share" src="chrome-extension://cnjifjpddelmedmihgijeibhnjfabmlf/side-panel.html?context=iframe"></iframe>
 
+:::
+
 #### Oropouche Virus - More than a smidge worrisome
 
 ![Ep 206 Oropouche Virus: More than a smidge worrisome](https://i.scdn.co/image/ab67656300005f1f64e30177c9c99e8f03afcf6f)
@@ -1137,7 +1143,7 @@ Awesome. Well, thank you so much. It's been really great to hear more about your
 
 **Series:** This Podcast Will Kill You
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/2gMpVAg7vdjJ2Y9a8xaZ5F)
 
@@ -1157,7 +1163,7 @@ Though discovered relatively recently, Oropouche virus has been making headlines
 
 **Series:** Today, Explained
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/4vRcV7xGs5aSMJWLKxJrUL)
 
@@ -1167,7 +1173,7 @@ Ticks are exponentially expanding their territory, using us for their next blood
 
 :::
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
 **SEAN RAMESWARAM (host): Every summer we accept that we’re gonna get bit by mosquitoes. 
 
@@ -1615,6 +1621,8 @@ SEAN: Thanks, Jonathan! And thanks Meg! And thanks Danielle Hewitt, for producin
 
 Be careful out there, friends!**
 
+:::
+
 #### Patient Zero
 
 ![Patient Zero](https://i.scdn.co/image/ab67656300005f1ff1b1f82410984c39826c27e4)
@@ -1625,7 +1633,7 @@ Be careful out there, friends!**
 
 **Series:** Radiolab
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/1kLUeg9jURyuJTJ6qctukc)
 
@@ -1637,7 +1645,7 @@ The greatest mysteries have a shadowy figure at the center—someone who sets th
 
 <iframe frameborder="0" scrolling="no" height="130" width="100%" src="https://www.wnyc.org/widgets/ondemand_player/wnycstudios/#file=/audio/json/1541748/&share=1"></iframe>
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
 Patient Zero
 
@@ -2995,6 +3003,8 @@ Patient Zero
 
 *New York Public Radio transcripts are created on a rush deadline, often by contractors. This text may not be in its final form and may be updated or revised in the future. Accuracy and availability may vary. The authoritative record of programming is the audio record.*
 
+:::
+
 #### Preventing Future Pandemics
 
 ![Preventing Future Pandemics](https://i.scdn.co/image/ab67656300005f1f9ef19db5e40020cbb9f1c79d)
@@ -3005,7 +3015,7 @@ Patient Zero
 
 **Series:** Big Picture Science
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/5VIUXP2GLfOITKOogyXgHv)
 
@@ -3025,7 +3035,7 @@ We may not want to think about another pandemic, but, as epidemiologists say, it
 
 **Series:** Short Wave
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/5K8Wx7XW82k588r2HieKZD)
 
@@ -3045,7 +3055,7 @@ When Dr. Chloé Schmidt was a PhD student in Winnepeg, Canada, she was studying 
 
 **Series:** Radiolab
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/3k70ez6iqTMJLZ5Of0qX7g)
 
@@ -3065,7 +3075,7 @@ Tuck your napkin under your chin.  We’re about to serve up a tale of love, lo
 
 **Series:** This Podcast Will Kill You
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/40Oqk2CCeakS4MRJXxYxcY)
 
@@ -3085,7 +3095,7 @@ Hemorrhagic virus? Check. Deadly disease? Check. Mosquito-borne? Check. Affected
 
 **Series:** Short Wave
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/4pXSr8F6Z539jrtjxdMGy3)
 
@@ -3098,7 +3108,7 @@ The most ferocious predator for us humans is actually quite small: the mosquito.
 
 <iframe src="https://www.npr.org/player/embed/nx-s1-5806598/nx-s1-mx-5806598-1" width="100%" height="290" frameborder="0" scrolling="no" title="NPR embedded audio player"></iframe>
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
 SPEAKER: You're listening to Short Wave from NPR.
 
@@ -3258,6 +3268,8 @@ BRADFORD: Thank you for having me.
 
 KWONG: Check out the show. It's really good. You can find it all the places you typically get your podcasts. And also, if you haven't already, download the NPR app. My bosses really want you to do it, and you will honestly get great journalism from it. Thank you. This episode was produced by Rachel Carlson and edited by our showrunner Rebecca Ramirez. Tyler Jones checked the facts. Kwesi Lee was the audio engineer. I'm Emily Kwong. Thank you for listening to Short Wave from NPR.
 
+:::
+
 #### Some Chemicals are Forever
 
 ![Some Chemicals are Forever](https://i.scdn.co/image/ab67656300005f1fb2ca3eae69e1d487faa9fac0)
@@ -3268,7 +3280,7 @@ KWONG: Check out the show. It's really good. You can find it all the places you 
 
 **Series:** Big Picture Science
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/6GDIh3QhfvoK6mnnt9UPhK)
 
@@ -3306,8 +3318,11 @@ You can get early access to ad-free versions of every episode by joining us on [
 
 Big Picture Science is part of the [Airwave Media](http://airwavemedia.com/) podcast network. Please contact [advertising@airwavemedia.com](https://mail.google.com/mail/?view=cm&fs=1&tf=1&to=advertising@airwavemedia.com) to inquire about advertising on Big Picture Science.
 
->[!view-source]- View Here
-><iframe height=700 src=https://bigpicturescience.org/episodes/some-chemicals-are-forever></iframe>
+::: {.callout-note collapse="true" title="View Here"}
+
+<iframe height=700 src=https://bigpicturescience.org/episodes/some-chemicals-are-forever></iframe>
+
+:::
 
 #### The Devil They Knew
 
@@ -3319,7 +3334,7 @@ Big Picture Science is part of the [Airwave Media](http://airwavemedia.com/) pod
 
 **Series:** The Poison Detectives
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/10zhQs0qgBsh9Boe94cRxA)
 
@@ -3339,7 +3354,7 @@ We learn about the contamination of military bases in the U.S. and Canada from P
 
 **Series:** Short Wave
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/2kUcnoam1pHpE80KOhPysA)
 
@@ -3359,7 +3374,7 @@ Bird flu, or avian influenza, is spreading among livestock and other mammals in 
 
 **Series:** Forever Chemicals
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/10zP6Gyyd8g4Ils79B8kwH)
 
@@ -3379,7 +3394,7 @@ Throughout this ten-part series, scientists, lawyers, advocates, and product pro
 
 **Series:** Public Health On Call
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/4YEuObtIxHApZ32NwK1V0y)
 
@@ -3399,7 +3414,7 @@ About this episode:   Vaccines for the Zaire ebolavirus have been licensed sin
 
 **Series:** The Poison Detectives
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/0nmuxli2tXjqdFL38r3vaa)
 
@@ -3419,7 +3434,7 @@ For more than thirty years, scientists, regulators, and one of the world’s mos
 
 **Series:** Better Off
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/24OkXjfenUqkVqpIf4xKYW)
 
@@ -3439,7 +3454,7 @@ When Aaron (Ari) Bernstein met his first pediatric patient infected with COVID-1
 
 **Series:** Better Off
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/3OZgqcV9eRgDzusvO0dgvt)
 
@@ -3459,7 +3474,7 @@ This spring, public health officials have been laser-focused on getting more Ame
 
 **Series:** Better Off
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/2i7gH29fiXfQOKvAo7aDpp)
 
@@ -3481,7 +3496,7 @@ The technology that is helping us combat COVID-19 is also poised to help us tack
 
 <iframe src="https://www.npr.org/player/embed/1164829382/1200392913" width="100%" height="290" frameborder="0" scrolling="no" title="NPR embedded audio player"></iframe>
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/1fd8eq7653xN4mr4D29EWD)
 
@@ -3491,7 +3506,7 @@ Dotted across the Great Basin of the American West are salty, smelly lakes. The 
 
 :::
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
 EMILY KWONG, BYLINE: You're listening to SHORT WAVE from NPR.
 
@@ -3631,6 +3646,8 @@ SIEGLER: You're welcome.
 
 SCOTT: This episode was produced by Margaret Cirino and Liz Metzger, edited by Gabriel Spitzer and fact-checked by Anil Oza. Our audio engineer was Jay Czys. Brendan Crump is our podcast coordinator. Beth Donovan is the senior director of programming. And Anya Grundmann is the senior vice president of programming. I'm Aaron Scott. Thanks for listening to SHORT WAVE from NPR.
 
+:::
+
 #### What's Next for a New Lyme Vaccine
 
 ![1045 - What's Next for a New Lyme Vaccine](https://i.scdn.co/image/ab67656300005f1f6acea551cf6af001e255a691)
@@ -3641,7 +3658,7 @@ SCOTT: This episode was produced by Margaret Cirino and Liz Metzger, edited by G
 
 **Series:** Public Health On Call
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/78QC0hgWHx6pTOvCY02SVb)
 
@@ -3661,7 +3678,7 @@ About this episode: A new vaccine shows 70% efficacy in preventing Lyme disease,
 
 **Series:** MinuteEarth
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/4WdGc9Ml5ZaMETo0Sgv2To)
 
@@ -3681,7 +3698,7 @@ To learn more about this topic, start your googling with these keywords:    Zoon
 
 **Series:** Gastropod
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/0ji8cDzZ3uhXKpAZ82wjn0)
 
@@ -3701,7 +3718,7 @@ Can we really have our burger, eat it—and never need to kill a cow? Growing me
 
 **Series:** Gastropod
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/0N5e0iYYjljEDWnT4CLY0r)
 
@@ -3721,7 +3738,7 @@ It's not your imagination, food allergies are really on the rise. One recent stu
 
 **Series:** Short Wave
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/75rGqYq7dfOsu2wThTlmuA)
 
@@ -3745,7 +3762,7 @@ The phenomenon of zoonotic spillover — of viruses jumping from animals to peop
 
 The piles of nuts first began appearing outside a Lincoln Park home a few years ago, attracting a swarm of squirrels. Since then, workers carrying matching shoulder bags have been spotted dumping piles of nuts a few blocks away in the park, and no one can figure out why. WGN's Ben Bradley has the full story.
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
 **0:07** · MICAH MATERRE: WGN INVESTIGATES SOMETHING IS HAPPENING IN LINCOLN PARK. RESIDENTS REACH OUT TO INVESTIGATIVE REPORTER BEN BRADLEY FOR HELP AFTER CITY FINDS FAILED TO SOLVE A SQUIRRELLY SITUATION.
 
@@ -3793,6 +3810,8 @@ The piles of nuts first began appearing outside a Lincoln Park home a few years 
 
 **4:10** · THEY'D LAUGH IF IT WEREN'T FOR ALL THE RATS AND DAMAGE IN THE PARK AFTER THE CITY ISSUED A FINAL WARNING LATE LAST MONTH, WE DID SEE A WORKER'S SWEEPING UP OUTSIDE THE PA RK THE HOU
 
+:::
+
 #### A Mother’s Asthma-friendly Housing Story
 
 **American Lung Association**, *12 11, 2014*
@@ -3805,7 +3824,11 @@ The piles of nuts first began appearing outside a Lincoln Park home a few years 
 
 Smoking in multi-unit housing poses serious health threats to children and adults even if no one smokes in their home. In multi-unit housing like apartment buildings and condominiums, secondhand smoke from one unit can move into other units. Smoking in multi-unit housing can also lead to fires, which can have deadly consequences. The videos below feature stories from residents, firemen, and public health advocates who have worked to make multi-unit housing properties smokefree.
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
+
+
+
+:::
 
 #### A public housing project where healthy living is the foundation
 
@@ -3819,7 +3842,7 @@ Smoking in multi-unit housing poses serious health threats to children and adult
 
 In downtown Denver, a recently built public housing project is designed to foster healthy living, with access to nutritious food, access to doctors and ease of exercise and public transportation. Jeffrey Brown reports.
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
 **0:00** · JUDY WOODRUFF: But first: an experiment in rethinking public housing that encourages healthier living by changing the larger environment for residents.
 
@@ -3967,6 +3990,8 @@ In downtown Denver, a recently built public housing project is designed to foste
 
 **6:17** · For the "PBS NewsHour," I'm Jeffrey Brown, reporting from Denver.
 
+:::
+
 #### America Made Its Most Toxic Lake. Now We Need What's Inside
 
 **PBS Terra**, *04 16, 2026*
@@ -3997,9 +4022,9 @@ Tiktok: https://www.tiktok.com/@pbsterra
 
 Instagram:  https://instagram.com/pbsterra
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
-###### The toxic Berkeley Pit
+**The toxic Berkeley Pit**
 
 
 **0:00** · This might be one of the most beautiful lakes in Montana. (bright music) (cannon booming) (birds squawking) So this is one of the propane cannons, that loud noise that birds don't like and scare 'em away.
@@ -4016,7 +4041,7 @@ Instagram:  https://instagram.com/pbsterra
 
 **1:19** · (bright music) Well, there's treasure in these waters. The Berkeley Pit sits above Butte, Montana, situated near the headwaters of the Clark Fork River. This area has been shaped by more than a century of mining. Diving into a lake this toxic seems like the last thing you want to do.
 
-###### Industrial legacy in Butte
+**Industrial legacy in Butte**
 
 
 **1:44** · All right.
@@ -4037,7 +4062,7 @@ Instagram:  https://instagram.com/pbsterra
 
 **3:27** · [Joe] Jackson is sampling this mining waste on the hunt for rare earth elements, valuable and critical minerals that may be hiding in these waters. The rocks here contain sulfide minerals, and when exposed to air and water, they react and form sulfuric acid. That acid dissolves metals trapped in the surrounding rock, a process called acid mine drainage.
 
-###### Seeking rare minerals
+**Seeking rare minerals**
 
 **3:54** · The Berkeley Pit is now a giant chemical reactor, highly acidic water loaded with dissolved metals, some at concentrations more than 5,000% above drinking water standards. Jackson and other scientists are hoping that those valuable rare earths are lurking here in this chemical soup. Because the Berkeley Pit is so polluted, in 1987, the Environmental Protection Agency designated it as a superfund site.
 
@@ -4061,7 +4086,7 @@ Instagram:  https://instagram.com/pbsterra
 
 **5:45** · [Jackson] We're trying to find where these critical minerals or rare earths might be.
 
-###### Extracting resources
+**Extracting resources**
 
 
 **5:49** · [Joe] These rare earth elements include a group of 17 metals that are critical to modern technology. Among them are elements like neodymium and praseodymium, used to make the powerful magnets that spin inside wind turbines and electric vehicle motors. Others, like dysprosium, help those magnets survive extreme heat. Without them, turbines would be heavier, electric cars less efficient. Global demand for these elements is expected to surge as countries build more renewable energy and buy more electric vehicles.
@@ -4090,7 +4115,7 @@ Instagram:  https://instagram.com/pbsterra
 
 **7:58** · Forbidden gravy.
 
-###### Environmental restoration
+**Environmental restoration**
 
 **8:01** · All right, well, I got my science helper, Joe.
 
@@ -4122,7 +4147,7 @@ Instagram:  https://instagram.com/pbsterra
 
 **10:26** · [Joe] It won't replace mining tomorrow, but it could reduce the need to dig new holes. If the Berkeley Pit represents how badly an environmental disaster can scar the earth, downstream, there's a place that shows us what's possible when it comes to cleaning up nature. Milltown Park, at the meeting of the Clark Fork and Blackfoot Rivers, was once home to a dam that trapped tons of contaminated sediment from mines upstream.
 
-###### Lessons from Miltown Park
+**Lessons from Miltown Park**
 
 **10:57** · This is Michael Kustudia, Milltown State Park manager, whose family ties to the area go back generations.
 
@@ -4142,7 +4167,7 @@ Instagram:  https://instagram.com/pbsterra
 
 **13:08** · [Joe] So we can't reverse all the damage of the past, but we can transform it into something better. At the Berkeley Pit, scientists focus not on erasing scars, but on asking what the damage can become.
 
-###### Looking toward the future
+**Looking toward the future**
 
 
 **13:25** · Butte has always been home and hopefully always will be. My great-grandfather started here as an underground miner. All my family worked underground all the way up until my grandfather, and to be able to work in the environment that he did is just the family legacy to me. It, yeah, puts a smile on my face. They call it the richest hill on earth, but I think it's my favorite place on earth.
@@ -4161,6 +4186,8 @@ Instagram:  https://instagram.com/pbsterra
 
 **15:04** · PBS is celebrating by releasing a ton of great new episodes across all of our channels, diving deep into our amazing planet, like the latest episode of Nine PBS's "What Do I Do with This?", "Disc Junkies." This video explores how we consume media today. A super fun topic after a superfund video. You know, insert rim shot. All right, links to that video and the full Earth Month playlist are down in the description. (gentle music)
 
+:::
+
 #### Chicago trials rat birth control in Lincoln Park alleys to curb rat population
 
 **WGN News**, *09 09, 2026*
@@ -4175,7 +4202,7 @@ Chicago has spent decades trying to get rid of rats.
 
 Traps, poison, you name it. None of it has changed our title as the rattiest city in America, but in the alleys of Lincoln Park, a new experiment is asking a very different question: What is, instead of trying to kill the rats, we get them to stop making more?
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
 **0:05** · TRAFFIC UPDATE TO CHICAGO HAS SPENT DECADES TRYING TO GET RID OF RATS. THEY'VE USED WRAPS POISON. YOU NAME IT.
 
@@ -4206,6 +4233,8 @@ Traps, poison, you name it. None of it has changed our title as the rattiest cit
 **3:28** · THE REAL TEST FOR THE BIRTH CONTROL PROJECT COMES THIS SPRING WHEN RENT NUMBERS BEGAN CLIMBING AGAIN BECAUSE AFTER DECADES OF TRYING TO MAKE THREATS DISAPPEAR, THIS EXPERIMENT IS TRYING SOMETHING DECIDEDLY LESS DRAMATIC. IF YOU ARE RATS IN THE FIRST PLACE.
 
 **3:48** · AND RESEARCHERS WILL BE COMPARING THE FIVE-BLOCK AREA WITH THE CONTROL AREA WHERE CONTRACEPTIVE IS NOT BEING USED. THE LONG GAME IS NOT JUST THESE LOWER NUMBERS, BUT HERE WE GO FAR LESS
+
+:::
 
 #### City Hall's plans to put out new trash bins may impact street parking
 
@@ -4250,7 +4279,7 @@ About WABC-TV: https://abc7ny.com/about/
 
 
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
 **0:06** · BEANS WILL SOON BE HITTING THE STREETS OF NEW YORK CITY AS PART OF THE ADMINISTRATION'S PUSH TO KEEP BAGS OF TRASH OFF THE SIDEWALKS.
 
@@ -4272,6 +4301,8 @@ About WABC-TV: https://abc7ny.com/about/
 
 **2:29** · THERE ARE FIVE NEIGHBORHOODS IN MANHATTAN, THREE IN QUEENS AND THE NORTH SHORE OF STATEN ISLAND. NOW, AGAIN, THIS APPLIES TO LOW DENSITY APARTMENT BUILDINGS WITH 30 OR MORE UNITS AND MAY IMPACT SOME APARTMENT BUILDINGS WITH 10 TO 30 UNITS. BUT THE PLAN, THE GOAL HERE IS TO KICK THIS TRASH BAGS OFF THE CURB AND ALL RESIDENTIAL BUILDINGS BY 2031.
 
+:::
+
 #### Creating Climate-Resilient Communities through Vacant Lot Restoration
 
 **National Wildlife**, *06 29, 2021*
@@ -4288,9 +4319,9 @@ Learn more:
 1) https://www.nwf.org/Magazines/National-Wildlife/2021/April-May/Conservation/Lot-Revival
 2) https://blog.nwf.org/2021/02/vacant-lots-to-pollinator-habitat-in-philadelphia-pa/
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
-###### Transforming communities
+**Transforming communities**
 
 **0:00** · I mean, for me, it's inspirational and it gives me hope in seeing investment from the city, from nonprofits, from community members transforming lots that are public health hazards and eyesores, and dangerous, and turning them into usable, safe, beautiful green spaces.
 
@@ -4298,7 +4329,7 @@ Learn more:
 
 **0:27** · It It's making a difference. It's making an impact in people's lives.
 
-###### The land care program
+**The land care program**
 
 **0:34** · The city of Philadelphia is a post-industrial city, and so we have a lot of vacant lots in the city. And unfortunately, most of them, whether they're privately owned or city-owned, don't have the capacity to maintain them.
 
@@ -4308,7 +4339,7 @@ Learn more:
 
 **1:17** · Through this project, we're trying to change the narrative behind vacant lots, and switching it from a detriment and a negative to a community asset, and realizing that we have all this open, accessible land, and that it could serve as easy and equitable access to nature and to green space in urban environments, but it can also provide ecological habitat as well.
 
-###### Greening and infrastructure
+**Greening and infrastructure**
 
 **1:42** · We've noticed the soil quality has improved, which helps with drainage. And we In Philadelphia, have a lot of of stormwater management issues when it rains heavily.
 
@@ -4316,17 +4347,17 @@ Learn more:
 
 **2:21** · Some of our our lots, we collaborate with the Mural Arts program, which they paint these beautiful murals. And then, the National Wildlife Federation, in collaboration with the a local university, they found that it has a positive impact on the climate, as well.
 
-###### Art and wildlife impact
+**Art and wildlife impact**
 
 **2:36** · So when we have the the clean lawn, the mural, and then the added texture and and beauty from the gardens, it really creates such a beautiful space for the community.
 
-###### Local economic impact
+**Local economic impact**
 
 **2:49** · We're also working with 12,000 lots, which is a lot. You can't manage that much through a volunteer basis. So we found it actually to be much more sustainable by hiring local contractors or working with community organizations to maintain the lot itself. And what's great is that we actively search to work with local landscape contractors to help build their capacity. And they hire community members from the neighborhoods that we're that we're working in.
 
 **3:18** · And so really, you know, we're investing a lot of dollars to clean these lots, but that money's going right back into the neighborhoods, helping to create jobs, and then it it helps kind of build ownership, as well.
 
-###### Personal perspective
+**Personal perspective**
 
 **3:32** · When you get up in the morning, you know, just taking your kids to daycare, school, you want your community to look right. You don't want to come out, see trash everywhere, or just a mess. I'm only like 30 days, if that, in, but it's giving me a different perspective on like everything, far as beautifying your neighborhood. Even though it's a job, when you go back home and you see like a lot on your block when you're not at work, you're going to probably want to do something to it, like, why we can't just make every block and every street in the city look good? Landscaping gave me a a different outlook about life.
 
@@ -4334,9 +4365,11 @@ Learn more:
 
 **4:27** · You know, there's a lot of lots that need work, and if you can get a lot of positive people and people to work with you, clean the lots up, it's a mess in the beginning, but when you step back and look at it with, you know, all the heart for the community, um it'll weigh much more nice for the neighborhood.
 
-###### Future expansion goals
+**Future expansion goals**
 
 **4:45** · We would really love to see vacant lot restoration at scale throughout the Mid-Atlantic, and so we are really using this project and this opportunity to learn as much as we can about what has worked and what hasn't, so that we can really bring this to other cities and make it a stronger priority.
+
+:::
 
 #### Housing and Health
 
@@ -4350,7 +4383,7 @@ Learn more:
 
 KRCB North Bay Public Media and the Sonoma County Department of Health Services have partnered to raise awareness about the ways in which the social determinants of health affect our community. This Health Connections video explores the direct impact homelessness and inadequate housing have on public health and how better housing can lead to better health for all.
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
 **0:03** · in our local area our most recent homeless census told us that over 63 percent of the people living on the streets here in Greenville were residents of Western Sonoma County before becoming homeless another 20% were permanent residents of Sonoma County these are our local residents who have been priced out of housing homelessness and lack of adequate housing have a detrimental impact on health access to adequate food to
 
@@ -4361,6 +4394,8 @@ KRCB North Bay Public Media and the Sonoma County Department of Health Services 
 **1:26** · is using the emergency room as their primary care home we have a real problem and the cost-saving measure is for the health care system to invest in housing because when we have somebody we know that within the first 90 days their dependence on the emergency rooms decreases by over 50% there is a clear relationship between good housing and good health housing along with all the
 
 **1:50** · stability that provides greatly impacts somebody's ability to live a long productive healthy life you
+
+:::
 
 #### How “forever chemicals” polluted America’s water
 
@@ -4394,9 +4429,9 @@ Follow Vox on Facebook: http://goo.gl/U2g06o
 
 Or Twitter: http://goo.gl/XFrZ5H
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
-###### The Cape Fear River Basin
+**The Cape Fear River Basin**
 
 **0:02** · The Cape Fear River runs down the eastern half of North Carolina, passing by major cities before emptying into the Atlantic Ocean.
 
@@ -4408,7 +4443,7 @@ Or Twitter: http://goo.gl/XFrZ5H
 
 **0:42** · A nationwide test of tap water recently ranked both Wilmington and neighboring Brunswick County in the top five for high levels of PFAS contamination — a group of chemicals found in many everyday products.
 
-###### Understanding PFAS
+**Understanding PFAS**
 
 **0:55** · Anything that has water repellant in it, stain resistance in it, fire retardant, popcorn bags ... popcorn bags and dental floss and pizza boxes...
 
@@ -4432,7 +4467,7 @@ Or Twitter: http://goo.gl/XFrZ5H
 
 **1:52** · ... prompting concerns about the drinking water in Southeastern North Carolina.
 
-###### The Legacy of C8
+**The Legacy of C8**
 
 **1:59** · It has a lot of different names.
 
@@ -4470,7 +4505,7 @@ Or Twitter: http://goo.gl/XFrZ5H
 
 **3:44** · But by then, PFAS contamination had cropped up elsewhere.
 
-###### Industrial Contamination
+**Industrial Contamination**
 
 **3:49** · The Cape Fear River Basin begins here, near the city of Greensboro.
 
@@ -4512,7 +4547,7 @@ Or Twitter: http://goo.gl/XFrZ5H
 
 **5:53** · A newer type of forever chemical called GenX.
 
-###### Community Impacts
+**Community Impacts**
 
 **5:57** · It came from here, at the Chemours chemical plant, located between the two sample sites.
 
@@ -4538,7 +4573,7 @@ Or Twitter: http://goo.gl/XFrZ5H
 
 **7:16** · I mean, I've got photos, and I go back and look at them, and I'm thinking to myself: “What were we wading in?"
 
-###### Regulatory Challenges
+**Regulatory Challenges**
 
 **7:26** · Millions of people depend on The Cape Fear River Basin for their water, but throughout the country other Americans are drinking forever chemicals.
 
@@ -4590,7 +4625,7 @@ Or Twitter: http://goo.gl/XFrZ5H
 
 **9:56** · When DuPont agreed to stop making the Teflon PFAS “C8” by 2015, C8 blood levels dropped for the average American.
 
-###### The Chemical 'Whack-a-Mole'
+**The Chemical 'Whack-a-Mole'**
 
 **10:03** · But in the meantime, DuPont introduced a new chemical in 2009 to replace C8, and in 2015 spun off a new company — Chemours — to produce it in North Carolina.
 
@@ -4613,6 +4648,8 @@ Or Twitter: http://goo.gl/XFrZ5H
 **11:10** · It stays out there forever, and it accumulates in us.
 
 **11:14** · So we all have a stake in this.
+
+:::
 
 #### How FIVE BILLION Pounds of Las Vegas Garbage Powers a City
 
@@ -4641,9 +4678,9 @@ Subscribe to PBS Terra! - https://bit.ly/3mOfd77
 **********************************************
 Hosted by Joe Hanson from It's Okay to be Smart, Overview uses incredible 4k drone footage to reveal the natural phenomena shaping our planet from a 10,000-foot view—literally.
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
-###### Intro
+**Intro**
 
 
 **0:02** · [Host Joe Hanson] Americans produce 4.9 pounds of waste per person per day. That's nearly 600 billion pounds per year.
@@ -4656,7 +4693,7 @@ Hosted by Joe Hanson from It's Okay to be Smart, Overview uses incredible 4k dro
 
 **0:29** · [synth music] ♪ [Joe] Welcome to Las Vegas, the place for glitz, glam, gambling and garbage. Three main categories of waste are solid waste, recyclables, and food waste. And here in the neon city, we're going to explore the ways they're turning each of these trash types into treasure. Las Vegas produces more than five billion pounds of waste per year, and all that trash ends up here. The Apex Landfill lies in the mountains beyond the city.
 
-###### Apex Landfill
+**Apex Landfill**
 
 **1:12** · At 1900 acres, it's one of the largest landfills in North America, and also one of the busiest. Apex is one of the only landfills in North America that runs 24 hours a day, seven days a week, 365 days a year. As many as 250 trucks enter the landfill each day and deliver up to 16 million pounds of waste. It used to be a place like this was called a dump, and that's exactly what they were.
 
@@ -4666,7 +4703,7 @@ Hosted by Joe Hanson from It's Okay to be Smart, Overview uses incredible 4k dro
 
 **2:26** · [Joe]: David Vossmer has been working in the solid waste industry for 42 years and oversees operations at Apex.
 
-###### Working Phase
+**Working Phase**
 
 
 **2:33** · [David]: The working face is the active area of the landfill, usually anywhere from two to three acres in size.
@@ -4685,7 +4722,7 @@ Hosted by Joe Hanson from It's Okay to be Smart, Overview uses incredible 4k dro
 
 **4:01** · Not only is the site large, but it's also growing. A mining company on site digs out the surrounding mountains. In the process, it expands the landfill's footprint and the space it has to operate. But the best way to keep a landfill from filling up is to waste less. Las Vegas boasts the largest residential recycling center in North America. The state-of-the-art facility takes in up to 1.8 million pounds of recyclables per day.
 
-###### Recycling
+**Recycling**
 
 **4:32** · Because Las Vegas uses single stream recycling, all the sorting happens here. These recyclables will get conveyed through a complex system of sorting machines.
 
@@ -4701,7 +4738,7 @@ Hosted by Joe Hanson from It's Okay to be Smart, Overview uses incredible 4k dro
 
 **6:28** · [Joe]: They take in up to 40,000 pounds per day of the casinos' food waste. Everything from lobster to ice cream gets processed in giant cookers to make it safe for the hogs to eat. This fragrant stew won't make the menu in any casino, but it's irresistible to these hogs.
 
-###### Food Waste
+**Food Waste**
 
 **6:48** · I mean, yummy.
 
@@ -4722,6 +4759,8 @@ Hosted by Joe Hanson from It's Okay to be Smart, Overview uses incredible 4k dro
 **8:51** · And one more thing, for those of you in the U.S., you should check out "Greta Thunberg: A Year to Change the World," a new three-hour Earth Day broadcast event on your local PBS station. The special is going to premiere on Thursday, April 22nd at 8:00 pm, 7:00 pm Central, and will then repeat starting Wednesday, April 28th at 8:00 pm, 7:00 pm Central.
 
 **9:10** · See you then.
+
+:::
 
 #### How is Taiwan beating everyone at plastics recycling
 
@@ -4791,9 +4830,9 @@ We're destroying our environment at an alarming rate. But it doesn't need to be 
 
 Follow Planet A on TikTok: https://www.tiktok.com/@dw_planeta
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
-###### Intro
+**Intro**
 
 **0:00** · How did a country that used to look like this – now have one of the best recycling systems in the world?
 
@@ -4815,7 +4854,7 @@ Follow Planet A on TikTok: https://www.tiktok.com/@dw_planeta
 
 **0:42** · And within hours of being there, I discovered that something pretty important was missing.
 
-###### Trash in Taipei
+**Trash in Taipei**
 
 **0:47** · "So I just had my little snack, and look how much waste I already produced."
 
@@ -4853,7 +4892,7 @@ Follow Planet A on TikTok: https://www.tiktok.com/@dw_planeta
 
 **2:07** · Got on one of these myself, of course.
 
-###### On the recycling fleet
+**On the recycling fleet**
 
 **2:09** · "Ready, go!"
 
@@ -4885,7 +4924,7 @@ Follow Planet A on TikTok: https://www.tiktok.com/@dw_planeta
 
 **3:05** · "Recycling is great, but I am getting heat stroke!"
 
-###### What about AI arms?
+**What about AI arms?**
 
 **3:12** · To cool off, we went to another plant to hang out with some special robots, who have one of the most important jobs in the industry.
 
@@ -4981,7 +5020,7 @@ Follow Planet A on TikTok: https://www.tiktok.com/@dw_planeta
 
 **7:21** · I'm taking a free wok."
 
-###### Pellet magic
+**Pellet magic**
 
 **7:24** · The effort to AI upgrade everything isn't just for the sorting facility – Da Fon also wants to bring it to its regeneration plant, which is where all the good plastic goes to get a chance at a second chance at life: this time as pellets.
 
@@ -4999,7 +5038,7 @@ Follow Planet A on TikTok: https://www.tiktok.com/@dw_planeta
 
 **8:00** · This plant employs only 50 or so people, but the AI takeover isn't far in the future.
 
-###### The bigger picture
+**The bigger picture**
 
 **8:32** · So how good is Taiwan at plastics recycling?
 
@@ -5041,6 +5080,8 @@ Follow Planet A on TikTok: https://www.tiktok.com/@dw_planeta
 
 **10:10** · See you next time."
 
+:::
+
 #### How PFAS harm our health — and why they’re everywhere
 
 **PBS NewsHour**, *2026-01-30*
@@ -5077,7 +5118,7 @@ Instagram: http://www.instagram.com/newshour
 
 Facebook: http://www.pbs.org/newshour
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
 **0:00** · I'm William Brangham and this is "Horizons."
 
@@ -5441,6 +5482,8 @@ Facebook: http://www.pbs.org/newshour
 
 **26:32** · ♪ You're watching PBS.
 
+:::
+
 #### Inside NYC's hidden RV communities
 
 **The News Movement**, *09 09, 2026*
@@ -5473,9 +5516,9 @@ The News Movement’s Dan Ming drove around the five boroughs, knocking on motor
 
 7:09 - Accessing affordable housing
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
-###### Who is living in RVs in NYC?
+**Who is living in RVs in NYC?**
 
 **0:00** · Three people live in here? Yes.
 
@@ -5497,7 +5540,7 @@ The News Movement’s Dan Ming drove around the five boroughs, knocking on motor
 
 **0:36** · A lot of people did want to talk to me about their lives, and some even agreed to go on camera.
 
-###### NYC’s housing & homelessness crisis
+**NYC’s housing & homelessness crisis**
 
 **0:42** · Hey, Nate.
 
@@ -5531,7 +5574,7 @@ The News Movement’s Dan Ming drove around the five boroughs, knocking on motor
 
 **1:46** · The challenge is finding a place where you could have your RV and not have to worry about law enforcement coming at you, but I see that being by interstates and being around where tractor trailer drivers usually park to rest, you have no problems.
 
-###### Legal risks of living in RVs
+**Legal risks of living in RVs**
 
 **2:02** · RV living in New York City comes with risks though.
 
@@ -5555,7 +5598,7 @@ The News Movement’s Dan Ming drove around the five boroughs, knocking on motor
 
 **2:47** · And New York's working class— rideshare drivers, delivery workers and mechanics— who keep the city running are finding themselves increasingly priced out.
 
-###### Rent-free living for NYC’s working class
+**Rent-free living for NYC’s working class**
 
 **2:57** · For some, RVs offer an alternative to street homelessness or the city's overburdened shelter system.
 
@@ -5565,10 +5608,10 @@ The News Movement’s Dan Ming drove around the five boroughs, knocking on motor
 
 **3:37** · The city tells you you're homeless?
 
-###### An alternative to unaffordable rent
+**An alternative to unaffordable rent**
 
 
-###### NYC’s homeless shelters vs. RVs
+**NYC’s homeless shelters vs. RVs**
 
 **4:29** · Most of the people I met live full time in their mobile homes, but others, like Nate, go between their RVs and homeless shelters in the city.
 
@@ -5588,7 +5631,7 @@ The News Movement’s Dan Ming drove around the five boroughs, knocking on motor
 
 **5:07** · And then hopefully, you know, with the shelter system and getting through with that, we’ll have somewhere that we can really call home.
 
-###### Why asylum seekers are living in RVs
+**Why asylum seekers are living in RVs**
 
 **5:17** · One thing that struck me while driving around and meeting people in RVs, is how many of them are asylum seekers from Venezuela.
 
@@ -5618,7 +5661,7 @@ The News Movement’s Dan Ming drove around the five boroughs, knocking on motor
 
 **6:44** · As an asylum seeker, do you feel safer in New York than you would in another part of the country?
 
-###### Accessing affordable housing
+**Accessing affordable housing**
 
 **7:11** · Each one, I believe, is going to be like 300 units. Wow.
 
@@ -5658,6 +5701,8 @@ The News Movement’s Dan Ming drove around the five boroughs, knocking on motor
 
 **8:33** · And if you like this video, subscribe to the news movement's YouTube channel for more in-depth on the ground reporting.
 
+:::
+
 #### Nonprofit turns vacant lots into urban farms
 
 **WBAL-TV 11 Baltimore**, *09 30, 2026*
@@ -5674,7 +5719,7 @@ WBAL-TV is your home for Baltimore breaking news and weather. For your latest Ba
 
 For licensing inquiries: https://www.wbaltv.com/licensing
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
 **0:00** · HOW THE SIXTH BRANCH IS MAKING A DIFFERENCE.
 
@@ -5724,6 +5769,8 @@ For licensing inquiries: https://www.wbaltv.com/licensing
 
 **2:29** · HOPE PLANTED ONE SEED AT TIME
 
+:::
+
 #### PFAS The secret toxins in your body
 
 **DW Planet A**, *2021-03-12*
@@ -5760,9 +5807,9 @@ Video editor: Cem Adam Springer
 
 Supervising editor: Joanna Gottschalk
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
-###### Intro
+**Intro**
 
 **0:00** · What do pizza boxes, your outdoor gear, skis, carpets and photo paper have in common?
 
@@ -5778,7 +5825,7 @@ Supervising editor: Joanna Gottschalk
 
 **0:35** · And they have an impact on practically all of us.
 
-###### What are PFAS
+**What are PFAS**
 
 **0:44** · Per- and polyfluoroalkyl substances or PFAS is an umbrella term for over 4000 different chemicals.
 
@@ -5798,7 +5845,7 @@ Supervising editor: Joanna Gottschalk
 
 **2:01** · Studies showed the presence of PFAS in almost all breast milk samples taken from women in India, Indonesia and the Philippines.
 
-###### Are you affected
+**Are you affected**
 
 **2:11** · So does that mean I myself am affected too?
 
@@ -5844,7 +5891,7 @@ Supervising editor: Joanna Gottschalk
 
 **4:13** · The characteristics that make PFAS so great for products from food packaging to waterproof footwear is also what makes them so dangerous.
 
-###### So dangerous
+**So dangerous**
 
 **4:23** · Forever chemicals is no exaggeration.
 
@@ -5944,6 +5991,8 @@ Supervising editor: Joanna Gottschalk
 
 **10:02** · If you liked the story give us a like or comment here below or subscribe to our channel. We come up with new videos every friday.
 
+:::
+
 #### Plastic Makers Have A Big Secret They’re Experimenting On You
 
 **More Perfect Union**, *2024-10-10*
@@ -5972,9 +6021,9 @@ We're an independent, nonprofit newsroom. To support our work:
 - Threads: https://www.threads.net/@perfectunion
 - Website: https://www.perfectunion.us
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
-###### The microplastic epidemic
+**The microplastic epidemic**
 
 **0:00** · Run. Run run run run.
 
@@ -6018,7 +6067,7 @@ We're an independent, nonprofit newsroom. To support our work:
 
 **1:32** · And why the corporations largely responsible face no repercussions.
 
-###### History of plastic industry
+**History of plastic industry**
 
 **1:41** · Plastic was invented in the early 20th century, but didn't become mass produced until World War II, when America needed to manufacture armaments quickly.
 
@@ -6068,7 +6117,7 @@ We're an independent, nonprofit newsroom. To support our work:
 
 **4:10** · From 1950 to today, plastic production went from 2 million tons a year to 450 million tons.
 
-###### Industrial pollution sources
+**Industrial pollution sources**
 
 **4:17** · Along the way, we see something familiar pop up: in a 1965 Congressional hearing...
 
@@ -6158,7 +6207,7 @@ We're an independent, nonprofit newsroom. To support our work:
 
 **7:34** · To make things worse, these things aren't considered hazardous waste by the government, and that's an important distinction.
 
-###### Regulation and lobbying
+**Regulation and lobbying**
 
 **7:40** · They are barely regulated, meaning companies can kind of do whatever they want.
 
@@ -6186,7 +6235,7 @@ We're an independent, nonprofit newsroom. To support our work:
 
 **8:46** · That's a lot of nurdles.
 
-###### Citizen activism in Texas
+**Citizen activism in Texas**
 
 **8:49** · So I headed to Point Comfort, Texas, where Formosa Plastics is headquartered to find out more.
 
@@ -6284,7 +6333,7 @@ We're an independent, nonprofit newsroom. To support our work:
 
 **13:12** · so what does this all mean for you?
 
-###### Health impacts and solutions
+**Health impacts and solutions**
 
 **13:14** · Well, it could be making all of us sick.
 
@@ -6340,6 +6389,8 @@ We're an independent, nonprofit newsroom. To support our work:
 
 **15:25** · Let us know in the comments. We'll try to make a video about it.
 
+:::
+
 #### Poor home air quality can increase risk of heart disease and cancer Study
 
 **ABC News**, *01 13, 2023*
@@ -6352,7 +6403,7 @@ We're an independent, nonprofit newsroom. To support our work:
 
 ABC News business reporter Alexis Christoforous provides tips to keep your indoor air clean as you bump up the heat this winter.
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
 **0:00** · welcome back winter is in full swing across the country and chilly temperatures outside mean more cozy days inside but poor air quality at home can impact your health sometimes even increasing your risk of heart disease cancer and more ABC News business reporter Alexis christopherus has some steps you can take to keep your indoor air clean this winter the weather outside is frightful but the fire inside could be problematic too according to the American Lung Association exposure to burning wood can
 
@@ -6371,6 +6422,8 @@ ABC News business reporter Alexis Christoforous provides tips to keep your indoo
 **2:58** · this time of year A lot of people are using those yes I was going to ask about that because it's dry outside right but humidifiers themselves can cause mold problems if you don't clean them correctly you really have to be on top of your humidifier they can be great but try to clean them thoroughly at least once a week all right Alexis Christopher's thank you you bet hi
 
 **3:17** · everyone George stephanopolis here thanks for checking out the ABC News YouTube channel if you'd like to get more videos show highlights and watch live event coverage click on the right over here to subscribe to our Channel and don't forget to download the ABC News app for breaking news alerts thanks for watching
+
+:::
 
 #### The Most Dangerous Wildfires All Have ONE THING in Common
 
@@ -6418,9 +6471,9 @@ Thank you Margaret A. Carghill Philanthropies for supporting PBS.
 
 
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
-###### The new wildfire reality
+**The new wildfire reality**
 
 
 **0:00** · 80% of wildfire destruction is caused by one type of fire that until recently was rare. Scientists just figured out what these destructive fires have in common, and it's not what you might guess to understand what's going on. We talked to Battalion Chief, Mike McClintock, who fought this type of fire during the summer of 2024.
@@ -6429,7 +6482,7 @@ Thank you Margaret A. Carghill Philanthropies for supporting PBS.
 
 **0:43** · The number of homes burned each year is going up. The Rim fire in California was massive at over 257,000 acres, but it only destroyed 11 homes and no one died. When you compare that to the Lahaina fire in Maui, which was a hundred times smaller, burned 2200 homes and buildings and was the deadliest fire in modern U.S. history, it's obvious that we're missing something.
 
-###### Revisiting fire research
+**Revisiting fire research**
 
 **1:09** · In this episode, we're going to look at new research that could fundamentally change how we think about wildfire risk, what to expect in the future and what we can do to prevent losses. With entire towns being wiped off the map like Paradise, California, Jennifer and her team wanted to understand why.
 
@@ -6449,7 +6502,7 @@ Thank you Margaret A. Carghill Philanthropies for supporting PBS.
 
 **2:26** · This is a new discovery that we have made by putting together all of these different data sources and looking at fire from space.
 
-###### Speed dictates destruction
+**Speed dictates destruction**
 
 
 **2:33** · Today, so many science discoveries don't happen in the field, but in simulations powered by enormous supercomputers that perform quadrillions of calculations each second to model our climate. I got to visit one of these supercomputers in my new show, Weathered: Earth's Extremes, where I traveled the world to find out where we are and where we're going in this moment of climate change. You can watch right now on the PBS app, but back to fire.
@@ -6462,7 +6515,7 @@ Thank you Margaret A. Carghill Philanthropies for supporting PBS.
 
 **3:28** · And fast fires themselves changed in a worrying way during the study window. We'll get to that in a bit, but first, why are fast fires so destructive?
 
-###### Firefighting in fast fires
+**Firefighting in fast fires**
 
 **3:37** · And why are they so destructive in a place like Southern California with some of the most experienced firefighters in the world, backed by impressive air support?
 
@@ -6488,7 +6541,7 @@ Thank you Margaret A. Carghill Philanthropies for supporting PBS.
 
 **5:04** · So they fought from house to house and help residents evacuate. By the end of September 10th, the Bridge Fire had exploded from 4,000 acres to over 34,000. This fire is part of a growing trend. During Jennifer's 20 year study period, fires got 249% faster across the West and 400% faster in California.
 
-###### Drivers of rapid spread
+**Drivers of rapid spread**
 
 **5:26** · But what's making them faster?
 
@@ -6506,7 +6559,7 @@ Thank you Margaret A. Carghill Philanthropies for supporting PBS.
 
 **6:46** · So what does that mean for the future of fast fires?
 
-###### Climate change and risk
+**Climate change and risk**
 
 
 **6:50** · With increasing temperatures, we know that we're essentially pulling more moisture out of fuels, we're making them drier. And that's the big impact of climate change on fire is making fuels more available and more available throughout the year.
@@ -6515,7 +6568,7 @@ Thank you Margaret A. Carghill Philanthropies for supporting PBS.
 
 **7:13** · Models predict that the number of extreme fire spread events will more than double with two degrees Celsius of global warming, plus a doubling of acres burned. And that's not far from our current level of warming. We can't have a fast fire without strong wind. But the type of wind that causes many destructive fires has a special characteristic that makes it particularly dangerous.
 
-###### The danger of wind events
+**The danger of wind events**
 
 **7:35** · We worked with NASA to create scientifically accurate animations of the wind and fire progressions during a handful of fast, destructive fires to illustrate what's going on.
 
@@ -6531,7 +6584,7 @@ Thank you Margaret A. Carghill Philanthropies for supporting PBS.
 
 **9:13** · During the Labor Day fires, river canyons turned into wind tunnels with speeds reaching 100 miles per hour. Wind blew over power lines and ignited fires in and around small communities, fanning existing fires to create one of the most destructive fire seasons in state history. These aren't just regular wildfires, they're wind events with fire in them.
 
-###### Preparing for future fires
+**Preparing for future fires**
 
 
 **9:36** · In those situations where you have an extreme wind event, basically the fire becomes uncontrollable. You know, fire suppression efforts are extremely ineffective in that situation. 'cause basically, for safety reasons, the firefighters just have to get out of the way. And so there's, there's really no stopping it.
@@ -6567,6 +6620,8 @@ Thank you Margaret A. Carghill Philanthropies for supporting PBS.
 **11:45** · What are you doing to prepare your home?
 
 **11:47** · Let us know and we'll see you next time on Weathered.
+
+:::
 
 #### The traffic solution most cities haven't tried
 
@@ -6614,9 +6669,9 @@ Follow Vox on Facebook: http://goo.gl/U2g06o
 
 Or Twitter: http://goo.gl/XFrZ5H
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
-###### The problem with urban traffic
+**The problem with urban traffic**
 
 **0:00** · So, it's 5 o'clock in New York City and I’m about to catch a cab about 5 miles uptown.
 
@@ -6636,7 +6691,7 @@ Or Twitter: http://goo.gl/XFrZ5H
 
 **1:10** · Now, there might be a solution, but if you commute by car, you are probably not gonna like it.
 
-###### Introducing congestion pricing
+**Introducing congestion pricing**
 
 **1:17** · It’s called congestion pricing. And it means charging drivers for using the roads.
 
@@ -6650,7 +6705,7 @@ Or Twitter: http://goo.gl/XFrZ5H
 
 **1:48** · It’s not a groundbreaking idea: congestion pricing is already old news in cities around the world.
 
-###### The London model
+**The London model**
 
 **1:53** · London enacted a similar policy in 2003.
 
@@ -6674,7 +6729,7 @@ Or Twitter: http://goo.gl/XFrZ5H
 
 **2:54** · Overall vehicle traffic has gone down by 25 percent.
 
-###### Results and public space
+**Results and public space**
 
 **2:57** · Cycling overall has increased 66% since the charge was instituted and bus ridership reached a 50-year high in 2011.
 
@@ -6692,7 +6747,7 @@ Or Twitter: http://goo.gl/XFrZ5H
 
 **3:44** · No one could imagine going back to what it was before, and having these cars and buses zoom past you.
 
-###### Resistance and future goals
+**Resistance and future goals**
 
 **3:52** · London’s plan is widely embraced today, but it was met with resistance at first, with opponents arguing that congestion pricing could cut people off from health care, shopping, and schools.
 
@@ -6710,7 +6765,7 @@ Or Twitter: http://goo.gl/XFrZ5H
 
 **4:43** · So, like other cities where congestion pricing has been successful, it’s likely that people will end up accepting it.
 
-###### Reimagining public roads
+**Reimagining public roads**
 
 **4:49** · When we think of our roads, in particular in cities, as a sort of public good, as a public space, then if you're taking up more of it you should probably be paying for that privilege.
 
@@ -6721,6 +6776,8 @@ Or Twitter: http://goo.gl/XFrZ5H
 **5:22** · For a monthly fee, subscribers get access to tons of exclusive content and becoming a member is the best way to support our journalism.
 
 **5:29** · So if you want to join, head over to vox.com/join and we'll see you there.
+
+:::
 
 #### There’s Something Living in Wildfire Smoke
 
@@ -6746,7 +6803,7 @@ Instagram: https://www.instagram.com/novapbs
 
 TikTok: https://www.tiktok.com/@novapbs
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
 **0:01** · [Narrator] Wildfire smoke is loaded with harmful particles like charred plant matter, incinerated materials, and noxious gases. But it's also carrying stuff that's alive, thousands of teeny-tiny microorganisms like bacteria and fungi.
 
@@ -6766,6 +6823,8 @@ TikTok: https://www.tiktok.com/@novapbs
 
 **1:40** · We would expect that we're all just gonna become exposed on a regular basis. We'd have to look out for that in places that we wouldn't normally be on the lookout. (gentle music)
 
+:::
+
 #### Trash containers making a difference in NYC's war on rats
 
 **CBS New York**, *08 06, 2026*
@@ -6780,7 +6839,7 @@ There have been fewer complaints about rats to 311, which appears to show trash 
 
 For video licensing inquiries, contact: licensing@veritone.com
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
 **0:04** · CALL IT A TRASHY TRIUMPH FOR CITY LEADERS IN THEIR WAR AGAINST RATS. AS DAVE CARLIN REPORTS, FEWER COMPLAINTS ABOUT RATS TO 311 APPEAR TO SHOW THOSE CONTAINER EFFORTS ARE WORKING.
 
@@ -6818,6 +6877,8 @@ For video licensing inquiries, contact: licensing@veritone.com
 
 **1:53** · LOOK FOR THE PARTS OF BROOKLYN TO BE COMPLETELY CONTAINE
 
+:::
+
 #### What are forever chemicals, and how do they impact our health
 
 **BBC News**, *2025-12-01*
@@ -6842,15 +6903,15 @@ For more news, analysis and features visit: www.bbc.com/news
  
 
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
-###### The threat of forever chemicals
+**The threat of forever chemicals**
 
 **0:00** · Now, they've been found in homes, food, and drinking water and have been linked to serious harms such as cancer and infertility. A group of chemicals known as PFAS, also referred to as forever chemicals, are in many of our family household items. And it's part of a new BBC Panorama investigation. Journalist Katherine Nye took a test for the chemicals with worrying results.
 
 **0:22** · Teflon Silverstone, the tough non-stick surface with a heart of stone. Their discovery 60 years ago led to a revolutionary new product, Teflon, used to make non-stick pans. But these days, PAS or forever chemicals are not just found in kitchen wear. They're used to make things durable, waterproof, and greaseroof, and can be found in clothes and electronics, medical equipment, and solar panels.
 
-###### PFAS in products and health
+**PFAS in products and health**
 
 **0:53** · Despite most being legal, once they make it into the human body, the chemicals can stay for a long time and have been linked to serious health consequences.
 
@@ -6858,7 +6919,7 @@ For more news, analysis and features visit: www.bbc.com/news
 
 **1:16** · These chemicals can make their way into our food and drink. They've been found in fish, fruit, and tap water.
 
-###### Testing blood for contamination
+**Testing blood for contamination**
 
 
 **1:26** · Afternoon, Katherine.
@@ -6885,7 +6946,7 @@ For more news, analysis and features visit: www.bbc.com/news
 
 **2:24** · You will be able to to reduce that over the next 2 three years with a strategy. In Barkshire, Pam and Paul Kavanaire are preparing for the birth of their first baby. They're keen to minimize its exposure to PAS. They've invited Dr. Federica Amarti.
 
-###### Reducing exposure in the home
+**Reducing exposure in the home**
 
 
 **2:41** · Hi, nice to meet you.
@@ -6902,12 +6963,12 @@ For more news, analysis and features visit: www.bbc.com/news
 
 **3:27** · The European Commission is currently consulting on a blanket ban of forever chemicals. The UK government says it's working with regulators to inform its approach to policy and regulation. The Chemical Industries Association says regulators and industry need to work together in setting transition periods for bringing alternatives to market. Katherine Nye, BBC News.
 
-###### Policy and industry response
+**Policy and industry response**
 
 
 **3:51** · And Katherine is with us now. Honestly, Katherine, your face when you got the results back was quite something. But take us through the process why you decided to be part of the experiment around this as it were and to get your blood tested.
 
-###### Implications and next steps
+**Implications and next steps**
 
 
 **4:04** · Yeah, it was to try and put a number and some more detail on what I had learned during the investigation was that studies show that most of us have PAS in our blood. Most people will have some.
@@ -6935,6 +6996,8 @@ For more news, analysis and features visit: www.bbc.com/news
 **6:32** · How do you find that out? Is it easy to get a test?
 
 **6:36** · Well, mine was a private test. It's not something that's really easy to get. People can of course pay for it if they wish to, but it's not something that's really easy and it's quite new. This is these chemicals are something that we are learning more about all the time and even in the health world, it's a fairly new thing to be going and having yourself tested for. It's quite a niche market at the moment.
+
+:::
 
 #### What is Climate Change
 
@@ -6986,9 +7049,9 @@ Twitter - http://www.twitter.com/TheCrashCourse
 
 CC Kids: http://www.youtube.com/crashcoursekids
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
-###### Introduction to Climate Change
+**Introduction to Climate Change**
 
 **0:00** · Our planet has been draped in ice sheets, filled with boiling-hot oceans, and dimmed by volcanic ash – all before anything more complicated than a single-celled organism showed up.
 
@@ -7032,7 +7095,7 @@ CC Kids: http://www.youtube.com/crashcoursekids
 
 **2:15** · While the weather might impact your choice of clothing for the day, the climate directly impacts where and when different kinds of life can survive.
 
-###### The Greenhouse Effect
+**The Greenhouse Effect**
 
 **2:24** · We owe today’s climate to the fact that our little green-and-blue marble of a home isn’t just floating in space unprotected.
 
@@ -7088,7 +7151,7 @@ CC Kids: http://www.youtube.com/crashcoursekids
 
 **4:30** · And the hotter things get, the more water evaporates and joins the atmosphere— and remember, water vapor itself is a greenhouse gas, so that in turn absorbs even more heat, creating a looping system of cause-and-effect that just keeps reinforcing itself.
 
-###### Measuring the Greenhouse Effect
+**Measuring the Greenhouse Effect**
 
 **4:46** · And while dressing in layers is great if you’re hiking in the Alps, it’s really hard for our planet to shed its extra coats.
 
@@ -7160,7 +7223,7 @@ CC Kids: http://www.youtube.com/crashcoursekids
 
 **8:19** · So by drilling deep down into polar ice, we can snoop on what the atmosphere was like hundreds of thousands of years ago.
 
-###### Carbon Sinks
+**Carbon Sinks**
 
 **8:27** · Ice cores show us that carbon dioxide levels have fluctuated over the past 800,000 years.
 
@@ -7196,7 +7259,7 @@ CC Kids: http://www.youtube.com/crashcoursekids
 
 **9:59** · That means more energy is pumped into the ocean, fueling hurricanes and typhoons to become more frequent and more intense.
 
-###### Environmental Justice
+**Environmental Justice**
 
 **10:07** · As the whole planet gets hotter, that triggers all kinds of changes.
 
@@ -7232,7 +7295,7 @@ CC Kids: http://www.youtube.com/crashcoursekids
 
 **11:58** · But we also have to invest in nature’s carbon sinks —such as soils and forests— which pull carbon out of the atmosphere and back into the land, where it can’t keep heating things up.
 
-###### Review & Credits
+**Review & Credits**
 
 **12:09** · It won’t be the easiest breakup.
 
@@ -7266,6 +7329,8 @@ CC Kids: http://www.youtube.com/crashcoursekids
 
 **13:41** · If you want to help keep Crash Course free for everyone, forever, you can join our community on Patreon.
 
+:::
+
 #### What we know about toxic ‘forever chemicals’ and how to reduce our exposure
 
 **PBS NewsHour**, *03 26, 2023*
@@ -7298,9 +7363,9 @@ PBS NewsHour podcasts: https://www.pbs.org/newshour/podcasts
 
 Newsletters: https://www.pbs.org/newshour/subscribe
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
-###### Intro
+**Intro**
 
 **0:01** · home of the pbs newshour, weeknights on pbs.
 
@@ -7308,7 +7373,7 @@ Newsletters: https://www.pbs.org/newshour/subscribe
 
 **0:13** · Earlier this month, the EPA proposed the first-ever regulatory standard to limit the quantity allowed in drinking water.
 
-###### What are Forever Chemicals
+**What are Forever Chemicals**
 
 **0:20** · Ali rogin looks at the growing health concerns about these chemicals.
 
@@ -7356,7 +7421,7 @@ Newsletters: https://www.pbs.org/newshour/subscribe
 
 **2:37** · But this is a situation that we're still working on in terms of making sure there's coverage for people to get tested if they wish to know what their levels are.
 
-###### EPA Proposal
+**EPA Proposal**
 
 **2:48** · Ali: Now, the EPA, as we mentioned in the introduction, is proposing a new regulation pertaining to pfas in water.
 
@@ -7368,7 +7433,7 @@ Newsletters: https://www.pbs.org/newshour/subscribe
 
 **3:16** · And if they were above a certain level, that those levels be monitored for and companies be required to reduce their exposure in the water utility.
 
-###### Are we missing something
+**Are we missing something**
 
 **3:29** · Ali: Now six out of 12,000 doesn't sound like a lot.
 
@@ -7392,7 +7457,7 @@ Newsletters: https://www.pbs.org/newshour/subscribe
 
 **4:03** · There is concern in the scientific community that we will never catch up in terms of understanding what the health effects are for the much larger group of pfas's.
 
-###### How is it that these companies are able to continue
+**How is it that these companies are able to continue**
 
 **4:16** · Ali: How is it that these companies are able to continue to manufacture products with these dangerous chemicals in them?
 
@@ -7406,7 +7471,7 @@ Newsletters: https://www.pbs.org/newshour/subscribe
 
 **4:51** · So they're still being used because we have not regulated them and we still require them in the manufacturing process.
 
-###### Reducing our exposure
+**Reducing our exposure**
 
 **4:56** · And until those rules and laws change, then that will be allowed to happen.
 
@@ -7438,6 +7503,8 @@ Newsletters: https://www.pbs.org/newshour/subscribe
 
 **6:14** · Ali: Erin bell with suny Albany, thank you so much for your time.
 
+:::
+
 #### When Mold in the Home Is a Problem
 
 **California Department of Public Health**, *01 06, 2021*
@@ -7458,15 +7525,15 @@ To view this story with audio descriptions go to – https://youdescribe.org/vid
 
 If you need additional information, or are having difficulty accessing this content, please contact askehib@cdph.ca.gov to request this information in an alternate format
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
-###### Intro
+**Intro**
 
 **0:06** · Mold is in the air everywhere but you can't see it It is not an issue until mold in your home finds water and starts to grow.
 
 **0:15** · Water can come into the home through roofing problems, plumbing leaks, bathroom moisture, and air gaps around windows and doors.
 
-###### Signs of Mold Problem
+**Signs of Mold Problem**
 
 **0:26** · You have a problem when mold appears near a leak or other dampness in the home.
 
@@ -7482,7 +7549,7 @@ If you need additional information, or are having difficulty accessing this cont
 
 **0:56** · This is because the water problem causing mold to grow is not fixed.
 
-###### Prevention of Mold
+**Prevention of Mold**
 
 **1:04** · Mold is common around bathroom tiles, windows, showers, and sinks.
 
@@ -7491,6 +7558,8 @@ If you need additional information, or are having difficulty accessing this cont
 **1:21** · For more information, see the next videos in this series.
 
 **1:25** · Visit the CA Department of Public Health's website cdph.ca.gov/Mold for information about mold in the home.
+
+:::
 
 #### WHO Preventing disease through healthy environments
 
@@ -7506,9 +7575,9 @@ An estimated 12.6 million people died as a result of living or working in an unh
  
 For more information visit: http://who.int/quantifying_ehimpacts/publications/preventing-disease/en/
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
-###### Environmental health impacts
+**Environmental health impacts**
 
 **0:03** · wherever you live your health is impacted by the environment around the world more than 50 million people die every year from disease and nearly one quarter of those deaths are directly caused by environmental factors can you imagine that's 1,400 deaths every hour
 
@@ -7516,13 +7585,15 @@ For more information visit: http://who.int/quantifying_ehimpacts/publications/pr
 
 **0:51** · sector under dangerous dirty and demeaning conditions we all face the impact of chemicals and poisons radiation and poor farming practices and climate change means our very uncertain future so now we are at a crossroads
 
-###### The critical crossroads
+**The critical crossroads**
 
 **1:09** · things can continue getting worse or we can work together to improve our world simple measures can be taken immediately to protect our health and the environment we can reduce our consumption and clean our air by using sustainable fuels and walking or cycling more we can safely store toxic substances in
 
-###### Call to action for health
+**Call to action for health**
 
 **1:32** · our homes and workplaces we can protect our water resources by disposing of waste appropriately and introduce clean energy technologies we can bring multiple government sectors together to ensure all policies actively support health let us all work together to improve our health and well-being
+
+:::
 
 #### Why decades-old, toxic PFAS foam is still contaminating northern Michigan waterways
 
@@ -7560,9 +7631,9 @@ PBS NewsHour podcasts: https://www.pbs.org/newshour/podcasts
 
 Newsletters: https://www.pbs.org/newshour/subscribe
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
-###### Intro
+**Intro**
 
 **0:00** · home of the pbs news hour weeknights on pbs.
 
@@ -7594,7 +7665,7 @@ Newsletters: https://www.pbs.org/newshour/subscribe
 
 **1:50** · There used to be a big concree ball out here with simulated aircraft on it and they would bring the fire trucks in and let people practice.
 
-###### What is PFAS
+**What is PFAS**
 
 
 **2:03** · Practice putting out jet fuel fire is dowsing the burning planes with a special military foam used in the military since the 1970's made from a chemical called p-fas. Courtney Carrigan is an environmental epidemiologist at Michigan state university who studies human exposure to chemicals.
@@ -7605,7 +7676,7 @@ Newsletters: https://www.pbs.org/newshour/subscribe
 
 **2:49** · They are often called forever chemicals because they are so persistent in the environment. They do not break down naturally. They move easily into water and groundwater and end up in fish and drinking water.
 
-###### The scale of the problem
+**The scale of the problem**
 
 
 **3:04** · Today about 50% of the nation's drinking water supply has p-fas in it and nearly every American has some level of p-fas in their blood. The military is one of the biggest p-fas polluters in the U.S. But the problem is only now becoming known. In 2000 a colleague of mark Henry's made the discovery and it sounded the alarm. Today the Pentagon confirms or suspects pfas concomitant -- contamination at almost 700 other sites.
@@ -7622,7 +7693,7 @@ Newsletters: https://www.pbs.org/newshour/subscribe
 
 **4:04** · A politically connected attorney, he was so alarmed he teamed up to launch "Need our water" and call attention to the environmental Carla -- calamity. They gave pbs a tour of the areas most affected by the pfas.
 
-###### The plume
+**The plume**
 
 
 **4:30** · This is a ymca camp owned by Detroit.
@@ -7639,7 +7710,7 @@ Newsletters: https://www.pbs.org/newshour/subscribe
 
 **5:58** · They spent the last seven years lobbying congress and the Pentagon to clean up the mess. > They can stop the flow of all the plumes of the property now.
 
-###### Air Force delays
+**Air Force delays**
 
 
 **6:12** · Fort Smith is one of the first places and in a country where that pfas of the pollution is treated. At air force recently announced delays in cleaning the rest. Some systems won't be operating for another four or five years.
@@ -7671,6 +7742,8 @@ Newsletters: https://www.pbs.org/newshour/subscribe
 **8:13** · It is a critical battle we are fighting here.
 
 **8:16** · For pbs news weekend.
+
+:::
 
 #### Why managing chronic health conditions begins at home
 
@@ -7706,7 +7779,7 @@ PBS NewsHour podcasts: https://www.pbs.org/newshour/podcasts
 
 Newsletters: https://www.pbs.org/newshour/subscribe
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
 **0:00** · JUDY WOODRUFF: Let's take a look now at an innovative approach to health care.
 
@@ -7894,6 +7967,8 @@ Newsletters: https://www.pbs.org/newshour/subscribe
 
 **7:12** · For the "PBS NewsHour," I'm John Yang in Greensboro, North Carolina.
 
+:::
+
 ### Films
 
 #### A New Inferno
@@ -7908,7 +7983,11 @@ Newsletters: https://www.pbs.org/newshour/subscribe
 
 Filmed during the hottest days of Phoenix, Arizona’s summer heatwave, A NEW INFERNO follows paramedics as they race to save the lives of heatstroke victims using a radical new treatment: ice immersion therapy.  As featured on the NY Times Op Docs — We Are Living in a New Inferno  World Premiere SXSW Film Festival, 2026  Featuring Jason Smith, Jake West, Roy Lewis, & Colter Fosdick Directed & Produced by Nita Blum-Reddick & Jonathan Pickett Executive Producers Sam Osborn, Alejandra Vasquez, & Jesse Ray Sheps Cinematographer Ryan Dent  Editor Jonathan Pickett  Composer Jack Gillette Production Sound Mixer Daniel Reddick  Grips Stephane Strande & Brian Osback Sound Design & Mix Hansdale Hsu Colorist Keyhan Bayegan Production Assistant Camden Smith Title & Poster Designer Jason Cryer Weather Consultant Jorge Torres Advisors Dr. Charles Finch, Medical Director, Phoenix Fire Department & Maki Lloyd, Deputy Chief, Phoenix Fire Department  For The New York Times Op-Docs: Associate Producers Ingrid Homquist & Rebecca Shaid Producer Yvonne Ashley Kouadjo Senior Producer Andrew Blackwell Executive Producer Alexandra Garcia  Please consider supporting the ongoing work of Circle the City: www.circlethecity.org  Festivals: • Tribeca x NYT Op-Docs • Mountainfilm • Rooftop Films • Palm Springs International ShortFest • Indy Shorts Film Festival • HollyShorts Film Festival • Nashville Film Festival • Bend Film Festival • Mill Valley Film Festival • Sidewalk Film Festival • deadCenter Film Festival • Ouray International Film Festival • Cinema Columbus • AfterImage Film Festival • Coast Film Festival
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
+
+
+
+:::
 
 #### The Urban Jungle
 
@@ -7926,7 +8005,7 @@ Filmed during the hottest days of Phoenix, Arizona’s summer heatwave, A NEW IN
 
 Shane explores three thriving urban species and envisions a wilder future for our cities.
 
-###### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
 Shane, voice-over: Once upon a time, the Lenape called this place "Manahatta."
 
@@ -9223,3 +9302,7 @@ Shane, voice-over: That's why cities aren't going anywhere and why we need to ma
 With a little creativity and vision, they can deliver that connection-- to each other and maybe to the rest of our incredible planet, too.
 
 Human Footprint is available with PBS Passport and on Amazon Prime Video.
+
+:::
+
+:::::

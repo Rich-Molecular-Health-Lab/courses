@@ -14,6 +14,8 @@ listing:
 
 ## Optional Material (Dive Deeper)
 
+::::: {.panel-tabset}
+
 ### Podcasts
 
 #### A call for redesigning American streets
@@ -26,7 +28,7 @@ listing:
 
 **Series:** Better Off
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/5tv31geSxNlyz9aGq1ivib)
 
@@ -46,7 +48,7 @@ In this week’s podcast we’ll explore how America’s streets can be redesign
 
 **Series:** Big Picture Science
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/0bpiZqWWYpU1CvHmn7vyzQ)
 
@@ -66,7 +68,7 @@ Runny nose. Itchy, watery eyes. Sneezing. If you don’t have allergies, you pro
 
 **Series:** Short Wave
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/1tb57pZrmEsMAjrCLNYjZp)
 
@@ -78,7 +80,7 @@ With parts of the U.S, Canada, Spain and France all ablaze with wildfires, you m
 
 <iframe src="https://www.npr.org/player/embed/nx-s1-5909367/nx-s1-mx-5909367-1" width="100%" height="290" frameborder="0" scrolling="no" title="NPR embedded audio player"></iframe>
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
 REGINA BARBER: Hey, Short Wavers. It's Gina here with a request-- follow us on whichever app you're listening from. We love sharing cool and important science stories with you. And following us means you'll always know when our next episode is ready, just for you. And guess what. The next episode is ready.
 
@@ -328,6 +330,8 @@ ROTT: The audio engineer was Robert Rodriguez. Special thanks to science corresp
 
 BARBER: And I'm Regina Barber. Thank you so much for listening to Short Wave from NPR.
 
+:::
+
 #### Carlos Gould on wildfire smoke and our health
 
 ![Carlos Gould on wildfire smoke and our health](https://i.scdn.co/image/ab67656300005f1fe444c1a2a309addf091b84dc)
@@ -338,7 +342,7 @@ BARBER: And I'm Regina Barber. Thank you so much for listening to Short Wave fro
 
 **Series:** Agents of Change in Environmental Justice
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/6qLoVrjWQKjhDaZSpAOyW1)
 
@@ -358,7 +362,7 @@ Dr. Carlos Gould joins the Agents of Change in Environmental Justice podcast to 
 
 **Series:** Short Wave
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/6T6173oJ4FAgp41MzIbcSI)
 
@@ -378,7 +382,7 @@ Summer is here, your windows are open and the smell of…car exhaust and the lat
 
 **Series:** Public Health On Call
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/2sPVdIlWtX3Ti0LwsZz2xs)
 
@@ -398,7 +402,7 @@ About this episode:   Accumulating research has linked nitrogen dioxide emissi
 
 **Series:** Science Friday
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/4SswOBTEVr46QtvHnhBriF)
 
@@ -418,7 +422,7 @@ In early June, New York Governor Kathy Hochul blocked a congestion pricing plan 
 
 **Series:** Fat Science
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/6BnKBGUibBOScTD6R9zoUf)
 
@@ -438,7 +442,7 @@ Is wildfire smoke affecting more than just your lungs?Poor air quality affects n
 
 **Series:** Short Wave
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/6Y6cWudaceUyFWexSZQvE9)
 
@@ -458,7 +462,7 @@ The U.S. generates 292 million tons of trash each year – and that trash has to
 
 **Series:** Radiolab
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/7IFXLZbjndycPcrSwHRjkH)
 
@@ -478,7 +482,7 @@ Summer 2023 was a pretty scary one for the planet. Global temperatures in June a
 
 **Series:** This Podcast Will Kill You
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/40X2YCZSivRvQMSMSb0652)
 
@@ -500,7 +504,7 @@ Some things just go together: peanut butter and jelly, bacon and eggs, milk and 
 
 **Series:** Short Wave
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/00SSeBcRQcI9jxSgpMXq2U)
 
@@ -520,7 +524,7 @@ Canada is having its worst fire season in modern history. The fires have burnt m
 
 **Series:** Radiolab
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/2oShwZuOUsJ64ElWTYZIc5)
 
@@ -566,15 +570,15 @@ Check out the rest of our videos: https://goo.gl/A8gZvx
 
 Quartz is a digitally native news outlet dedicated to telling stories at the intersection of the important and the interesting. Visit us at https://qz.com/ to read more.
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
-###### The 1989 NASA study
+**The 1989 NASA study**
 
 **0:00** · You’ve probably heard plants can improve your air quality.
 
 **0:02** · Just about every paper on the subject, [and I mean literally all of them,] are based on a 1989 NASA study and a follow up by the lead scientist.
 
-###### NASA plant experiment
+**NASA plant experiment**
 
 **0:19** · The scientists collected plants and put them in chambers, then pumped in harmful chemicals like these: After 24 hours, they tested the air quality in each chamber.
 
@@ -594,7 +598,7 @@ Quartz is a digitally native news outlet dedicated to telling stories at the int
 
 **1:04** · All of these plants are excellent at getting rid of harmful indoor carcinogens.
 
-###### How plants filter air
+**How plants filter air**
 
 **1:15** · Here’s how it works: Plants take in the harmful gasses out of the atmosphere and sequester them in their roots and cells.
 
@@ -608,7 +612,7 @@ Quartz is a digitally native news outlet dedicated to telling stories at the int
 
 **1:50** · I don’t really know, but I think if one did those tests that probably one would find a positive correlation with that.”
 
-###### Best plants for cleaner air
+**Best plants for cleaner air**
 
 **2:01** · Of all of the plants NASA mentioned in its study these three have the best surface area to chemical removal ratio.
 
@@ -627,6 +631,8 @@ Quartz is a digitally native news outlet dedicated to telling stories at the int
 **2:57** · You’ll find a more detailed account of which plants are mentioned at the beginning of the video.
 
 **3:02** · If you’re looking to buy some of these plants or want to learn how to take care of them, don’t forget to check out your local nursery.
+
+:::
 
 #### Can Houseplants Improve Air Quality
 
@@ -682,7 +688,7 @@ https://www.ncbi.nlm.nih.gov/pubmed/25056742
 
 https://link.springer.com/article/10.1007%2Fs11356-014-3240-x
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
 **0:00** · [ intro ] It seems like every workplace has that one person who swears that the potted spider plant sitting on their desk has an almost magical ability to purify the air in the office.
 
@@ -743,6 +749,8 @@ https://link.springer.com/article/10.1007%2Fs11356-014-3240-x
 **2:35** · To find out how to maybe get your questions answered, head over to patreon.com/scishow.
 
 **2:39** · [ outro ]
+
+:::
 
 #### How Are Wildfires Making Us Sick
 
@@ -853,9 +861,9 @@ https://www.epa.gov/indoor-air-quality-iaq/air-cleaners-and-air-filters-home#:~:
 
 10:24 Personal protection
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
-###### Intro
+**Intro**
 
 **0:00** · out here in Northern California.
 
@@ -887,7 +895,7 @@ https://www.epa.gov/indoor-air-quality-iaq/air-cleaners-and-air-filters-home#:~:
 
 **1:18** · That smoke is what really does the damage like burning eyes, a sore throat, a cough.
 
-###### lung and cardiac impact of smoke
+**lung and cardiac impact of smoke**
 
 **1:25** · But there are certain vulnerable populations that may have much more health impacts.
 
@@ -905,7 +913,7 @@ https://www.epa.gov/indoor-air-quality-iaq/air-cleaners-and-air-filters-home#:~:
 
 **2:17** · It seems that fire season is getting longer and the fires are getting worse.
 
-###### Maiya May talks about long-term trends
+**Maiya May talks about long-term trends**
 
 **2:22** · But I worry, will this trend continue forever?
 
@@ -947,7 +955,7 @@ https://www.epa.gov/indoor-air-quality-iaq/air-cleaners-and-air-filters-home#:~:
 
 **4:22** · So what exactly is in smoke that makes it so harmful?
 
-###### What is in wildfire smoke?
+**What is in wildfire smoke?**
 
 **4:25** · Well, obviously, it depends on what's burning, but combustion always produces pollutants.
 
@@ -985,7 +993,7 @@ https://www.epa.gov/indoor-air-quality-iaq/air-cleaners-and-air-filters-home#:~:
 
 **6:01** · one big concern is the effect of repeated exposures year after year.
 
-###### Effects of repeated exposure
+**Effects of repeated exposure**
 
 **6:06** · Or breathing in smoke for days and days on end.
 
@@ -997,7 +1005,7 @@ https://www.epa.gov/indoor-air-quality-iaq/air-cleaners-and-air-filters-home#:~:
 
 **6:27** · The studies haven't been done, but we can learn something by looking at the people who are exposed to smoke routinely as part of their job.
 
-###### Studies on firefighters
+**Studies on firefighters**
 
 **6:35** · I'm talking about firefighters.
 
@@ -1021,7 +1029,7 @@ https://www.epa.gov/indoor-air-quality-iaq/air-cleaners-and-air-filters-home#:~:
 
 **7:37** · some of the connections are surprising.
 
-###### Surprising but less-studied health impacts
+**Surprising but less-studied health impacts**
 
 **7:39** · For example, some studies have found that smoke exposure increases risk of developing dementia.
 
@@ -1039,7 +1047,7 @@ https://www.epa.gov/indoor-air-quality-iaq/air-cleaners-and-air-filters-home#:~:
 
 **8:08** · wildfires can cause personal and environmental devastation.
 
-###### impact on pregant women and babies
+**impact on pregant women and babies**
 
 **8:12** · And few places know this as well as Northern California.
 
@@ -1069,7 +1077,7 @@ https://www.epa.gov/indoor-air-quality-iaq/air-cleaners-and-air-filters-home#:~:
 
 **9:10** · Very familiar with the air quality index.
 
-###### Breaking down the Air Quality Index (AQI)
+**Breaking down the Air Quality Index (AQI)**
 
 **9:13** · This tool that was developed by the U.S.
 
@@ -1103,7 +1111,7 @@ https://www.epa.gov/indoor-air-quality-iaq/air-cleaners-and-air-filters-home#:~:
 
 **10:21** · You go online, you put in your zip code, and there you go.
 
-###### Personal protection
+**Personal protection**
 
 **10:24** · So, for example, the AQI is high.
 
@@ -1159,6 +1167,8 @@ https://www.epa.gov/indoor-air-quality-iaq/air-cleaners-and-air-filters-home#:~:
 
 **12:36** · We'll see you next time.
 
+:::
+
 #### How Indoor Air Quality Impacts Your Lungs
 
 **American Lung Association**, *07 26, 2022*
@@ -1171,35 +1181,37 @@ https://www.epa.gov/indoor-air-quality-iaq/air-cleaners-and-air-filters-home#:~:
 
 This three-minute video describes how indoor air quality impacts your lungs, as well as providing practical tips for improving the indoor air quality in your home.
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
-###### Intro
+**Intro**
 
 **0:05** · the air we breathe is filled with lots of things including gases and particles most things in the air are too small to see with the naked eye everything we breathe in affects our health in different ways health effects from poor indoor air quality might include short-term symptoms like headaches eye nose and throat irritation coughing and painful breathing bronchitis and skin irritation
 
-###### Health Effects
+**Health Effects**
 
 **0:28** · extreme side effects can target the central nervous system cause respiratory diseases like asthma or emphysema and cause cancer and cardiovascular disease poor indoor air can also impact the blood spleen liver and reproductive system young children older adults and
 
-###### How Our Lungs Work
+**How Our Lungs Work**
 
 **0:45** · people with existing lung disease are most at risk of negative health effects from poor indoor air quality before we can understand how indoor air quality impacts our lungs we first need to understand how our lungs work when you breathe in through your nose or mouth air travels down your airways or trachea dividing into your right or left lung via the bronchi the bronchi then separate into small tubes called bronchioles like tree branches bronchioles divide into thousands of even smaller passages
 
-###### How Your Lungs Work
+**How Your Lungs Work**
 
 **1:15** · at the end of each bronchiole is a cluster of little air sacs called alveoli alveoli are wrapped in tiny blood vessels called capillaries the air you breathe in fills these air sacs with oxygen-rich air here is where oxygen is transported throughout the body not all the air you breathe in is clean
 
 **1:34** · indoor air contaminants can include small particles that are suspended in the air when those particles from the air travel deep into your body it can have a negative impact on your health these particles can include things like dust tobacco smoke diesel emissions pollen pet dander mold spores chemicals
 
-###### Indoor Air Contamination
+**Indoor Air Contamination**
 
 **1:52** · gases and more particulate matter often written as pm are so small they go into the lungs all the way to the alveoli once there they can irritate and corrode the alveoli wall damaging the lungs and causing lung disease these pollutants at
 
 **2:09** · high levels have also been linked to an increased risk of stroke and heart attack the good news is that we can improve our indoor air quality simple things you can do to improve your indoor air quality include avoiding items that create particulate matter in the air like wood burning stoves air fresheners sprays and harsh
 
-###### What You Can Do
+**What You Can Do**
 
 **2:27** · chemicals use an exhaust fan or open a kitchen window when cooking use a portable air cleaner with a hepa filter in rooms where you spend the most time reduce dust by vacuuming regularly and using a microfiber or damp cloth for dusting reduce humidity to avoid mold and mildew buildup and change appliance filters regularly and make sure to test your home for dangerous gases like radon doing so can help keep the air in your home safe learn more at long.org
+
+:::
 
 #### How systemic racism shaped the ecosystems of U.S. cities
 
@@ -1293,7 +1305,7 @@ music
 
 "Vultures" by Chris Burns
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
 **0:01** · The urban environment is a feat of human decision-making— from where to develop street grids lined with large glass office buildings, to which green spaces to preserve for outdoor recreation.
 
@@ -1345,6 +1357,8 @@ music
 
 **3:47** · Scientists say such evidence shows that conservation and social justice cross paths— especially along neighborhood streets.
 
+:::
+
 #### How To Improve Indoor Air Quality
 
 **Scientific American**, *08 29, 2022*
@@ -1357,9 +1371,9 @@ music
 
 Why do we pay attention to the quality of our drinking water, but not to our indoor air? Scientific American's Senior Health Editor, Tanya Lewis, explains how and why this matters.
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
-###### Importance of air quality
+**Importance of air quality**
 
 **0:00** · did you know that we spent about 90 percent of our time indoors so why aren't we talking about indoor air quality especially when coveted is still spreading and people are being encouraged to return to offices let me explain we know that sars kobe 2 the virus that causes covet is transmitted by airborne droplets called aerosols that hang in the air and can travel over short and long distances and besides
 
@@ -1367,19 +1381,19 @@ Why do we pay attention to the quality of our drinking water, but not to our ind
 
 **0:36** · sars kobe 2 isn't the only virus that spreads through the air indoors influenza and other respiratory viruses also spread this way studies have shown that poor ventilation leads to cognitive impairment and sick building syndrome so why aren't we prioritizing clean indoor air the same way we prioritize say clean drinking water is there actually anyone regulating our indoor air quality it turns out there is
 
-###### Air quality regulations
+**Air quality regulations**
 
 **1:00** · that would be ashrae a u.s industry body that sets standards for what it calls acceptable indoor air quality ashrae standards aim to limit exposure to harmful substances with known exposure limits such as formaldehyde but not to pathogens and here's the problem according to experts those air quality
 
 **1:16** · standards are far below what is needed to stop the spread of covid that's because minimum ventilation rates don't totally stop the spread of airborne pathogens and many buildings don't even meet those standards changing these standards takes time but we're going to break down the components of improving indoor air quality and exactly what you need to do number one source control in 1858 chemist max von pedenkopper one
 
-###### Source control measures
+**Source control measures**
 
 **1:39** · of the pioneers of the indoor air quality movement said that if space contains a pile of manure one should not try to remove the odor by ventilation but rather remove the manure for example one could remove cooking gas fumes by using an electric stove instead of a gas one so if you want to limit the amount of sars cov2 particles in the air you could theoretically mandate that people wear high quality masks and ensure that anyone who feels sick stays home instead of coming into the office of course such
 
 **2:06** · measures alone cannot prevent all pathogens or other pollutants from entering the air which is why other steps are needed number two ventilation a building's ventilation level refers to how much fresh outdoor air is being brought in this fresh air dilutes the concentration of virus-lightened particles in the air imagine asar's cov2 particle endures as a drop of food coloring in a cup of water outdoors it's more like a drop of dye in the ocean it rapidly becomes so diluted that it's largely undetectable ventilation makes
 
-###### Ventilation strategies
+**Ventilation strategies**
 
 **2:35** · the indoor cup a lot more like the outdoor ocean the simplest and cheapest option is to open a window but that's not always viable especially if the air outside is more polluted than that inside experts say this can become a major equity issue people of color for example
 
@@ -1389,7 +1403,7 @@ Why do we pay attention to the quality of our drinking water, but not to our ind
 
 **3:34** · values below about 800 parts per million are potentially well ventilated number three filtration filtration basically just means removing particles and other pollutants from the air a standard called mirv offers a way of comparing different filters the gold standard filter hepa can remove 99.97
 
-###### Filtration solutions
+**Filtration solutions**
 
 **3:51** · percent of airborne particles that are 0.3 micron in size and an even greater percentage of larger or smaller particles hepa is equivalent to a rating of mirv 17 or higher a best practice is to upgrade filters to at least merv 13 for most indoor settings many hvac systems can be upgraded to this standard but some older ones may have trouble with high efficiency filters and may cause air to leak around the filters
 
@@ -1397,14 +1411,16 @@ Why do we pay attention to the quality of our drinking water, but not to our ind
 
 **4:46** · sized portable air cleaners number four air disinfection finally there's a method called air disinfection which is basically inactivating viruses using ultraviolet light some systems work by shining a uv light across the top of a room which neutralizes airborne pathogens as they circulate through that space some wavelengths of uv light are harmful to humans although there is a wavelength called far uvc which appears to be safer for people this method is best for places such as hospitals or school cafeterias rather than homes or small offices number five investing in better air the
 
-###### Air disinfection methods
+**Air disinfection methods**
 
 
-###### Investing in better air
+**Investing in better air**
 
 **5:18** · biden administration recently called on building managers in schools universities and other settings to improve indoor air quality upgrading it can be expensive but there are federal funds to support such efforts indoor air quality is important not just for reducing the rate of covert transmission but for our health in general [Music]
 
 **5:48** · you
+
+:::
 
 #### Poor home air quality can increase risk of heart disease and cancer Study
 
@@ -1418,7 +1434,7 @@ Why do we pay attention to the quality of our drinking water, but not to our ind
 
 ABC News business reporter Alexis Christoforous provides tips to keep your indoor air clean as you bump up the heat this winter.
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
 **0:00** · welcome back winter is in full swing across the country and chilly temperatures outside mean more cozy days inside but poor air quality at home can impact your health sometimes even increasing your risk of heart disease cancer and more ABC News business reporter Alexis christopherus has some steps you can take to keep your indoor air clean this winter the weather outside is frightful but the fire inside could be problematic too according to the American Lung Association exposure to burning wood can
 
@@ -1437,6 +1453,8 @@ ABC News business reporter Alexis Christoforous provides tips to keep your indoo
 **2:58** · this time of year A lot of people are using those yes I was going to ask about that because it's dry outside right but humidifiers themselves can cause mold problems if you don't clean them correctly you really have to be on top of your humidifier they can be great but try to clean them thoroughly at least once a week all right Alexis Christopher's thank you you bet hi
 
 **3:17** · everyone George stephanopolis here thanks for checking out the ABC News YouTube channel if you'd like to get more videos show highlights and watch live event coverage click on the right over here to subscribe to our Channel and don't forget to download the ABC News app for breaking news alerts thanks for watching
+
+:::
 
 #### Superblocks How Barcelona is taking city streets back from cars
 
@@ -1466,7 +1484,7 @@ Follow Vox on Twitter: http://goo.gl/XFrZ5H
 
 Or on Facebook: http://goo.gl/U2g06o
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
 **0:01** · If you imagine a typical American city street, and you take away the space that’s dedicated to cars, you aren’t left with very much.
 
@@ -1574,6 +1592,8 @@ Or on Facebook: http://goo.gl/U2g06o
 
 **5:11** · You know, being able to get around and work and play in live and have enjoyable lives without cars.
 
+:::
+
 #### The health risks of wildfire smoke across the Midwest and Mid-Atlantic
 
 **PBS NewsHour**, *07 16, 2026*
@@ -1610,7 +1630,7 @@ Instagram: http://www.instagram.com/newshour
 
 Facebook: http://www.pbs.org/newshour
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
 **0:00** · Between now and Saturday, more than 115 million people may be exposed to dangerous smoke and unhealthy air quality levels. That's because wildfire smoke is spreading and triggering health advisories in at least 17 states from the Midwest to the Mid-Atlantic. Thousands have evacuated northern Minnesota and other states, it's led to flight delays, the closure of pools and beaches and the cancellation of many other outdoor activities. Stephanie Tsai has our report.
 
@@ -1637,6 +1657,8 @@ Facebook: http://www.pbs.org/newshour
 **4:25** · Forecasters are predicting that the smoke conditions will likely ease by Saturday. But with fire weather getting more intense, this won't be the last of such events. United States, we're getting warmer because of human caused climate change and the increases in area burn, fire severity, are largely not solely due to human caused climate change. I can't be any clearer than that.
 
 **4:51** · As for the fires currently burning, experts say they may continue through autumn and maybe even until the first snowfall for the PBS NewsHour. I'm Stephanie Tsi.
+
+:::
 
 #### The Hidden Reason Glaciers Are Melting Faster Than Expected  Ages of Ice
 
@@ -1676,7 +1698,7 @@ Ages of Ice
 
 A story of scientific daring and discovery, grit, and human endeavor, where unlocking the mysteries of our icy worlds is key to unlocking the forces that drive our planet. The three-part documentary series narrated by acclaimed Scottish actor David Tennant, is a high-stakes journey into the planet's frozen wilderness, revealing the extraordinary wildlife, breathtaking landscapes, and rapidly changing ecosystems of Earth's polar regions.
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
 **0:00** · In the stage, we are in the orbit around our sun.
 
@@ -1816,6 +1838,8 @@ A story of scientific daring and discovery, grit, and human endeavor, where unlo
 
 **7:08** · Is that even possible?
 
+:::
+
 #### There’s Something Living in Wildfire Smoke
 
 **NOVA PBS Official**, *01 13, 2025*
@@ -1840,7 +1864,7 @@ Instagram: https://www.instagram.com/novapbs
 
 TikTok: https://www.tiktok.com/@novapbs
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
 **0:01** · [Narrator] Wildfire smoke is loaded with harmful particles like charred plant matter, incinerated materials, and noxious gases. But it's also carrying stuff that's alive, thousands of teeny-tiny microorganisms like bacteria and fungi.
 
@@ -1860,6 +1884,8 @@ TikTok: https://www.tiktok.com/@novapbs
 
 **1:40** · We would expect that we're all just gonna become exposed on a regular basis. We'd have to look out for that in places that we wouldn't normally be on the lookout. (gentle music)
 
+:::
+
 #### WHO Preventing disease through healthy environments
 
 **World Health Organization (WHO)**, *04 20, 2016*
@@ -1874,9 +1900,9 @@ An estimated 12.6 million people died as a result of living or working in an unh
  
 For more information visit: http://who.int/quantifying_ehimpacts/publications/preventing-disease/en/
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
-###### Environmental health impacts
+**Environmental health impacts**
 
 **0:03** · wherever you live your health is impacted by the environment around the world more than 50 million people die every year from disease and nearly one quarter of those deaths are directly caused by environmental factors can you imagine that's 1,400 deaths every hour
 
@@ -1884,13 +1910,15 @@ For more information visit: http://who.int/quantifying_ehimpacts/publications/pr
 
 **0:51** · sector under dangerous dirty and demeaning conditions we all face the impact of chemicals and poisons radiation and poor farming practices and climate change means our very uncertain future so now we are at a crossroads
 
-###### The critical crossroads
+**The critical crossroads**
 
 **1:09** · things can continue getting worse or we can work together to improve our world simple measures can be taken immediately to protect our health and the environment we can reduce our consumption and clean our air by using sustainable fuels and walking or cycling more we can safely store toxic substances in
 
-###### Call to action for health
+**Call to action for health**
 
 **1:32** · our homes and workplaces we can protect our water resources by disposing of waste appropriately and introduce clean energy technologies we can bring multiple government sectors together to ensure all policies actively support health let us all work together to improve our health and well-being
+
+:::
 
 #### Why cities should plant more trees
 
@@ -1922,9 +1950,9 @@ Follow Vox on Twitter: http://goo.gl/XFrZ5H
 
 Or on Facebook: http://goo.gl/U2g06o
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
-###### Intro
+**Intro**
 
 **0:00** · Search Google Earth for China and you’ll see this.
 
@@ -1940,7 +1968,7 @@ Or on Facebook: http://goo.gl/U2g06o
 
 **0:25** · As officials explore options for fighting air pollution, there is one tool that is often overlooked: trees.
 
-###### Air pollution
+**Air pollution**
 
 **0:35** · Cities are centers of industry, but the resulting pollution is filling our lungs and making us sick.
 
@@ -1954,7 +1982,7 @@ Or on Facebook: http://goo.gl/U2g06o
 
 **1:10** · and in the Netherlands, designers have created a giant air purifier they call "The Smog Free Tower", which is cool, but there is another, simpler solution… A new report from The Nature Conservancy shows that planting trees can be a cost-effective way to improve public health, which they do in two ways: First, a tree removes particulate matter when polluted air blows through its branches.
 
-###### Planting trees
+**Planting trees**
 
 **1:31** · The particulate matter settles on the leaves and when it rains the dust is washed down the gutter so we don’t inhale it.
 
@@ -1981,6 +2009,8 @@ Or on Facebook: http://goo.gl/U2g06o
 **2:39** · And on top of that, many mayors don’t yet think of trees as a public health resource.
 
 **2:44** · Trees might not look like giant air filters, but that’s exactly what they are, and the sooner we start thinking of them that way, the sooner the air we breathe might be cooler and cleaner in cities around the world.
+
+:::
 
 #### Why don’t we just burn our trash
 
@@ -2034,9 +2064,9 @@ Video editor: Amanda Coulson-Drasner, Cem Springer
 
 Supervising editor: Kiyo Dörrer
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
-###### Intro
+**Intro**
 
 **0:01** · These skiers are all here because of trash.
 
@@ -2052,7 +2082,7 @@ Supervising editor: Kiyo Dörrer
 
 **0:30** · Or are we going to end up just getting burned?
 
-###### Why we need better waste management
+**Why we need better waste management**
 
 **0:39** · Globally, we produce over two billion tons of household waste annually, with high income countries generating an outsized amount compared to their populations.
 
@@ -2076,7 +2106,7 @@ Supervising editor: Kiyo Dörrer
 
 **1:53** · Burning trash this way is a serious problem. But done differently, there are advantages to it.
 
-###### Waste to energy
+**Waste to energy**
 
 **2:01** · Here’s where controlled burning, aka incineration, comes in.
 
@@ -2150,7 +2180,7 @@ Supervising editor: Kiyo Dörrer
 
 **5:51** · So, where it can be correctly built and managed, controlled incineration is better than a landfill – but it’s by far not the cleanest option to handle waste, no matter how much energy is won.
 
-###### The Waste Hierarchy
+**The Waste Hierarchy**
 
 **6:04** · Have a look at this “waste hierarchy pyramid” – bear with me, it’s less complicated than it looks.
 
@@ -2168,7 +2198,7 @@ Supervising editor: Kiyo Dörrer
 
 **6:42** · That is why waste to energy is seen by some as a quick “solution” for countries struggling with their waste.
 
-###### A waste solution for the Global South?
+**A waste solution for the Global South?**
 
 **6:51** · Not surprisingly, plants are opening up around the world, like in China, Indonesia and India.
 
@@ -2222,7 +2252,7 @@ Supervising editor: Kiyo Dörrer
 
 **9:28** · And you really need to look at what's most appropriate for that local area.”
 
-###### When incineration makes sense
+**When incineration makes sense**
 
 **9:34** · Waste to energy plants can work, but a trash collection system and a strong environmental regulator are both necessary.
 
@@ -2245,6 +2275,8 @@ Supervising editor: Kiyo Dörrer
 **10:30** · If this video make you think at all, come back every Friday for new ones.
 
 **10:33** · And don’t forget to subscribe.
+
+:::
 
 #### Why free public transport doesn't fix traffic (and what does)
 
@@ -2302,9 +2334,9 @@ Chapters:
 
 09:34 What now?
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
-###### Intro
+**Intro**
 
 **0:00** · In 2012, something remarkable happened in the Estonian capital, Tallinn.
 
@@ -2332,7 +2364,7 @@ Chapters:
 
 **0:51** · If not money, what does it take to convince people to switch from cars to public transportation?
 
-###### Why we like driving car
+**Why we like driving car**
 
 **1:01** · "Try to imagine what this country would be like without automobiles."
 
@@ -2412,7 +2444,7 @@ Chapters:
 
 **4:25** · Like Jakarta, the capital of Indonesia.
 
-###### Taking the bus in Jakarta
+**Taking the bus in Jakarta**
 
 **4:29** · There are almost 11 million people there, almost 4 million cars, 17 million motorbikes.
 
@@ -2486,7 +2518,7 @@ Chapters:
 
 **7:09** · "the major challenge here, or the major homework here, is that to push people to use public transport."
 
-###### Making car use harder
+**Making car use harder**
 
 **7:18** · For decades the solution to too much traffic has been to build more lanes, more roads, more flyovers, more free parking..
 
@@ -2534,7 +2566,7 @@ Chapters:
 
 **9:28** · You can only put pressure on car drivers if you have good public transport alternatives ready.
 
-###### What now?
+**What now?**
 
 **9:35** · Just like with cars, people have very different needs and expectations when it comes to good public transport.
 
@@ -2567,3 +2599,7 @@ Chapters:
 **10:59** · What do you think about buses or trains where you are?
 
 **11:02** · Leave us a comment and subscribe, we post a new video every Friday.
+
+:::
+
+:::::

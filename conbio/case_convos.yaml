@@ -125,7 +125,7 @@
 - number: 4
   unit:
     - "Threats to Biodiversity"
-  topics: "Invasive Alien Species (REMOTE ASYNCHRONOUS)"
+  topics: "Invasive Alien Species"
   chapter: 1
   section: 11
   leaders: null
@@ -174,7 +174,7 @@
   projects:
     - "Conservation Biology Fall 2026"
   class_days:
-    - "BIOL4120_W12D1"
+    - "BIOL4120_W13D1"
   course_prefix: "BIOL"
   course_number: "4120"
   semesters:
@@ -186,14 +186,14 @@
   created: "2026-08-29"
   datetimeModified: "Saturday 29th August 2026 12:19:17"
   dates:
-    - "2026-11-09T16:00:00"
+    - "2026-11-16T16:00:00"
   course_name: "Conservation Biology"
-  class_start: "BIOL4120_W12D1"
-  date_start: "2026-11-09T16:00:00"
-  week_start: 12
-  class_end: "BIOL4120_W12D1"
-  date_end: "2026-11-09T16:00:00"
-  week_end: 12
+  class_start: "BIOL4120_W13D1"
+  date_start: "2026-11-16T16:00:00"
+  week_start: 13
+  class_end: "BIOL4120_W13D1"
+  date_end: "2026-11-16T16:00:00"
+  week_end: 13
   assignment_intro:
     - "Guided Case Conversations"
   assignments:

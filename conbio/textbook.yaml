@@ -77,6 +77,8 @@
       date: "2026-11-11T16:00:00"
     - class_day: "BIOL4120_W13D1"
       date: "2026-11-16T16:00:00"
+    - class_day: "BIOL4120_W15D2"
+      date: "2026-12-02T16:00:00"
   semesters:
     - "26f"
   course_prefix: "BIOL"
@@ -103,12 +105,12 @@
   pdf: "lovejoy_2010"
   zotero_uri: "zotero://select/library/items/NEZCSZVN"
   zotero_pdf_path: "/Users/aliciamrich/Library/CloudStorage/GoogleDrive-aliciamrich@gmail.com/My Drive/zotero/lovejoy_2010.pdf"
-  class_start: "BIOL4120_W13D1"
-  date_start: "2026-11-16T16:00:00"
-  week_start: 13
-  class_end: "BIOL4120_W13D1"
-  date_end: "2026-11-16T16:00:00"
-  week_end: 13
+  class_start: null
+  date_start: null
+  week_start: null
+  class_end: null
+  date_end: null
+  week_end: null
   author_first: "Lovejoy"
   author_last: "Lovejoy"
   author_display: "Lovejoy"
@@ -186,66 +188,6 @@
   profile: "textbook"
   attachments:
     - "Conservation biology - past and present.pdf"
-- title: "Conservation in human‐modified landscapes"
-  authors: "Lian Pin Koh, Toby A. Gardner"
-  chapter: 13
-  sections_assigned: null
-  topics:
-    - "Landscape-Scale Approaches"
-  themes:
-    - "Approaches to Conservation"
-  classes_assigned:
-    - class_day: "BIOL4120_W16D1"
-      date: "2026-12-07T16:00:00"
-  semesters:
-    - "26f"
-  course_prefix: "BIOL"
-  course_number: 4120
-  projects:
-    - "Conservation Biology Fall 2026"
-  area: "teaching"
-  tags:
-    - "teaching"
-    - "resource"
-    - "background"
-    - "textbook"
-  created: "2026-09-10 12:41"
-  image: "https://conbio.org/images/content_about_scb/consbioall_cover_reduced.jpg"
-  text_title: "Conservation Biology for All"
-  isbn: "978-0-19-955423-2"
-  edition: ""
-  pages: "236-261"
-  type: "textbook"
-  url: "https://conbio.org/publications/free-textbook/"
-  published: "2010-01-01"
-  doi: "10.1093/acprof:oso/9780199554232.003.0014"
-  citekey: "koh_gardner_2010"
-  pdf: "koh_gardner_2010"
-  zotero_uri: "zotero://select/library/items/WF2A5WIA"
-  zotero_pdf_path: "/Users/aliciamrich/Library/CloudStorage/GoogleDrive-aliciamrich@gmail.com/My Drive/zotero/koh_gardner_2010.pdf"
-  class_start: "BIOL4120_W16D1"
-  date_start: "2026-12-07T16:00:00"
-  week_start: 16
-  class_end: "BIOL4120_W16D1"
-  date_end: "2026-12-07T16:00:00"
-  week_end: 16
-  author_first: "Koh"
-  author_last: "Gardner"
-  author_display: "Koh and Gardner"
-  course_name: "Conservation Biology"
-  published_at: "2010-01-01"
-  released: "2010-01-01"
-  year: "2010"
-  duration_string: "25 pages"
-  topics_possible:
-    - "Landscape-Scale Approaches"
-  themes_possible:
-    - "Approaches to Conservation"
-  zotero-key: "WF2A5WIA"
-  assigned: true
-  profile: "textbook"
-  attachments:
-    - "koh_gardner_2010.pdf"
 - title: "Conservation planning and priorities"
   authors: "Thomas Brooks"
   chapter: 11
@@ -351,12 +293,12 @@
   pdf: "wilcove_2010"
   zotero_uri: "zotero://select/library/items/C8CJ34DT"
   zotero_pdf_path: "/Users/aliciamrich/Library/CloudStorage/GoogleDrive-aliciamrich@gmail.com/My Drive/zotero/wilcove_2010.pdf"
-  class_start: "BIOL4120_W15D1"
-  date_start: "2026-11-30T16:00:00"
-  week_start: 15
-  class_end: "BIOL4120_W15D1"
-  date_end: "2026-11-30T16:00:00"
-  week_end: 15
+  class_start: null
+  date_start: null
+  week_start: null
+  class_end: null
+  date_end: null
+  week_end: null
   author_first: "Wilcove"
   author_last: "Wilcove"
   author_display: "Wilcove"
@@ -440,70 +382,6 @@
   profile: "textbook"
   attachments:
     - "pimm_jenkins_2010.pdf"
-- title: "From conservation theory to practice: crossing the divide"
-  authors: "Madhu Rao, Joshua Ginsberg"
-  chapter: 15
-  sections_assigned: null
-  topics:
-    - "Community & Ecosystem Approaches"
-  themes:
-    - "Approaches to Conservation"
-  classes_assigned:
-    - class_day: "BIOL4120_W15D1"
-      date: "2026-11-30T16:00:00"
-    - class_day: "BIOL4120_W15D2"
-      date: "2026-12-02T16:00:00"
-    - class_day: "BIOL4120_W16D1"
-      date: "2026-12-07T16:00:00"
-  semesters:
-    - "26f"
-  course_prefix: "BIOL"
-  course_number: 4120
-  projects:
-    - "Conservation Biology Fall 2026"
-  area: "teaching"
-  tags:
-    - "teaching"
-    - "resource"
-    - "background"
-    - "textbook"
-  created: "2026-09-10 12:41"
-  image: "https://conbio.org/images/content_about_scb/consbioall_cover_reduced.jpg"
-  text_title: "Conservation Biology for All"
-  isbn: "978-0-19-955423-2"
-  edition: ""
-  pages: "284-312"
-  type: "textbook"
-  url: "https://conbio.org/publications/free-textbook/"
-  published: "2010-01-01"
-  doi: "10.1093/acprof:oso/9780199554232.003.0016"
-  citekey: "rao_ginsberg_2010"
-  pdf: "rao_ginsberg_2010"
-  zotero_uri: "zotero://select/library/items/7LFZ7VDM"
-  zotero_pdf_path: "/Users/aliciamrich/Library/CloudStorage/GoogleDrive-aliciamrich@gmail.com/My Drive/zotero/rao_ginsberg_2010.pdf"
-  class_start: "BIOL4120_W16D1"
-  date_start: "2026-12-07T16:00:00"
-  week_start: 16
-  class_end: "BIOL4120_W16D1"
-  date_end: "2026-12-07T16:00:00"
-  week_end: 16
-  author_first: "Rao"
-  author_last: "Ginsberg"
-  author_display: "Rao and Ginsberg"
-  course_name: "Conservation Biology"
-  published_at: "2010-01-01"
-  released: "2010-01-01"
-  year: "2010"
-  duration_string: "28 pages"
-  topics_possible:
-    - "Community & Ecosystem Approaches"
-  themes_possible:
-    - "Approaches to Conservation"
-  zotero-key: "7LFZ7VDM"
-  assigned: true
-  profile: "textbook"
-  attachments:
-    - "rao_ginsberg_2010.pdf"
 - title: "Habitat destruction: death by a thousand cuts"
   authors: "William F. Laurance"
   chapter: 4
@@ -602,6 +480,8 @@
       date: "2026-10-28T16:00:00"
     - class_day: "BIOL4120_W11D1"
       date: "2026-11-02T16:00:00"
+    - class_day: "BIOL4120_W13D1"
+      date: "2026-11-16T16:00:00"
   semesters:
     - "26f"
   course_prefix: "BIOL"
@@ -628,12 +508,12 @@
   pdf: "bennett_saunders_2010"
   zotero_uri: "zotero://select/library/items/75XKIXYQ"
   zotero_pdf_path: "/Users/aliciamrich/Library/CloudStorage/GoogleDrive-aliciamrich@gmail.com/My Drive/zotero/bennett_saunders_2010.pdf"
-  class_start: "BIOL4120_W11D1"
-  date_start: "2026-11-02T16:00:00"
-  week_start: 11
-  class_end: "BIOL4120_W11D1"
-  date_end: "2026-11-02T16:00:00"
-  week_end: 11
+  class_start: "BIOL4120_W13D1"
+  date_start: "2026-11-16T16:00:00"
+  week_start: 13
+  class_end: "BIOL4120_W13D1"
+  date_end: "2026-11-16T16:00:00"
+  week_end: 13
   author_first: "Bennett"
   author_last: "Saunders"
   author_display: "Bennett and Saunders"
@@ -657,7 +537,7 @@
   chapter: 7
   sections_assigned: null
   topics:
-    - "Invasive Alien Species (REMOTE ASYNCHRONOUS)"
+    - "Invasive Alien Species"
   themes:
     - "Threats to Biodiversity"
   classes_assigned:
@@ -673,6 +553,8 @@
       date: "2026-11-09T16:00:00"
     - class_day: "BIOL4120_W12D2"
       date: "2026-11-11T16:00:00"
+    - class_day: "BIOL4120_W15D1"
+      date: "2026-11-30T16:00:00"
   semesters:
     - "26f"
   course_prefix: "BIOL"
@@ -699,12 +581,12 @@
   pdf: "simberloff_2010"
   zotero_uri: "zotero://select/library/items/FUV6WDYZ"
   zotero_pdf_path: "/Users/aliciamrich/Library/CloudStorage/GoogleDrive-aliciamrich@gmail.com/My Drive/zotero/simberloff_2010.pdf"
-  class_start: "BIOL4120_W12D2"
-  date_start: "2026-11-11T16:00:00"
-  week_start: 12
-  class_end: "BIOL4120_W12D2"
-  date_end: "2026-11-11T16:00:00"
-  week_end: 12
+  class_start: null
+  date_start: null
+  week_start: null
+  class_end: null
+  date_end: null
+  week_end: null
   author_first: "Simberloff"
   author_last: "Simberloff"
   author_display: "Simberloff"
@@ -714,7 +596,7 @@
   year: "2010"
   duration_string: "21 pages"
   topics_possible:
-    - "Invasive Alien Species (REMOTE ASYNCHRONOUS)"
+    - "Invasive Alien Species"
   themes_possible:
     - "Threats to Biodiversity"
   zotero-key: "FUV6WDYZ"
@@ -743,6 +625,10 @@
       date: "2026-11-02T16:00:00"
     - class_day: "BIOL4120_W11D2"
       date: "2026-11-04T16:00:00"
+    - class_day: "BIOL4120_W14D1"
+      date: "2026-11-23T16:00:00"
+    - class_day: "BIOL4120_W15D1"
+      date: "2026-11-30T16:00:00"
   semesters:
     - "26f"
   course_prefix: "BIOL"
@@ -769,12 +655,12 @@
   pdf: "peres_2010"
   zotero_uri: "zotero://select/library/items/JW8ANPBG"
   zotero_pdf_path: "/Users/aliciamrich/Library/CloudStorage/GoogleDrive-aliciamrich@gmail.com/My Drive/zotero/peres_2010.pdf"
-  class_start: "BIOL4120_W11D2"
-  date_start: "2026-11-04T16:00:00"
-  week_start: 11
-  class_end: "BIOL4120_W11D2"
-  date_end: "2026-11-04T16:00:00"
-  week_end: 11
+  class_start: "BIOL4120_W15D1"
+  date_start: "2026-11-30T16:00:00"
+  week_start: 15
+  class_end: "BIOL4120_W15D1"
+  date_end: "2026-11-30T16:00:00"
+  week_end: 15
   author_first: "Peres"
   author_last: "Peres"
   author_display: "Peres"

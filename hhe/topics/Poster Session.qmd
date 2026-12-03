@@ -16,3 +16,8 @@ listing:
 ## Class Meetings
 
 **Dates:** 2026-12-10T16:00:00
+
+## Assignment
+
+<a class='btn btn-outline-primary p-3 m-2' href='../assignment/Poster_Rubric_ENVN4320.html'>Final Poster Rubric <i class='fa-solid fa-link'></i></a>
+<a class='btn btn-outline-primary p-3 m-2' href='../assignment/Poster_Instructions_ENVN4320.html'>Final Poster Instructions <i class='fa-solid fa-link'></i></a>

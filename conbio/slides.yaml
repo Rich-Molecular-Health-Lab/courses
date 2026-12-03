@@ -73,32 +73,33 @@
   profile: "slides"
   attachments:
     - "Contemporary_Conservation_Biology.jpg"
-- title: "Habitat Fragmentation and Metapopulations"
-  image: "c09fig009.jpg"
+- title: "Habitat Fragmentation & Metapopulations"
+  image: "04.png"
   tags:
     - "teaching"
     - "slides"
   course_prefix: "BIOL"
   course_number: "4120"
+  course_name: "Conservation Biology"
   projects:
     - "Conservation Biology Fall 2026"
   dates:
-    - "2026-11-02T16:00:00"
+    - "2026-11-16T16:00:00"
+    - "2026-11-18T16:00:00"
   videos:
-    []
+    - "Why This Unusual Pattern May Save the Rainforests"
   class_days:
-    - "BIOL4120_W11D1"
-  themes:
-    - "Threats to Biodiversity"
+    - "BIOL4120_W13D1"
+    - "BIOL4120_W13D2"
   area: "teaching"
   topics:
     - "Habitat Fragmentation"
-  date_start: "2026-11-02T16:00:00"
-  class_start: "BIOL4120_W11D1"
-  week_start: 11
-  week_end: 11
-  class_end: "BIOL4120_W11D1"
-  date_end: "2026-11-02T16:00:00"
+  date_start: "2026-11-16T16:00:00"
+  class_start: "BIOL4120_W13D1"
+  week_start: 13
+  week_end: 13
+  class_end: "BIOL4120_W13D2"
+  date_end: "2026-11-18T16:00:00"
   margin: 0
   maxScale: 4
   css:
@@ -107,36 +108,37 @@
     - "custom-snippets.css"
   defaultTemplate: "tpl-canva-slide"
   enableOverview: "true"
-  course_name: "Conservation Biology"
+  themes:
+    - "Threats to Biodiversity"
   profile: "slides"
   attachments:
-    - "c09fig009.jpg"
-    - "Habitat Fragmentation and Metapopulations-1.png"
-    - "Habitat Fragmentation and Metapopulations-2.png"
-    - "Habitat Fragmentation and Metapopulations-3.png"
-    - "Habitat Fragmentation and Metapopulations-4.png"
-    - "Habitat Fragmentation and Metapopulations-5.png"
-    - "Habitat Fragmentation and Metapopulations-6.png"
-    - "Habitat Fragmentation and Metapopulations-7.png"
-    - "Habitat Fragmentation and Metapopulations-8.png"
-    - "Habitat Fragmentation and Metapopulations-9.png"
-    - "Habitat Fragmentation and Metapopulations-10.png"
-    - "Habitat Fragmentation and Metapopulations-11.png"
-    - "Habitat Fragmentation and Metapopulations-12.png"
-    - "Habitat Fragmentation and Metapopulations-15.png"
-    - "Habitat Fragmentation and Metapopulations-16.png"
-    - "Habitat Fragmentation and Metapopulations-17.png"
-    - "Habitat Fragmentation and Metapopulations-18.png"
-    - "Habitat Fragmentation and Metapopulations-19.png"
-    - "Habitat Fragmentation and Metapopulations-20.png"
-    - "Habitat Fragmentation and Metapopulations-21.png"
-    - "Habitat Fragmentation and Metapopulations-22.png"
-    - "Habitat Fragmentation and Metapopulations-23.png"
-    - "Habitat Fragmentation and Metapopulations-24.png"
-    - "Habitat Fragmentation and Metapopulations-25.png"
-    - "Habitat Fragmentation and Metapopulations-26.png"
-    - "Habitat Fragmentation and Metapopulations-27.png"
-    - "Habitat Fragmentation and Metapopulations-28.png"
+    - "04.png"
+    - "02.png"
+    - "03.png"
+    - "05.png"
+    - "06.png"
+    - "07.png"
+    - "08.png"
+    - "09.png"
+    - "10.png"
+    - "11.png"
+    - "12.png"
+    - "13.png"
+    - "15.png"
+    - "16.png"
+    - "17.png"
+    - "18.png"
+    - "19.png"
+    - "20.png"
+    - "21.png"
+    - "22.png"
+    - "23.png"
+    - "24.png"
+    - "25.png"
+    - "26.png"
+    - "27.png"
+    - "28.png"
+    - "29.png"
 - title: "Habitat Loss and Degradation Slides"
   image: "c09fig008.jpg"
   tags:
@@ -150,6 +152,7 @@
     - "2026-10-21T16:00:00"
     - "2026-10-26T16:00:00"
     - "2026-10-28T16:00:00"
+    - "2026-11-09T16:00:00"
   videos:
     - "What Causes Desertification, and How Can We Restore Land"
     - "Shrimp Farming in Extensive to Intensive Ponds"
@@ -163,6 +166,7 @@
     - "BIOL4120_W9D2"
     - "BIOL4120_W10D1"
     - "BIOL4120_W10D2"
+    - "BIOL4120_W12D1"
   themes:
     - "Threats to Biodiversity"
   area: "teaching"
@@ -171,9 +175,9 @@
   date_start: "2026-10-21T16:00:00"
   class_start: "BIOL4120_W9D2"
   week_start: 9
-  week_end: 10
-  class_end: "BIOL4120_W10D2"
-  date_end: "2026-10-28T16:00:00"
+  week_end: 12
+  class_end: "BIOL4120_W12D1"
+  date_end: "2026-11-09T16:00:00"
   margin: 0
   maxScale: 4
   css:
@@ -230,6 +234,75 @@
     - "50.png"
     - "51.png"
     - "52.png"
+- title: "Overexploitation Slides"
+  image: "c10fig001.jpg"
+  tags:
+    - "teaching"
+    - "slides"
+  course_prefix: "BIOL"
+  course_number: "4120"
+  projects:
+    - "Conservation Biology Fall 2026"
+  dates:
+    - "2026-11-30T16:00:00"
+    - "2026-12-02T16:00:00"
+  videos:
+    - "In Uganda procuring responsibly with FSC"
+    - "Sustainable Logging"
+    - "The war for the Amazon's most valuable trees"
+    - "Introduction to CITES"
+    - "Cobalt Mining Is Still a Dangerous Job in Congo  Vice News"
+    - "The salmon dilemma"
+    - "America's wilderness is for sale"
+    - "The Prisoner's Dilemma - Caroline and Sam"
+  films:
+    []
+  class_days:
+    - "BIOL4120_W15D1"
+    - "BIOL4120_W15D2"
+  themes:
+    - "Threats to Biodiversity"
+  area: "teaching"
+  topics:
+    - "Overexploitation"
+  date_start: "2026-11-30T16:00:00"
+  class_start: "BIOL4120_W15D1"
+  week_start: 15
+  week_end: 15
+  class_end: "BIOL4120_W15D2"
+  date_end: "2026-12-02T16:00:00"
+  margin: 0
+  maxScale: 4
+  css:
+    - "slides-teaching.css"
+    - "callouts.css"
+    - "custom-snippets.css"
+  defaultTemplate: "tpl-fig-boxflow"
+  enableOverview: "true"
+  course_name: "Conservation Biology"
+  profile: "slides"
+  attachments:
+    - "c10fig001.jpg"
+    - "prisoners.jpg"
+    - "prisonersdilemma.jpg"
+    - "tragedy_commons.jpg"
+    - "overfishing_comic.jpg"
+    - "c10boxfig02.jpg"
+    - "c10fig005.jpg"
+    - "Overexploitation.png"
+    - "10.png"
+    - "11.png"
+    - "12.png"
+    - "Mahogany.png"
+    - "c10fig004.jpg"
+    - "27.png"
+    - "28.png"
+    - "29.png"
+    - "30.png"
+    - "40.png"
+    - "41.png"
+    - "44.png"
+    - "54.png"
 - title: "Patterns & Risk of Extinction"
   image: "c08fig002.jpg"
   tags:

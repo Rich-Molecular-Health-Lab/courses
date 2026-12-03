@@ -317,8 +317,23 @@ W14:
     date: "2026-11-24"
     themes: "Toxins"
     topics:
+      - title: "Lead Azide Detonation"
+        path: "topics/Lead Azide Detonation.qmd"
+  D2:
+    date: "2026-11-26"
+    themes: "Breaks ENVN4320"
+    topics:
+      - title: "Thanksgiving Break ENVN4320"
+        path: "topics/Thanksgiving Break ENVN4320.qmd"
+W15:
+  D1:
+    date: "2026-12-01"
+    themes: "Toxins"
+    topics:
       - title: "Synthetic Chemicals & Pollutants"
         path: "topics/Synthetic Chemicals & Pollutants.qmd"
+    slides:
+      - "slides/Synthetic Chemicals & Pollutants Slides/index.html"
     background:
       - title: "Cancer is falling nationwide. Except in Iowa.  The Excerpt"
         type: "video"
@@ -330,14 +345,7 @@ W14:
         released: "2023-02-22"
         series: "Ologies with Alie Ward"
   D2:
-    date: "2026-11-26"
-    themes: "Breaks ENVN4320"
-    topics:
-      - title: "Thanksgiving Break ENVN4320"
-        path: "topics/Thanksgiving Break ENVN4320.qmd"
-W15:
-  D1:
-    date: "2026-12-01"
+    date: "2026-12-03"
     themes: "Pathogens"
     topics:
       - title: "Vectors"
@@ -371,14 +379,13 @@ W15:
         duration_string: "00:11:50"
         released: "2026-06-17"
         series: "Public Health On Call"
-  D2:
-    date: "2026-12-03"
+W16:
+  D1:
+    date: "2026-12-08"
     themes: "Pathogens"
     topics:
       - title: "Infectious Disease"
         path: "topics/Infectious Disease.qmd"
-      - title: "Vectors"
-        path: "topics/Vectors.qmd"
     background:
       - title: "Animal Diseases and Human Health - The Sloth and Screwworm Episode"
         type: "podcast"
@@ -394,19 +401,17 @@ W15:
         duration_string: "01:16:29"
         released: "2011-11-14"
         series: "Radiolab"
-W16:
-  D1:
-    date: "2026-12-08"
-    themes: "Pathogens"
-    topics:
-      - title: "Infectious Disease"
-        path: "topics/Infectious Disease.qmd"
   D2:
     date: "2026-12-10"
     themes: "Review Days ENVN4320"
     topics:
       - title: "Poster Session"
         path: "topics/Poster Session.qmd"
+    assignments:
+      - title: "Final Poster Instructions"
+        path: "assignment/Poster_Instructions_ENVN4320.qmd"
+      - title: "Final Poster Rubric"
+        path: "assignment/Poster_Rubric_ENVN4320.qmd"
 W17:
   D1:
     date: "2026-12-15"

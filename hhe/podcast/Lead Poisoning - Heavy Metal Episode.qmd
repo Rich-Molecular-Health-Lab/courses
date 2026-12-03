@@ -17,7 +17,7 @@ categories:
 
 **Series:** This Podcast Will Kill You
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/3f8mBjnoI2RiBjKxdaQFaD)
 

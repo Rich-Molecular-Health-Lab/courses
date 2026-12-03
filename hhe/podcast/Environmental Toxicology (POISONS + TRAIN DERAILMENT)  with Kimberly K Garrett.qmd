@@ -19,7 +19,7 @@ categories:
 
 **Series:** Ologies with Alie Ward
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/1AItn0j70q8FPouz0FHdcr)
 
@@ -144,8 +144,11 @@ Website by [Kelly R. Dwyer](https://www.kellyrdwyer.com/photo)
 
 Theme song by Nick Thorburn
 
->[!view-source]- View Here
-><iframe height=700 src=https://www.alieward.com/ologies/environmentaltoxicology></iframe>
+::: {.callout-note collapse="true" title="View Here"}
+
+<iframe height=700 src=https://www.alieward.com/ologies/environmentaltoxicology></iframe>
+
+:::
 
 ## Transcript
 

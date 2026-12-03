@@ -1,3 +1,61 @@
+- title: "America's wilderness is for sale"
+  video: "https://www.youtube.com/watch?v=db5JCEktO5M"
+  description: "We need more copper. Is it worth destroying this place?Subscribe to our channel! http://goo.gl/0bsAjOThe Trump administration has opened up America's public lands to mining and fossil fuel compani"
+  duration_string: "00:10:27"
+  duration: "627"
+  creator: "Vox"
+  author: "Vox"
+  published_at: "2019-11-13"
+  released: "2019-11-13"
+  cover: "https://i.ytimg.com/vi/db5JCEktO5M/maxresdefault.jpg"
+  embed: "https://www.youtube.com/embed/db5JCEktO5M"
+  course_prefix: "BIOL"
+  course_number: "4120"
+  projects:
+    - "Conservation Biology Fall 2026"
+  topics_possible:
+    - "Habitat Loss, Fragmentation, and Degradation"
+    - "Overexploitation"
+    - "Landscape-Scale Approaches"
+  genre: "News & Politics"
+  source: "YouTube"
+  tags:
+    - "teaching"
+    - "resource"
+    - "video"
+  area: "teaching"
+  aspect_ratio: "16 / 9"
+  mx-uid: "db5JCEktO5M"
+  type: "video"
+  image: "![America's wilderness is for sale](https://i.ytimg.com/vi/db5JCEktO5M/maxresdefault.jpg)"
+  authors: "Vox"
+  series: "Vox"
+  published: "2019-11-13T00:00:00.000Z"
+  year: 2019
+  assigned: true
+  themes_possible:
+    - "Threats to Biodiversity"
+    - "Approaches to Conservation"
+  author_first: "Vox"
+  author_last: "Vox"
+  author_display: "Vox"
+  class_days:
+    - "BIOL4120_W11D2"
+    - "BIOL4120_W12D1"
+    - "BIOL4120_W14D1"
+    - "BIOL4120_W15D1"
+    - "BIOL4120_W15D2"
+  topics:
+    - "Overexploitation"
+  themes:
+    - "Threats to Biodiversity"
+  dates:
+    - "2026-11-30T16:00:00"
+    - "2026-12-02T16:00:00"
+  course_name: "Conservation Biology"
+  profile: "video"
+  attachments:
+    []
 - title: "Are We Living In the Sixth Extinction"
   video: "https://www.youtube.com/watch?v=z9gHuAwxwAs"
   description: "This time, we're the asteroid.Viewers like you help make PBS (Thank you 😃) . Support your local PBS Member Station here: https://to.pbs.org/PBSDSDonateSubscribe to It's Okay To Be Smart: http://b"
@@ -14,10 +72,6 @@
     - "Conservation Biology Fall 2026"
   topics_possible:
     - "Extinction"
-    - "Biodiversity Concepts & Measurement"
-    - "Habitat Loss and Degradation"
-    - "Overexploitation"
-    - "Climate Change & Biodiversity"
   genre: "Education"
   source: "YouTube"
   tags:
@@ -59,6 +113,64 @@
     - "2026-10-07T16:00:00"
     - "2026-10-12T16:00:00"
   course_name: "Conservation Biology"
+  profile: "video"
+  attachments:
+    []
+- title: "Community outraged after barn owl nest was destroyed on Upper West Side"
+  video: "https://www.youtube.com/watch?v=Pkzdfsbc_-E"
+  description: "Brian Shlonsky has the details on the barn owl family.Check out more Eyewitness News - http://abc7ny.com/  Find us on social media:FACEBOOK: https://www.facebook.com/ABC7NY/ INSTAGRAM: https://w"
+  duration_string: "00:02:36"
+  duration: "156"
+  creator: "Eyewitness News ABC7NY"
+  author: "Eyewitness News ABC7NY"
+  published_at: "2026-10-30"
+  released: "2026-10-30"
+  cover: "https://i.ytimg.com/vi/Pkzdfsbc_-E/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGGUgWShOMA8=&rs=AOn4CLCUHDtcRjji6aal-d17zBvUq8sW3A"
+  embed: "https://www.youtube.com/embed/Pkzdfsbc_-E"
+  course_prefix: "BIOL"
+  course_number: "4120"
+  projects:
+    - "Conservation Biology Fall 2026"
+  topics_possible:
+    - "Habitat Loss and Degradation"
+    - "Species-Level Approaches"
+  genre: "People & Blogs"
+  source: "YouTube"
+  tags:
+    - "teaching"
+    - "resource"
+    - "video"
+  area: "teaching"
+  aspect_ratio: "16 / 9"
+  mx-uid: "Pkzdfsbc_-E"
+  type: "video"
+  image: "![Community outraged after barn owl nest was destroyed on Upper West Side](https://i.ytimg.com/vi/Pkzdfsbc_-E/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGGUgWShOMA8=&rs=AOn4CLCUHDtcRjji6aal-d17zBvUq8sW3A)"
+  authors: "Eyewitness News ABC7NY"
+  series: "Eyewitness News ABC7NY"
+  assigned: true
+  themes_possible:
+    - "Threats to Biodiversity"
+    - "Approaches to Conservation"
+  class_days:
+    - "BIOL4120_W9D2"
+    - "BIOL4120_W10D1"
+    - "BIOL4120_W10D2"
+    - "BIOL4120_W12D1"
+  topics:
+    - "Habitat Loss and Degradation"
+  themes:
+    - "Threats to Biodiversity"
+  dates:
+    - "2026-10-21T16:00:00"
+    - "2026-10-26T16:00:00"
+    - "2026-10-28T16:00:00"
+    - "2026-11-09T16:00:00"
+  course_name: "Conservation Biology"
+  author_first: "ABC7NY"
+  author_last: "ABC7NY"
+  author_display: "Eyewitness News ABC7NY"
+  published: "2026-10-30T00:00:00.000Z"
+  year: 2026
   profile: "video"
   attachments:
     []
@@ -146,6 +258,7 @@
     - "BIOL4120_W9D2"
     - "BIOL4120_W10D1"
     - "BIOL4120_W10D2"
+    - "BIOL4120_W12D1"
   topics:
     - "Habitat Loss and Degradation"
   themes:
@@ -156,6 +269,7 @@
     - "2026-10-21T16:00:00"
     - "2026-10-26T16:00:00"
     - "2026-10-28T16:00:00"
+    - "2026-11-09T16:00:00"
   profile: "video"
   attachments:
     []
@@ -276,6 +390,61 @@
   profile: "video"
   attachments:
     []
+- title: "How to train giant rats to fight wildlife trafficking"
+  video: "https://www.youtube.com/watch?v=7xwgcGg-Lwk"
+  description: "In the fight against illegal wildlife trafficking, an unexpected hero has emerged—the African giant pouched rat. Scientists in Tanzania are training these rodents to detect hidden contraband like pang"
+  duration_string: "00:06:56"
+  duration: "416"
+  creator: "Mongabay"
+  author: "Mongabay"
+  published_at: "2025-02-12"
+  released: "2025-02-12"
+  cover: "https://i.ytimg.com/vi/7xwgcGg-Lwk/maxresdefault.jpg"
+  embed: "https://www.youtube.com/embed/7xwgcGg-Lwk"
+  course_prefix: "BIOL"
+  course_number: "4120"
+  projects:
+    - "Conservation Biology Fall 2026"
+  topics_possible:
+    - "Overexploitation"
+  genre: "Science & Technology"
+  source: "YouTube"
+  tags:
+    - "teaching"
+    - "resource"
+    - "video"
+  area: "teaching"
+  aspect_ratio: "16 / 9"
+  mx-uid: "7xwgcGg-Lwk"
+  type: "video"
+  image: "![How to train giant rats to fight wildlife trafficking](https://i.ytimg.com/vi/7xwgcGg-Lwk/maxresdefault.jpg)"
+  authors: "Mongabay"
+  series: "Mongabay"
+  author_first: "Mongabay"
+  author_last: "Mongabay"
+  author_display: "Mongabay"
+  published: "2025-02-12T00:00:00.000Z"
+  year: 2025
+  assigned: true
+  themes_possible:
+    - "Threats to Biodiversity"
+  class_days:
+    - "BIOL4120_W11D2"
+    - "BIOL4120_W12D1"
+    - "BIOL4120_W14D1"
+    - "BIOL4120_W15D1"
+    - "BIOL4120_W15D2"
+  topics:
+    - "Overexploitation"
+  themes:
+    - "Threats to Biodiversity"
+  dates:
+    - "2026-11-30T16:00:00"
+    - "2026-12-02T16:00:00"
+  course_name: "Conservation Biology"
+  profile: "video"
+  attachments:
+    []
 - title: "How Wolves Change Rivers"
   video: "https://www.youtube.com/watch?v=W88Sact1kws"
   description: "Embark on a journey to Yellowstone, where a few wolves did not just roam, but rewrote the rules of an entire ecosystem. Discover how these majestic predators triggered a cascade of life, transforming"
@@ -292,7 +461,6 @@
     - "Conservation Biology Fall 2026"
   topics_possible:
     - "Landscape-Scale Approaches"
-    - "Community & Ecosystem Approaches"
     - "Biodiversity Concepts & Measurement"
   genre: "Nonprofits & Activism"
   source: "YouTube"
@@ -328,6 +496,175 @@
   author_first: "Human"
   author_last: "Human"
   author_display: "Sustainable Human"
+  profile: "video"
+  attachments:
+    []
+- title: "In Uganda procuring responsibly with FSC"
+  video: "https://www.youtube.com/watch?v=YdMEz4s8xQk"
+  description: "Uganda's forests, the nation's green heartbeat, are vanishing at an alarming rate. In 2023 alone, 37.6 thousand hectares disappeared, threatening communities and irreplaceable biodiversity. From strug"
+  duration_string: "00:07:23"
+  duration: "443"
+  creator: "FSC Africa"
+  author: "FSC Africa"
+  published_at: "2025-06-10"
+  released: "2025-06-10"
+  cover: "https://i.ytimg.com/vi/YdMEz4s8xQk/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGGUgUSg8MA8=&rs=AOn4CLA6ULqKE_uA_5SrMaM-tGELvQIhjA"
+  embed: "https://www.youtube.com/embed/YdMEz4s8xQk"
+  course_prefix: "BIOL"
+  course_number: "4120"
+  projects:
+    - "Conservation Biology Fall 2026"
+  topics_possible:
+    - "Habitat Loss, Fragmentation, and Degradation"
+    - "Overexploitation"
+    - "Landscape-Scale Approaches"
+    - "Community & Ecosystem Approaches"
+  genre: "People & Blogs"
+  source: "YouTube"
+  tags:
+    - "teaching"
+    - "resource"
+    - "video"
+  area: "teaching"
+  aspect_ratio: "16 / 9"
+  mx-uid: "YdMEz4s8xQk"
+  type: "video"
+  image: "![In Uganda procuring responsibly with FSC](https://i.ytimg.com/vi/YdMEz4s8xQk/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGGUgUSg8MA8=&rs=AOn4CLA6ULqKE_uA_5SrMaM-tGELvQIhjA)"
+  authors: "FSC Africa"
+  series: "FSC Africa"
+  published: "2025-06-10T00:00:00.000Z"
+  year: 2025
+  assigned: true
+  themes_possible:
+    - "Threats to Biodiversity"
+    - "Approaches to Conservation"
+  author_first: "Africa"
+  author_last: "Africa"
+  author_display: "FSC Africa"
+  class_days:
+    - "BIOL4120_W11D2"
+    - "BIOL4120_W12D1"
+    - "BIOL4120_W14D1"
+    - "BIOL4120_W15D1"
+    - "BIOL4120_W15D2"
+  topics:
+    - "Overexploitation"
+  themes:
+    - "Threats to Biodiversity"
+  dates:
+    - "2026-11-30T16:00:00"
+    - "2026-12-02T16:00:00"
+  course_name: "Conservation Biology"
+  profile: "video"
+  attachments:
+    []
+- title: "Introduction to CITES"
+  video: "https://www.youtube.com/watch?v=NhT0qn9pYMM"
+  description: "CITES is the Convention on International Trade in Endangered Species of Wild Fauna and Flora. It is a global environmental agreement that ensures that international trading of wild plants and animals"
+  duration_string: "00:02:14"
+  duration: "134"
+  creator: "CITES"
+  author: "CITES"
+  published_at: "2025-11-26"
+  released: "2025-11-26"
+  cover: "https://i.ytimg.com/vi/NhT0qn9pYMM/maxresdefault.jpg"
+  embed: "https://www.youtube.com/embed/NhT0qn9pYMM"
+  course_prefix: "BIOL"
+  course_number: "4120"
+  projects:
+    - "Conservation Biology Fall 2026"
+  topics_possible:
+    - "Overexploitation"
+  genre: "Nonprofits & Activism"
+  source: "YouTube"
+  tags:
+    - "teaching"
+    - "resource"
+    - "video"
+  area: "teaching"
+  aspect_ratio: "16 / 9"
+  mx-uid: "NhT0qn9pYMM"
+  type: "video"
+  image: "![Introduction to CITES](https://i.ytimg.com/vi/NhT0qn9pYMM/maxresdefault.jpg)"
+  authors: "CITES"
+  series: "CITES"
+  published: "2025-11-26T00:00:00.000Z"
+  year: 2025
+  assigned: true
+  themes_possible:
+    - "Threats to Biodiversity"
+  author_first: "CITES"
+  author_last: "CITES"
+  author_display: "CITES"
+  class_days:
+    - "BIOL4120_W11D2"
+    - "BIOL4120_W12D1"
+    - "BIOL4120_W14D1"
+    - "BIOL4120_W15D1"
+    - "BIOL4120_W15D2"
+  topics:
+    - "Overexploitation"
+  themes:
+    - "Threats to Biodiversity"
+  dates:
+    - "2026-11-30T16:00:00"
+    - "2026-12-02T16:00:00"
+  course_name: "Conservation Biology"
+  profile: "video"
+  attachments:
+    []
+- title: "Maximum Sustainable Yield (MSY) - EXPLAINED"
+  video: "https://www.youtube.com/watch?v=hw5wso1lcfs"
+  description: "Maximum Sustainable Yield (MSY) is one of the key concepts and goals of sustainable fisheries management - let professor Scott Heppell from Oregon State University explain what it means, and why quota"
+  duration_string: "00:02:52"
+  duration: "172"
+  creator: "Positively Groundfish"
+  author: "Positively Groundfish"
+  published_at: "2022-09-08"
+  released: "2022-09-08"
+  cover: "https://i.ytimg.com/vi/hw5wso1lcfs/maxresdefault.jpg"
+  embed: "https://www.youtube.com/embed/hw5wso1lcfs"
+  course_prefix: "BIOL"
+  course_number: "4120"
+  projects:
+    - "Conservation Biology Fall 2026"
+  topics_possible:
+    - "Overexploitation"
+  genre: "Nonprofits & Activism"
+  source: "YouTube"
+  tags:
+    - "teaching"
+    - "resource"
+    - "video"
+  area: "teaching"
+  aspect_ratio: "16 / 9"
+  mx-uid: "hw5wso1lcfs"
+  type: "video"
+  image: "![Maximum Sustainable Yield (MSY) - EXPLAINED](https://i.ytimg.com/vi/hw5wso1lcfs/maxresdefault.jpg)"
+  authors: "Positively Groundfish"
+  series: "Positively Groundfish"
+  author_first: "Groundfish"
+  author_last: "Groundfish"
+  author_display: "Positively Groundfish"
+  published: "2022-09-08T00:00:00.000Z"
+  year: 2022
+  assigned: true
+  themes_possible:
+    - "Threats to Biodiversity"
+  class_days:
+    - "BIOL4120_W11D2"
+    - "BIOL4120_W12D1"
+    - "BIOL4120_W14D1"
+    - "BIOL4120_W15D1"
+    - "BIOL4120_W15D2"
+  topics:
+    - "Overexploitation"
+  themes:
+    - "Threats to Biodiversity"
+  dates:
+    - "2026-11-30T16:00:00"
+    - "2026-12-02T16:00:00"
+  course_name: "Conservation Biology"
   profile: "video"
   attachments:
     []
@@ -374,6 +711,7 @@
     - "BIOL4120_W9D2"
     - "BIOL4120_W10D1"
     - "BIOL4120_W10D2"
+    - "BIOL4120_W12D1"
   topics:
     - "Habitat Loss and Degradation"
   themes:
@@ -382,6 +720,7 @@
     - "2026-10-21T16:00:00"
     - "2026-10-26T16:00:00"
     - "2026-10-28T16:00:00"
+    - "2026-11-09T16:00:00"
   course_name: "Conservation Biology"
   profile: "video"
   attachments:
@@ -426,6 +765,7 @@
     - "BIOL4120_W9D2"
     - "BIOL4120_W10D1"
     - "BIOL4120_W10D2"
+    - "BIOL4120_W12D1"
   topics:
     - "Habitat Loss and Degradation"
   themes:
@@ -434,10 +774,67 @@
     - "2026-10-21T16:00:00"
     - "2026-10-26T16:00:00"
     - "2026-10-28T16:00:00"
+    - "2026-11-09T16:00:00"
   course_name: "Conservation Biology"
   author_first: "Watch"
   author_last: "Watch"
   author_display: "Seafood Watch"
+  profile: "video"
+  attachments:
+    []
+- title: "Sustainable Logging"
+  video: "https://www.youtube.com/watch?v=H-Cn1FwuRpg"
+  description: "Sustainable forestry helps strike a balance between the needs of people and the health of our forests.➡ Subscribe: http://bit.ly/NatGeoSubscribeAbout National Geographic:National Geographic is the"
+  duration_string: "00:02:38"
+  duration: "158"
+  creator: "National Geographic"
+  author: "National Geographic"
+  published_at: "2010-04-28"
+  released: "2010-04-28"
+  cover: "https://i.ytimg.com/vi/H-Cn1FwuRpg/maxresdefault.jpg"
+  embed: "https://www.youtube.com/embed/H-Cn1FwuRpg"
+  course_prefix: "BIOL"
+  course_number: "4120"
+  projects:
+    - "Conservation Biology Fall 2026"
+  topics_possible:
+    - "Overexploitation"
+  genre: "Entertainment"
+  source: "YouTube"
+  tags:
+    - "teaching"
+    - "resource"
+    - "video"
+  area: "teaching"
+  aspect_ratio: "16 / 9"
+  mx-uid: "H-Cn1FwuRpg"
+  type: "video"
+  image: "![Sustainable Logging](https://i.ytimg.com/vi/H-Cn1FwuRpg/maxresdefault.jpg)"
+  authors: "National Geographic"
+  series: "National Geographic"
+  author_first: "Geographic"
+  author_last: "Geographic"
+  author_display: "National Geographic"
+  published: "2010-04-28T00:00:00.000Z"
+  year: 2010
+  assigned: true
+  themes_possible:
+    - "Threats to Biodiversity"
+    - "Approaches to Conservation"
+  class_days:
+    - "BIOL4120_W11D2"
+    - "BIOL4120_W12D1"
+    - "BIOL4120_W14D1"
+    - "BIOL4120_W15D1"
+    - "BIOL4120_W15D2"
+  topics:
+    - "Overexploitation"
+  themes:
+    - "Threats to Biodiversity"
+  dates:
+    - "2026-11-30T16:00:00"
+    - "2026-12-02T16:00:00"
+  course_name: "Conservation Biology"
   profile: "video"
   attachments:
     []
@@ -512,8 +909,6 @@
     - "Conservation Biology Fall 2026"
   topics_possible:
     - "Habitat Loss and Degradation"
-    - "Overexploitation"
-    - "Landscape-Scale Approaches"
   genre: "News & Politics"
   source: "YouTube"
   tags:
@@ -542,6 +937,7 @@
     - "BIOL4120_W9D2"
     - "BIOL4120_W10D1"
     - "BIOL4120_W10D2"
+    - "BIOL4120_W12D1"
   topics:
     - "Habitat Loss and Degradation"
   themes:
@@ -550,6 +946,122 @@
     - "2026-10-21T16:00:00"
     - "2026-10-26T16:00:00"
     - "2026-10-28T16:00:00"
+    - "2026-11-09T16:00:00"
+  course_name: "Conservation Biology"
+  profile: "video"
+  attachments:
+    []
+- mx-uid: "817385912641732091650"
+  video: "https://www.netflix.com/watch/81738591?trackId=264173209"
+  duration_string: "00:01:04"
+  assigned: true
+  description: "Sam and Caroline discuss the Prisoner's Dilemma in relation to their current situation."
+  published_at: "2026-11-19"
+  cover: "https://m.media-amazon.com/images/M/MV5BMDU0NTI4YzUtMjI2Yy00NjJhLTkzOGItZDI0ZDNmZWE1ZDA0XkEyXkFqcGc@._V1_QL75_UX800_.jpg"
+  embed: "https://www.netflix.com/watch/81738591?trackId=264173209"
+  course_prefix: "BIOL"
+  course_number: 4120
+  projects:
+    - "Conservation Biology Fall 2026"
+  topics_possible:
+    - "Overexploitation"
+  genre: "TV clip"
+  source: "Netflix"
+  tags:
+    - "teaching"
+    - "resource"
+    - "video"
+    - "episode"
+  series: "The Altruists"
+  episode_number: 7
+  episode_season: 1
+  area: "teaching"
+  aspect_ratio: "16 / 9"
+  type: "video"
+  title: "The Prisoner's Dilemma - Caroline and Sam"
+  clip_start: "00:16:50"
+  clip_end: "00:17:54"
+  image: "![The Prisoner's Dilemma - Caroline and Sam](https://m.media-amazon.com/images/M/MV5BMDU0NTI4YzUtMjI2Yy00NjJhLTkzOGItZDI0ZDNmZWE1ZDA0XkEyXkFqcGc@._V1_QL75_UX800_.jpg)"
+  duration: 64
+  authors: "The Altruists"
+  creator: "The Altruists"
+  author_first: "Altruists"
+  author_last: "Altruists"
+  author_display: "The Altruists"
+  published: "2026-11-19T00:00:00.000Z"
+  released: "2026-11-19"
+  year: 2026
+  themes_possible:
+    - "Threats to Biodiversity"
+  class_days:
+    - "BIOL4120_W15D1"
+    - "BIOL4120_W15D2"
+  topics:
+    - "Overexploitation"
+  themes:
+    - "Threats to Biodiversity"
+  dates:
+    - "2026-11-30T16:00:00"
+    - "2026-12-02T16:00:00"
+  course_name: "Conservation Biology"
+  profile: "video"
+  attachments:
+    []
+- title: "The salmon dilemma"
+  video: "https://www.youtube.com/watch?v=14pAZJMgnZw&t=228s"
+  description: "Earth’s population is growing. We’re expected to have 2 billion more mouths to feed by 2050. But how can we feed all those people in a way that is still sustainable and ethical? Many have argued that"
+  duration_string: "7:55"
+  creator: "Vox"
+  author: "Vox"
+  published_at: "2025-11-13"
+  released: "2025-11-13"
+  cover: "https://i.ytimg.com/vi/14pAZJMgnZw/maxresdefault.jpg"
+  embed: "https://www.youtube.com/embed/14pAZJMgnZw?start=228"
+  course_prefix: "BIOL"
+  course_number: 4120
+  projects:
+    - "Conservation Biology Fall 2026"
+  topics_possible:
+    - "Extinction"
+    - "Overexploitation"
+    - "Species-Level Approaches"
+    - "Climate Change & Biodiversity"
+  genre: "News & Politics"
+  source: "YouTube"
+  tags:
+    - "teaching"
+    - "resource"
+    - "video"
+  area: "teaching"
+  aspect_ratio: "16 / 9"
+  mx-uid: "14pAZJMgnZw87741124305"
+  duration: "476"
+  type: "video"
+  image: "![The salmon dilemma](https://i.ytimg.com/vi/14pAZJMgnZw/maxresdefault.jpg)"
+  authors: "Vox"
+  series: "Vox"
+  author_first: "Vox"
+  author_last: "Vox"
+  author_display: "Vox"
+  published: "2025-11-13T00:00:00.000Z"
+  year: 2025
+  assigned: true
+  themes_possible:
+    - "Threats to Biodiversity"
+    - "Approaches to Conservation"
+  class_days:
+    - "BIOL4120_W11D2"
+    - "BIOL4120_W12D1"
+    - "BIOL4120_W14D1"
+    - "BIOL4120_W15D1"
+    - "BIOL4120_W15D2"
+  topics:
+    - "Overexploitation"
+  themes:
+    - "Threats to Biodiversity"
+  dates:
+    - "2026-11-30T16:00:00"
+    - "2026-12-02T16:00:00"
   course_name: "Conservation Biology"
   profile: "video"
   attachments:
@@ -571,7 +1083,6 @@
   topics_possible:
     - "Extinction"
     - "Overexploitation"
-    - "The Rise of Conservation Biology"
   genre: "Entertainment"
   source: "YouTube"
   tags:
@@ -654,6 +1165,7 @@
     - "BIOL4120_W9D2"
     - "BIOL4120_W10D1"
     - "BIOL4120_W10D2"
+    - "BIOL4120_W12D1"
   topics:
     - "Habitat Loss and Degradation"
   themes:
@@ -662,6 +1174,7 @@
     - "2026-10-21T16:00:00"
     - "2026-10-26T16:00:00"
     - "2026-10-28T16:00:00"
+    - "2026-11-09T16:00:00"
   course_name: "Conservation Biology"
   authors: "Groundswell Film"
   series: "Groundswell Film"
@@ -721,6 +1234,7 @@
     - "BIOL4120_W9D2"
     - "BIOL4120_W10D1"
     - "BIOL4120_W10D2"
+    - "BIOL4120_W12D1"
   topics:
     - "Habitat Loss and Degradation"
   themes:
@@ -729,6 +1243,62 @@
     - "2026-10-21T16:00:00"
     - "2026-10-26T16:00:00"
     - "2026-10-28T16:00:00"
+    - "2026-11-09T16:00:00"
+  course_name: "Conservation Biology"
+  profile: "video"
+  attachments:
+    []
+- title: "Why This Unusual Pattern May Save the Rainforests"
+  video: "https://www.youtube.com/watch?v=EDpCLIgfHXo&t=114s"
+  description: "Check out In the Margins on @pbsorigins : https://youtu.be/Y1cJCowMz9M?feature=sharedCheck out Roots of Resistance on @pbsorigins : https://youtu.be/rUCrmh58GrU?si=b6HPENjsnEKYPrzKThe Choco region"
+  duration_string: "9:34"
+  creator: "PBS Terra"
+  author: "PBS Terra"
+  published_at: "2024-09-12"
+  released: "2024-09-12"
+  cover: "https://i.ytimg.com/vi/EDpCLIgfHXo/maxresdefault.jpg"
+  embed: "https://www.youtube.com/embed/EDpCLIgfHXo?start=114"
+  course_prefix: "BIOL"
+  course_number: 4120
+  projects:
+    - "Conservation Biology Fall 2026"
+  topics_possible:
+    - "Habitat Loss and Degradation"
+    - "Landscape-Scale Approaches"
+    - "Habitat Fragmentation"
+  genre: "Education"
+  source: "YouTube"
+  tags:
+    - "teaching"
+    - "resource"
+    - "video"
+  area: "teaching"
+  aspect_ratio: "16 / 9"
+  mx-uid: "EDpCLIgfHXo87741124305"
+  duration: "575"
+  type: "video"
+  image: "![Why This Unusual Pattern May Save the Rainforests](https://i.ytimg.com/vi/EDpCLIgfHXo/maxresdefault.jpg)"
+  authors: "PBS Terra"
+  series: "PBS Terra"
+  author_first: "Terra"
+  author_last: "Terra"
+  author_display: "PBS Terra"
+  published: "2024-09-12T00:00:00.000Z"
+  year: 2024
+  assigned: true
+  themes_possible:
+    - "Threats to Biodiversity"
+    - "Approaches to Conservation"
+  class_days:
+    - "BIOL4120_W13D1"
+    - "BIOL4120_W13D2"
+  topics:
+    - "Habitat Fragmentation"
+  themes:
+    - "Threats to Biodiversity"
+  dates:
+    - "2026-11-16T16:00:00"
+    - "2026-11-18T16:00:00"
   course_name: "Conservation Biology"
   profile: "video"
   attachments:

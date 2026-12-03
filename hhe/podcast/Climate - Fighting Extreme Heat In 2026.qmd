@@ -17,7 +17,7 @@ categories:
 
 **Series:** 1A
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/5wTsq0Cx1wwAR5l2OvjuDi)
 

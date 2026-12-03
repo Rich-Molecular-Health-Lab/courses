@@ -20,7 +20,7 @@ listing:
 <a class='btn btn-outline-primary p-3 m-2' href='../slides/Wildfires/index.html'>Wildfires <i class='fa-solid fa-link'></i></a>
 <a class='btn btn-outline-secondary p-3 m-2' href='../slides/Wildfires/index.html?print-pdf' target='_blank' rel='noopener'>Printable PDF <i class='fa-solid fa-file-pdf'></i></a>
 
-### Videos or Films Watched
+## Videos or Films Watched
 
 ### The Most Dangerous Wildfires All Have ONE THING in Common
 
@@ -68,9 +68,9 @@ Thank you Margaret A. Carghill Philanthropies for supporting PBS.
 
 
 
-#### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
-##### The new wildfire reality
+**The new wildfire reality**
 
 
 **0:00** · 80% of wildfire destruction is caused by one type of fire that until recently was rare. Scientists just figured out what these destructive fires have in common, and it's not what you might guess to understand what's going on. We talked to Battalion Chief, Mike McClintock, who fought this type of fire during the summer of 2024.
@@ -79,7 +79,7 @@ Thank you Margaret A. Carghill Philanthropies for supporting PBS.
 
 **0:43** · The number of homes burned each year is going up. The Rim fire in California was massive at over 257,000 acres, but it only destroyed 11 homes and no one died. When you compare that to the Lahaina fire in Maui, which was a hundred times smaller, burned 2200 homes and buildings and was the deadliest fire in modern U.S. history, it's obvious that we're missing something.
 
-##### Revisiting fire research
+**Revisiting fire research**
 
 **1:09** · In this episode, we're going to look at new research that could fundamentally change how we think about wildfire risk, what to expect in the future and what we can do to prevent losses. With entire towns being wiped off the map like Paradise, California, Jennifer and her team wanted to understand why.
 
@@ -99,7 +99,7 @@ Thank you Margaret A. Carghill Philanthropies for supporting PBS.
 
 **2:26** · This is a new discovery that we have made by putting together all of these different data sources and looking at fire from space.
 
-##### Speed dictates destruction
+**Speed dictates destruction**
 
 
 **2:33** · Today, so many science discoveries don't happen in the field, but in simulations powered by enormous supercomputers that perform quadrillions of calculations each second to model our climate. I got to visit one of these supercomputers in my new show, Weathered: Earth's Extremes, where I traveled the world to find out where we are and where we're going in this moment of climate change. You can watch right now on the PBS app, but back to fire.
@@ -112,7 +112,7 @@ Thank you Margaret A. Carghill Philanthropies for supporting PBS.
 
 **3:28** · And fast fires themselves changed in a worrying way during the study window. We'll get to that in a bit, but first, why are fast fires so destructive?
 
-##### Firefighting in fast fires
+**Firefighting in fast fires**
 
 **3:37** · And why are they so destructive in a place like Southern California with some of the most experienced firefighters in the world, backed by impressive air support?
 
@@ -138,7 +138,7 @@ Thank you Margaret A. Carghill Philanthropies for supporting PBS.
 
 **5:04** · So they fought from house to house and help residents evacuate. By the end of September 10th, the Bridge Fire had exploded from 4,000 acres to over 34,000. This fire is part of a growing trend. During Jennifer's 20 year study period, fires got 249% faster across the West and 400% faster in California.
 
-##### Drivers of rapid spread
+**Drivers of rapid spread**
 
 **5:26** · But what's making them faster?
 
@@ -156,7 +156,7 @@ Thank you Margaret A. Carghill Philanthropies for supporting PBS.
 
 **6:46** · So what does that mean for the future of fast fires?
 
-##### Climate change and risk
+**Climate change and risk**
 
 
 **6:50** · With increasing temperatures, we know that we're essentially pulling more moisture out of fuels, we're making them drier. And that's the big impact of climate change on fire is making fuels more available and more available throughout the year.
@@ -165,7 +165,7 @@ Thank you Margaret A. Carghill Philanthropies for supporting PBS.
 
 **7:13** · Models predict that the number of extreme fire spread events will more than double with two degrees Celsius of global warming, plus a doubling of acres burned. And that's not far from our current level of warming. We can't have a fast fire without strong wind. But the type of wind that causes many destructive fires has a special characteristic that makes it particularly dangerous.
 
-##### The danger of wind events
+**The danger of wind events**
 
 **7:35** · We worked with NASA to create scientifically accurate animations of the wind and fire progressions during a handful of fast, destructive fires to illustrate what's going on.
 
@@ -181,7 +181,7 @@ Thank you Margaret A. Carghill Philanthropies for supporting PBS.
 
 **9:13** · During the Labor Day fires, river canyons turned into wind tunnels with speeds reaching 100 miles per hour. Wind blew over power lines and ignited fires in and around small communities, fanning existing fires to create one of the most destructive fire seasons in state history. These aren't just regular wildfires, they're wind events with fire in them.
 
-##### Preparing for future fires
+**Preparing for future fires**
 
 
 **9:36** · In those situations where you have an extreme wind event, basically the fire becomes uncontrollable. You know, fire suppression efforts are extremely ineffective in that situation. 'cause basically, for safety reasons, the firefighters just have to get out of the way. And so there's, there's really no stopping it.
@@ -218,6 +218,8 @@ Thank you Margaret A. Carghill Philanthropies for supporting PBS.
 
 **11:47** · Let us know and we'll see you next time on Weathered.
 
+:::
+
 ## Assigned Background
 
 ### Are extreme wildfires the new normal?
@@ -230,7 +232,7 @@ Thank you Margaret A. Carghill Philanthropies for supporting PBS.
 
 **Series:** Short Wave
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/1tb57pZrmEsMAjrCLNYjZp)
 
@@ -242,7 +244,7 @@ With parts of the U.S, Canada, Spain and France all ablaze with wildfires, you m
 
 <iframe src="https://www.npr.org/player/embed/nx-s1-5909367/nx-s1-mx-5909367-1" width="100%" height="290" frameborder="0" scrolling="no" title="NPR embedded audio player"></iframe>
 
-#### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
 REGINA BARBER: Hey, Short Wavers. It's Gina here with a request-- follow us on whichever app you're listening from. We love sharing cool and important science stories with you. And following us means you'll always know when our next episode is ready, just for you. And guess what. The next episode is ready.
 
@@ -492,6 +494,8 @@ ROTT: The audio engineer was Robert Rodriguez. Special thanks to science corresp
 
 BARBER: And I'm Regina Barber. Thank you so much for listening to Short Wave from NPR.
 
+:::
+
 ### Catching Fire
 
 ![Catching Fire](https://i.scdn.co/image/ab67656300005f1f188f54599e90d89a077379e7)
@@ -502,7 +506,7 @@ BARBER: And I'm Regina Barber. Thank you so much for listening to Short Wave fro
 
 **Series:** Big Picture Science
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/6jfG9c5PL4njvJVVeZ3XNl)
 
@@ -513,6 +517,8 @@ We have too much “bad fire.” Not only destructive wildfires, but the combust
 :::
 
 ## Optional Material (Dive Deeper)
+
+::::: {.panel-tabset}
 
 ### Podcasts
 
@@ -526,7 +532,7 @@ We have too much “bad fire.” Not only destructive wildfires, but the combust
 
 **Series:** Short Wave
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/1tb57pZrmEsMAjrCLNYjZp)
 
@@ -538,7 +544,7 @@ With parts of the U.S, Canada, Spain and France all ablaze with wildfires, you m
 
 <iframe src="https://www.npr.org/player/embed/nx-s1-5909367/nx-s1-mx-5909367-1" width="100%" height="290" frameborder="0" scrolling="no" title="NPR embedded audio player"></iframe>
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
 REGINA BARBER: Hey, Short Wavers. It's Gina here with a request-- follow us on whichever app you're listening from. We love sharing cool and important science stories with you. And following us means you'll always know when our next episode is ready, just for you. And guess what. The next episode is ready.
 
@@ -788,6 +794,8 @@ ROTT: The audio engineer was Robert Rodriguez. Special thanks to science corresp
 
 BARBER: And I'm Regina Barber. Thank you so much for listening to Short Wave from NPR.
 
+:::
+
 #### Carlos Gould on wildfire smoke and our health
 
 ![Carlos Gould on wildfire smoke and our health](https://i.scdn.co/image/ab67656300005f1fe444c1a2a309addf091b84dc)
@@ -798,7 +806,7 @@ BARBER: And I'm Regina Barber. Thank you so much for listening to Short Wave fro
 
 **Series:** Agents of Change in Environmental Justice
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/6qLoVrjWQKjhDaZSpAOyW1)
 
@@ -818,7 +826,7 @@ Dr. Carlos Gould joins the Agents of Change in Environmental Justice podcast to 
 
 **Series:** Big Picture Science
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/6jfG9c5PL4njvJVVeZ3XNl)
 
@@ -838,7 +846,7 @@ We have too much “bad fire.” Not only destructive wildfires, but the combust
 
 **Series:** Short Wave
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/3cGeZwnJuhb2E6JZNKaNWm)
 
@@ -858,7 +866,7 @@ In the Arctic Ocean, sea ice is shrinking as the climate heats up. In the Wester
 
 **Series:** Ologies with Alie Ward
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/7yVhgMzMHrTQuf7pTWCGGd)
 
@@ -880,7 +888,7 @@ Once again: the world is on fire. As wildfires burn across Canada and their smok
 
 **Series:** Science Friday
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/4lOTnPBGyzttWA4ojN93EC)
 
@@ -900,7 +908,7 @@ The University of Hawaiʻi study will be the largest of its kind to investigate 
 
 **Series:** Fat Science
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/6BnKBGUibBOScTD6R9zoUf)
 
@@ -922,7 +930,7 @@ Is wildfire smoke affecting more than just your lungs?Poor air quality affects n
 
 **Series:** Short Wave
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/00SSeBcRQcI9jxSgpMXq2U)
 
@@ -942,7 +950,7 @@ Canada is having its worst fire season in modern history. The fires have burnt m
 
 **Series:** Radiolab
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/2oShwZuOUsJ64ElWTYZIc5)
 
@@ -1063,9 +1071,9 @@ https://www.epa.gov/indoor-air-quality-iaq/air-cleaners-and-air-filters-home#:~:
 
 10:24 Personal protection
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
-###### Intro
+**Intro**
 
 **0:00** · out here in Northern California.
 
@@ -1097,7 +1105,7 @@ https://www.epa.gov/indoor-air-quality-iaq/air-cleaners-and-air-filters-home#:~:
 
 **1:18** · That smoke is what really does the damage like burning eyes, a sore throat, a cough.
 
-###### lung and cardiac impact of smoke
+**lung and cardiac impact of smoke**
 
 **1:25** · But there are certain vulnerable populations that may have much more health impacts.
 
@@ -1115,7 +1123,7 @@ https://www.epa.gov/indoor-air-quality-iaq/air-cleaners-and-air-filters-home#:~:
 
 **2:17** · It seems that fire season is getting longer and the fires are getting worse.
 
-###### Maiya May talks about long-term trends
+**Maiya May talks about long-term trends**
 
 **2:22** · But I worry, will this trend continue forever?
 
@@ -1157,7 +1165,7 @@ https://www.epa.gov/indoor-air-quality-iaq/air-cleaners-and-air-filters-home#:~:
 
 **4:22** · So what exactly is in smoke that makes it so harmful?
 
-###### What is in wildfire smoke?
+**What is in wildfire smoke?**
 
 **4:25** · Well, obviously, it depends on what's burning, but combustion always produces pollutants.
 
@@ -1195,7 +1203,7 @@ https://www.epa.gov/indoor-air-quality-iaq/air-cleaners-and-air-filters-home#:~:
 
 **6:01** · one big concern is the effect of repeated exposures year after year.
 
-###### Effects of repeated exposure
+**Effects of repeated exposure**
 
 **6:06** · Or breathing in smoke for days and days on end.
 
@@ -1207,7 +1215,7 @@ https://www.epa.gov/indoor-air-quality-iaq/air-cleaners-and-air-filters-home#:~:
 
 **6:27** · The studies haven't been done, but we can learn something by looking at the people who are exposed to smoke routinely as part of their job.
 
-###### Studies on firefighters
+**Studies on firefighters**
 
 **6:35** · I'm talking about firefighters.
 
@@ -1231,7 +1239,7 @@ https://www.epa.gov/indoor-air-quality-iaq/air-cleaners-and-air-filters-home#:~:
 
 **7:37** · some of the connections are surprising.
 
-###### Surprising but less-studied health impacts
+**Surprising but less-studied health impacts**
 
 **7:39** · For example, some studies have found that smoke exposure increases risk of developing dementia.
 
@@ -1249,7 +1257,7 @@ https://www.epa.gov/indoor-air-quality-iaq/air-cleaners-and-air-filters-home#:~:
 
 **8:08** · wildfires can cause personal and environmental devastation.
 
-###### impact on pregant women and babies
+**impact on pregant women and babies**
 
 **8:12** · And few places know this as well as Northern California.
 
@@ -1279,7 +1287,7 @@ https://www.epa.gov/indoor-air-quality-iaq/air-cleaners-and-air-filters-home#:~:
 
 **9:10** · Very familiar with the air quality index.
 
-###### Breaking down the Air Quality Index (AQI)
+**Breaking down the Air Quality Index (AQI)**
 
 **9:13** · This tool that was developed by the U.S.
 
@@ -1313,7 +1321,7 @@ https://www.epa.gov/indoor-air-quality-iaq/air-cleaners-and-air-filters-home#:~:
 
 **10:21** · You go online, you put in your zip code, and there you go.
 
-###### Personal protection
+**Personal protection**
 
 **10:24** · So, for example, the AQI is high.
 
@@ -1369,6 +1377,8 @@ https://www.epa.gov/indoor-air-quality-iaq/air-cleaners-and-air-filters-home#:~:
 
 **12:36** · We'll see you next time.
 
+:::
+
 #### The health risks of wildfire smoke across the Midwest and Mid-Atlantic
 
 **PBS NewsHour**, *07 16, 2026*
@@ -1405,7 +1415,7 @@ Instagram: http://www.instagram.com/newshour
 
 Facebook: http://www.pbs.org/newshour
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
 **0:00** · Between now and Saturday, more than 115 million people may be exposed to dangerous smoke and unhealthy air quality levels. That's because wildfire smoke is spreading and triggering health advisories in at least 17 states from the Midwest to the Mid-Atlantic. Thousands have evacuated northern Minnesota and other states, it's led to flight delays, the closure of pools and beaches and the cancellation of many other outdoor activities. Stephanie Tsai has our report.
 
@@ -1432,6 +1442,8 @@ Facebook: http://www.pbs.org/newshour
 **4:25** · Forecasters are predicting that the smoke conditions will likely ease by Saturday. But with fire weather getting more intense, this won't be the last of such events. United States, we're getting warmer because of human caused climate change and the increases in area burn, fire severity, are largely not solely due to human caused climate change. I can't be any clearer than that.
 
 **4:51** · As for the fires currently burning, experts say they may continue through autumn and maybe even until the first snowfall for the PBS NewsHour. I'm Stephanie Tsi.
+
+:::
 
 #### The Most Dangerous Wildfires All Have ONE THING in Common
 
@@ -1479,9 +1491,9 @@ Thank you Margaret A. Carghill Philanthropies for supporting PBS.
 
 
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
-###### The new wildfire reality
+**The new wildfire reality**
 
 
 **0:00** · 80% of wildfire destruction is caused by one type of fire that until recently was rare. Scientists just figured out what these destructive fires have in common, and it's not what you might guess to understand what's going on. We talked to Battalion Chief, Mike McClintock, who fought this type of fire during the summer of 2024.
@@ -1490,7 +1502,7 @@ Thank you Margaret A. Carghill Philanthropies for supporting PBS.
 
 **0:43** · The number of homes burned each year is going up. The Rim fire in California was massive at over 257,000 acres, but it only destroyed 11 homes and no one died. When you compare that to the Lahaina fire in Maui, which was a hundred times smaller, burned 2200 homes and buildings and was the deadliest fire in modern U.S. history, it's obvious that we're missing something.
 
-###### Revisiting fire research
+**Revisiting fire research**
 
 **1:09** · In this episode, we're going to look at new research that could fundamentally change how we think about wildfire risk, what to expect in the future and what we can do to prevent losses. With entire towns being wiped off the map like Paradise, California, Jennifer and her team wanted to understand why.
 
@@ -1510,7 +1522,7 @@ Thank you Margaret A. Carghill Philanthropies for supporting PBS.
 
 **2:26** · This is a new discovery that we have made by putting together all of these different data sources and looking at fire from space.
 
-###### Speed dictates destruction
+**Speed dictates destruction**
 
 
 **2:33** · Today, so many science discoveries don't happen in the field, but in simulations powered by enormous supercomputers that perform quadrillions of calculations each second to model our climate. I got to visit one of these supercomputers in my new show, Weathered: Earth's Extremes, where I traveled the world to find out where we are and where we're going in this moment of climate change. You can watch right now on the PBS app, but back to fire.
@@ -1523,7 +1535,7 @@ Thank you Margaret A. Carghill Philanthropies for supporting PBS.
 
 **3:28** · And fast fires themselves changed in a worrying way during the study window. We'll get to that in a bit, but first, why are fast fires so destructive?
 
-###### Firefighting in fast fires
+**Firefighting in fast fires**
 
 **3:37** · And why are they so destructive in a place like Southern California with some of the most experienced firefighters in the world, backed by impressive air support?
 
@@ -1549,7 +1561,7 @@ Thank you Margaret A. Carghill Philanthropies for supporting PBS.
 
 **5:04** · So they fought from house to house and help residents evacuate. By the end of September 10th, the Bridge Fire had exploded from 4,000 acres to over 34,000. This fire is part of a growing trend. During Jennifer's 20 year study period, fires got 249% faster across the West and 400% faster in California.
 
-###### Drivers of rapid spread
+**Drivers of rapid spread**
 
 **5:26** · But what's making them faster?
 
@@ -1567,7 +1579,7 @@ Thank you Margaret A. Carghill Philanthropies for supporting PBS.
 
 **6:46** · So what does that mean for the future of fast fires?
 
-###### Climate change and risk
+**Climate change and risk**
 
 
 **6:50** · With increasing temperatures, we know that we're essentially pulling more moisture out of fuels, we're making them drier. And that's the big impact of climate change on fire is making fuels more available and more available throughout the year.
@@ -1576,7 +1588,7 @@ Thank you Margaret A. Carghill Philanthropies for supporting PBS.
 
 **7:13** · Models predict that the number of extreme fire spread events will more than double with two degrees Celsius of global warming, plus a doubling of acres burned. And that's not far from our current level of warming. We can't have a fast fire without strong wind. But the type of wind that causes many destructive fires has a special characteristic that makes it particularly dangerous.
 
-###### The danger of wind events
+**The danger of wind events**
 
 **7:35** · We worked with NASA to create scientifically accurate animations of the wind and fire progressions during a handful of fast, destructive fires to illustrate what's going on.
 
@@ -1592,7 +1604,7 @@ Thank you Margaret A. Carghill Philanthropies for supporting PBS.
 
 **9:13** · During the Labor Day fires, river canyons turned into wind tunnels with speeds reaching 100 miles per hour. Wind blew over power lines and ignited fires in and around small communities, fanning existing fires to create one of the most destructive fire seasons in state history. These aren't just regular wildfires, they're wind events with fire in them.
 
-###### Preparing for future fires
+**Preparing for future fires**
 
 
 **9:36** · In those situations where you have an extreme wind event, basically the fire becomes uncontrollable. You know, fire suppression efforts are extremely ineffective in that situation. 'cause basically, for safety reasons, the firefighters just have to get out of the way. And so there's, there's really no stopping it.
@@ -1629,6 +1641,8 @@ Thank you Margaret A. Carghill Philanthropies for supporting PBS.
 
 **11:47** · Let us know and we'll see you next time on Weathered.
 
+:::
+
 #### There’s Something Living in Wildfire Smoke
 
 **NOVA PBS Official**, *01 13, 2025*
@@ -1653,7 +1667,7 @@ Instagram: https://www.instagram.com/novapbs
 
 TikTok: https://www.tiktok.com/@novapbs
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
 **0:01** · [Narrator] Wildfire smoke is loaded with harmful particles like charred plant matter, incinerated materials, and noxious gases. But it's also carrying stuff that's alive, thousands of teeny-tiny microorganisms like bacteria and fungi.
 
@@ -1672,6 +1686,8 @@ TikTok: https://www.tiktok.com/@novapbs
 **1:34** · [Narrator] Though there are still many unknowns, risk is growing for more people.
 
 **1:40** · We would expect that we're all just gonna become exposed on a regular basis. We'd have to look out for that in places that we wouldn't normally be on the lookout. (gentle music)
+
+:::
 
 ### Films
 
@@ -1712,9 +1728,9 @@ Tiktok: https://www.tiktok.com/@pbsterra
 
 Instagram:  https://instagram.com/pbsterra
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
-###### The new era of wildfires
+**The new era of wildfires**
 
 
 **0:11** · Beginning on January 7th, 2025, the world learned what far too many survivors already knew. Wildfires are changing, but the LA firestorm is just the latest in a string of fires causing unprecedented destruction in the modern era. These fires are suddenly unstoppable. And there's one simple variable that explains the change - speed.
@@ -1735,7 +1751,7 @@ Instagram:  https://instagram.com/pbsterra
 
 **1:40** · The Palisades and the Eaton Fire have been a turning point. We're experiencing things that we never experienced before and as a public official, I have to tell the truth even when the truth is difficult To unpack that truth, we're going inside the LA firestorm. Here's what we know about the lead up to the fires. After two unusually wet years, Los Angeles, California entered an extreme eight month dry spell with no rain accompanied by record breaking heat.
 
-###### Fire triggers and triggers
+**Fire triggers and triggers**
 
 **2:33** · In these conditions, all you need is wind and an ignition to see extreme fire. And looking at urban fire disasters over the last century, we see a clear uptick in the last decade. With this surge in destructive fires, relying only on professional firefighters for protection is no longer enough.
 
@@ -1763,7 +1779,7 @@ Instagram:  https://instagram.com/pbsterra
 
 **4:43** · In the past, I would've asked that they leave during the evacuation order. Now I'm asking that they stay because they're gonna be able to help us.
 
-###### The palisades fire strikes
+**The palisades fire strikes**
 
 
 **5:10** · I noticed smoke in the background over the hills about 10:30.
@@ -1812,7 +1828,7 @@ Instagram:  https://instagram.com/pbsterra
 
 **7:48** · Incident from operation.
 
-###### The eaten fire catastrophe
+**The eaten fire catastrophe**
 
 **7:50** · Our mission right now is life safety, evac is our concern.
 
@@ -1852,7 +1868,7 @@ Instagram:  https://instagram.com/pbsterra
 
 **10:48** · Look at these The smoke was so thick and black, it was horrible.
 
-###### Assessing the devastation
+**Assessing the devastation**
 
 
 **10:53** · The fires burned through the next day and into the night, incinerating thousands of acres and entire neighborhoods.
@@ -1883,7 +1899,7 @@ Instagram:  https://instagram.com/pbsterra
 
 **14:13** · By the end of January, the Palisades fire and Eaton fire had together destroyed over 16,000 structures and killed 29 people and people are upset. Early analysis of what went wrong quickly uncovered fire department funding cuts, low water pressure in fire hydrants and lack of fire engines.
 
-###### Limits of fire suppression
+**Limits of fire suppression**
 
 
 **14:39** · There have been a a, a quite a bit of comments over social media about the local water supply.
@@ -1928,7 +1944,7 @@ Instagram:  https://instagram.com/pbsterra
 
 **16:07** · Well, let's take a look at how firefighting works. First, we'll look at how a wildfire is fought before it reaches a community. While it's still in the wildlands.
 
-###### How wildfires are fought
+**How wildfires are fought**
 
 
 **16:25** · Primary tactic is to corral fires by creating an unburnable line around them. You encircle the whole fire perimeter with a trail built to mineral soil, nothing burnable there. And then you start burning inside that line to kind of rob the, the, the wildfire of any fuel to burn. So you use hand tools, shovels and pulaski or rakes. You could use heavy equipment like bulldozers or plows.
@@ -1963,7 +1979,7 @@ Instagram:  https://instagram.com/pbsterra
 
 **20:17** · But with traditional wildland firefighting tactics losing their effect, have we reached a tipping point for wildfire or is there still a way to change course?
 
-###### The urban configration
+**The urban configration**
 
 **20:32** · To answer that question, we have to understand another factor that makes these fires so destructive.
 
@@ -2009,7 +2025,7 @@ Instagram:  https://instagram.com/pbsterra
 
 **25:05** · I'm a fire chief and I'm not a scientist, but when I look back over my career, I cannot deny that fire season is now longer. I cannot deny that fires are harder to extinguish. I'm not gonna argue what's causing the climate to change. I'm here to tell you that I have a front row seat to the results of this changing climate.
 
-###### Climate change impact
+**Climate change impact**
 
 
 **25:52** · To understand the changes we're seeing today, we need to understand the past. In the early 1900s, a new organization called the Forest Service was formed and its mandate was to put out all fires as quickly as possible. The early 1900s were hot and dry and that didn't just cause the dust bowl. There was also a lot of fire. In fact, many researchers believe that there was more fire then than there is now.
@@ -2030,7 +2046,7 @@ Instagram:  https://instagram.com/pbsterra
 
 **28:32** · First, when that moisture is released, it leads to more extreme precipitation. But when conditions are dry, a thirstier atmosphere does the opposite. It pulls moisture from the land, sucking water from plants and soil, creating the perfect conditions for fire to spread faster and burn hotter. This dramatic shift between extremes is what some scientists call weather whiplash. And that whiplash had a big role in the LA firestorm.
 
-###### The perfect storm of variables
+**The perfect storm of variables**
 
 **29:04** · All right, so we've been hearing a lot about climate change and how it may have influenced these fires. So we're actually gonna meet up with someone who can explain it to us. So let's go. Oh wow. I'm back in school. How you doing? I'm Maiya.
 
@@ -2064,7 +2080,7 @@ Instagram:  https://instagram.com/pbsterra
 
 **31:32** · At this point, Parks research shows that only one of these factors has definitively changed due to global warming. Temperature. Record breaking heat removes moisture faster, priming vegetation, fences, hedges, and homes. And that explains why fires are moving so much faster. So we're in Altadena today and we are gonna meet up with survivors of the Eaton fire and just driving through the, the impact of this fire feels different.
 
-###### Survivors and rebuilding
+**Survivors and rebuilding**
 
 **32:16** · The whole community is gone and it's really been difficult for me to take everything in. But I'm very interested to hear from survivors and hear where their head space is.
 
@@ -2128,7 +2144,7 @@ Instagram:  https://instagram.com/pbsterra
 
 **35:52** · We can't control where wildfires ignite or the weather that makes them so fast and so destructive. But we can control how we rebuild and how prepared we are for future fires. So you've been through quite the transformation since the Woolsey fire.
 
-###### The science of home hardening
+**The science of home hardening**
 
 **36:09** · Can you tell me a little bit more about that?
 
@@ -2154,7 +2170,7 @@ Instagram:  https://instagram.com/pbsterra
 
 **38:48** · So we had to do experiments where we could generate a blizzard of burning embers on a full scale house and then begin to experiment with where the ignitions occur and see if a specific design was vulnerable to ignition from burning embers.
 
-###### Effective mitigation tactics
+**Effective mitigation tactics**
 
 
 **39:18** · And a few years ago I visited the Insurance Institute for Business and Home Safety to see one of these ember experiments in person.
@@ -2215,7 +2231,7 @@ Instagram:  https://instagram.com/pbsterra
 
 **44:04** · When a wildfire becomes an urban conflagration, our houses, our businesses, our belongings become the fuel and those fuels are supercharged. But even in these conditions, the experts we've talked to all say that home hardening is still our number one defense because it limits the number of homes that will catch on fire and buys us time to deal with the ones that do.
 
-###### Long-term community strategy
+**Long-term community strategy**
 
 
 **44:29** · So it takes longer for the fire to make its way through the, the labyrinth of treatments we've imposed. Well then firefighters don't have as much fire to fight and that fire that they do have to fight will be moving more slowly.
@@ -2264,7 +2280,7 @@ Instagram:  https://instagram.com/pbsterra
 
 **48:38** · So what that is gonna mean is that, you know, if you fast forward 10 or 15 years are gonna be regions of the country where you can't get a mortgage, there won't be ATMs, there won't, you know, the banks won't have branches and things like that.
 
-###### Lessons from history
+**Lessons from history**
 
 
 **48:57** · It feels like we're facing an unprecedented crisis. But actually we faced and solved the problem of urban firestorms before. For centuries, massive fires devastated cities around the world. In 1666, the great fire of London destroyed over 13,000 homes and left almost 85% of the city homeless. And in some ways it wasn't so different from today's wildfire driven disasters. The fire started during a period of drought and spread rapidly through tightly packed wooden buildings and narrow streets.
@@ -2282,6 +2298,8 @@ Instagram:  https://instagram.com/pbsterra
 **50:42** · What happened in LA is a tragedy, but it seems clear that fire doesn't have to destroy communities in this way. The Palisades and Eaton Fire can happen anywhere, but we have the science to protect people and homes. The biggest takeaway for me is that large scale home hardening is the key to keeping our community safe from fire. It's gonna take a lot of work, but I met incredible people in LA who are already making it happen.
 
 **51:09** · So I know progress is possible. We can build more resilient communities and reverse the trend of fire disasters. The solutions exist, the challenge now is acting on them before the next firestorm.
+
+:::
 
 #### Waking Up to Wildfires
 
@@ -2301,7 +2319,11 @@ The UC Davis Environmental Health Sciences Center produced Waking Up to Wildfire
 
 You're watching a condensed version (26 minutes long) that's currently airing on PBS stations across the country. To find out more or get a copy, visit our website at environmentalhealth.ucdavis.edu.
 
-###### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
+
+
+
+:::
 
 ###### The Tubbs fire outbreak
 
@@ -2438,3 +2460,5 @@ You're watching a condensed version (26 minutes long) that's currently airing on
 **26:09** · generational justice you know it's the same as like social justice environmental justice but you know we have responsibility to hand off but we inherited it at least as good as shape as we got it so yeah i look at our kids and i think about what they're going to be faced with and all of the uh the fallout that's going to come with climate change and rising sea and you know that's my motivation
 
 **26:41** · [Music] you
+
+:::::

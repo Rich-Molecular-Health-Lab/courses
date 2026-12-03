@@ -16,16 +16,15 @@
     - "teaching_resource"
     - "discussion_brainstorming"
   topics:
+    - "Ex Situ Conservation"
+  keywords:
     - "zoo_biology"
     - "zoo_management"
     - "conservation_medicine"
     - "animal_welfare"
     - "biodiversity_monitoring"
-    - "Ex Situ Conservation"
-  keywords:
     - "zoo_conservation"
     - "aquarium_management"
-    - "animal_welfare"
     - "public_education"
     - "species_recovery"
     - "captive_breeding"
@@ -49,12 +48,12 @@
       date: "2026-11-23T16:00:00"
   themes:
     - "Approaches to Conservation"
-  class_start: "BIOL4120_W14D1"
-  date_start: "2026-11-23T16:00:00"
-  week_start: 14
-  class_end: "BIOL4120_W14D1"
-  date_end: "2026-11-23T16:00:00"
-  week_end: 14
+  class_start: null
+  date_start: null
+  week_start: null
+  class_end: null
+  date_end: null
+  week_end: null
   topics_possible:
     - "Ex Situ Conservation"
   themes_possible:

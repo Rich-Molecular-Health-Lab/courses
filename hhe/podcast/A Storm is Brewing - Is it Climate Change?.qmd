@@ -19,7 +19,7 @@ categories:
 
 **Series:** How to Save a Planet
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/0KqTnupchaRay7qI7QuiKU)
 

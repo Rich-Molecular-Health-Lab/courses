@@ -26,7 +26,7 @@ listing:
 
 <iframe src="https://www.npr.org/player/embed/1164829382/1200392913" width="100%" height="290" frameborder="0" scrolling="no" title="NPR embedded audio player"></iframe>
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/1fd8eq7653xN4mr4D29EWD)
 
@@ -36,7 +36,7 @@ Dotted across the Great Basin of the American West are salty, smelly lakes. The 
 
 :::
 
-#### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
 EMILY KWONG, BYLINE: You're listening to SHORT WAVE from NPR.
 
@@ -176,7 +176,11 @@ SIEGLER: You're welcome.
 
 SCOTT: This episode was produced by Margaret Cirino and Liz Metzger, edited by Gabriel Spitzer and fact-checked by Anil Oza. Our audio engineer was Jay Czys. Brendan Crump is our podcast coordinator. Beth Donovan is the senior director of programming. And Anya Grundmann is the senior vice president of programming. I'm Aaron Scott. Thanks for listening to SHORT WAVE from NPR.
 
+:::
+
 ## Optional Material (Dive Deeper)
+
+::::: {.panel-tabset}
 
 ### Podcasts
 
@@ -192,7 +196,7 @@ SCOTT: This episode was produced by Margaret Cirino and Liz Metzger, edited by G
 
 <iframe src="https://www.npr.org/player/embed/1164829382/1200392913" width="100%" height="290" frameborder="0" scrolling="no" title="NPR embedded audio player"></iframe>
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/1fd8eq7653xN4mr4D29EWD)
 
@@ -202,7 +206,7 @@ Dotted across the Great Basin of the American West are salty, smelly lakes. The 
 
 :::
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
 EMILY KWONG, BYLINE: You're listening to SHORT WAVE from NPR.
 
@@ -341,6 +345,8 @@ SIEGLER: You're welcome.
 (SOUNDBITE OF MUSIC)
 
 SCOTT: This episode was produced by Margaret Cirino and Liz Metzger, edited by Gabriel Spitzer and fact-checked by Anil Oza. Our audio engineer was Jay Czys. Brendan Crump is our podcast coordinator. Beth Donovan is the senior director of programming. And Anya Grundmann is the senior vice president of programming. I'm Aaron Scott. Thanks for listening to SHORT WAVE from NPR.
+
+:::
 
 ### Video Clips
 
@@ -382,9 +388,9 @@ Miles O'Brien travels the globe searching for solutions to climate, water, and h
 
 
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
-###### The Imperial Valley oasis
+**The Imperial Valley oasis**
 
 **0:01** · The Imperial Valley sits downstream of two massive reservoirs: Lake Powell and Lake Mead.
 
@@ -430,7 +436,7 @@ Miles O'Brien travels the globe searching for solutions to climate, water, and h
 
 **1:24** · O'BRIEN (voiceover): After all the lemons were boxed and shipped, Gina unpacked her family story.
 
-###### Water use and crop priorities
+**Water use and crop priorities**
 
 **1:31** · I am fourth-generation, and my son is fifth-generation.
 
@@ -474,7 +480,7 @@ Miles O'Brien travels the globe searching for solutions to climate, water, and h
 
 **3:34** · You think municipalities are gonna come in, you think the cities are gonna come and, and take our water.
 
-###### Water management and policy
+**Water management and policy**
 
 **3:40** · O'BRIEN: That's exactly what happened in 2003.
 
@@ -514,7 +520,7 @@ Miles O'Brien travels the globe searching for solutions to climate, water, and h
 
 **5:14** · (water rushing) SHIELDS: And he delivered it at 6:30, and then here's his measurement what he took, 9.3.
 
-###### Modern irrigation strategies
+**Modern irrigation strategies**
 
 **5:21** · So, how long will this gate be open today?
 
@@ -558,7 +564,7 @@ Miles O'Brien travels the globe searching for solutions to climate, water, and h
 
 **6:55** · He showed me an alfalfa field that he put in the Imperial Irrigation District's Deficit Irrigation Program, or DIP.
 
-###### Adapting to a limited supply
+**Adapting to a limited supply**
 
 **7:04** · Farmers are paid to cease irrigating some of their crops during the hot summer months when evaporation is at its peak.
 
@@ -597,6 +603,8 @@ Miles O'Brien travels the globe searching for solutions to climate, water, and h
 **8:25** · that's it, you know, so we have to be careful with our water.
 
 **8:28** · It's not like the old days where we could just water at will.
+
+:::
 
 #### How Singapore solved its looming water crisis
 
@@ -662,9 +670,9 @@ Chapters:
 
 10:14 Conclusion
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
-###### Intro
+**Intro**
 
 **0:01** · No joke, but this place...
 
@@ -678,7 +686,7 @@ Chapters:
 
 **0:20** · This is how Singapore is transforming itself from one of the most water-stressed countries in the world to self-sufficiency, from water rags – to riches.
 
-###### The challenge
+**The challenge**
 
 **0:36** · Welcome to Singapore!
 
@@ -718,7 +726,7 @@ Chapters:
 
 **1:50** · To understand how Singapore can pull this off, you first need to understand where they're coming from.
 
-###### History
+**History**
 
 **1:58** · "The Singapore water story starts with World War 2."
 
@@ -748,7 +756,7 @@ Chapters:
 
 **3:28** · That was in 1965 for 2060."
 
-###### Step 1: Imported Water
+**Step 1: Imported Water**
 
 **3:32** · Their initial masterplan was fine-tuned over the years into a water strategy which they call their "4 national taps".
 
@@ -776,7 +784,7 @@ Chapters:
 
 **4:48** · This means keeping rivers and drains clean, investing billions, starting to collect more water, cleaning it and use what the island state Singapore already has.
 
-###### Step 2: Desalination
+**Step 2: Desalination**
 
 **4:57** · For example, this: The ocean!
 
@@ -818,7 +826,7 @@ Chapters:
 
 **6:07** · So, what's next?
 
-###### Step 3: Local Catchment
+**Step 3: Local Catchment**
 
 **6:09** · Bingo! Rain!
 
@@ -844,7 +852,7 @@ Chapters:
 
 **7:11** · By 2060, the government wants to use 90% of the land area for rain catchment.
 
-###### Step 4: NEWater
+**Step 4: NEWater**
 
 **7:18** · Catching rainwater is one thing, but what about the water already in circulation?
 
@@ -882,7 +890,7 @@ Chapters:
 
 **9:17** · And we typically think of that as a, a liability, as something to get rid of."
 
-###### Policy and Education
+**Policy and Education**
 
 **9:22** · So how do you get people on board?
 
@@ -910,7 +918,7 @@ Chapters:
 
 **10:04** · They've educated their community about their water situation, about their water challenges, and about the solutions that they've chosen to push."
 
-###### Conclusion
+**Conclusion**
 
 **10:14** · As good as Singapore is doing, it has big advantages over other countries.
 
@@ -966,6 +974,8 @@ Chapters:
 
 **12:35** · Some of the ingredients with which any region could make it from water rags to riches.
 
+:::
+
 #### The Hidden Reason Glaciers Are Melting Faster Than Expected  Ages of Ice
 
 **PBS**, *09 16, 2026*
@@ -1004,7 +1014,7 @@ Ages of Ice
 
 A story of scientific daring and discovery, grit, and human endeavor, where unlocking the mysteries of our icy worlds is key to unlocking the forces that drive our planet. The three-part documentary series narrated by acclaimed Scottish actor David Tennant, is a high-stakes journey into the planet's frozen wilderness, revealing the extraordinary wildlife, breathtaking landscapes, and rapidly changing ecosystems of Earth's polar regions.
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
 **0:00** · In the stage, we are in the orbit around our sun.
 
@@ -1144,6 +1154,8 @@ A story of scientific daring and discovery, grit, and human endeavor, where unlo
 
 **7:08** · Is that even possible?
 
+:::
+
 #### Why the planet is drying out much faster than before, according to a new study
 
 **PBS NewsHour**, *09-21-2025*
@@ -1180,7 +1192,7 @@ PBS NewsHour podcasts: https://www.pbs.org/newshour/podcasts
 
 Newsletters: https://www.pbs.org/newshour/subscribe
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
 **0:02** · Ali: The planet is drying at an unprecedented pace, presenting a critical threat to humanity.
 
@@ -1231,3 +1243,7 @@ Newsletters: https://www.pbs.org/newshour/subscribe
 **5:13** · The water loss that this research identified is mainly occurring in mid latitude regions, which is where most of the population of the planet resides, and the researchers identified water net loss in 101 countries, and those 101 countries happen to be home to about 75% of the planet's population. So about six billion people live in the regions that are on balance losing access to fresh water. Ali: The thank you so much.
 
 **5:45** · Thank you.
+
+:::
+
+:::::

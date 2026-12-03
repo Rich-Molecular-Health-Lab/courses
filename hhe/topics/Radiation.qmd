@@ -14,6 +14,8 @@ listing:
 
 ## Optional Material (Dive Deeper)
 
+::::: {.panel-tabset}
+
 ### Podcasts
 
 #### The Workplace Hazard of Radiation—For Flight Crews
@@ -26,7 +28,7 @@ listing:
 
 **Series:** Public Health On Call
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/5vi2xD7F5B5JHkkq9MTzAI)
 
@@ -46,7 +48,7 @@ About this episode:   Long flights at high altitudes can expose pilots and fli
 
 **Series:** Are We Doomed?
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/6a4uz45CcjiOxFLacfX0bY)
 
@@ -55,3 +57,5 @@ About this episode:   Long flights at high altitudes can expose pilots and fli
 A dark blue wound across the bottom of the world — that’s what NASA images showed in the 1980s. It was a hole in the ozone layer, eight million square miles across. Human activity and convenience had quietly, but rapidly, eaten away  Earth’s crucial shield against the sun, one that likely helped make life on land possible in the first place.Ben Bradford goes back to re-examine the story of the ozone hole: how people discovered it, how they fought over what to do, and what finally happened. It’s a tale of hairspray, human progress, exploding refrigerators, scientists balancing on icy Antarctic rooftops, and Ronald Reagan’s ranch. And from it, maybe, we can find a map for building consensus on our most pressing environmental challenges today.Guest:Susan Solomon, MIT atmospheric scientist and one of the key figures in solving the ozone crisis.Support Are We Doomed?, get bonus episodes, and more: https://doompod.com/support/ Watch earlier episodes on Youtube! https://www.youtube.com/@arewedoomedpod  To manage podcast ad preferences, review the links below:See pcm.adswizz.com for information about our collection and use of personal data for sponsorship and to manage your podcast sponsorship preferences. NPR Privacy Policy
 
 :::
+
+:::::

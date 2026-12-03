@@ -17,7 +17,7 @@ categories:
 
 **Series:** 1A
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/4Up6LGnlGwm3f23Fsb5MtV)
 
@@ -36,7 +36,7 @@ With over [2,500 deaths and more than 5,000 confirmed cases,](https://www.aljaze
 
 What do we know about why this outbreak is moving so quickly?
 
-::: {.callout-examples title="Guests"}
+::: {.callout-note title="Guests"}
 
 - infectious disease specialist and epidemiologist; editor-at-large for public health, KFF Health News
 - East Africa bureau chief, The New York Times
@@ -49,6 +49,9 @@ What do we know about why this outbreak is moving so quickly?
 
 <a href="https://the1a.org/segments/the-drc-ebola-outbreak-is-spreading-at-a-rapid-pace-why/"><button style="cursor: pointer;transition-duration: 0.4s;width:200px;color:white;background:#660066;font-size:18px;font-weight:800;padding:20px 40px;border-radius: 4px;box-shadow:0 8px 16px 0 rgba(0,0,0,0.6)">Visit Source</button></a>
 
->[!view-source]- View Here
-><iframe height=700 src=https://the1a.org/segments/the-drc-ebola-outbreak-is-spreading-at-a-rapid-pace-why/></iframe>
+::: {.callout-note collapse="true" title="View Here"}
+
+<iframe height=700 src=https://the1a.org/segments/the-drc-ebola-outbreak-is-spreading-at-a-rapid-pace-why/></iframe>
+
+:::
 

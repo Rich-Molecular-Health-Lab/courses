@@ -1,0 +1,1776 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+
+    <title>Habitat Fragmentation & Metapopulations</title>
+    <link rel="stylesheet" href="dist/reset.css">
+    <link rel="stylesheet" href="dist/reveal.css" />
+    <link rel="stylesheet" href="css/slides-extended.css" />
+    <link rel="stylesheet" href="dist/theme/consult.css" id="theme" />
+    <link rel="stylesheet" href="plugin/highlight/zenburn.css" />
+    <link rel="stylesheet" href="plugin/customcontrols/style.css">
+    <link rel="stylesheet" href="plugin/chalkboard/style.css">
+
+    <link rel="stylesheet" href="plugin/reveal-pointer/pointer.css" />
+
+    <link rel="stylesheet" href="css/slides-teaching.css" />
+    <link rel="stylesheet" href="callouts.css" />
+    <link rel="stylesheet" href="css/custom-snippets.css" />
+
+    <script defer src="dist/fontawesome/all.min.js"></script>
+
+    <script type="text/javascript">
+        function pageInIframe() {
+            return (window.location !== window.parent.location);
+        }
+
+        let forgetPop = true;
+        function onPopState(event) {
+            if(forgetPop){
+                forgetPop = false;
+            } else if( pageInIframe()) {
+                parent.postMessage(event.target.location.href, "app://obsidian.md");
+            }
+        }
+        window.onpopstate = onPopState;
+        window.onmessage = event => {
+            if(event.data == "reload"){
+                window.document.location.reload();
+            }
+            forgetPop = true;
+        }
+
+        function fitElements() {
+            const itemsToFit = document.getElementsByClassName('fitText');
+            for (const item in itemsToFit) {
+                if (Object.hasOwnProperty.call(itemsToFit, item)) {
+                    const element = itemsToFit[item];
+                    fitElement(element, 1, 1000);
+                    element.classList.remove('fitText');
+                }
+            }
+        }
+
+        function fitElement(element, start, end) {
+
+            let size = (end + start) / 2;
+            element.style.fontSize = `${size}px`;
+
+            if (Math.abs(start - end) < 1) {
+                while (element.scrollHeight > element.offsetHeight) {
+                    size--;
+                    element.style.fontSize = `${size}px`;
+                }
+                return;
+            }
+
+            if (element.scrollHeight > element.offsetHeight) {
+                fitElement(element, start, size);
+            } else {
+                fitElement(element, size, end);
+            }
+        }
+
+        document.onreadystatechange = () => {
+            fitElements();
+            if (document.readyState === 'complete') {
+                if (pageInIframe() && window.location.href.indexOf("?export") != -1){
+                    parent.postMessage(event.target.location.href, "app://obsidian.md");
+                }
+                if (window.location.href.indexOf("print-pdf") != -1){
+                    let stateCheck = setInterval(() => {
+                        clearInterval(stateCheck);
+                        window.print();
+                    }, 250);
+                }
+            }
+        };
+    </script>
+</head>
+
+<body>
+    <div class="reveal">
+        <div class="slides"><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 700px; width: 960px; min-height: 700px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="presentation-title" style="position: absolute; left: 1%; top: 0%; height: 10%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+Habitat Fragmentation
+ 
+</div>
+
+ 
+</div> 
+
+<div class="slide-image" style="position: absolute; left: 2%; top: 7%; height: 68%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+
+
+<div class="block">
+
+<img src="2_Areas/24_Teaching/BIOL4120_Conservation_Biology/canva_slides/habitat_fragmentation/04.png" alt="" style="object-fit: scale-down">
+
+
+</div>
+
+ <!-- .element: class="fit-image" -->
+
+</div>
+
+<div class="presentation-subtitle" style="position: absolute; left: 0%; top: 80%; height: 5%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+
+
+<div class="block">
+
+Threats to Biodiversity
+
+</div>
+
+
+
+
+</div>
+
+<div class="presentation-date" style="position: absolute; left: 48%; top: 80%; height: 5%; width: 50%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+
+
+<div class="block">
+
+November 16, 2026, November 18, 2026
+
+</div>
+
+
+ 
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+<div class="footer-course" style="position: absolute; left: 0%; top: 85%; height: 5%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+Conservation Biology (BIOL 4120)
+
+</div>
+
+
+
+</div> 
+
+<div class="footer-copyrite" style="position: absolute; left: 74%; top: 85%; height: 5%; width: 25%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+ © 2026 Alicia M. Rich, Ph.D.
+ 
+</div>
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 700px; width: 960px; min-height: 700px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="slide-image" style="position: absolute; left: 0%; top: 0%; height: 90%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+<div class="block">
+
+<img src="2_Areas/24_Teaching/BIOL4120_Conservation_Biology/canva_slides/habitat_fragmentation/02.png" alt="" style="object-fit: scale-down">
+
+
+</div>
+
+<!-- .element: class="fit-image" -->
+
+
+
+
+
+
+
+
+
+</div> 
+
+
+
+<div class="footer-course" style="position: absolute; left: 0%; top: 85%; height: 5%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+BIOL 4120 Conservation Biology
+</div>
+
+
+
+</div> 
+
+<div class="footer-copyrite" style="position: absolute; left: 74%; top: 85%; height: 5%; width: 25%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+ © 2026 Alicia M. Rich, Ph.D.
+ 
+</div>
+</div>
+
+<aside class="notes"><p>Title: HABITAT FRAGMENTATION The slide defines habitat fragmentation as &quot;The process by which a larger expanse of habitat is subdivided into smaller pieces, or patches, within a landscape.&quot; Below the definition, the slide states: &quot;Habitat Fragmentation and Habitat Loss almost always occur together.&quot; A third text block notes: &quot;One consequence of fragmentation is further loss of total habitat area.&quot; On the right side of the slide is an aerial photograph showing a forested landscape bisected by a straight road or cleared corridor. The forest on either side of the road appears intact and green, but the cleared path running through the center demonstrates how human infrastructure divides continuous habitat into separate patches. The image illustrates the concept of habitat fragmentation in a real landscape.</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 700px; width: 960px; min-height: 700px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="slide-image" style="position: absolute; left: 0%; top: 0%; height: 90%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+<div class="block">
+
+<img src="2_Areas/24_Teaching/BIOL4120_Conservation_Biology/canva_slides/habitat_fragmentation/03.png" alt="" style="object-fit: scale-down">
+
+
+</div>
+
+<!-- .element: class="fit-image" -->
+
+
+
+
+
+
+
+
+
+</div> 
+
+
+
+<div class="footer-course" style="position: absolute; left: 0%; top: 85%; height: 5%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+BIOL 4120 Conservation Biology
+</div>
+
+
+
+</div> 
+
+<div class="footer-copyrite" style="position: absolute; left: 74%; top: 85%; height: 5%; width: 25%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+ © 2026 Alicia M. Rich, Ph.D.
+ 
+</div>
+</div>
+
+<aside class="notes"><p>Title: LOSS AND FRAGMENTATION. The slide presents a time series showing the loss and fragmentation of habitat from a natural landscape. Body text states: &quot;habitat loss and fragmentation are both associated with a loss of area of habitat type 1.&quot; On the right side is a diagram with two rows and two columns. The top row is labeled &quot;Habitat loss&quot; with a blue filled square on the left (labeled &quot;100% habitat Type 1&quot;) and a white empty square on the right (labeled &quot;100% habitat Type 2&quot;). The bottom row is labeled &quot;Habitat fragmentation&quot; with a dark red filled square on the left (labeled &quot;100% habitat Type 1&quot;) and a white empty square on the right (labeled &quot;100% habitat Type 2&quot;). A horizontal arrow at the bottom of the diagram is labeled &quot;landscape conversion,&quot; indicating progression from left to right. The diagram illustrates how both habitat loss and habitat fragmentation result in reduced area of habitat type 1 as the landscape is converted.</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 700px; width: 960px; min-height: 700px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="slide-image" style="position: absolute; left: 0%; top: 0%; height: 90%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+<div class="block">
+
+<img src="2_Areas/24_Teaching/BIOL4120_Conservation_Biology/canva_slides/habitat_fragmentation/04.png" alt="" style="object-fit: scale-down">
+
+
+</div>
+
+<!-- .element: class="fit-image" -->
+
+
+
+
+
+
+
+
+
+</div> 
+
+
+
+<div class="footer-course" style="position: absolute; left: 0%; top: 85%; height: 5%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+BIOL 4120 Conservation Biology
+</div>
+
+
+
+</div> 
+
+<div class="footer-copyrite" style="position: absolute; left: 74%; top: 85%; height: 5%; width: 25%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+ © 2026 Alicia M. Rich, Ph.D.
+ 
+</div>
+</div>
+
+<aside class="notes"><p>Title: LOSS AND FRAGMENTATION. The slide presents a four-panel time series diagram showing the progression of habitat loss and fragmentation over time. The diagram is organized in two rows and four columns. The top row, labeled &quot;Habitat loss,&quot; shows the blue-filled area decreasing from left to right: column 1 shows 100% habitat Type 1 (completely filled with blue), column 2 shows 50% habitat 1 and 50% habitat 2 (blue fills the bottom half), column 3 shows 25% habitat 1 and 75% habitat 2 (blue fills a small upper portion), and column 4 shows 100% habitat Type 2 (completely empty/white). The bottom row, labeled &quot;Habitat fragmentation,&quot; shows the red-filled area remaining relatively constant in total but becoming increasingly fragmented over time: column 1 shows 100% habitat Type 1 (completely filled with dark red), column 2 shows 50% habitat 1 and 50% habitat 2 (red forms a connected but irregular pattern), column 3 shows 25% habitat 1 and 75% habitat 2 (red is broken into scattered small patches and fragments), and column 4 shows 100% habitat Type 2 (completely empty/white). A horizontal arrow labeled &quot;Time&quot; runs along the bottom of the diagram, indicating progression from left to right. This visualization demonstrates the difference between habitat loss, where the total area of a habitat type decreases, and habitat fragmentation, where the habitat area may remain similar but becomes broken into disconnected patches.</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 700px; width: 960px; min-height: 700px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="slide-image" style="position: absolute; left: 0%; top: 0%; height: 90%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+<div class="block">
+
+<img src="2_Areas/24_Teaching/BIOL4120_Conservation_Biology/canva_slides/habitat_fragmentation/05.png" alt="" style="object-fit: scale-down">
+
+
+</div>
+
+<!-- .element: class="fit-image" -->
+
+
+
+
+
+
+
+
+
+</div> 
+
+
+
+<div class="footer-course" style="position: absolute; left: 0%; top: 85%; height: 5%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+BIOL 4120 Conservation Biology
+</div>
+
+
+
+</div> 
+
+<div class="footer-copyrite" style="position: absolute; left: 74%; top: 85%; height: 5%; width: 25%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+ © 2026 Alicia M. Rich, Ph.D.
+ 
+</div>
+</div>
+
+<aside class="notes"><p>Title: THE SLOSS DEBATE. The slide poses the question: Which of the other two scenarios is better for biodiversity—having a landscape composed of just one or a few large patches, or having a landscape composed of a greater number of smaller patches (assuming they are large enough for a species to persist)? A diagram illustrates habitat loss and fragmentation with two main sections. On the left is an original intact habitat shown as a large green rectangle filled with black triangles labeled &quot;individual,&quot; representing individual organisms within the habitat. An arrow labeled &quot;habitat loss&quot; points to two scenarios on the right showing the same landscape after habitat loss has occurred. The top right scenario, labeled &quot;few large patches,&quot; shows the landscape now contains three separate green patches of varying sizes with black triangles (filled individuals) and white triangles (stranded individuals) scattered throughout. The bottom right scenario, labeled &quot;several small patches,&quot; shows the landscape fragmented into many more small green patches with black triangles and white triangles distributed across the area. A label points to an isolated white triangle in the bottom scenario, identifying it as a &quot;stranded individual.&quot; The diagram illustrates the contrast between two different outcomes of habitat fragmentation: consolidation into a few large patches versus fragmentation into many smaller patches, with implications for individual survival and biodiversity.</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 700px; width: 960px; min-height: 700px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="slide-image" style="position: absolute; left: 0%; top: 0%; height: 90%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+<div class="block">
+
+<img src="2_Areas/24_Teaching/BIOL4120_Conservation_Biology/canva_slides/habitat_fragmentation/06.png" alt="" style="object-fit: scale-down">
+
+
+</div>
+
+<!-- .element: class="fit-image" -->
+
+
+
+
+
+
+
+
+
+</div> 
+
+
+
+<div class="footer-course" style="position: absolute; left: 0%; top: 85%; height: 5%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+BIOL 4120 Conservation Biology
+</div>
+
+
+
+</div> 
+
+<div class="footer-copyrite" style="position: absolute; left: 74%; top: 85%; height: 5%; width: 25%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+ © 2026 Alicia M. Rich, Ph.D.
+ 
+</div>
+</div>
+
+<aside class="notes"><p>Title: HABITAT FRAGMENTATION. The slide presents four key effects of habitat fragmentation listed on the right side: 01. Increases the amount of edge habitat. 02. Alters the size of habitat patches. 03. Changes the number of patches. 04. Increases the distance between habitat patches. On the left side of the slide are four circular graphs displaying data related to these effects. The top circle shows a scatter plot labeled &quot;Mean patch size&quot; with data points scattered around a downward-sloping trend line, indicating that mean patch size decreases as fragmentation increases. The bottom left circle displays a line graph labeled &quot;Mean routes resistance&quot; with the y-axis showing values from 0 to 80 and the x-axis unlabeled; the curve shows a sharp decline from left to right, suggesting that resistance decreases rapidly with fragmentation. The top right circle shows a scatter plot labeled &quot;Number of patches&quot; with data points distributed around an upward-curving trend line, indicating that the number of patches increases with fragmentation. The bottom right circle presents a line graph labeled &quot;Total edge habitat&quot; with the x-axis labeled &quot;Landscape&quot; ranging from 0 to 80 and the y-axis unlabeled; the curve shows an increase followed by a decrease, forming an inverted U-shape pattern. The slide uses a green background with decorative leaf and plant motifs in the corners.</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 700px; width: 960px; min-height: 700px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="slide-image" style="position: absolute; left: 0%; top: 0%; height: 90%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+<div class="block">
+
+<img src="2_Areas/24_Teaching/BIOL4120_Conservation_Biology/canva_slides/habitat_fragmentation/07.png" alt="" style="object-fit: scale-down">
+
+
+</div>
+
+<!-- .element: class="fit-image" -->
+
+
+
+
+
+
+
+
+
+</div> 
+
+
+
+<div class="footer-course" style="position: absolute; left: 0%; top: 85%; height: 5%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+BIOL 4120 Conservation Biology
+</div>
+
+
+
+</div> 
+
+<div class="footer-copyrite" style="position: absolute; left: 74%; top: 85%; height: 5%; width: 25%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+ © 2026 Alicia M. Rich, Ph.D.
+ 
+</div>
+</div>
+
+<aside class="notes"><p>Title: Edge effects and fragmentation. Body text: As patch sizes are reduced in a landscape, the proportion of core (interior) habitat declines, and the proportion of edge habitat increases. Visual: Four diagrams arranged horizontally showing progressively smaller landscape patches. The leftmost diagram shows a large rectangular landscape filled with many small dark green tree or vegetation patches distributed evenly across a tan background, representing a landscape with many small patches and minimal edge habitat relative to core habitat. The second diagram from the left shows a medium-sized rectangular landscape with fewer vegetation patches, also on a tan background. The third diagram from the left shows a smaller rectangular landscape with even fewer patches. The rightmost diagram shows the smallest rectangular landscape with only a few scattered patches. The progression from left to right demonstrates how as the total landscape area decreases or patches become more fragmented, the proportion of edge habitat (the tan background visible between patches) increases relative to core habitat (the interior of the patches themselves).</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 700px; width: 960px; min-height: 700px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="slide-image" style="position: absolute; left: 0%; top: 0%; height: 90%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+<div class="block">
+
+<img src="2_Areas/24_Teaching/BIOL4120_Conservation_Biology/canva_slides/habitat_fragmentation/08.png" alt="" style="object-fit: scale-down">
+
+
+</div>
+
+<!-- .element: class="fit-image" -->
+
+
+
+
+
+
+
+
+
+</div> 
+
+
+
+<div class="footer-course" style="position: absolute; left: 0%; top: 85%; height: 5%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+BIOL 4120 Conservation Biology
+</div>
+
+
+
+</div> 
+
+<div class="footer-copyrite" style="position: absolute; left: 74%; top: 85%; height: 5%; width: 25%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+ © 2026 Alicia M. Rich, Ph.D.
+ 
+</div>
+</div>
+
+<aside class="notes"><p>Title: Edge effects and fragmentation. Body text: Edge effects have a greater influence on the dynamics of small patches. A callout box states: This area is influenced by edge effects, pointing to the perimeter of a large habitat patch. Another callout box states: This area is not influenced by edge effects, pointing to the interior of the same patch. A third callout box explains: Because the width of the edge is relatively constant, as the total area becomes smaller, the edge becomes proportionally larger. Visual: A diagram showing four habitat patches of decreasing size arranged horizontally from left to right. Each patch is a square or rectangular area filled with dark green vegetation symbols on a tan background. The patches contain approximately 49, 25, 9, and 3 vegetation symbols respectively, showing a clear progression from largest to smallest. Below each patch is a percentage value indicating the proportion of the patch influenced by edge effects: 30.55% for the largest patch, 43.75% for the second patch, 64% for the third patch, and 88.8% for the smallest patch. A horizontal arrow beneath all four patches is labeled Low to High on the left and right ends respectively, with the label Percentage of patch influenced by edge effects. The diagram clearly demonstrates that as patch size decreases, the percentage of the patch affected by edge effects increases dramatically.</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 700px; width: 960px; min-height: 700px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="slide-image" style="position: absolute; left: 0%; top: 0%; height: 90%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+<div class="block">
+
+<img src="2_Areas/24_Teaching/BIOL4120_Conservation_Biology/canva_slides/habitat_fragmentation/09.png" alt="" style="object-fit: scale-down">
+
+
+</div>
+
+<!-- .element: class="fit-image" -->
+
+
+
+
+
+
+
+
+
+</div> 
+
+
+
+<div class="footer-course" style="position: absolute; left: 0%; top: 85%; height: 5%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+BIOL 4120 Conservation Biology
+</div>
+
+
+
+</div> 
+
+<div class="footer-copyrite" style="position: absolute; left: 74%; top: 85%; height: 5%; width: 25%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+ © 2026 Alicia M. Rich, Ph.D.
+ 
+</div>
+</div>
+
+<aside class="notes"><p>Title: Edge Effects. Body text: Changes in the forest edge microenvironment include exposure to more wind, drought, fire, light, and nitrogen deposition. A bullet point states: The positive (+) sign and negative (−) signs indicate favorable and adverse conditions, respectively, for growth and biomass. Visual: A diagram showing an intact forest on the left side that branches into five different scenarios affecting the forest edge and forest interior. Each scenario is labeled with a stressor and shows a cross-section illustration of trees. The five stressors are Wind, Drought, Fire, Light, and Nitrogen, each with an icon representing the stressor. For Wind, the illustration shows trees at the forest edge being blown by wind, with a negative (−) sign on the right indicating adverse conditions for biomass response. For Drought, an orange sun icon represents drought stress, with trees appearing stressed at the forest edge, marked with a negative (−) sign for biomass response. For Fire, the illustration shows flames at the forest edge with burned or damaged trees, marked with a negative (−) sign for biomass response. For Light, an orange sun icon shows increased light penetration at the forest edge, marked with a positive (+) sign indicating favorable conditions for biomass response. For Nitrogen, blue circular icons represent nitrogen deposition, with trees appearing healthier at the forest edge, marked with a positive (+) sign for biomass response. On the right side of the diagram is a vertical scale labeled &quot;After A. Smiths 2008 Forest Ecologist 4:23-22&quot; with colored indicators showing the biomass response for each stressor, with red minus signs for adverse effects and blue plus signs for favorable effects.</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 700px; width: 960px; min-height: 700px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="slide-image" style="position: absolute; left: 0%; top: 0%; height: 90%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+<div class="block">
+
+<img src="2_Areas/24_Teaching/BIOL4120_Conservation_Biology/canva_slides/habitat_fragmentation/10.png" alt="" style="object-fit: scale-down">
+
+
+</div>
+
+<!-- .element: class="fit-image" -->
+
+
+
+
+
+
+
+
+
+</div> 
+
+
+
+<div class="footer-course" style="position: absolute; left: 0%; top: 85%; height: 5%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+BIOL 4120 Conservation Biology
+</div>
+
+
+
+</div> 
+
+<div class="footer-copyrite" style="position: absolute; left: 74%; top: 85%; height: 5%; width: 25%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+ © 2026 Alicia M. Rich, Ph.D.
+ 
+</div>
+</div>
+
+<aside class="notes"><p>Title: Species-Specific Responses. Body text: Some generalists thrive in edge habitats or human-dominated landscapes, while the same zones may be hostile to other species. Visual: Three photographs of animals arranged horizontally against a green and white background. On the left is a light-colored monkey or primate with a dark face, holding what appears to be food. In the center is a small rodent, possibly a rat or mouse. On the right is a coyote or wolf-like canine standing in profile, facing left. The animals appear to be examples of species that respond differently to habitat fragmentation and edge effects, illustrating the concept that some species are generalists that can adapt to fragmented or human-modified habitats while others cannot.</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 700px; width: 960px; min-height: 700px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="slide-image" style="position: absolute; left: 0%; top: 0%; height: 90%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+<div class="block">
+
+<img src="2_Areas/24_Teaching/BIOL4120_Conservation_Biology/canva_slides/habitat_fragmentation/11.png" alt="" style="object-fit: scale-down">
+
+
+</div>
+
+<!-- .element: class="fit-image" -->
+
+
+
+
+
+
+
+
+
+</div> 
+
+
+
+<div class="footer-course" style="position: absolute; left: 0%; top: 85%; height: 5%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+BIOL 4120 Conservation Biology
+</div>
+
+
+
+</div> 
+
+<div class="footer-copyrite" style="position: absolute; left: 74%; top: 85%; height: 5%; width: 25%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+ © 2026 Alicia M. Rich, Ph.D.
+ 
+</div>
+</div>
+
+<aside class="notes"><p>Title: PATCH SIZE &amp; NUMBER. Subheading: Extinction Threshold. Body text: Thresholds of habitat size that are required for species to persist and complete their life cycles. Large-bodied, mobile organisms require larger areas to complete their life cycles. They reach their extinction threshold more easily. Late stages of fragmentation = more species have reached their extinction threshold. This causes disproportionate biodiversity loss relative to early stages of habitat fragmentation. Visual on the right side of the slide: An aerial photograph showing a landscape with a large forested patch (dark green vegetation) surrounded by cleared or grassland areas (tan/beige colored). The forested area has an irregular, curved boundary. Smaller patches of green vegetation are scattered throughout the cleared areas. Visual in the center-left: A circular photograph of a primate with reddish-brown fur and a distinctive white-fringed face, appearing to be an example of a large-bodied, mobile organism that would require larger habitat patches. Decorative green leaf and foliage elements frame the edges of the slide.</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 700px; width: 960px; min-height: 700px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="slide-image" style="position: absolute; left: 0%; top: 0%; height: 90%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+<div class="block">
+
+<img src="2_Areas/24_Teaching/BIOL4120_Conservation_Biology/canva_slides/habitat_fragmentation/12.png" alt="" style="object-fit: scale-down">
+
+
+</div>
+
+<!-- .element: class="fit-image" -->
+
+
+
+
+
+
+
+
+
+</div> 
+
+
+
+<div class="footer-course" style="position: absolute; left: 0%; top: 85%; height: 5%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+BIOL 4120 Conservation Biology
+</div>
+
+
+
+</div> 
+
+<div class="footer-copyrite" style="position: absolute; left: 74%; top: 85%; height: 5%; width: 25%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+ © 2026 Alicia M. Rich, Ph.D.
+ 
+</div>
+</div>
+
+<aside class="notes"><p>Title: THE ULTIMATE EFFECTS OF PATCH SIZE AND NUMBER DEPEND ON: Body text with two numbered points: Point 01: Whether species can disperse among the patches in a landscape, ultimately behaving like a set of populations that are linked by dispersal. Point 02: Whether patches in a landscape are sufficiently heterogeneous that they increase diversity across the landscape by adding new species, such as when patches represent novel environments with new niche opportunities. Decorative green leaf and foliage elements frame the edges of the slide in the corners.</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 700px; width: 960px; min-height: 700px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="slide-image" style="position: absolute; left: 0%; top: 0%; height: 90%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+<div class="block">
+
+<img src="2_Areas/24_Teaching/BIOL4120_Conservation_Biology/canva_slides/habitat_fragmentation/13.png" alt="" style="object-fit: scale-down">
+
+
+</div>
+
+<!-- .element: class="fit-image" -->
+
+
+
+
+
+
+
+
+
+</div> 
+
+
+
+<div class="footer-course" style="position: absolute; left: 0%; top: 85%; height: 5%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+BIOL 4120 Conservation Biology
+</div>
+
+
+
+</div> 
+
+<div class="footer-copyrite" style="position: absolute; left: 74%; top: 85%; height: 5%; width: 25%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+ © 2026 Alicia M. Rich, Ph.D.
+ 
+</div>
+</div>
+
+<aside class="notes"><p>Title: PATCH ISOLATION. Body text: &quot;Isolation is a function of both the distance between habitat patches and the matrix that separates those habitat patches.&quot; Additional body text: &quot;As the matrix that separates habitat patches becomes increasingly hostile to dispersal, the successful emigration out of patches, and immigration into patches, becomes less likely.&quot; A question in yellow text asks: &quot;Which built environments are disproportionately hostile to animals?&quot; A diagram labeled (b) shows two scenarios of habitat patch isolation. The diagram illustrates concentric circles representing different zones around habitat patches. From innermost to outermost, the zones are labeled: Habitat patch (shown as gray hexagonal shapes), Overlapping zone, Buffer, and Landscape. The left side of the diagram is labeled &quot;Low isolation of habitat patches&quot; and shows two habitat patches with their buffer zones and overlapping zones in close proximity to each other. The right side is labeled &quot;Higher isolation of habitat patches&quot; and shows two habitat patches that are farther apart, with no overlapping zones between them. Decorative green foliage and leaf elements frame the edges of the slide in the corners.</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 700px; width: 960px; min-height: 700px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="slide-title" style="position: absolute; left: 1%; top: 0%; height: 6%; width: 98%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+Video: Why This Unusual Pattern May Save the Rainforests
+
+</div>
+
+ 
+</div> 
+
+<div class="" style="position: absolute; left: 1%; top: 7%; height: 85%; width: 98%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+<div class="block">
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/EDpCLIgfHXo?start=114" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen>
+</iframe>
+
+</div>
+
+
+
+<!-- .element: class="caption-box" -->
+
+</div> 
+
+
+
+
+
+
+
+
+
+
+ 
+
+<div class="footer-course" style="position: absolute; left: 0%; top: 85%; height: 5%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+BIOL 4120 Conservation Biology
+</div>
+
+
+
+</div> 
+
+<div class="footer-copyrite" style="position: absolute; left: 74%; top: 85%; height: 5%; width: 25%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+ © 2026 Alicia M. Rich, Ph.D.
+ 
+</div>
+</div>
+
+<aside class="notes"><p><strong>Length: 9:34</strong></p>
+<p>Check out In the Margins on @pbsorigins : <a href="https://youtu.be/Y1cJCowMz9M?feature=sharedCheck">https://youtu.be/Y1cJCowMz9M?feature=sharedCheck</a> out Roots of Resistance on @pbsorigins : <a href="https://youtu.be/rUCrmh58GrU?si=b6HPENjsnEKYPrzKThe">https://youtu.be/rUCrmh58GrU?si=b6HPENjsnEKYPrzKThe</a> Choco region</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 700px; width: 960px; min-height: 700px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="slide-image" style="position: absolute; left: 0%; top: 0%; height: 90%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+<div class="block">
+
+<img src="2_Areas/24_Teaching/BIOL4120_Conservation_Biology/canva_slides/habitat_fragmentation/15.png" alt="" style="object-fit: scale-down">
+
+
+</div>
+
+<!-- .element: class="fit-image" -->
+
+
+
+
+
+
+
+
+
+</div> 
+
+
+
+<div class="footer-course" style="position: absolute; left: 0%; top: 85%; height: 5%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+BIOL 4120 Conservation Biology
+</div>
+
+
+
+</div> 
+
+<div class="footer-copyrite" style="position: absolute; left: 74%; top: 85%; height: 5%; width: 25%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+ © 2026 Alicia M. Rich, Ph.D.
+ 
+</div>
+</div>
+
+<aside class="notes"><p>Title: CONSERVATION BIO. Headline: METAPOPULATIONS &amp; LANDSCAPE MOSAICS. Subtitle: CH 9 Part 3. The slide has a green background with an aerial photograph of dense forest canopy in the upper left corner. A white rounded rectangle contains the main content area. Five green circular dots appear in a horizontal row in the center of the slide, likely indicating navigation or progression through slides. In the lower right corner is a photograph showing a water droplet resting on moss or small plants, with green foliage visible in the background, illustrating themes of conservation and natural ecosystems. A small geometric sunburst or radial line design in tan/gold appears in the lower right area. The overall design uses shades of green to reinforce the conservation and environmental themes of the lecture.</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 700px; width: 960px; min-height: 700px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="slide-image" style="position: absolute; left: 0%; top: 0%; height: 90%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+<div class="block">
+
+<img src="2_Areas/24_Teaching/BIOL4120_Conservation_Biology/canva_slides/habitat_fragmentation/16.png" alt="" style="object-fit: scale-down">
+
+
+</div>
+
+<!-- .element: class="fit-image" -->
+
+
+
+
+
+
+
+
+
+</div> 
+
+
+
+<div class="footer-course" style="position: absolute; left: 0%; top: 85%; height: 5%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+BIOL 4120 Conservation Biology
+</div>
+
+
+
+</div> 
+
+<div class="footer-copyrite" style="position: absolute; left: 74%; top: 85%; height: 5%; width: 25%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+ © 2026 Alicia M. Rich, Ph.D.
+ 
+</div>
+</div>
+
+<aside class="notes"><p>Title: HABITAT FRAGMENTATION. The slide presents four key effects of habitat fragmentation listed on the right side: 01. Increases the amount of edge habitat. 02. Alters the size of habitat patches. 03. Changes the number of patches. 04. Increases the distance between habitat patches. On the left side are four circular graphs showing different ecological metrics plotted against landscape variables. The top circle shows &quot;Mean patch size&quot; on the y-axis with a negative linear relationship shown by a downward-sloping line through scattered blue data points. The bottom left circle displays &quot;Mean resource neighborhood closeness&quot; on the y-axis, showing a curved relationship that decreases sharply at first then levels off, with the x-axis ranging from 0 to 80. The right side circles show &quot;Number of patches&quot; on the y-axis with a curved relationship peaking in the middle of the x-axis range (labeled 0 to 80 as &quot;Landscape&quot;), and &quot;Total edge habitat&quot; on the y-axis also showing a curved relationship that peaks in the middle range of the landscape variable (0 to 80). All graphs display blue data points scattered around fitted trend lines or curves. The background is dark green with decorative lime green leaf and circular design elements in the corners.</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 700px; width: 960px; min-height: 700px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="slide-image" style="position: absolute; left: 0%; top: 0%; height: 90%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+<div class="block">
+
+<img src="2_Areas/24_Teaching/BIOL4120_Conservation_Biology/canva_slides/habitat_fragmentation/17.png" alt="" style="object-fit: scale-down">
+
+
+</div>
+
+<!-- .element: class="fit-image" -->
+
+
+
+
+
+
+
+
+
+</div> 
+
+
+
+<div class="footer-course" style="position: absolute; left: 0%; top: 85%; height: 5%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+BIOL 4120 Conservation Biology
+</div>
+
+
+
+</div> 
+
+<div class="footer-copyrite" style="position: absolute; left: 74%; top: 85%; height: 5%; width: 25%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+ © 2026 Alicia M. Rich, Ph.D.
+ 
+</div>
+</div>
+
+<aside class="notes"><p>Title: THE ULTIMATE EFFECTS OF PATCH SIZE AND NUMBER DEPEND ON: Visual design elements include lime green circular and leaf motifs in the corners against a dark green background. The slide presents two numbered points explaining what the ultimate effects of patch size and number depend on. Point 01 states: &quot;Whether species can disperse among the patches in a landscape, ultimately behaving like a set of populations that are linked by dispersal.&quot; Point 02 states: &quot;Whether patches in a landscape are sufficiently heterogeneous that they increase diversity across the landscape by adding new species.&quot; A sub-bullet under point 02 provides an example: &quot;such as when patches represent novel environments with new niche opportunities.&quot; All text is displayed in white and lime green fonts on the dark green background.</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 700px; width: 960px; min-height: 700px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="slide-image" style="position: absolute; left: 0%; top: 0%; height: 90%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+<div class="block">
+
+<img src="2_Areas/24_Teaching/BIOL4120_Conservation_Biology/canva_slides/habitat_fragmentation/18.png" alt="" style="object-fit: scale-down">
+
+
+</div>
+
+<!-- .element: class="fit-image" -->
+
+
+
+
+
+
+
+
+
+</div> 
+
+
+
+<div class="footer-course" style="position: absolute; left: 0%; top: 85%; height: 5%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+BIOL 4120 Conservation Biology
+</div>
+
+
+
+</div> 
+
+<div class="footer-copyrite" style="position: absolute; left: 74%; top: 85%; height: 5%; width: 25%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+ © 2026 Alicia M. Rich, Ph.D.
+ 
+</div>
+</div>
+
+<aside class="notes"><p>Title: PATCH ISOLATION. Isolation is a function of both the distance between habitat patches and the matrix that separates those habitat patches. As the matrix that separates habitat patches becomes increasingly hostile to dispersal, the successful emigration out of patches, and immigration into patches, becomes less likely. Which built environments are disproportionately hostile to animals? A diagram labeled (b) shows two circular zones representing habitat patches and their surrounding areas. The left circle demonstrates low isolation of habitat patches, while the right circle demonstrates higher isolation of habitat patches. Within each circle, concentric zones are labeled from the center outward: habitat patch (shown as a gray hexagonal shape), overlapping zone, buffer, and landscape. The diagram illustrates how the distance between patches and the quality of the intervening matrix affect patch isolation, with the right example showing greater separation and isolation between patches compared to the left example.</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 700px; width: 960px; min-height: 700px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="slide-image" style="position: absolute; left: 0%; top: 0%; height: 90%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+<div class="block">
+
+<img src="2_Areas/24_Teaching/BIOL4120_Conservation_Biology/canva_slides/habitat_fragmentation/19.png" alt="" style="object-fit: scale-down">
+
+
+</div>
+
+<!-- .element: class="fit-image" -->
+
+
+
+
+
+
+
+
+
+</div> 
+
+
+
+<div class="footer-course" style="position: absolute; left: 0%; top: 85%; height: 5%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+BIOL 4120 Conservation Biology
+</div>
+
+
+
+</div> 
+
+<div class="footer-copyrite" style="position: absolute; left: 74%; top: 85%; height: 5%; width: 25%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+ © 2026 Alicia M. Rich, Ph.D.
+ 
+</div>
+</div>
+
+<aside class="notes"><p>Title: What is a metapopulation? A metapopulation is basically a population of populations. More specifically, it is collection of local populations that are spatially separated from each other in individual patches of a landscape but connected to each other by dispersal. On the left side of the slide is a diagram showing a network of interconnected habitat patches. The diagram uses a legend indicating nodes (shown as small red circles), patches (shown in dark green), edges (shown as thin lines), and corridors (shown in light green). The patches are distributed across the landscape and connected by corridors, with nodes marking connection points. On the right side of the slide is a map showing tree cover in a forested region. The map includes a legend with the following categories: National Boundaries (shown as black lines), Lakes (shown in blue), Itwara Central Forest Reserve (shown in yellow), Other Protected Area (shown in light green), and % Tree Cover ranging from 0 to 100 (shown in a gradient from white to dark green). The map displays varying levels of forest cover across the landscape, with darker green areas indicating higher tree cover percentages. A scale bar shows 0, 10, and 20 km, and a north arrow is included for orientation.</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 700px; width: 960px; min-height: 700px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="slide-image" style="position: absolute; left: 0%; top: 0%; height: 90%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+<div class="block">
+
+<img src="2_Areas/24_Teaching/BIOL4120_Conservation_Biology/canva_slides/habitat_fragmentation/20.png" alt="" style="object-fit: scale-down">
+
+
+</div>
+
+<!-- .element: class="fit-image" -->
+
+
+
+
+
+
+
+
+
+</div> 
+
+
+
+<div class="footer-course" style="position: absolute; left: 0%; top: 85%; height: 5%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+BIOL 4120 Conservation Biology
+</div>
+
+
+
+</div> 
+
+<div class="footer-copyrite" style="position: absolute; left: 74%; top: 85%; height: 5%; width: 25%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+ © 2026 Alicia M. Rich, Ph.D.
+ 
+</div>
+</div>
+
+<aside class="notes"><p>Title: Principles of metapopulations. The slide presents two key principles about metapopulations. The first bullet point states: &quot;Individual populations in single suitable habitat patches have finite life spans.&quot; The second bullet point states: &quot;They blink in and out of the landscape as small local populations go extinct or are founded.&quot; To the right of the text is a diagram labeled &quot;Metapopulation Network&quot; showing a network of habitat patches connected by lines. The patches are depicted as gray ovals of varying sizes. Several patches are shaded in dark red or burgundy, indicating active or occupied populations, while others are shown in light gray, indicating unoccupied patches. The patches are connected by thin lines representing dispersal corridors or connections between them. Two patches are labeled with letters &quot;x&quot; and &quot;y&quot; on the right side of the network diagram. The visual representation illustrates how populations within a metapopulation network can vary in occupancy status, with some patches supporting active populations while others remain empty, demonstrating the dynamic nature of metapopulation dynamics.</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 700px; width: 960px; min-height: 700px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="slide-image" style="position: absolute; left: 0%; top: 0%; height: 90%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+<div class="block">
+
+<img src="2_Areas/24_Teaching/BIOL4120_Conservation_Biology/canva_slides/habitat_fragmentation/21.png" alt="" style="object-fit: scale-down">
+
+
+</div>
+
+<!-- .element: class="fit-image" -->
+
+
+
+
+
+
+
+
+
+</div> 
+
+
+
+<div class="footer-course" style="position: absolute; left: 0%; top: 85%; height: 5%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+BIOL 4120 Conservation Biology
+</div>
+
+
+
+</div> 
+
+<div class="footer-copyrite" style="position: absolute; left: 74%; top: 85%; height: 5%; width: 25%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+ © 2026 Alicia M. Rich, Ph.D.
+ 
+</div>
+</div>
+
+<aside class="notes"><p>Title: Levins&#39; Metapopulation Model. Richard Levins developed a simple model to describe patch occupancy in metapopulations. The slide presents four numbered components of the model arranged in a 2x2 grid. Component 01, labeled &quot;Occupied or Unoccupied,&quot; explains that each patch can be occupied (1) or unoccupied (0), and this ignores any local population dynamics. Component 02, labeled &quot;Patch Extinction,&quot; states that at each time step, occupied patches go extinct with probability ε. Component 03, labeled &quot;Colonization,&quot; describes that unoccupied patches can be colonized with probability γ. Component 04, labeled &quot;Occupancy Fraction,&quot; explains that the objective of the model is to estimate the fraction of patches occupied, Ψ. The background uses a gradient of green and light teal colors, with decorative elements including small leaf or rain drop shapes at the top and star outlines at the bottom right.</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 700px; width: 960px; min-height: 700px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="slide-image" style="position: absolute; left: 0%; top: 0%; height: 90%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+<div class="block">
+
+<img src="2_Areas/24_Teaching/BIOL4120_Conservation_Biology/canva_slides/habitat_fragmentation/22.png" alt="" style="object-fit: scale-down">
+
+
+</div>
+
+<!-- .element: class="fit-image" -->
+
+
+
+
+
+
+
+
+
+</div> 
+
+
+
+<div class="footer-course" style="position: absolute; left: 0%; top: 85%; height: 5%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+BIOL 4120 Conservation Biology
+</div>
+
+
+
+</div> 
+
+<div class="footer-copyrite" style="position: absolute; left: 74%; top: 85%; height: 5%; width: 25%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+ © 2026 Alicia M. Rich, Ph.D.
+ 
+</div>
+</div>
+
+<aside class="notes"><p>Title: Metapopulation occupancy dynamics. The slide presents the core equation of Levins&#39; metapopulation model: Δf = I - E. Below this equation are three star-shaped callout boxes explaining the three key variables. On the left, the &quot;Occupancy Fraction&quot; box defines Δf as the fraction or proportion of patches that are occupied at time t. In the center, the &quot;Colonization Rate&quot; box defines I as the total fraction of patches that are colonized by immigrants per time period. On the right, the &quot;Extirpation Rate&quot; box defines E as the total fraction of patches that are extirpated per time period. The background is a soft green color with decorative star shapes in light green at the bottom corners.</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 700px; width: 960px; min-height: 700px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="slide-image" style="position: absolute; left: 0%; top: 0%; height: 90%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+<div class="block">
+
+<img src="2_Areas/24_Teaching/BIOL4120_Conservation_Biology/canva_slides/habitat_fragmentation/23.png" alt="" style="object-fit: scale-down">
+
+
+</div>
+
+<!-- .element: class="fit-image" -->
+
+
+
+
+
+
+
+
+
+</div> 
+
+
+
+<div class="footer-course" style="position: absolute; left: 0%; top: 85%; height: 5%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+BIOL 4120 Conservation Biology
+</div>
+
+
+
+</div> 
+
+<div class="footer-copyrite" style="position: absolute; left: 74%; top: 85%; height: 5%; width: 25%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+ © 2026 Alicia M. Rich, Ph.D.
+ 
+</div>
+</div>
+
+<aside class="notes"><p>Title: variants metapopulation models. Subtitle: What happens when we alter individual assumptions? The slide presents a diagram showing how metapopulation models vary along two axes. The horizontal axis is labeled &quot;connectivity (dispersal distance relative to inter-patch distance)&quot; and ranges from &quot;highly isolated&quot; on the left to &quot;highly connected&quot; on the right. The vertical axis is labeled &quot;variance in patch size&quot; and ranges from &quot;mostly small&quot; at the bottom to &quot;highly variable&quot; at the top. Along the vertical axis, there is also a label indicating &quot;variance in match size&quot; on the left side. The diagram displays five different landscape scenarios positioned across this two-dimensional space, each illustrated with a schematic showing patches (filled green circles representing occupied patches, empty white circles representing empty patches) and arrows indicating dispersal. The five scenarios are: (1) &quot;highly isolated&quot; in the lower left, showing mostly small patches with minimal connectivity; (2) &quot;non-equilibrium&quot; positioned in the lower-middle area, showing patches with some connectivity; (3) &quot;metapopulation&quot; in the center, showing moderate connectivity and patch size variation; (4) &quot;patchy panmictic&quot; in the upper-middle area, showing high connectivity with variable patch sizes; and (5) &quot;island-mainland&quot; in the upper left, showing one large patch connected to smaller patches; and (6) &quot;dissected landscape&quot; on the right side, showing a highly connected landscape with variable patch sizes and internal structure indicated by arrows. A legend at the bottom right indicates that filled green circles represent occupied patches, empty white circles represent empty patches, and arrows represent dispersal.</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 700px; width: 960px; min-height: 700px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="slide-image" style="position: absolute; left: 0%; top: 0%; height: 90%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+<div class="block">
+
+<img src="2_Areas/24_Teaching/BIOL4120_Conservation_Biology/canva_slides/habitat_fragmentation/24.png" alt="" style="object-fit: scale-down">
+
+
+</div>
+
+<!-- .element: class="fit-image" -->
+
+
+
+
+
+
+
+
+
+</div> 
+
+
+
+<div class="footer-course" style="position: absolute; left: 0%; top: 85%; height: 5%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+BIOL 4120 Conservation Biology
+</div>
+
+
+
+</div> 
+
+<div class="footer-copyrite" style="position: absolute; left: 74%; top: 85%; height: 5%; width: 25%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+ © 2026 Alicia M. Rich, Ph.D.
+ 
+</div>
+</div>
+
+<aside class="notes"><p>Title: Island Biogeography. The slide is divided into two sections: a left panel with a cream background and a right panel with a dark green background. The left panel contains the title &quot;Island Biogeography&quot; with an underline, followed by body text explaining that island biogeography originally focused on studying the biodiversity patterns observed on isolated islands. The text continues: &quot;However, the concept has been extended to any habitat fragment that is isolated from similar habitats, regardless of whether it is a true island or not.&quot; The right panel is titled &quot;Key Elements&quot; and contains two numbered sections. Section 1 is titled &quot;ISOLATION&quot; and states: &quot;The core idea of island biogeography is that isolated habitats (like islands) have unique ecological characteristics due to their separation from similar habitats.&quot; Section 2 is titled &quot;SPECIES DIVERSITY&quot; and states: &quot;Island biogeography studies how species richness and composition change with island size and isolation.&quot; A sub-bullet point explains: &quot;The theory predicts that larger islands closer to the mainland will have higher species diversity due to larger habitats and easier colonization.&quot; Below the Key Elements section is a section titled &quot;Implications&quot; in italicized text, which states: &quot;Island biogeography has practical implications for conservation biology, particularly in terms of managing and preserving biodiversity in fragmented landscapes.&quot; Decorative elements appear in the top right corner (white dashes) and bottom left corner (white curved lines) of the slide.</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 700px; width: 960px; min-height: 700px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="slide-image" style="position: absolute; left: 0%; top: 0%; height: 90%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+<div class="block">
+
+<img src="2_Areas/24_Teaching/BIOL4120_Conservation_Biology/canva_slides/habitat_fragmentation/25.png" alt="" style="object-fit: scale-down">
+
+
+</div>
+
+<!-- .element: class="fit-image" -->
+
+
+
+
+
+
+
+
+
+</div> 
+
+
+
+<div class="footer-course" style="position: absolute; left: 0%; top: 85%; height: 5%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+BIOL 4120 Conservation Biology
+</div>
+
+
+
+</div> 
+
+<div class="footer-copyrite" style="position: absolute; left: 74%; top: 85%; height: 5%; width: 25%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+ © 2026 Alicia M. Rich, Ph.D.
+ 
+</div>
+</div>
+
+<aside class="notes"><p>Title: Sources &amp; sinks. The model assumes that the same species occupies two habitats, one of high quality and one of low quality, with these phrases highlighted in yellow boxes. On the right side of the slide is a diagram showing a network of tan-colored patches connected by black arrows labeled &quot;sink&quot; and &quot;source,&quot; illustrating movement between habitat patches. Below this network diagram is a second diagram showing population dynamics in a source-sink system. The diagram uses circles of varying sizes and shades of purple to represent different populations. The largest, darkest purple circle on the left is labeled &quot;Source population: high-quality habitat, positive population growth.&quot; Dashed lines connect this source population to several lighter purple circles of varying sizes, labeled as &quot;Subpop i&quot; and &quot;Subpop j,&quot; representing subpopulations. One arrow between the source and a sink population is labeled &quot;Rescue effect.&quot; The largest light purple circle on the right is labeled &quot;Sink population: low-quality habitat, negative population growth.&quot; The diagram illustrates how immigrants move from source to sink populations through these connections. To the right of the diagram, the slide defines a source population as &quot;a patch with a positive intrinsic growth rate (r&gt;0) that contributes more immigrants to nearby patches than it receives back from these neighboring patches.&quot; It further states that &quot;A source population should persist indefinitely, even in isolation,&quot; with the word &quot;persist indefinitely&quot; emphasized in bold and brown text.</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 700px; width: 960px; min-height: 700px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="slide-image" style="position: absolute; left: 0%; top: 0%; height: 90%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+<div class="block">
+
+<img src="2_Areas/24_Teaching/BIOL4120_Conservation_Biology/canva_slides/habitat_fragmentation/26.png" alt="" style="object-fit: scale-down">
+
+
+</div>
+
+<!-- .element: class="fit-image" -->
+
+
+
+
+
+
+
+
+
+</div> 
+
+
+
+<div class="footer-course" style="position: absolute; left: 0%; top: 85%; height: 5%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+BIOL 4120 Conservation Biology
+</div>
+
+
+
+</div> 
+
+<div class="footer-copyrite" style="position: absolute; left: 74%; top: 85%; height: 5%; width: 25%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+ © 2026 Alicia M. Rich, Ph.D.
+ 
+</div>
+</div>
+
+<aside class="notes"><p>Title: Sources &amp; sinks. The model assumes that the same species occupies two habitats, one of high quality and one of low quality, with these phrases highlighted in green ovals. On the right side of the slide is a diagram showing a network of tan-colored patches connected by black arrows labeled &quot;sink&quot; and &quot;source,&quot; illustrating movement between habitat patches. Below this network diagram is a second diagram showing population dynamics in a source-sink system. The diagram uses circles of varying sizes and shades of purple to represent different populations. The largest, darkest purple circle on the left is labeled &quot;Source population: high-quality habitat, positive population growth.&quot; Dashed lines connect this source population to several lighter purple circles of varying sizes, labeled as &quot;Subpop i&quot; and &quot;Subpop j,&quot; representing subpopulations. One arrow between the source and a sink population is labeled &quot;Rescue effect.&quot; The largest light purple circle on the right is labeled &quot;Sink population: low-quality habitat, negative population growth.&quot; The diagram illustrates how immigrants move from source to sink populations through these connections. To the right of the diagram, the slide defines a sink population as &quot;a patch with a negative intrinsic growth rate (r&lt;0). A sink population would go extinct if it were not for the constant input of immigrants from nearby source populations.&quot; The slide further states that &quot;Sink populations cannot persist in isolation,&quot; with the words &quot;cannot persist in&quot; emphasized in bold and green text.</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 700px; width: 960px; min-height: 700px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="slide-image" style="position: absolute; left: 0%; top: 0%; height: 90%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+<div class="block">
+
+<img src="2_Areas/24_Teaching/BIOL4120_Conservation_Biology/canva_slides/habitat_fragmentation/27.png" alt="" style="object-fit: scale-down">
+
+
+</div>
+
+<!-- .element: class="fit-image" -->
+
+
+
+
+
+
+
+
+
+</div> 
+
+
+
+<div class="footer-course" style="position: absolute; left: 0%; top: 85%; height: 5%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+BIOL 4120 Conservation Biology
+</div>
+
+
+
+</div> 
+
+<div class="footer-copyrite" style="position: absolute; left: 74%; top: 85%; height: 5%; width: 25%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+ © 2026 Alicia M. Rich, Ph.D.
+ 
+</div>
+</div>
+
+<aside class="notes"><p>Title: Source-sink patterns. Subtitle: Issues encountered when conservationists ignore them... The slide is divided into three numbered sections on a cream and light green background. Section 01 is titled &quot;SPATIAL CONSERVATION PLANNING&quot; and states: &quot;Basic algorithms consider spatial connectivity, but assume that species density indicates metapopulation persistence. The long-term robustness of protected area networks could be limited if some or all of the prioritized sites for a given species actually represent sinks.&quot; Section 02 is titled &quot;CONSERVATION VALUE OF SELECTIVELY LOGGED FORESTS&quot; and states: &quot;Most studies of logging impacts have been patches adjacent to intact primary forest, and in most cases, impacts are assessed using relative measures of abundance, density or incidence.&quot; This section includes decorative star illustrations in the bottom right corner. Section 03 is titled &quot;SPECIES DISTRIBUTION MODELLING&quot; and states: &quot;In source-sink systems, species distribution models (SDMs) overestimate the bioclimatic niche of a species by including areas of low suitability for population growth (sinks), and consequently produce unreliable predictions of current and future distributions.&quot;</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 700px; width: 960px; min-height: 700px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="slide-image" style="position: absolute; left: 0%; top: 0%; height: 90%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+<div class="block">
+
+<img src="2_Areas/24_Teaching/BIOL4120_Conservation_Biology/canva_slides/habitat_fragmentation/28.png" alt="" style="object-fit: scale-down">
+
+
+</div>
+
+<!-- .element: class="fit-image" -->
+
+
+
+
+
+
+
+
+
+</div> 
+
+
+
+<div class="footer-course" style="position: absolute; left: 0%; top: 85%; height: 5%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+BIOL 4120 Conservation Biology
+</div>
+
+
+
+</div> 
+
+<div class="footer-copyrite" style="position: absolute; left: 74%; top: 85%; height: 5%; width: 25%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+ © 2026 Alicia M. Rich, Ph.D.
+ 
+</div>
+</div>
+
+<aside class="notes"><p>Title: Ecological Traps. Subtitle: Areas of low-quality habitat that reduce survival and reproduction. The slide features three images: on the left side is a photograph of a primate (appears to be a gibbon or similar species) clinging to a tree trunk with some green foliage visible; in the center is a photograph of a tall, dense forest plantation with uniformly spaced, tall trees and minimal understory vegetation; on the right side is another photograph of a primate (similar species to the left image) clinging to a tree trunk. The images are arranged with green horizontal bars at the top and bottom of the slide, framing the content.</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 700px; width: 960px; min-height: 700px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="slide-image" style="position: absolute; left: 0%; top: 0%; height: 90%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+<div class="block">
+
+<img src="2_Areas/24_Teaching/BIOL4120_Conservation_Biology/canva_slides/habitat_fragmentation/29.png" alt="" style="object-fit: scale-down">
+
+
+</div>
+
+<!-- .element: class="fit-image" -->
+
+
+
+
+
+
+
+
+
+</div> 
+
+
+
+<div class="footer-course" style="position: absolute; left: 0%; top: 85%; height: 5%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+BIOL 4120 Conservation Biology
+</div>
+
+
+
+</div> 
+
+<div class="footer-copyrite" style="position: absolute; left: 74%; top: 85%; height: 5%; width: 25%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+ © 2026 Alicia M. Rich, Ph.D.
+ 
+</div>
+</div>
+
+<aside class="notes"><p>Title: In Summary: Metapopulation Theory. The slide is divided into two sections: a left side with a cream-colored background and a right side with a dark green background. On the left, the main heading reads &quot;In Summary:&quot; followed by &quot;Metapopulation Theory&quot; written in a stylized script font with an underline. Below this is body text that states: &quot;Metapopulation theory focuses on understanding how spatially structured populations persist in a landscape of habitat patches that may go through cycles of local extinction and recolonization.&quot; The words &quot;spatially structured populations,&quot; &quot;extinction,&quot; and &quot;recolonization&quot; are bolded for emphasis. On the right side under the heading &quot;Key Elements&quot; in white script font, there are three numbered sections. Section 1 is titled &quot;POPULATION DYNAMICS&quot; and includes two bullet points: &quot;Metapopulation theory considers the dynamics of interconnected populations inhabiting patches of suitable habitat.&quot; and &quot;These populations may experience local extinctions and recolonizations over time.&quot; Section 2 is titled &quot;HABITAT QUALITY AND CONNECTIVITY&quot; with the bullet point: &quot;The theory emphasizes the importance of habitat quality and connectivity between patches for maintaining metapopulation persistence.&quot; Section 3 is titled &quot;SOURCE-SINK DYNAMICS&quot; with the bullet point: &quot;Metapopulations often involve a balance between source populations (sustainable and exporting individuals) and sink populations (dependent on immigration to persist).&quot; Below the Key Elements section is a heading in white script font that reads &quot;Implications,&quot; followed by body text stating: &quot;Metapopulation theory is particularly relevant for understanding population viability in fragmented landscapes, conservation strategies (like creating corridors between habitat patches), and disease spread in human-altered landscapes.&quot; At the bottom right corner of the slide are decorative curved line illustrations in white.</p>
+</aside></script></section></div>
+    </div>
+
+    <script src="dist/reveal.js"></script>
+    <script src="plugin/notes/notes.js"></script>
+    <script src="plugin/markdown/markdown.js"></script>
+    <script src="plugin/obsidian-markdown.js"></script>
+    <script src="plugin/highlight/highlight.js"></script>
+
+    <script src="plugin/zoom/zoom.js"></script>
+    <script src="plugin/math/math.js"></script>
+    <script src="plugin/mermaid/mermaid.js"></script>
+    <script src="plugin/chart/chart.umd.js"></script>
+    <script src="plugin/chart/plugin.js"></script>
+    <script src="plugin/menu/menu.js"></script>
+    <script src="plugin/customcontrols/plugin.js"></script>
+    <script src="plugin/chalkboard/plugin.js"></script>
+    <script src="plugin/reveal-pointer/pointer.js"></script>
+    <script src="plugin/elapsed-time-bar/elapsed-time-bar.js"></script>
+
+
+    <script>
+        function extend() {
+            const target = {};
+            for (let i = 0; i < arguments.length; i++) {
+                const source = arguments[i];
+                for (const key in source) {
+                    if (source.hasOwnProperty(key)) {
+                        target[key] = source[key];
+                    }
+                }
+            }
+            return target;
+        }
+
+        function isLight(color) {
+            // normalize to rgb(a)
+            const optionEl = document.createElement("option");
+            optionEl.style.color = color;
+            const normalizedColor = optionEl.style.color;
+
+            const match = normalizedColor.match(/(\d+), (\d+), (\d+)/);
+            if (!match) return false;
+            const [, c_r, c_g, c_b] = match;
+
+            const brightness = ((c_r * 299) + (c_g * 587) + (c_b * 114)) / 1000;
+            return brightness > 155;
+        }
+
+        const bgColor = getComputedStyle(document.documentElement).getPropertyValue('--r-background-color').trim();
+
+        if (isLight(bgColor)) {
+            document.body.classList.add('has-light-background');
+        } else {
+            document.body.classList.add('has-dark-background');
+        }
+
+        // default options to init reveal.js
+        const defaultOptions = {
+            controls: true,
+            progress: true,
+            history: true,
+            center: true,
+            transition: 'default', // none/fade/slide/convex/concave/zoom
+            plugins: [
+                ObsidianMarkdown,
+                RevealHighlight,
+                RevealZoom,
+                RevealNotes,
+                RevealMath.KaTeX,
+                RevealMermaid,
+                RevealChart,
+                RevealCustomControls,
+                RevealMenu,
+                RevealPointer,
+                RevealChalkboard,
+                ElapsedTimeBar
+            ],
+            allottedTime: "120",
+
+            katex: {
+                local: 'plugin/math/katex',
+                extensions: ["mhchem"],
+            },
+            markdown: {
+                gfm: true,
+            },
+            mermaid: {
+                theme: isLight(bgColor) ? 'default' : 'dark',
+            },
+            customcontrols: {
+                controls: [
+                    {
+                        id: 'toggle-overview',
+                        title: 'Toggle overview (O)',
+                        icon: '<i class="fa fa-th"></i>',
+                        action: 'Reveal.toggleOverview();'
+                    },
+                    {
+                        icon: '<i class="fa fa-pen-square"></i>',
+                        title: 'Toggle chalkboard (B)',
+                        action: 'RevealChalkboard.toggleChalkboard();'
+                    },
+                    {
+                        icon: '<i class="fa fa-pen"></i>',
+                        title: 'Toggle notes canvas (C)',
+                        action: 'RevealChalkboard.toggleNotesCanvas();'
+                    },
+                ]
+            },
+            menu: {
+                loadIcons: false
+            },
+        };
+
+        if ( pageInIframe() ) {
+            defaultOptions.scrollActivationWidth = 5;
+        }
+
+        // options from URL query string
+        const queryOptions = Reveal().getQueryHash() || {};
+
+        const options = extend(defaultOptions, {"controls":true,"progress":true,"slideNumber":false,"center":false,"transition":"slide","transitionSpeed":"normal","width":960,"height":700,"margin":0,"maxScale":4}, queryOptions);
+    </script>
+
+    <script>
+      /**
+       * KaTeX Equation Numbering Note
+       *
+       * KaTeX maintains a global equation counter for \begin{equation} environments.
+       * When navigating between slides, reveal.js math plugin may re-render math, causing
+       * equation numbers to change randomly.
+       *
+       * Note: Regular $$ blocks don't have equation numbers - only \begin{equation} does.
+       *
+       * If you experience issues with equation numbers changing:
+       * Use manual \tag{} commands: \begin{equation}\tag{1} ... \end{equation}
+       */
+
+      Reveal.initialize(options);
+    </script>
+    <!-- created with Slides Extended reveal.html template -->
+</body>
+</html>

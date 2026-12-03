@@ -407,6 +407,65 @@
   profile: "video"
   attachments:
     []
+- title: "As cancer rates fall nationally, Iowa sees a troubling rise in diagnoses"
+  video: "https://www.pbs.org/newshour/show/as-cancer-rates-fall-nationally-iowa-sees-a-troubling-rise-in-diagnoses"
+  description: "For years, national conversations about cancer have often focused on the so-called “Cancer Alley” in the Deep South or Appalachian states with high smoking rates. But recently, a different state has grabbed headlines. Iowa has the second-highest"
+  duration_string: "00:08:19"
+  creator: "Fred de Sam Lazaro, Sam Lane, Simeon Lancaster"
+  published_at: "2026-06-16"
+  cover: "https://d3i6fh83elv35t.cloudfront.net/static/2026/06/CancerontheRise-1024x576.jpg"
+  embed: "https://player.pbs.org/viralplayer/3111589187"
+  course_prefix: "ENVN"
+  course_number: "4130"
+  projects:
+    - "Human Health & the Environment Fall 2026"
+  topics_possible:
+    - "Agricultural Pollution"
+    - "Synthetic Chemicals & Pollutants"
+    - "Environmental Justice"
+  genre: "Health"
+  source: "PBS News"
+  tags:
+    - "teaching"
+    - "resource"
+    - "video"
+    - "segment"
+    - "cancer"
+    - "health"
+    - "iowa"
+    - "science"
+  area: "teaching"
+  aspect_ratio: "16 / 9"
+  mx-uid: "diagnoses20261025"
+  type: "video"
+  image: "![As cancer rates fall nationally, Iowa sees a troubling rise in diagnoses](https://d3i6fh83elv35t.cloudfront.net/static/2026/06/CancerontheRise-1024x576.jpg)"
+  duration: 499
+  authors: "Fred de Sam Lazaro, Sam Lane, Simeon Lancaster"
+  series: "Fred de Sam Lazaro, Sam Lane, Simeon Lancaster"
+  author_first: "Lazaro"
+  author_last: "Lancaster"
+  author_display: "Fred de Sam Lazaro, Sam Lane, Simeon Lancaster"
+  published: "2026-06-16T00:00:00.000Z"
+  released: "2026-06-16"
+  year: 2026
+  assigned: true
+  themes_possible:
+    - "Toxins"
+    - "Introduction"
+  class_days:
+    - "ENVN4320_W12D2"
+    - "ENVN4320_W12D1"
+    - "ENVN4320_W14D1"
+    - "ENVN4320_W15D1"
+  topics:
+    - "Synthetic Chemicals & Pollutants"
+  themes:
+    - "Toxins"
+  dates:
+    - "2026-12-01T16:00:00"
+  profile: "video"
+  attachments:
+    []
 - title: "Cancer is falling nationwide. Except in Iowa.  The Excerpt"
   video: "https://www.youtube.com/watch?v=_M3fSyDr_Yw&list=PLlvHlI3rc2tOumBquZBOeyXQ_AUY2tzfc&index=18"
   description: "Cancer rates are declining across most of the United States. But Iowa is moving in the opposite direction. Iowa now has one of the nation's highest cancer incidence rates and is one of only three stat"
@@ -450,16 +509,18 @@
       date: "2026-11-10T16:00:00"
     - class_day: "ENVN4320_W14D1"
       date: "2026-11-24T16:00:00"
+    - class_day: "ENVN4320_W15D1"
+      date: "2026-12-01T16:00:00"
   topics:
     - "Synthetic Chemicals & Pollutants"
   themes:
     - "Toxins"
-  class_start: "ENVN4320_W14D1"
-  date_start: "2026-11-24T16:00:00"
-  week_start: 14
-  class_end: "ENVN4320_W14D1"
-  date_end: "2026-11-24T16:00:00"
-  week_end: 14
+  class_start: "ENVN4320_W15D1"
+  date_start: "2026-12-01T16:00:00"
+  week_start: 15
+  class_end: "ENVN4320_W15D1"
+  date_end: "2026-12-01T16:00:00"
+  week_end: 15
   profile: "video"
   attachments:
     []
@@ -789,12 +850,13 @@
     - "Introduction"
   class_days:
     - "ENVN4320_W14D1"
+    - "ENVN4320_W15D1"
   topics:
     - "Synthetic Chemicals & Pollutants"
   themes:
     - "Toxins"
   dates:
-    - "2026-11-24T16:00:00"
+    - "2026-12-01T16:00:00"
   course_name: "Human Health & the Environment"
   profile: "video"
   attachments:
@@ -1019,6 +1081,57 @@
   author_first: "Smart"
   author_last: "Smart"
   author_display: "Be Smart"
+  profile: "video"
+  attachments:
+    []
+- title: "Iowa’s Cancer Rate Is Skyrocketing. Our Tests Prove Why"
+  video: "https://www.youtube.com/watch?v=AmiwQoxFNJw"
+  description: "Cancer rates in Iowa are rising faster than anywhere else in the country.Politicians blame individual choices, but the real villain is the industrial farming covering the state.We went, tested the"
+  duration_string: "00:13:58"
+  duration: "838"
+  creator: "More Perfect Union"
+  author: "More Perfect Union"
+  published_at: "2026-06-02"
+  released: "2026-06-02"
+  cover: "https://i.ytimg.com/vi/AmiwQoxFNJw/maxresdefault.jpg"
+  embed: "https://www.youtube.com/embed/AmiwQoxFNJw"
+  course_prefix: "ENVN"
+  course_number: "4320"
+  projects:
+    - "Human Health & the Environment Fall 2026"
+  topics_possible:
+    - "Synthetic Chemicals & Pollutants"
+    - "Toxicology"
+  genre: "News & Politics"
+  source: "YouTube"
+  tags:
+    - "teaching"
+    - "resource"
+    - "video"
+  area: "teaching"
+  aspect_ratio: "16 / 9"
+  mx-uid: "AmiwQoxFNJw"
+  type: "video"
+  image: "![Iowa’s Cancer Rate Is Skyrocketing. Our Tests Prove Why](https://i.ytimg.com/vi/AmiwQoxFNJw/maxresdefault.jpg)"
+  authors: "More Perfect Union"
+  series: "More Perfect Union"
+  published: "2026-06-02T00:00:00.000Z"
+  year: 2026
+  assigned: true
+  themes_possible:
+    - "Toxins"
+  author_first: "Union"
+  author_last: "Union"
+  author_display: "More Perfect Union"
+  class_days:
+    - "ENVN4320_W15D1"
+  topics:
+    - "Synthetic Chemicals & Pollutants"
+  themes:
+    - "Toxins"
+  dates:
+    - "2026-12-01T16:00:00"
+  course_name: "Human Health & the Environment"
   profile: "video"
   attachments:
     []
@@ -1642,12 +1755,13 @@
     - "Introduction"
   class_days:
     - "ENVN4320_W14D1"
+    - "ENVN4320_W15D1"
   topics:
     - "Synthetic Chemicals & Pollutants"
   themes:
     - "Toxins"
   dates:
-    - "2026-11-24T16:00:00"
+    - "2026-12-01T16:00:00"
   course_name: "Human Health & the Environment"
   profile: "video"
   attachments:

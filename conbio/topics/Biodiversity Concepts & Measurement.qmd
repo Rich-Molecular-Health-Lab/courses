@@ -20,7 +20,7 @@ listing:
 <a class='btn btn-outline-primary p-3 m-2' href='../slides/Biodiversity_Concepts_&amp;_Measurement/index.html'>Biodiversity Concepts &amp; Measurement <i class='fa-solid fa-link'></i></a>
 <a class='btn btn-outline-secondary p-3 m-2' href='../slides/Biodiversity_Concepts_&amp;_Measurement/index.html?print-pdf' target='_blank' rel='noopener'>Printable PDF <i class='fa-solid fa-file-pdf'></i></a>
 
-### Videos or Films Watched
+## Videos or Films Watched
 
 ### How Wolves Change Rivers
 
@@ -88,9 +88,9 @@ But as soon as the wolves arrived, even though they were few in number they star
 
 Keep reading:  https://www.sustainablehuman.org/stories/how-wolves-change-rivers/#Transcript
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
-###### What is a trophic cascade?
+**What is a trophic cascade?**
 
 **0:00** · One of the most exciting scientific findings of the past half century has been the discovery of widespread trophic cascades.
 
@@ -102,11 +102,11 @@ Keep reading:  https://www.sustainablehuman.org/stories/how-wolves-change-rivers
 
 **0:42** · Before the wolves turned up – they’d been absent for 70 years – the numbers of deer, because there was nothing to hunt them had built up and built up in the Yellowstone Park and despite efforts by humans to control them they’d managed to reduce much of the vegetation there to almost nothing.
 
-###### Conditions of Yellowstone National Park before reintroduction
+**Conditions of Yellowstone National Park before reintroduction**
 
 **0:59** · They had just grazed it away.
 
-###### How wolves changed behavior of animals in the park
+**How wolves changed behavior of animals in the park**
 
 **1:01** · But as soon as the wolves arrived, even though they were few in number, they started to have the most remarkable effects.
 
@@ -116,7 +116,7 @@ Keep reading:  https://www.sustainablehuman.org/stories/how-wolves-change-rivers
 
 **1:18** · The deer started avoiding certain parts of the park – the places where they could be trapped most easily – particularly the valleys and the gorges and immediately those places started to regenerate.
 
-###### How the changed behavior helped nature to regenerate
+**How the changed behavior helped nature to regenerate**
 
 **1:29** · In some areas, the height of the trees quintupled in just six years.
 
@@ -144,7 +144,7 @@ Keep reading:  https://www.sustainablehuman.org/stories/how-wolves-change-rivers
 
 **2:42** · But here’s where it gets really interesting.
 
-###### How wolves change the course of the rivers
+**How wolves change the course of the rivers**
 
 **2:45** · The wolves changed the behavior of the rivers.
 
@@ -167,6 +167,8 @@ Keep reading:  https://www.sustainablehuman.org/stories/how-wolves-change-rivers
 **3:16** · Similarly, by driving the deer out of some places, and the vegetation recovering on the valley sides, there was less soil erosion becausethe vegetation stabilized that as well.
 
 **3:28** · So the wolves, small in number, transformed not just the ecosystem of the Yellowstone National Park, this huge area of land but also, its physical geography.
+
+:::
 
 ## Assigned Background
 
@@ -207,6 +209,8 @@ Keep reading:  https://www.sustainablehuman.org/stories/how-wolves-change-rivers
 :::
 
 ## Optional Material (Dive Deeper)
+
+::::: {.panel-tabset}
 
 ### Readings
 
@@ -350,9 +354,9 @@ https://www.newscientist.com/
 
 
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
-###### Intro
+**Intro**
 
 **0:02** · Forest covers over 80% of Gabon in Central Africa.
 
@@ -360,7 +364,7 @@ https://www.newscientist.com/
 
 **0:18** · Biodiversity as a unit however you choose to measure it is important because it is part of the functioning of the earth's global ecosystem.
 
-###### Gabons wildlife
+**Gabons wildlife**
 
 **0:27** · So I've been working in Gabon since 2018.
 
@@ -370,21 +374,21 @@ https://www.newscientist.com/
 
 **0:48** · And it's just incredible. You walk around and there's just signs of wildlife everywhere.
 
-###### Camera traps
+**Camera traps**
 
 **0:55** · These cameras that we use are called camera traps and you you essentially you strap them to a tree. We deploy the camera in the forest for up to 3 to 6 months and every time an animal walks by triggers the camera and we get a picture and we can collect hundreds of thousands or even millions of images. You know the only way to extract meaningful information from that data is to either look at all of the images and say okay this image has got an elephant this image has got a leopard but that's extremely slow.
 
 **1:22** · So we have AI tools that we've been developing that actually can analyze those images and detect species in the images automatically.
 
-###### AI tools
+**AI tools**
 
 **1:33** · These cameras detect the animal we get a picture of the animal and then instantly run the AI algorithm in the field and then send via satellite the the species identification in the camera. So we can have our 200 cameras out in the field in the forest and literally looking at our phone at WhatsApp or a map online we can have real-time data telling us where elephants are where buffaloes are you name it.
 
-###### Traditional model
+**Traditional model**
 
 **1:58** · You know, the traditional model in ecology is that you deploy cameras or you deploy a sensor, you collect the data, you gather it back after some months, you analyze it over a period of 6 months, and then at the end of all that you come up with a report and you say this is where your animals were. But by the time you do that report, you could be a year, 2 years, 5 years out of date.
 
-###### Detecting poachers
+**Detecting poachers**
 
 **2:19** · Gabon is home to the critically endangered forest elephant.
 
@@ -394,164 +398,7 @@ https://www.newscientist.com/
 
 **2:44** · Biodiversity as a unit, however you choose to measure it, is important because it just is part of the functioning of the Earth's global ecosystem. You can't have forests that store carbon without the mammals that eat the the fruits from the trees and disperse the seeds. You know, that's just one simple example, but all of those complex interactions are fascinating to understand and absolutely crucial for life on Earth as a whole.
 
-#### Are We Living In the Sixth Extinction
-
-**Be Smart**, *11 17, 2014*
-
-##### Video (9:11)
-
-<iframe width="560" height="315" src=https://www.youtube.com/embed/z9gHuAwxwAs title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-
-##### Description
-
-This time, we're the asteroid.
-
-Viewers like you help make PBS (Thank you 😃) . Support your local PBS Member Station here: https://to.pbs.org/PBSDSDonate
-
-Subscribe to It's Okay To Be Smart: http://bit.ly/iotbs_sub 
-
-Read "The Sixth Extinction by Elizabeth Kolbert: http://amzn.to/1xGKn0K 
-
-Rodolfo Dirzo et al. "Defaunation in the Anthropocene" http://bit.ly/1H7JQdw 
-
-Stuart Pimm et al. "Biodiversity of Species and Their Rates of Extinction" http://bit.ly/1A5UZJM 
-
-Get to know an endangered species: http://discover.iucnredlist.org/ 
-
-Half of world's wildlife has died off in past 40 years: http://bit.ly/1BHl8jR 
-
-Have an idea for an episode or an amazing science question you want answered? Leave a comment below!
-
-Produced for PBS Digital Studios 
-
-Joe Hanson - Host/Writer
-
-Joe Nicolosi - Director
-
-Amanda Fox - Producer, Spotzen Inc
-
-Kate Eads - Associate Producer
-
-Katie Graham - Director of Photography
-
-Andrew Matthews - Editing/Motion Graphics
-
-Dalton Allen - Post-production intern
-
-John Knudsen - Gaffer 
-
-Theme music:
-
-"Ouroboros" by Kevin MacLeod
-
-Stock images by Shutterstock
-
-
-Join us on Patreon! 
-
-https://patreon.com/itsokaytobesmart
-
-Twitter 
-
-http://www.twitter.com/DrJoeHanson
-
-http://www.twitter.com/okaytobesmart 
-
-Instagram 
-
-http://www.instagram.com/DrJoeHanson 
-
-http://www.instagram.com/okaytobesmart 
-
-Merch
-
-https://store.dftba.com/collections/its-okay-to-be-smart
-
-Facebook
-
-https://www.facebook.com/itsokaytobesmartpbs/
-
-##### Transcript
-
-###### The history of extinction
-
-**0:02** · [MUSIC] The California Golden Bear The Great Auk The Passenger pigeon The Tasmanian tiger The Pinta Island tortoise The Golden toad All dead. And the killer is right there in the room with you.
-
-**0:22** · [MUSIC] The walls of France’s Lascaux cave hold some of humankind’s earliest art, almost mythical species: a wooly rhinoceros, enormous-antlered Megaloceros elk and massive aurochs. The artists lived on, became us, but those cave walls are the last place that those animals still run. They’re gone. Extinct.
-
-**0:51** · We all pretty much understand extinction, it’s when a species kicks the proverbial bucket, it rides off into the great biological sunset, bites the dust from whence it came and shall return, which is all just a pretty way of saying that every last one of them dies.
-
-**1:05** · Even kids are used to the idea that sometimes groups of living things just… don’t exist anymore. Okay, mostly don’t exist.
-
-###### Discovering mass events
-
-**1:13** · But extinction, as a thing, is a surprisingly new concept. In the 1790’s, by studying various fossils, naturalist Georges Cuvier was the first to show that they were not from living, yet undiscovered creatures, as many thought, but from what he called “lost species”.
-
-**1:29** · In the decades to come, scientists like Charles Lyell and ol' Chuck Darwin began to popularize the idea that Earth’s processes, like geology, evolution, and even extinction, did occur, just very, very, verrrry slowly. So slowly that we’d surely never actually see something go extinct. The idea of so-called catastrophic change was just impossible… It wasn’t until the 1980’s that scientists were able to shake that idea. Geologist Walter Alvarez was puzzled by the sudden disappearance of tiny aquatic fossils between two rock layers that dated from about 66 million years ago, the same age as the last dinosaurs.
-
-**2:01** · With the help of his Nobel Prize winning father, he analyzed the chemistry of that boundary and found iridium levels that were off the charts. Now, there’s usually not much iridium in Earth’s crust, but it’s very common in asteroids. So Alvarez’s theory? A 10-km wide rock collided with Earth, wiping out 75% of Earth’s plants and animals. To be honest scientists kinda laughed at it… until the 1991 discovery of the Chicxulub crater near the Yucatan peninsula finally settled it.
-
-**2:36** · Everything alive today is a descendent of a survivor of that terrible, horrible, no good, very bad day, the so-called Cretaceous-Paleogene mass extinction event, the most recent of the Big 5.
-
-###### The big five extinctions
-
-**2:50** · You should feel pretty lucky. When we look at all of Earth’s fossil record together, 98% of the species that have ever lived are extinct,. Only they haven’t always disappeared at a constant rate.
-
-**3:02** · In the history of life on Earth, we know of 5 different mass extinctions, when a majority of life on Earth at the time disappeared in the blink of a geologic eye.
-
-**3:13** · Besides the most recent dino-killer, there’s the Triassic-Jurassic, Late Devonian, Ordivician-Silurian, and the worst of all, the End Permian. This was the mother of mass extinctions, it wiped out as many as 96% of Earth’s species, so it got the best nickname: The Great Dying.
-
-**3:34** · We’ve learned about all these just in time to get some bad news: We are in the 6th mass extinction, and this time, we are the asteroid.
-
-###### The sixth mass extinction
-
-**3:46** · The hard facts of life mean that even when things are going pretty well on Earth, there’s a background rate of extinction. Among mammals, for instance, we’d expect to see one species go extinct every 700 years, or maybe one amphibian every thousand years.
-
-**4:00** · Studies of current extinction rates say we’re roughly one thousand times past that, and in some groups, like amphibians, are disappearing forty-five thousand times faster than normal.
-
-**4:13** · And since there are so many species still unknown or uncharacterized, all of those numbers are probably underestimates.
-
-**4:19** · Goodbye, gastric brooding frog, Pyrenean ibex, the Fomosan clouded leopard. We could have been friends.
-
-**4:29** · So how do we know we’re to blame?
-
-**4:32** · Around 13,000 years ago, as Earth thawed from its most recent big freeze, all of our favorite weird megafauna like the wooly mammoth, Smilodon, and our old friend Megatherium disappeared from the Earth, thanks to a changing climate and the invention of sharp stabby hunting tools. I really wish we had saved the 8-foot long beaver though. That would be awesome.
-
-**4:53** · Along the way, through hunting and farming, humans have been altering ecosystems in small but significant ways, but since the Industrial Revolution, man we have really kicked it into overdrive.
-
-**5:05** · With the exception of maybe the first bacteria to breathe oxygen into the air, no living thing has ever altered life on Earth to the degree that we have, which is why scientists now refer to current epoch as the Anthropocene.
-
-###### Drivers of species loss
-
-**5:18** · "We are the ultimate problem. There are 7 billion people on the planet, we tend to destroy critical habitats where species live, we tend to be warming the planet, we tend to be very careless about moving species around the planet."
-
-**5:32** · According to a 2014 paper by Stuart Pimm in Science (link in the doobly do), the main cause of the current extinction is human population growth and increased consumption. But those two things lead to a whole mess of threats: The most obvious are climate change and habitat destruction. Scientists found that most land species have very small ranges, so they can’t just pack up and move when we cut down their forest or turn it into a desert.
-
-**5:55** · Ocean species have more freedom to move to better waters, unless they’re coral reefs, but thanks to the highest atmospheric CO2 concentrations in 800,000+ years turning the oceans more acidic, anything with a calcium based shell has nowhere to run… or swim. If current trends hold up and the ocean hits pH 7.8 by end of century, it could wipe out ⅓ of the species in the ocean.
-
-**6:23** · Then there’s the invaders! Thanks to a species of snake hitching a ride on military cargo in the 1940s, Guam has lost all of its native birds. "I have had it with these (invasive) snakes on this (Guam-bound cargo) plane" In Africa’s Lake Victoria, 100s of species of cichlid fish species vanished after fishermen introduced the Nile Perch. Go us! We’re erasing species faster than we can even name them.
-
-**6:50** · Stanford’s Rodolfo Dirzo says that in the past 40 years, invertebrate populations, which might make up 97% of species on Earth, have declined 45% worldwide, and that’s just the ones we know about. (Link in the doobly do to that one too) You have to feel worst for the amphibians. Over the past 350 million years, they’ve survived multiple mass extinctions, but this time we’re giving them all we’ve got.
-
-**7:17** · Dirzo gives this loss of animal life a rather harmless sounding name: Defaunation. But there is nothing cute about it. There is not a group of living things on Earth today that is not threatened by the current and coming extinction. That includes us.
-
-###### Why saving species matters
-
-**7:34** · Extinction is about more than gorillas, tigers, polar bears, and rhinos, and the dozens of other “famous” or “charismatic” species out there. Those are all important and worth saving, but we need to care just as much about the humble beetles, the ugly little worms, and the slimy frogs.
-
-**7:52** · Every species, big or small, panda or protozoa, is important and worth saving, whether or not we understand exactly why it’s worth saving.
-
-**8:02** · John Muir once said, “When we try to pick out anything by itself we find that it is bound fast by a thousand invisible cords that cannot be broken, to everything in the universe.”
-
-**8:15** · I’ve put some links down in the description where you can get to know some of Earth’s less-loved endangered species. Go make friends with one.
-
-**8:23** · Our knowledge and understanding of the planet’s ecosystems may be incomplete, but our effect on them knows no bounds. I hope the same tools and technology that we’ve used to push life on Earth to the edge might also give us power to bring ‘em back.
-
-**8:39** · So what are we gonna do? Let’s talk about it down there.
-
-**8:43** · Stay curious.
-
-**8:44** · If you want to read more about the brilliant and tragic stories of extinction in this age of humans, check out "The Sixth Extinction" by Elizabeth Kolbert, link in the description.
+:::
 
 #### Camera Trapping at American Prairie Reserve
 
@@ -565,7 +412,7 @@ https://www.facebook.com/itsokaytobesmartpbs/
 
 Camera traps are motion-sensitive cameras that snap a picture whenever they detect movement, giving researchers extra eyes in the wild. Smithsonian ecologists set up camera traps around the American Prairie Reserve in Montana. The cameras are deployed 24/7, allowing researchers to gather data without disturbing animals and to collect data even when they are not in the field. The photos they collect will help build a clearer picture of the ecosystem — what animals are present and when, how species interact, which habitats they prefer and whether their land use changes with the seasons.
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
 **0:03** · Bison, yea.
 
@@ -599,6 +446,8 @@ Camera traps are motion-sensitive cameras that snap a picture whenever they dete
 
 **1:25** · The more time I spend out here, I kind of get the feeling of how complex it is and it's much more exciting that way.
 
+:::
+
 #### How eDNA helps strengthen marine biodiversity monitoring across Africa
 
 **UNESCO**, *08 27, 2026*
@@ -623,7 +472,7 @@ This training is organized by the Intergovernmental Oceanographic Commission (IO
 
 🔗 Learn more about the Ocean Decade Capacity Development Facility here: https://ow.ly/5e1a50ZvHs0
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
 **0:03** · A substantial amount of African biodiversity remains [music] undocumented.
 
@@ -648,6 +497,8 @@ This training is organized by the Intergovernmental Oceanographic Commission (IO
 **3:06** · then [music] um improve on our monitoring and understanding of the various ecosystems [music] and how they are interacting.
 
 **3:14** · I am extremely grateful to IOC Africa uh for allowing me to participate [music] in this uh training, uh for funding me to come to Kenya. Uh and I also want to [music] thank my institution and I will say on for recognizing the need for this training and encouraging me to participate.
+
+:::
 
 #### How Otters Are Saving Earth’s Underwater Forests
 
@@ -677,7 +528,7 @@ Tiktok: https://www.tiktok.com/@pbsterra
 
 Instagram:  https://instagram.com/pbsterra
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
 **0:00** · (birds squawking) (light music) (water moving) This is one of the most important forest ecosystems on earth.
 
@@ -801,6 +652,78 @@ Instagram:  https://instagram.com/pbsterra
 
 **9:14** · 956, wherever you are, I hope that you're getting lots of good urchin snacks. (gentle music) The kelp forest reminds us of the wonder that's out there in nature, sometimes literally right beneath the surface. It's also precious and so fragile. We just have to take it one breath at a time. (gentle music continues)
 
+:::
+
+#### How to Save Our Grasslands
+
+**WWF International**, *2019-04-13*
+
+##### Video (00:07:37)
+
+<iframe width="560" height="315" src=https://www.youtube.com/embed/yVchMBU2wqk title="How to Save Our Grasslands" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+##### Description
+
+Find out from Sir David Attenborough how changing the way we eat and a revolution in farming can save our planet’s wild grasslands.
+
+What is Our Planet?
+
+A Netflix original documentary series and groundbreaking collaboration between WWF, Netflix and Silverback Films, Our Planet showcases the world's natural wonders, iconic species and wildlife spectacles that still remain. We're all a part of this amazing planet, but we're changing it like never before. Discover the story of the one place we all call home.
+
+Watch Our Planet on Netflix: https://www.netflix.com/ourplanet
+
+Explore: www.ourplanet.com
+
+Subscribe: https://www.youtube.com/channel/UC5MDIy3yhWDrx0MyDo4QmYg?sub_confirmation=1
+
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
+
+**The decline of grasslands**
+
+**0:00** · [Music] a revolution is coming in what we eat and how we grow it [Music] as well as promising to make us healthier it will make the planet healthier for centuries wild grasslands have lost ground to farmland but that's all about to change
+
+**0:35** · Garland's are home to our planet's most spectacular gatherings of animals big herds of big grazing animals and the Predators that feed on them this is the land of the megafauna it once covered a quarter of the Earth's land surface a vast amount of space but then for grasslands space is everything grasses
+
+**Human impact on nature**
+
+**1:07** · and grazes need each other but grasses can't hope to withstand the herds unless the space for them to move on we humans have spent the last 10,000 years taking over this space we've swapped the wild grasses and wild herds for tame ones pasture lament
+
+**1:34** · Copland expanding our domain and fencing in the plains and we've been remarkably successful today we and our domesticated animals account for 96% of the tonnage of mammals on earth most of the area the wild grasslands once covered is now farmland where grasslands remain they're
+
+**2:06** · fenced in their space squeezed if we can take up less space on earth then the grasslands will be able to expand and thrive forever but how can we hope to do that when our demands rise year-on-year we bring about a revolution in food
+
+**Transforming food consumption**
+
+**2:37** · [Music] experts predict that in the future it will be possible for us to feed more people on less land if we do two things firstly reduce our consumption of meat
+
+**2:55** · humans have always eaten both plants and animals we are natural omnivores but for most of our history meat has been a rare treat it's only recently that meat has become so affordable for some that large numbers of people have come to expect it each and every day our new dietary routine places a huge strain on planet Earth when we eat meat we position
+
+**3:32** · ourselves higher up the food chain like predators and when we do that we unknowingly demand much more space the area of land we use to raise the animals we eat is twice the size of South America much of that is for the feed crops we need to build up their bodies it is possible to raise animals on
+
+**3:59** · natural grassland in a sustainable way and there are communities around the world doing just that if we can eat less meat and only from animals raised sustainably we would dramatically reduce the amount of land we need to feed ourselves but moving away from metres of big change unthinkable for many to help
+
+**4:25** · ease the way hundreds of entrepreneurs across the globe are now developing plant products that look feel and taste the same as meat [Music] while others are discovering how to make clean meat meat products grown from scratch in the lab these meat
+
+**4:47** · alternatives may take some getting used to but they're far better for the planet [Music] there's another way to save space farmers could make the move to smarter farming on a global scale farming
+
+**Advancements in farming**
+
+**5:07** · methods vary hugely around the world we don't always choose the best crop for a particular location and we routinely rely on extra water and fertilisers to support growth the knowledge now exists to change all that new tools include controlled environments robotic tractors real-time data vertical farms ocean crops
+
+**5:43** · cellular agriculture plant selection and urban farming smarter more sustainable farming is just around the corner if we
+
+**5:59** · help farmers globally to adopt these ideas we will produce far more food on far less land the coming revolution in food and farming will largely remove our need to cut down forests for food production it would mean we give off fewer greenhouse gases and we would
+
+**6:22** · significantly reduce our demand for fresh water if we ate less meat from only the best sources it would be better for our health
+
+**Benefits and future outlook**
+
+**6:39** · fewer animal fats pesticides and antibiotics in our food studies suggest that if we eat healthily with less meat deaths from heart disease obesity and some cancers could drop by up to 20% we could save a trillion dollars in health care worldwide yet the food will be just as tasty and what will we do with all that extra land
+
+**7:12** · we could invite the wild grassland to return [Music] you [Music] you
+
+:::
+
 #### How Wolves Change Rivers
 
 ##### How Wolves Change Rivers REMASTERED HD - George Monbiot
@@ -867,7 +790,11 @@ But as soon as the wolves arrived, even though they were few in number they star
 
 Keep reading:  https://www.sustainablehuman.org/stories/how-wolves-change-rivers/#Transcript
 
-###### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
+
+
+
+:::
 
 ###### What is a trophic cascade?
 
@@ -970,7 +897,7 @@ Get our newsletter: http://eepurl.com/irGMng
 
 Share this with a friend!
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
 **0:00** · SPEAKER 1: To protect wildlife, conservationists need to first answer what might seem like a simple question.
 
@@ -1055,6 +982,8 @@ Share this with a friend!
 **4:54** · Conservationists everywhere are embracing eDNA, the latest powerful tool at their disposal.
 
 **5:01** · Finally a way to reveal an entire ecosystem worth of life in a single scoop of dirt.
+
+:::
 
 #### Is “Environmental DNA” the Future of Conservation  Wild Hope Explains
 
@@ -1079,9 +1008,9 @@ Get our newsletter: http://eepurl.com/irGMng
 
 Share this with a friend!
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
-###### The challenge of biodiversity
+**The challenge of biodiversity**
 
 **0:00** · SPEAKER 1: To protect wildlife, conservationists need to first answer what might seem like a simple question.
 
@@ -1095,7 +1024,7 @@ Share this with a friend!
 
 **0:35** · SPEAKER 1: But the newest tool has the potential to be the most comprehensive yet.
 
-###### Introducing eDNA
+**Introducing eDNA**
 
 **0:40** · By collecting small samples of soil, water, or air, scientists can now create a genetic roster of every species that calls an environment home.
 
@@ -1103,7 +1032,7 @@ Share this with a friend!
 
 **1:02** · Here in Detroit, environmental DNA, or eDNA, is revolutionizing our ability to survey wildlife.
 
-###### Urban wildlife tracking
+**Urban wildlife tracking**
 
 **1:10** · Dr. Nyeema Harris and Dr. Jane Hallam are tracking how predators, like coyotes, travel through the urban landscape and how their range overlaps with the other wildlife, with local pets, and with humans.
 
@@ -1121,7 +1050,7 @@ Share this with a friend!
 
 **2:15** · SPEAKER 1: EDNA isn't new.
 
-###### Advances in DNA analysis
+**Advances in DNA analysis**
 
 **2:17** · It's been used to detect wildlife since the early 2000s, but the technology continues to advance.
 
@@ -1141,7 +1070,7 @@ Share this with a friend!
 
 **3:04** · SPEAKER 1: The size of those DNA fragments is key to why environmental DNA is such a powerful technique.
 
-###### Barcoding genetic sequences
+**Barcoding genetic sequences**
 
 **3:10** · For context, the genome of an animal like a coyote includes roughly 2.5 billion base pairs.
 
@@ -1159,7 +1088,7 @@ Share this with a friend!
 
 **3:59** · This has broadened the use of eDNA to some amazing extremes.
 
-###### The future of conservation
+**The future of conservation**
 
 **4:03** · Even ancient, degraded DNA from soil 2 million years old can reveal extinct species, like woolly mammoths.
 
@@ -1177,6 +1106,8 @@ Share this with a friend!
 
 **5:01** · Finally a way to reveal an entire ecosystem worth of life in a single scoop of dirt.
 
+:::
+
 #### Measuring biodiversity made easy  short version
 
 **DW News**, *03 12, 2014*
@@ -1193,7 +1124,7 @@ A film by Michael Wetzel
 
 More information: www.ideasforacoolerworld.org
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
 **0:00** · [Music] [Music] think they say the trunk of this tree has a circumference of 86 cm it's the
 
@@ -1213,6 +1144,8 @@ More information: www.ideasforacoolerworld.org
 
 **3:23** · sokina
 
+:::
+
 #### Ocean Habitat Loss
 
 **United Nations Development Programme (UNDP)**, *06 30, 2017*
@@ -1225,20 +1158,22 @@ More information: www.ideasforacoolerworld.org
 
 
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
 **0:00** · if this paddling pool full of mangroves represents all of the mangrove trees in the world in 1900 then over the last 100 years we've seen a dramatic loss of approximately 35% mangroves help protect coastal areas from storms soak up carbon dioxide and
 
-###### Mangroves help protect coastal areas from storms, soak up CO2
+**Mangroves help protect coastal areas from storms, soak up CO2**
 
 **0:20** · provide refuge for many fish species to grow and Thrive coral reefs which are abundant with life and provide food and jobs for tens of millions of people have declined by 20% and seagrass which stores carbon
 
-###### Coral reefs, which are abundant with life.
+**Coral reefs, which are abundant with life.**
 
 
-###### And seagrass, which stores carbon and protects many marine species
+**And seagrass, which stores carbon and protects many marine species**
 
 **0:37** · and protects many marine species has been reduced by 29% in the last century and continues to decline we must reverse this trend and protect ocean habitats they are vital resources for Humanity providing food and jobs and they can be restored [Music]
+
+:::
 
 #### Pablo Escobar's 'Cocaine Hippos' Might Finally Need to Be Killed
 
@@ -1270,7 +1205,313 @@ More videos from the VICE network: https://www.fb.com/vicevideo
 
 
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
+
+
+
+:::
+
+#### Qotzuñi People of the Lake  Award-Winning Documentary (2025)
+
+**Lago Studio**, *2026-08-24*
+
+##### Video (00:13:05)
+
+<iframe width="560" height="315" src=https://www.youtube.com/embed/mj3Eq_2OJZ0 title="Qotzuñi People of the Lake  Award-Winning Documentary (2025)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+##### Description
+
+The Uru indigenous communities of Bolivia have lived on Lake Poopó for generations. Faced with its disappearance, they must grapple with what it means to be Qotzuñi, or People of the Lake, when the lake ceases to exist.
+
+Lago Studio is thrilled to share our debut film, Qotzuñi: People of the Lake. This film, which won the DOC NYC Grand Jury Prize, launched an ongoing impact project to provide food security resources, infrastructure support, and direct aid to the Uru communities. Qotzuñi was screened in over 20 countries worldwide, along with an international impact campaign to translate the film’s success into material change on the ground. 
+
+To learn more, including how to help, visit qotzunifilm.com or follow the film's journey on Instagram @qotzuni 
+
+QOTZUÑI: PEOPLE OF THE LAKE | Argentina/USA/Bolivia | 2025
+
+Directed by Michael Salama & Gastón Zilberman
+
+Special thanks to everyone who has been part of this journey: festivals, donors, institutional partners, family and friends, and most of all, the Uru Indigenous Nation of Lake Poopó, without whose close collaboration this project would not have been possible.
+
+We are all people of the same lake.
+
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
+
+**0:29** · [In Pukina] We traverse the history of our ancestors The Uru family will continue forward Uplifting the name of our people
+
+**1:04** · From the shores of Lake Poopó
+
+**2:05** · I have lived by hunting and fishing on the lake.
+
+**2:09** · At this moment, I speak about it sentimentally.
+
+**2:14** · Now, there is no lake.
+
+**2:17** · Drought, more than anything, has a bit divided all of us Urus.
+
+**2:24** · We are men of the lake, as in our words we say, Qotzuñis.
+
+**2:32** · Of the lake.
+
+**2:40** · The lake used to come up to here.
+
+**2:44** · It was from here that my ancestors used to launch their boats.
+
+**2:49** · It was beautiful. This pampa was pure lake.
+
+**2:52** · There were cattails. There was everything. Ducks, flamingos.
+
+**2:59** · But now there’s nothing. Just salt.
+
+**3:10** · Our grandparents said, we are purely from the lake.
+
+**3:15** · They thought it would never go away. And yet, over time, it has disappeared.
+
+**3:20** · Now, what are we to do with our grandchildren? Where does that leave us?
+
+**3:39** · The neighboring people considered the Urus as ‘people of the lake’ because they dedicated themselves to fishing. Hunting and fishing.
+
+**3:46** · That’s what has affected the Uru family so much; they didn't think that they were going to see the kinds of problems they’re seeing now, like pollution and drought. Before, everything was fine.
+
+**3:57** · When businesses began contaminating the waters of the Desaguadero River, it affected everything around the communities that surround the lake.
+
+**4:09** · Those are the brothers from Lake Poopó: the village of Puñaca Tinta María, here in Vilañeque, there is another community further south which is Llapallapani, it is another Uru community as well, part of the Uru indigenous nation.
+
+**4:30** · They have all been affected by the pollution.
+
+**4:37** · They had contaminated it all. The mines.
+
+**4:59** · It is due to pollution, which exists on a global level.
+
+**5:04** · So much also comes from the mining operations that surround the lake and global warming is perhaps still playing a role, as well, but it has affected us Urus so much already.
+
+**5:21** · The lake has dried up. Afterwards, we thought, what are we going to live with?
+
+**5:27** · What are we going to support our children with?
+
+**5:31** · For this reason, we as women have begun working in organized artisanry.
+
+**5:42** · Thanks to our mothers, sisters, aunts, we’ve been able to adapt with artisanship.
+
+**5:51** · They make model rafts, hats, also earrings, jewelry boxes, all that, even bread makers, everything so with that some of us can, we are helping ourselves, survive in that.
+
+**6:17** · Before they didn't have houses. Now we do, we have little houses, we have built them, before they lived in the shores of the lake, like that, directly in the pampas.
+
+**7:44** · But unfortunately now, as we see, there is no water.
+
+**7:48** · So, one might say that we are no longer qotzuñi.
+
+**7:51** · But just as our ancestors were men of the lake when there was enough of water, even now that there is not, we continue to maintain the name, qotzuñi.
+
+**8:13** · This served as our form of livestock. Like our Aymara brothers, who had true livestock.
+
+**8:22** · Unlike us, they had sheep, cows, llamas.
+
+**8:28** · There is no water, but the lake had been our source of work, it was like a father, like a dad. It’s what supported us.
+
+**8:43** · I never stop thinking about the return of our lake.
+
+**9:10** · [In Quechua] The lake is dry now, that's why we don't go to the lake at all anymore.
+
+**9:22** · Why? There is no way to enter.
+
+**9:31** · It is pure mud, meters and meters of mud and salt.
+
+**9:40** · There is no, there is no way to live...
+
+**9:59** · Years ago, I used to fish here. With my father-in-law and my dad, we fished here.
+
+**10:05** · But now, look at it, there’s nothing.
+
+**10:09** · And for me it’s very sad to see the lake dried up like this.
+
+**10:18** · and the same goes for the rest of the community members in Puñaca, Vilañaque, and Llapallapani the same.
+
+**10:23** · Now, we are orphans. Orphans, because the lake was our mother, our father.
+
+**10:30** · But, although there is no water, we will always be Qotzuñis because we, our essence, come from the lake.
+
+:::
+
+#### The Lost Forest  Nobel Peace Prize documentary
+
+**Nobel Prize**, *2026-07-24*
+
+##### Video (00:21:41)
+
+<iframe width="560" height="315" src=https://www.youtube.com/embed/5C6oSGK60Rw title="The Lost Forest  Nobel Peace Prize documentary" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+##### Description
+
+An international team of scientists and explorers, lead by Dr Julian Bayliss, go on an extraordinary mission in Mozambique to reach a forest that no human has set foot in. The team, including some of the world’s foremost climate change experts, aims to collect data from the forest to help in our understanding of how climate change is affecting our planet. But the forest sits atop a mountain, and to reach it, the team must first climb a sheer 100m wall of rock. The scientists’ work is based on research conducted by the Intergovernmental Panel on Climate Change, recipients of the Nobel Peace Prize in 2007.
+
+National Geographic Documentary Films, The Nobel Prize and Academy Award-winning filmmaker Orlando von Einsiedel have collaborated on a 5-part short documentary series, celebrating the ongoing impact and influence of Nobel Peace Prize Laureates around the world. 
+
+Watch all five films here: https://www.nobelprize.org/peace-prize-documentary-films/
+
+Inspired by The Nobel Prize, and distributed by National Geographic Documentary Films, the five Orlando von Einsiedel-directed short documentaries, produced by Grain Media and Rideback, each gives center stage to the legacy of a different Nobel Peace Prize Laureate.
+
+© Nobel Prize Outreach
+
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
+
+**0:32** · Get me.
+
+**1:11** · This one.
+
+**1:12** · Yes.
+
+**1:13** · So, look, Poppy. Look. Can you see? This is where daddy's going to go. going to go and climb this mountain.
+
+**1:23** · My name is Julian Bis. I'm a conservation scientist. I'm an ecologist. My job is to try and help conserve and protect areas that are not previously under any form of official protection.
+
+**1:37** · Daddy go a big I saw this site through satellite imagery and I've never ever come across a site like this. What was interesting about this site was the surrounding land was heavily cultivated and then the crater containing rainforest was very dense and intact and I thought that was a little bit strange because there should be evidence of human disturbance. So then I thought well maybe actually you [music] cannot get to the forest.
+
+**2:08** · Therefore, potentially this forest has never had any human interference. To actually find a site with no human interference gives us this unique chance to investigate and measure aspects of climate change.
+
+**2:25** · Okay. Can daddy help you?
+
+**2:28** · Yes.
+
+**2:28** · the speed at [music] which climate change is occurring at the moment. There is only one variable that wasn't there before and that's the number of human beings that are on this planet. We planting a forest dedic.
+
+**2:45** · My hope for this expedition to Mount Leo is that it'll help us understand various aspects of climate change. Mount Leo looks a bit like a volcano. It's about a kilometer [music] across. It has a crater. It has a rim. And it has a basin of rainforest. It has these very smooth granite edges that rise up to over half a kilometer.
+
+**3:31** · It looks a little bit like a fortress. Kamash everybody. Welcome to this expedition to Mount Leo. We got a great team together. Lots of specialities, lots of nationalities, uh young and old and uh everything in between.
+
+**3:52** · [laughter] The two climbers, Jules Lions, one of the best free climbers in the UK, and Mike Robinson, also one of the best free climbers in the UK, have been rigging the climb. It's 125 mters the last couple of days now, and it's basically ready. They're going to finish it off this morning, and then we're going to start sending people up. So, good. I think this is going to be a really interesting expedition. I think it's going to be a really exciting expedition. Um, I'm expecting to find lots of new stuff, new species hopefully. um and make this trip really worthwhile. Anyway, everybody's welcome.
+
+**4:25** · Thank you very much for coming. Let's start working. I'm very nervous about the climb yet. [laughter] The thought of being alone and exposed on the rock face is terrifying to most of the scientists because none of us are actually climbers.
+
+**5:02** · The local people, we know of nobody in the surrounding communities who has ever been up to the forest.
+
+**5:09** · Okay. So, that that feel okay?
+
+**5:11** · Yeah, that feels okay.
+
+**5:16** · Okay. So, you keep doing that. So, it's tighter and tighter.
+
+**5:18** · Yeah. And then if you get then you just tuck it away in like this.
+
+**5:24** · If you can your your foot should be tight in the leg all the time. Stand on that leg.
+
+**5:41** · You okay?
+
+**5:56** · I don't know what [music] [music] Okay, I'm up.
+
+**6:26** · Woohoo.
+
+**6:33** · Oh, wow.
+
+**6:35** · Look at all these beautiful butterflies.
+
+**6:48** · Beautiful.
+
+**6:57** · Very very nice to be here. As a scientist, I'm very lucky to be able to visit these largely unexplored natural areas such as these rainforests and to spend time in them and to see the magic and the beauty that they have to offer and to show people.
+
+**7:26** · We can't camp up here unless we find some water. But I I noticed from down the base camp there's a massive seepage thing coming off the cliff over that side. So, we can find we can find the source of that. Have a camp nearby. There should be good. Okay, let's go to this flat bit up here. But this would make a lovely campsite. Look at it. Beautiful. Nice on the edge. Nice and open.
+
+**7:58** · Perfect. Okay, let's set up camp. We have the best scientists in the world on this expedition. We have a truly [music] international and global team. There's nobody being paid for this expedition. [music] Everybody who is here is here because of the desire to conserve these places.
+
+**8:21** · Done. Home [laughter] up the hill. Are you exhausted?
+
+**8:26** · Not exhausted. Excited. [laughter] Climate change will [music] change habitats. Nothing works in isolation. So if the climate changes, [music] then the forest changes, the plants change, the animals change. When you've got human interference on top of [music] these habitats, it's very difficult to actually distinguish between what is actually relating [music] to climate change and what is actually relating to human interference.
+
+**9:06** · So here we have a very unique experience with a forest which has had no human interference. And so therefore any changes that we find on Mount Leo compared to other forests that we've looked at will be down to climate change. to have a good baseline to compare it to. So be like this is the carbon that should be in the forest and then compare that to other sites that are disturbed. We can see effectively what the human influences and add that to the man-made climate change part of the equation because it's not the forest releasing carbon, it's us causing the forests to release carbon.
+
+**9:40** · We're looking to maybe through the soil cores go down, go back in history and see if we can get some estimation on what the climate was like maybe a thousand years ago here. We're looking for a history, a bit of a story line between then and now.
+
+**9:57** · The other major aspects of this expedition will be to look for new species to science.
+
+**10:02** · Going to pass me a bucket. So, I had an idea.
+
+**10:03** · There's a bucket right here. See how you're doing. Oh, so bad.
+
+**10:08** · Oh my goodness. Yeah, we put them level with the soil.
+
+**10:12** · So, what we're doing is putting in buckets so that we can catch small vertebrates. So, any shrew we get up here is almost certainly going to be uh new to science. So, any shrew I will be very excited about.
+
+**10:32** · The world is full of secrets and we have not discovered a fraction of them. And the more new species a particular site has, the more importance you can then attribute to that site and that can then leverage protecting these sites. That would be a nice The idea is to raise the butterfly trap as high as possible. And then you bait it with a fermenting banana mix and that attracts the canopy flying butterflies such as your caraxis.
+
+**11:08** · If we could find a new species of caraxis, that would be as big as it gets in the butterfly world. That's like finding a new monkey. Not too far off this time. And probably tomorrow we'll come back and we'll have a look at it. And I can almost guarantee we'll have butterflies in there. They are very magical creatures. Most of the time I just like watching them.
+
+**11:43** · We only have a limited amount of time in the forest on Mount Leo to discover as much as we can. It's going to be intense work.
+
+**11:58** · Oh, haven't heard that yet?
+
+**12:00** · Yeah.
+
+**12:01** · Or is it?
+
+**12:06** · That's the first one.
+
+**12:26** · I've been lucky enough to find quite a few new species over the years, including many butterflies. And for my daughter's first birthday, I named a butterfly after her. Poppiana.
+
+**12:39** · Simati bailisai papiana.
+
+**12:42** · My beautiful daughter [music] Poppy. She's very inquisitive. So she says, "Daddy's going to the mountain or daddy's going to the forest." So she's already knows where I am. It is a unique experience to see the wonders [music] of nature, see the magic of nature and for my daughter not to be able to experience that would make me makes me very sad.
+
+**13:11** · It is a possibility that she won't because it is possible that these sites won't be there. They're just being destroyed through climate change or through human destruction. These animals and plants that are being forced into extinction [music] have been evolving over millions and millions of years to get to where they are today. And for them to be just [music] destroyed in a matter of years by ignorance and shortsightedness makes me very angry.
+
+**15:14** · Antelope this be.
+
+**15:23** · But this is obviously his part of the mountain. So maybe we put a camera trap here and a new new species of reed buck maybe. Yep, there's somebody inside.
+
+**15:40** · Little fellow.
+
+**15:43** · Have you got something, Aaron?
+
+**15:45** · We got a musk shrew.
+
+**15:47** · Yes.
+
+**15:47** · Hey, that could be our first new species. Super.
+
+**15:51** · I hope so. [laughter] It's pretty cool.
+
+**15:54** · Yeah, I was very happy.
+
+**15:55** · Our first decent discovery. Excellent.
+
+**15:56** · Great. All that hard work has paid off already.
+
+**16:02** · Every layer of soil is going back in time. And at this point, well, the deepest part of this pit is probably at 1.3 m. And at the average rate of deposition around [music] here, we'd expect that to be several thousands of years old. We were expecting maybe a 30 cm saw pit. To go back this deep back in that many thousands of years of life history of this forest and knowing that that's been without people is well it it be fascinating. The results from this will be incredible.
+
+**16:34** · They could dramatically improve our understanding of how climate change is affecting our planet.
+
+**16:39** · But I'm surprised how many animals have made it.
+
+**16:42** · The droppings that you found that you And there's antelope. We haven't seen the antelope yet. We've put camera traps out. But how would an antelope get up that cliff face? It's just bizarre. I don't know. It's very interesting. Okay, there's five here. Three of them are the black caraxis, which is that group black margarita. And they're the two that are remaining. So, these are the interesting ones.
+
+**17:22** · of the black carexus group uh which is very [music] interesting group. There is potential for this to be new. So there's a [music] fair chance that this could be a new species within these forests. You could have all sorts of medicines and new antibiotics that we as a human race could actually use to make our lives more valuable and richer and healthier. Rainforests are also where [music] 70% of all terrestrial life is found on this planet.
+
+**17:58** · What is being lost is disgraceful. It's actually disgusting. And and I'm I'm almost a little bit ashamed uh [music] that we as a human race cannot actually gather ourselves together and see the magic and the quality [music] and the value uh of that these these habitats actually contain.
+
+**18:20** · Oh yeah. Oh look, it's beautiful.
+
+**18:25** · It is grumpy.
+
+**18:28** · And hopefully the evidence that we generate, the research, the new species, all of that we're going to use towards protecting these sites and conserving them for future generations.
+
+**18:41** · Is that Poppy?
+
+**18:43** · Daddy.
+
+**18:44** · Hello, Poppy. It's Daddy.
+
+**18:46** · Where's Daddy?
+
+**18:47** · Daddy's in the forest on the mountain.
+
+**18:52** · I'm having a lovely day on the mountain. Thank you, Poppy. Yes. I wish you could be here, Poppy. I think we have it in us to find a different path.
+
+**19:05** · I have to believe that it's not too late.
+
+**20:16** · Heat. Heat.
+
+**20:32** · [music] Hallelujah.
+
+:::
 
 #### The Surprising Species That Everything Else Depends On  IN OUR NATURE
 
@@ -1370,9 +1611,9 @@ Facebook
 
 https://www.facebook.com/itsokaytobesmartpbs/
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
-###### Introduction to ecosystems
+**Introduction to ecosystems**
 
 **0:00** · This is a story about lions, and giraffes, and a microscopic little virus. It's also a story about grass, and fire, and a bunch of these funny looking guys and what all of that has to do with bombs, extermination and restoring ancient traditions and extinct ecosystems.
 
@@ -1382,7 +1623,7 @@ https://www.facebook.com/itsokaytobesmartpbs/
 
 **1:24** · It is so good to see your faces. I am really excited to tell people about this thing, this thing we've been working on, I don't know what to call it. Well, I guess it all started with an idea that there's a different way to tell stories about nature that maybe we've been doing it all wrong. A way to look at the, Yeah, I feel like when I'm looking at a science story, I tend to get like hyper focused and you get sort of a narrow lens on what you're looking at, and you have a tendency to miss the other stuff that's around you, Because really everything in nature is connected to so many other bits in nature. And often in ways that you don't even expect if you're not looking, That's what this is all about.
 
-###### The Serengeti wildebeest
+**The Serengeti wildebeest**
 
 **2:00** · And what we're going to do is show you how these big ideas, The rules of life Are all connected and how we fit into that. I figured we'd start in the Serengeti. It's an amazing place, but to tell all the stories that happen in that place, I feel like you need to understand why it even exists in the first place. Wow. Wow. Yeah. That is Jahawi Bertolli. He is this photographer and filmmaker from Kenya.
 
@@ -1400,7 +1641,7 @@ https://www.facebook.com/itsokaytobesmartpbs/
 
 **3:26** · I don't know how to tell you this, but, um, your childhood might've been a lie. Hey, have you guys ever seen this pyramid thing? It's kind of a zoomed out way of looking at how ecosystems are organized. So down at the bottom, you've got all the stuff that does photosynthesis, the plants and everything like that. And here in the middle, you've got the stuff that the plants and at the top, you've got the stuff that eats the stuff that eats the plants, Everything at the top that kind of regulates everything underneath it. Right?
 
-###### Population dynamics
+**Population dynamics**
 
 **3:55** · That is what I thought, but that is not how the Serengeti works. One thing you got to understand about wildebeests, okay, is just how many of them there are, I mean wildebeests everywhere.
 
@@ -1424,7 +1665,7 @@ https://www.facebook.com/itsokaytobesmartpbs/
 
 **5:34** · Then a few years go by and all of a sudden there's 400,000 wildebeests. I would say that's a lot of new gnus. Emily, I love it. Gnu news, cause with the G love it. Right. And then just a few years after that there's 700,000. Fast forward a few more years, there's 1.4 million wildebeests. This is totally weird because based on everything scientists knew up to this point, like large animal populations just don't do this. I mean sure.
 
-###### Impact of rinderpest
+**Impact of rinderpest**
 
 **6:04** · Like fish, rabbits, plankton, they have these huge rapid population explosions, but giant mammalian herbivores, that just doesn't happen. And actually people started to get worried, like maybe this is too many wildebeests. Sure. The Serengeti is pretty great, but maybe it can't support all of them, but then they realized something. You weren't looking at a population explosion they're were looking at a rebound.
 
@@ -1432,7 +1673,7 @@ https://www.facebook.com/itsokaytobesmartpbs/
 
 **7:02** · And by the 1900s it killed like 90% of the wild wildebeest and Buffalo in east Africa, early to passed the vaccine came the 1950s. And by the 1960s, this virus was basically under control. This virus had been keeping wildebeest populations down for like 70 years. And it wasn't just wildebeests. When they came back, scientists started seeing a whole bunch of other changes in the ecosystem, changes that were pretty surprising. Are there lions in this part? you know I'm going to want to see some lions.
 
-###### Regulating the Serengeti
+**Regulating the Serengeti**
 
 **7:37** · Okay. Yes, there are lions in this park, but we're not done with grass yet. Okay. So one wildebeest doesn't eat that much, but a million and a half wildebeest eat more than 9 million pounds of grass every single day.
 
@@ -1444,7 +1685,7 @@ https://www.facebook.com/itsokaytobesmartpbs/
 
 **9:12** · I mean, you can imagine the effect on the ecosystem. I've seen the migration and then I've been lucky enough to see it quite a few times, but I can't help, but be blown away every time by the sheer size, the number there's very few places left that can support these kinds of herds. People had always just assumed that a Keystone species had to be a predator, but here you've got these funny plant eaters, keeping an entire ecosystem from collapsing. And, in fact, they're making it better. And today this million and a half wildebeests are the largest herd of plant eating mammals on earth.
 
-###### Migration and survival
+**Migration and survival**
 
 **9:47** · The population it's not still growing. I mean that wouldn't be sustainable, right?
 
@@ -1462,7 +1703,7 @@ https://www.facebook.com/itsokaytobesmartpbs/
 
 **11:32** · I mean, you've got Thompson gazelle, you've got a lot of zebra. What's the, what's the, the advantage of, of them traveling with the migration. If we were zebra and things, it is a part getting to the best grazing. And then you've got safety and numbers and lots and lots of eyes. The wildebeests migrate, but their predators don't. So that helps them get eaten less and moving gives wildebeests access to more food than if they stayed in one place. Migration is why this population is so big, but even a place as vast as the Serengeti, it's not infinite. Okay.
 
-###### Bottom-up regulation
+**Bottom-up regulation**
 
 **12:04** · So when there's plenty to eat, you know, when the rainy season is happening, well, the bone marrow of those wildebeests is nice and fatty, but in the dry season, when there isn't as much to eat, bone marrow gets kind of gross. And when scientists looked at the bones of most dead wildebeests, it was pretty nasty inside. So they think that most wildebeests starved to death. Okay.
 
@@ -1478,7 +1719,7 @@ https://www.facebook.com/itsokaytobesmartpbs/
 
 **13:42** · You know, there are so many aspects of this story that remind me of the history of bison in north America, bison, bison, are like the national mammal. Right? Right. Yeah. So bison are these Pleistocene giants that have been in North America for over a hundred thousand years. But as settlers arrived between the 1700s in the 1900s, the US Army sanctioned these huge eradication programs targeting the bison, but also in an effort to eradicate the people here, millions of these bison were slaughtered many for just their coats or their skulls.
 
-###### North American bison
+**North American bison**
 
 **14:16** · And the population went from an estimated 30 to 60 million individuals to just a few hundred in the course of a couple of centuries.
 
@@ -1490,7 +1731,7 @@ https://www.facebook.com/itsokaytobesmartpbs/
 
 **15:52** · They're one of the most endangered ecosystems in the world, but there happens to be one not far from where I am, outside of Chicago.
 
-###### Prairie restoration
+**Prairie restoration**
 
 **16:03** · So we are standing in this green field, which is the site of a prairie restoration project between the 1930s and 70s. This area looked nothing like this. We went to Midewin National Tall Grass Prairie. Today, it's the only federally protected tall grass prairie in the United States. But before it was a prairie, it was something else entirely. We are going to see a war ammunition storage bunker. What is this doing out here? Well, before Midewin was taken over by the US forest service, it was an army property. And it was used during the middle part of the 1900s to manufacture and store military ordinance.
 
@@ -1504,7 +1745,7 @@ https://www.facebook.com/itsokaytobesmartpbs/
 
 **17:38** · Many of the plants and grasses, the birds and the insects that once called this area home can't return until the bison do too. But it's all part of a big experiment at Midewin, trying to understand these plant animal interactions and the model organism was not easy to find. So we got word earlier today that the herd of bison is somewhere in the area. Emily, I was told there would be bison in this episode.
 
-###### Bison as engineers
+**Bison as engineers**
 
 **18:10** · We just got a call that someone has spotted them over this Ridge. There are bison out there.
 
@@ -1514,7 +1755,7 @@ https://www.facebook.com/itsokaytobesmartpbs/
 
 **19:02** · And one of those groups is the Intertribal Buffalo Council. The Intertribal Buffalo Council actually was originated in 1992, a group of people out of native American fish and wildlife services decided why are we not doing something to return Buffalo to our tribes?
 
-###### Healing land and people
+**Healing land and people**
 
 **19:24** · That's Arnell Abold. She's the executive director of the ITBC. And talking to her, you really get a sense of how passionately she feels about this project.
 
@@ -1524,7 +1765,7 @@ https://www.facebook.com/itsokaytobesmartpbs/
 
 **20:33** · That's a change that's positive that gives that community something to find a little hope in. It was actually super touching. Not only it restoring the bison is helping the ecosystem. It's actually helping so many other things as well. Yeah. And you know, it was cool. We were invited to go see the bison on the Pine Ridge reservation in South Dakota. But unlike our visit to Midewin, this, this was really different.
 
-###### A circular connection
+**A circular connection**
 
 **21:00** · The Oglala Sioux that manage the herd in pine Ridge hold a Buffalo dance ceremony once a year, where they sing, they do dances and they honor their spiritual connection to the bison. But when they heard that we were coming, they offered to hold a special Buffalo ceremony just for us as a way of welcoming our visit to the herd. And it was one of the coolest, most touching things that I've ever been in.
 
@@ -1552,6 +1793,8 @@ https://www.facebook.com/itsokaytobesmartpbs/
 
 **25:28** · The next one is going to blow your mind, put down the tick talks for a minute and join us in the next episode of, In Our Nature.
 
+:::
+
 #### They recorded a rainforest in Indonesia before it changed forever
 
 **Scientific American**, *07 15, 2026*
@@ -1568,7 +1811,7 @@ This story was supported by a grant from @PulitzerCenter (https://pulitzercenter
 
 It was published in partnership with  @MongabayTV (https://news.mongabay.com/) and @ProjectMultatuli (https://projectmultatuli.org/en/).
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
 **1:14** · My name is Abidin.
 
@@ -1738,6 +1981,480 @@ It was published in partnership with  @MongabayTV (https://news.mongabay.com/) a
 
 **16:39** · Even though there are changes now, I still feel that this is my home.
 
+:::
+
+#### This Island Has Been A Science Experiment for 100 Years
+
+**WWF International**, *2026-10-01*
+
+##### Video (00:16:58)
+
+<iframe width="560" height="315" src=https://www.youtube.com/embed/GTtSCzjRnE8 title="This Island Has Been A Science Experiment for 100 Years" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+##### Description
+
+Thank you to Opera for supporting PBS! To learn more about the Opera Browser you can check out their website: https://opr.as/Opera-browser-pbsterra-0  
+
+Deep in Panama’s Barro Colorado Island, scientists are investigating a mystery that has puzzled them for decades. Why are giant tropical trees dying? The answer leads to lightning, a remarkable tree species, and a hidden battle for survival in one of the world’s most important forests.
+
+Hosted by Joe Hanson from Be Smart, Overview uses stunning aerial and nature footage to reveal the hidden wonders that shape our planet.
+
+*****
+PBS Member Stations rely on viewers like you. To support your local station, go to: http://to.pbs.org/DonateTerra
+*****
+
+Subscribe to PBS Terra so you never miss an episode! https://bit.ly/3mOfd77 
+
+And keep up with PBS Terra on: 
+
+Facebook:  https://facebook.com/pbsdigitalstudios
+
+Tiktok: https://www.tiktok.com/@pbsterra
+
+Instagram:  https://instagram.com/pbsterra
+
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
+
+**0:00** · Thanks to Opera for supporting PBS, and you can learn more about them at the end of our episode.
+
+**0:06** · [Narrator] Hidden
+
+inside the Panama Canal, one of the busiest waterways on Earth, lies a special island
+
+closed to the outside world. It is a living laboratory where scientists have
+
+been continuously studying one tropical forest ecosystem
+
+for more than a hundred years. This island is full of giants, giant trees, like this one. For decades, it slowly pulled
+
+carbon out of the atmosphere and turned it into wood.
+
+**0:37** · But now it's fallen, and that carbon is slowly
+
+returning back to the atmosphere. And it's not just this tree. Giants like this one are
+
+dying all over the tropics faster than we expected.
+
+**0:51** · And the question is why?
+
+**0:53** · (insects chittering)
+
+(eerie music) [Narrator] Hidden among them is a tree that seems unusually hard to kill. Scientists on this island
+
+are starting to figure out what makes it different. The mystery involves an invisible killer, technology that sees forests
+
+the way that no human can, and a tree that has somehow turned one of the most destructive
+
+forces in the atmosphere into an advantage.
+
+**1:19** · Today, we've come here
+
+to solve that mystery. (footsteps crunching) (energetic music) [Narrator] This is
+
+Barro Colorado Island. A little over a century ago,
+
+this wasn't an island at all. It was part of the rainforest
+
+along the Chagres River. (gentle music) In 1914, when engineers dammed that river to build the Panama Canal,
+
+it created Gatun Lake. The rising waters drowned a mountain, leaving only its tip exposed.
+
+**1:53** · It's an island of ancient jungle,
+
+cut off from the mainland, now surrounded by one of the busiest shipping lanes on Earth. (gentle music) Since 1923, this island
+
+has operated as one of the leading tropical
+
+research stations in the world. It's likely that Barro Colorado is the most intensively studied
+
+piece of tropical forest on the entire planet.
+
+**2:17** · The mammals, the birds, the
+
+bugs, the fungi, plants, everything else that lives here
+
+is cut off from the mainland by this wall of water. It's isolated here, and this gives scientists the
+
+unique opportunity to study what nature does when it's
+
+left to work on its own. But there's something
+
+strange happening here. (pensive music) In these tropical forests,
+
+the trees are starting to die more than they did in the past, and this is really concerning.
+
+**2:50** · They're dying at faster rates
+
+than they were in the past, and we don't know why.
+
+(birds chirping) [Narrator] But among these
+
+giant trees that are dying, But among these giant
+
+trees that are dying, one species on Barro Colorado seems It's thriving. This is Dipteryx oleifera. (pensive music) A Dipteryx like this can
+
+live for up to 300 years. It's the largest tree in this forest and the one species that seems to outlast everything around it.
+
+**3:19** · They rule the upper forest in
+
+a way that doesn't make sense, given how fiercely trees
+
+in this forest compete. Scientists needed to understand not only what's killing giant trees, but also why Dipteryx is surviving. And on Barro Colorado Island,
+
+one way scientists have begun to understand just how
+
+unusual Dipteryx is starts with the animals moving
+
+through the forest.
+
+**3:46** · (monkeys chittering) (energetic music) So one of the really exciting things that BCI has allowed us to
+
+do is pioneer new methods of studying animals,
+
+using increasingly methods that allow us to monitor every aspect of their life 24 hours a day. So basically, using the kinds of sensors that we have on our mobile phones and put them in collars that
+
+we place on the monkeys' necks.
+
+**4:06** · And that lets us both find them so we can track them actively,
+
+come out into the forest, we can listen for the signal,
+
+and walk right up to them. But it also allows us to continuously collect
+
+data on where they are. In some of our collars, we
+
+even have little microphones that allow us to know what they're saying.
+
+**4:24** · (monkeys barking and squeaking) What I'm doing out here
+
+is trying to understand how other species that live in
+
+complex social groups achieve things together that they
+
+couldn't achieve alone. (monkeys squeaks) (gentle music) [Narrator] Meg combines that GPS data with a full three-dimensional LiDAR scan of the entire forest to build a portrait of animal life in the treetops, one that has never existed before.
+
+**4:55** · From the movement paths
+
+that we see in the GPS data, we see these animals moving consistently along the same routes. And so we think that these are
+
+highways through the forest. And one way that we have to
+
+actually see these highways, to see the traffic, to see how these paths bring
+
+animals together to interact, is using camera traps.
+
+**5:12** · [Narrator] And something
+
+interesting keeps showing up.
+
+**5:15** · In a forest of hundreds of tree species where the animals could
+
+theoretically go anywhere, they keep coming back to Dipteryx.
+
+**5:25** · Each of these dots is
+
+a spider monkey moving through the forest on BCI with the colored blobs being
+
+crowns of Dipteryx trees, colored depending on how
+
+much sugar they have. The more yellow, the more sugar. And one of the things
+
+that we notice is that during the time when Dipteryx is fruiting, it seems to be the most
+
+important driver of all of the frugivores' movement decisions.
+
+**5:45** · (birds chirping)
+
+(insects chittering) [Narrator] The monkeys, the kinkajous, they've all organized their
+
+lives around this tree. If Dipteryx fails to
+
+fruit, the failure ripples through the entire food web. Everything that depends on it suffers. Dipteryx oleifera aren't just producing the most important fruit,
+
+they dominate the canopy. Their crowns are 30% wider
+
+and 50% taller than average. And every June they erupt
+
+in purple-pink blossoms like a beacon above the forest.
+
+**6:21** · Dipteryx is thriving even as giant trees across
+
+the tropics are dying at alarming rates.
+
+(leaves rustling) Why do these forest giants die?
+
+**6:32** · It sounds like a simple question, but it's one that we still
+
+don't have a good answer for. Remember, these giant trees,
+
+they hold something like half of the carbon and living
+
+biomass in this rainforest. And when they fall and
+
+die, they slowly return that carbon back to the atmosphere. So it's essential that we
+
+understand why it's happening and how fast it's happening if we want to understand the health of our planet.
+
+**6:58** · (footsteps crunching)
+
+(eerie music) Then with trees, it's
+
+actually really challenging because they have these
+
+tremendous lifespans. They have these complex life cycles. So we end up with this problem of scale where we suddenly understand
+
+what kills trees actually need to work at scales vastly
+
+larger than how humans operate. (zipper zooms) Suhigante solves this problem by essentially imaging these forests at two to four centimeter resolution.
+
+**7:23** · And from that, we can actually reconstruct the three-dimensional
+
+surface of our forests, and do this month over
+
+month and start to track when and where we're seeing
+
+these trees be damaged, when and where are they dying, something we've never been able to do before because we
+
+haven't been able to get to these trees in time to
+
+do this type of basic work.
+
+**7:41** · We have people on our
+
+team who have built these really incredible systems
+
+that take those images, assemble them into products
+
+that we can then align and analyze over time to
+
+figure out, all right, from last month to this month, which trees across our
+
+landscape are starting to show major changes in their health?
+
+**7:57** · Which trees are breaking?
+
+**7:58** · Which trees are dying?
+
+**7:59** · (grass rustling)
+
+(insects chittering) (Maikol speaks in foreign language) [Narrator] This is essentially a crime scene investigation. You're doing a postmortem on a tree.
+
+**8:11** · (suspense music) They go to each tree, and they start to record information about its health, how much of its crown has been lost?
+
+**8:19** · Is it still having leaves on
+
+its branches that are green or has it lost all of its leaves?
+
+**8:23** · And then they start recording other things that might contribute or lead to death.
+
+**8:27** · So are they infested by beetles?
+
+**8:29** · Do they have these vines
+
+colonizing their crowns?
+
+**8:31** · Does it have heart rot
+
+at the place, you know, or rotten wood where it snapped?
+
+**8:36** · And at the end, they
+
+take all that information and they make a subjective decision. (equipment zooming) When we took the wood from the drill, we see that the wood is dry, so that indicate us the tree is dying and the bark is separated out of the wood. That is something that really indicate us. Sometimes it's hard to say because the wood can get
+
+completely wet through the tree and we can like feel the wood wet.
+
+**9:12** · (gentle music) [Narrator] And there's
+
+one suspected killer that scientists never expected to find, one they didn't even think
+
+to look for for decades.
+
+**9:25** · (thunder crashes) Lightning.
+
+**9:28** · More lightning strikes in the tropics than almost anywhere on Earth. During the rainy season, lightning storms can occur almost daily.
+
+**9:38** · Just in tropical forests
+
+alone, they experience somewhere between 30 to 60
+
+million lightning strikes every single year. Almost none of those lightning
+
+strikes are documented. We find that over the
+
+last hundred years or so, maybe 10 lightning
+
+strikes were described out of about a billion.
+
+**9:55** · In this sort of a wet,
+
+shadowy environment, scientists originally assumed that lightning strikes didn't have much effect on the forest. That turned out to be very wrong.
+
+**10:06** · So about 10 years ago, some colleagues and I
+
+started doing work studying how lightning affects forests, and we really thought we'd be figuring out how lightning wasn't killing trees. And then, in the process of starting to track lightning strikes,
+
+where they're hitting forests, where they're entering
+
+forests, about 10 years ago, we figured out that actually lightning is a really important killer of large trees.
+
+**10:26** · The only place we've actually been able to start precisely
+
+tracking lightning strikes, go in the forest and study
+
+them is in this forest, what we ended up finding, tracking about 100 lightning strikes and performing really detailed
+
+studies over many months and years is that lightning
+
+isn't producing scars or explosions or fires. Instead, what we're seeing is
+
+this process called flashover. It's a physics term.
+
+**10:46** · It means the jumping of
+
+electric current from one object through an air gap to a second object. And when we go out into
+
+the forest, what we see is that lightning comes down,
+
+attaches to a large canopy tree, and then from this canopy tree, jumps outwards to its neighbors. It's little electric static
+
+shocks all over the forest. And that's what lightning
+
+actually looks like. So it basically forms this
+
+ring of death around that tree.
+
+**11:10** · So it has these huge
+
+outcomes in this forest, but we can't identify them
+
+if we go looking for a scar or an explosion or a fire.
+
+**11:17** · [Narrator] It's now thought
+
+a single lightning strike in this forest damages
+
+an average of 23 trees and kills five of them outright. And the largest trees
+
+are disproportionately among the victims. (footsteps crunching)
+
+(leaves rustling) This is the aftermath of a lightning strike
+
+here in the rainforest. Normally, this area behind me that's sunny and clear would be dark,
+
+covered by the canopy, but it's been cleared out by something. You can see that there's
+
+damage all around us.
+
+**11:48** · Trees are cracked and falling down. I have to be careful where I walk.
+
+**11:53** · These vines have died and
+
+pulled away from this main tree, and what's right at the center?
+
+**11:59** · Dipteryx, the fruit-bearing
+
+keystone species of this rainforest. (ominous music) [Narrator] Evan and his
+
+colleagues ran lab tests on multiple tree species from this island, measuring
+
+electrical conductivity. And what they found was
+
+something that no one expected. Dipteryx came out on top. It's the most electrically
+
+conductive tree they've tested. So when lightning strikes
+
+it, the current flows through with less resistance, less heat than almost
+
+any other species here. The tree isn't fighting the
+
+lightning, it's conducting it.
+
+**12:41** · They don't show almost
+
+any damage at all. It's like no damage at all after receiving, on average, 30,000 amps of current into their tissues. And not only do they survive, but we've really shown pretty
+
+conclusively they benefit from being struck by lightning. So they get struck, and the parasitic liana
+
+is colonizing their crown, they get fried off of these trees.
+
+**13:02** · And we also see that it damages and kills their neighbors
+
+just like it does for any other normal lightning strike, but instead of the Dipteryx
+
+dying as well, it survives. So it essentially, if we
+
+anthropomorphize a little bit, Dipteryx uses lightning
+
+to kill its competitors and also lianas infesting its crown.
+
+**13:20** · Electricity, that is
+
+this tree's secret weapon.
+
+**13:24** · It's turned the most powerful
+
+force in the atmosphere into a competitive advantage.
+
+**13:30** · Their neighbors are shorter.
+
+**13:31** · They have fewer lianas. They're experiencing less competition because they have these
+
+repeated benefits over and over.
+
+**13:39** · [Narrator] From above, the
+
+signature is unmistakable, a halo of open forest carved out around every ancient Dipteryx crown. But by blasting away its competitors, this tree doesn't just
+
+secure light for itself, it completely reshapes the
+
+world on the ground below.
+
+**14:01** · This tree became a keystone
+
+species in this ecosystem, not simply because of the feast
+
+that it provides for birds and mammals and everything else, it's because it figured out how to turn destruction
+
+into an opportunity. (insects chittering)
+
+(ominous music) [Narrator] Understanding
+
+trees like Dipteryx isn't just about solving a local mystery, it's about understanding the fate of the planet's largest carbon vaults.
+
+**14:32** · Tropical forests cover around
+
+12% of Earth's land surface, but they store somewhere between 25 and 30% of all terrestrial carbon, more than any other ecosystem on land. And the giants, the top 1% by size, store a disproportionate share
+
+of that, lose the giants, and the forest exhales centuries of stored carbon back into the atmosphere.
+
+**15:03** · For the first time,
+
+we're really understanding what causes the death of giant trees, but more importantly, we're starting to learn
+
+which trees, which species, which traits might actually
+
+help giant trees survive. And this is going to be really
+
+important for figuring out how to conserve different places. If we want that to be
+
+successful, we don't want trees to do well for 10 years. We want them to do well for 200.
+
+**15:26** · (ominous music) [Narrator] What these
+
+researchers are building here together on this accidental island is a new kind of knowledge, not just about how Dipteryx
+
+survives, about what resilience for both plants and animals
+
+looks like in a tropical forest at a moment when
+
+resilience is the one thing that matters most. (gentle music) Thanks again to Opera for supporting PBS. The Opera browser offers a variety of features for privacy, security, and personalization to explore the world around us.
+
+**16:02** · When you drag your tabs downward, your screen splits into four, resizable ways. You can also choose from unlimited customizable themes like animated backgrounds, and browser sounds for your browser to fit your needs. For those who enjoy listening to music while getting work done, Opera’s detachable Player allows you to seamlessly control your music with the ability to move the player around the screen.
+
+**16:22** · And with Opera’s Tab Islands, you can group, name and color your tabs based on theme, project, or context which is useful for organizing a lot of information while maintaining visibility across multiple windows. To try out all the features of the Opera Browser, check out the link in the description.
+
+:::
+
 ### Films
 
 #### Knowledge Keepers
@@ -1754,7 +2471,7 @@ It was published in partnership with  @MongabayTV (https://news.mongabay.com/) a
 
 Witness how Native North Americans have generated scientific knowledge over thousands of years.
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
 â™ª â™ª NARRATOR: From the frozen lakes of Canada's Barrenlands... FRED SANGRIS: My ancestors learned how to live in one of the most extreme places on Earth.
 
@@ -2806,6 +3523,8 @@ You have to live-- live, but don't destroy.
 
 â™ª â™ª â™ª â™ª â™ª â™ª â™ª â™ª â™ª â™ª
 
+:::
+
 #### Ocean With David Attenborough
 
 >*Duration: 01:01:01*
@@ -2831,7 +3550,11 @@ The world’s leading natural historian draws on a lifetime of knowledge to reve
 
 Explore Nebraska's bighorn sheep comeback, Zoo Schools' Earth Day event, the beauty of Scotts Bluff.
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
+
+
+
+:::
 
 #### Some Animals Are More Equal than Others Keystone Species and Trophic Cascades
 
@@ -2847,7 +3570,7 @@ The short film opens with two questions: “So what determines how many species 
 
 The research that provided answers to these questions was set in motion by key experiments by ecologists Robert Paine and James Estes. Robert Paine’s starfish exclusion experiments on the coast of Washington state showed that removing starfish from this marine ecosystem has a big impact on the population sizes of other species, establishing the starfish as a keystone species. James Estes and colleague John Palmisano discovered that the kelp forest ecosystems of the North Pacific are regulated by the presence or absence of sea otters, which feed on sea urchins that consume kelp. These direct and indirect effects of sea otters on other species describe a trophic cascade. These early studies were the inspiration for hundreds of investigations on other keystone species and trophic cascades, as well as ongoing studies into the regulation of population sizes and species numbers.
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
 **0:09** · [MUSIC PLAYING] SEAN CARROLL: From jungle to desert, from forest to PLANE from mountaintops to the seashore, the Earth is home to many habitats.
 
@@ -3245,1087 +3968,6 @@ The research that provided answers to these questions was set in motion by key e
 
 **18:53** · [HOWLING]
 
-#### Vanishing Act
+:::
 
->Episode 6 of Human Footprint (Season 2)
->- *Released: 2025-07-30*
->- *Duration: 00:55:39*
-
-[***More details on pbs.org***](https://www.pbs.org/video/vanishing-act-4bp9fu/)
-
-<iframe width="560" height="315" title=Human Footprint  Vanishing Act  Season 2 allow="autoplay; encrypted-media; fullscreen" allowfullscreen="" src=https://player.pbs.org/portalplayer/vanishing-act-4bp9fu/?uid=2486c076-d951-436d-bf82-bac59b0b60f5&amp;userPassportStatus=yes&amp;callsign=KUON&amp;station_id=b107784d-680c-48d5-8d48-ccb870cbb9dc&amp;unsafeDisableUpsellHref=true&amp;unsafeDisableContinuousPlay=true\></iframe>
-
-##### Description
-
-Shane meets species on the brink of oblivion, and the people who won’t let them slip away.
-
-##### Transcript
-
-
-("Ready or Not" by Fugees plays) (Shane) The story of our planet is a tale of equal and opposite forces: Life... (female singer) Ready or not, here I come (Shane) ...and death.
-
-We've never known one without the other.
-
-(female singer) And take it slowly Ready or not (Shane) From the first primordial cell, to the loftiest tree, to beasts we've never known, each species walks its own path... ...but they all end in the same place.
-
-(female singer) Ready or not (Shane) Extinction is Mother Nature's way of pruning the Tree of Life.
-
-(female singer) Ready or not (Shane) And she is a tireless arborist.
-
-Ninety-nine percent of all the species that ever existed no longer do.
-
-(female singer) I play my enemies like a game of chess (thunder, explosions) (Shane) Of Earth's eight million living species, one has become a force of nature in its own right.
-
-And, ironically, we humans-- the only species that can fathom extinction-- are driving it faster than any other species in our planet's history.
-
-What fate awaits the Tree of Life in the Age of Humans?
-
-And can we change course before putting our future in peril?
-
-Welcome to the age of humans, where one species can change everything, and what we do reveals who we truly are.
-
-This is Human Footprint.
-
-(serene music) For most of our history, the world was a pretty scary place.
-
-Colossal predators hunted massive herbivores.
-
-And we were definitely on the menu.
-
-(roaring) Today, there aren't many places where the land still pulses with the ancient rhythms of giants.
-
-(animals grunting) Where you're grateful for the safety of a safari vehicle.
-
-People travel thousands of miles to experience Africa's megafauna, yet these iconic animals are dwarfed by the titans that roamed North America in the not-so-distant past.
-
-("To Live & Die in L.A." by Tupac Shakur plays) (engine revving) The sprawl of L.A. feels a world apart from the Serengeti... (Tupac) It never rains in Southern To live and die in L.A. (Shane) But if you want to meet the giants that once ruled this continent, this is the place to do it.
-
-(chorus) To live and die in L.A. (vocalizing) (Emily) This is my favorite critter here.
-
-This is a giant ground sloth.
-
-(Shane) Yeah, what makes this your favorite?
-
-(Emily) It's a sloth and it was giant.
-
-(laughter) (Shane) Need you say more?
-
-(bicycle bell rings) Meet paleontologist Emily Lindsey.
-
-Her commute through L.A.'s urban jungle helps her connect with the present... (relaxing music) ...but when she gets to the La Brea Tar Pits, her thoughts turn to the ancient world.
-
-(Emily) This is called a short-faced bear.
-
-(Shane) The idea that there was an animal this large is deeply disturbing to me.
-
-How much bigger is this than, like, a polar bear?
-
-(Emily) A lot.
-
-(laughter) (Shane) Today, La Brea is almost as iconic as Disneyland or Hollywood, drawing visitors from around the world.
-
-But at the start of the 20th century, people flocked here for another reason.
-
-(Emily) The L.A. basin is the richest oil basin of its size in the world.
-
-In the early 20th century, we were producing about a quarter of the world's oil.
-
-(Shane) In those days, Rancho La Brea was a rich source of the densest form of crude oil: asphalt.
-
-(Emily) They were digging it up and shipping it up to San Francisco, where it was being used to pave the roads.
-
-(Shane) In some places, finding asphalt didn't even require digging.
-
-(Emily) And because the other thing we have a lot of in L.A. is earthquakes, there are places where these fissures occur in the ground.
-
-(Shane) Here, the asphalt seeps up to the surface in shallow, sticky pools.
-
-Before long, miners noticed bones-- a lot of them.
-
-They assumed the bones belonged to cattle from the ranch they were digging on until a traveling geologist took a closer look.
-
-(Emily) And he was like, "That's not a cow bone."
-
-It was the saber of the saber-toothed cat.
-
-Exactly what part of the cow do you think this came from?
-
-(laughing) (Emily) Over time, plants, animals, big, small, get stuck in there.
-
-(Shane) At La Brea, the miners had stumbled onto the world's largest deposit of Pleistocene fossils-- an entire ecosystem sealed in an asphalt time capsule.
-
-Soon, a new kind of excavation was underway.
-
-(Emily) In about two and a half years, they collected about a million fossils.
-
-Whoa.
-
-(rhythmic music) Is, like, this density, like, normal for the pits?
-
-(Emily) Yeah, it's just bone on bone, on bone, on bone, on bone.
-
-It makes them really challenging to excavate.
-
-So, imagine playing, pick-up sticks.
-
-But every stick is, like, a different size and shape and also fragile and also priceless.
-
-And then, somebody has dumped a bunch of cement on top of it.
-
-(Shane) In the last century, scientists have excavated over five million fossils here, representing 40,000 years of ecological history.
-
-(Emily) This is our dire wolf wall.
-
-So, there's 400 skulls of dire wolves on this wall.
-
-That represents maybe 10% of the dire wolves that we've discovered so far at the tar pits.
-
-(serene music) (Shane) Thousands of apex predators died in the pits, along with the massive herbivores they hunted.
-
-Then, suddenly, mysteriously... the megafauna stopped getting stuck.
-
-(Emily) Through intensive radiocarbon dating, we were able to figure out exactly when they stopped getting stuck, which is a proxy for when they stopped being on the landscape.
-
-So, these are the very last animals of their kind that we know of at La Brea, and in many cases, in all of North America.
-
-This is the last dire wolf.
-
-(Shane) Like, the last.
-
-The last one that we know of.
-
-(Shane) Wow.
-
-(Emily) 13,000 years ago.
-
-The last saber-toothed cat that we know of, 13,000 years ago.
-
-This is a piece of the last American lion.
-
--13,000 years ago?
-
--Yeah.
-
-13,000 years ago was a bad year.
-
-So, what happened 13,000 years ago?
-
-Gosh.
-
-(Emily) So, this is a Columbian mammoth and these are one of the species here that we know overlapped with and interacted with the first humans in the Americas.
-
-We find a lot of mammoth kill sites.
-
-(Shane) It takes a brave person to point to one of these things and say, "You hungry?"
-
-(Emily) Yeah.
-
-(laughter) (Shane) Humans are brave.
-
-We're also smart, social, and skilled at making and using tools, which is why, in the late 1960s, paleontologist Paul Martin proposed an idea to explain these extinctions: the "overkill hypothesis."
-
-(dramatic drumming music) (Emily) We know that humans are perfectly capable of hunting species to extinction.
-
-(Shane) Before the overkill hypothesis, experts attributed the loss of North American megafauna to the end of the last Ice Age.
-
-But Martin questioned how these animals had survived so many previous warming periods, only to vanish when humans arrived.
-
-Overkill had an intuitive appeal amidst the growing environmental movement.
-
-It was easy to envision us hunting species to extinction.
-
-(Emily) One of the counterarguments is, well, you know, these small bands of hunter gatherers couldn't possibly have, like, driven all the mammoths to extinction.
-
-(Shane) Megafauna kill sites do exist, but they're rare.
-
-And it's not just species that ancient humans hunted that vanished, lots of other plants and animals disappeared in the same timeframe.
-
-So, what really happened?
-
-(Emily) The problem is that when you have two things happening at pretty much exactly the same time, you need a really high-resolution understanding.
-
-(Shane) La Brea provides that high-def view of a long-gone ecosystem.
-
-Emily and her team used radiocarbon dating to determine the precise timing of each species' disappearance, then compared those dates with data gathered from lake-bottom sediment cores, which record climate and vegetation before and after the megafauna disappear.
-
-(Emily) For about the 2,000 years leading up to that, we were going through some pretty substantial climate change.
-
-(Shane) As the Ice Age ended and the ice sheets receded, the climate got warmer and drier.
-
-(Emily) We have multiple mega-droughts that last decades at a time.
-
-We see half of the tree species start to die off.
-
-So, the landscape is becoming more open and drier.
-
-Megafauna populations are decreasing, and then, about 13,200 years ago, something really remarkable happens.
-
-Everything catches on fire.
-
-(flames hissing) (Shane) How do they know this?
-
-Because fire leaves behind charcoal.
-
-So, the amount of charcoal in any layer of a sediment core is a good indication of how much fire was happening.
-
-(Emily) The first 20,000 years of that core record, there's, like, essentially no evidence of fire.
-
-There's very, very little charcoal in that record.
-
-(Shane) But over time, more and more charcoal appears in the cores.
-
-(Emily) And then we see an order of magnitude increase in the charcoal, right around 13,200 years ago.
-
-(flames hissing) (Shane) For 400 years, fires engulfed California again and again, burning its forests into charcoal we would discover 13,000 years later.
-
-(Emily) And when we come out of it, we are in a completely new ecosystem.
-
-The large mammals are gone.
-
-This is when we see the modern flora of coastal Southern California, the chaparral, which is an assemblage of fire-adapted species.
-
-And humans are common on the landscape.
-
-(Shane) So, what caused the fires?
-
-(Emily) We don't really get lightning here.
-
-We don't really have naturally occurring fire, and in fact, 97% of wildfires in Southern California today are caused by humans.
-
-The most powerful tool that humans have ever invented is fire.
-
-We use it to cook our food, we use it to keep warm, to have light in the dark.
-
-So, humans are spreading in an ecosystem that is really prone to fire.
-
-It's ready to go, but there isn't an ignition source until humans bring it into the ecosystem.
-
-That is a plot twist I was not expecting.
-
-It's really shown me the degree to which humans can have really large-scale impacts on ecosystems, unanticipated impacts, especially when combined with climate change.
-
-(flames hissing) (Shane) That combination sounds uncomfortably familiar today.
-
-(haunting music) (Emily) Extinctions didn't stop happening at the end of the Pleistocene.
-
-Scientists usually define a mass extinction as 75% or more of all species going extinct.
-
-Okay.
-
-(Emily) And there have been five of these so far.
-
-And the most recent one was 66 million years ago.
-
-There's a lot of discussion about whether the biodiversity crisis that we're experiencing today will result in the sixth mass extinction.
-
-(Shane) If it does, it'll be the first mass extinction caused by a single species.
-
-In the past 200 years, we've pushed more than 900 species over the brink--a rate up to a thousand times faster than the natural pace of extinction.
-
-Nearly 50,000 other species are considered threatened by the IUCN.
-
-And few animals are at greater risk today than the megafauna that survived the end of the Pleistocene.
-
-(birds chirping) The story of one of those species starts where you'd least expect.
-
-(serene music) With more than 650 species-- many rare or endangered-- the San Diego Zoo offers a window into our planet's living diversity.
-
-But behind the public exhibits, there's another zoo with specimens found nowhere else.
-
-(Marlys) So, these are our cryo tanks, this is where we keep the samples, living dividing cells from all of the 11,000 individuals and 1,300 species and subspecies, all in primarily three tanks.
-
-("Got 'Til It's Gone" by Janet Jackson, Q-Tip, and Joni plays) (Shane) If the Frozen Zoo had a zookeeper, it would be Marlys Houck.
-
-Her bespoke beaded wine glass charms keep her guests from mixing up their drinks.
-
-(female singer) Don't it always seem to go (Shane) And that attention to detail pays off at work, too.
-
-(Marlys) So, in there is the liquid nitrogen.
-
-Each one of these vials contains about one to three million living cells.
-
-(Shane) Oh, wow.
-
-Today, the Frozen Zoo is the largest, most diverse, and longest-running cryobank in the world.
-
-But when it started in the 1970s, its ambitions felt like science fiction.
-
-(Marlys) It was started by Dr. Kurt Benirschke in 1975.
-
-He had the idea that because we had this new technology where you could grow cells from skin biopsies that we should do this and bank them because we don't really know how technology will evolve in the future and what those cells could be used for.
-
-(Shane) The samples here aren't just on ice.
-
-While many of the animals they came from are dead, the cells stored here are very alive.
-
-(Marlys) If you just take a skin biopsy and throw it in the freezer, it will form ice crystals.
-
-And the ice will pierce the cell membrane, destroy the cell, it will no longer be living.
-
-So, we have to go through this process of adding a cryoprotectant.
-
-It's kind of like an antifreeze... and then they have to be frozen at -196 Â°C in liquid nitrogen.
-
-And they're just resting there without aging.
-
-And then, when we pull them back out, they start growing and dividing again.
-
-That's incredible.
-
-Marlys joined the Frozen Zoo because of her concern for one species in particular.
-
-(Marlys) When I came, there were probably 60 northern white rhinos.
-
-I never would have thought when I first came that I would be watching the extinction of one of the animals I was working with.
-
-(Shane) But that's exactly what happened.
-
-So, this box is really special.
-
-Maybe you can read what species?
-
-(Shane) Northern white rhino.
-
-(Marlys) Right, and these are not just any northern white rhino, they are Sudan, the last male of the species.
-
-(downbeat music) Put that on... and then you can just go like that.
-
-You are holding living cells of Sudan, the last male northern white rhino of the species.
-
-What does that feel like?
-
-Really intense, actually.
-
-Wow.
-
-(sighs) -Thank you.
-
--Yeah.
-
-(Shane) His cells may still be alive, but Sudan, the rhino, died on the other side of the globe, with the whole world watching.
-
-(Zach) I've been looking after these northern white rhinos for 16 years now.
-
-I consider these rhinos as my second part of my family.
-
-("Guess Who's Back" by Rakim plays) (male singer) Yeah (male singer 2) Once again, back is the incredible (male singer) It's the return of the... (Shane) Meet Zach Mutai.
-
-(male singer) Smashin' hits, make it hard He started here as a fence builder, but soon became a ranger, and eventually, a caregiver to the last northern white rhinos.
-
-(male singer 2) Incredible, the incredible (Shane) The day Sudan died, Zach was by his side.
-
-(Zach) I spent, like, nine years taking care of Sudan until he passed away on 19th of March day of 2018.
-
-(camera snaps) (melancholic music) (Shane sighs) That must have been a really intense experience.
-
-Yeah...it was such a difficult day.
-
-It was really sad.
-
-Losing a rhino to me is more like losing one of my family members, and it was really such sad news by losing the last male of its kind.
-
-It really shook the whole world.
-
-(news anchor) The world's last surviving male northern white rhino has died.
-
-(dramatic music) (Shane) Ol Pejeta is one of the world's most important wildlife conservancies.
-
-Yet even here, under constant surveillance, rhinos aren't always safe.
-
-(clicking sound) At the turn of the 20th century, half a million rhinos roamed Africa and Asia.
-
-But wars, habitat loss, and most of all, poaching for their horns caused catastrophic declines.
-
-Driven by false beliefs of rhino horn's healing powers and its luxury status, illegal markets have fueled a deadly trade.
-
-Today, only 5% of rhinos that existed a century ago remain.
-
-The last wild northern white rhinos were killed in the early 2000s.
-
-In a desperate attempt to keep the species alive, conservationists transported the final captive individuals from a zoo in the Czech Republic to create a breeding program here.
-
-Among them were Sudan and two females.
-
-(Zach) So, this is Najin, uh, the mama, and her daughter Fatu is the other one.
-
-And this is their friend, a southern white rhino.
-
--Okay.
-
--Yeah.
-
-She's a good friend and a trainer for them because these two, they were raised in captivity and they never know how to do all natural things like grazing, socializing, and all other natural activities.
-
-Hi, good girl.
-
-I know.
-
-Have you ever feel and touch a rhino?
-
-(Shane) No.
-
-(Zach) You can just come closer to me, you can just feel.
-
-(serene music) Kind of here, just.
-
-It's quite soft behind the ears but the rest part of the body is quite rough and thick skin.
-
-(Shane) Yeah.
-
-(Zach) Fatu, no.
-
-I think I just fell in love.
-
-(Zach) Fatu, good girl, Fatu.
-
-(Shane) This is one of the most incredible experiences.
-
-(Zach) Could you imagine that you are watching the last two of their kind?
-
-(Shane) Yeah, that's... (Zach) And they are being killed only for the two horns and nothing else.
-
-(Shane) Yeah.
-
-(Zach) We have got only the last two in the whole entire planet.
-
-If anything happens and they are gone, there will be no more northern white rhinos species.
-
-I've come to realize that extinction is something real, and we have just learned that we are the most dangerous creatures on this planet, yeah.
-
-(rhino grunts) Man, this... this is intense.
-
-And... you can't help but look at these... just big, beautiful animals and just... like, what... what do we do?
-
-How did we get here?
-
-We are a hell of a conundrum as a species.
-
-One hell of a conundrum.
-
-Just like, we've had so many opportunities to correct our actions, like-- (rhino farting repeatedly) (farting continues unabated) Wow.
-
-That's impressive.
-
-(soulful music) Even if there were a male of their kind, Najin and Fatu aren't healthy enough to have babies.
-
-But that's not stopping scientists from trying this species alive.
-
-(Dr. Florence) Every experience I have is so surreal.
-
-It's so amazing to be working with such big animals.
-
-So, you basically have the coolest job in the world.
-
-(Dr. Florence) Mm-hmm.
-
-(laughter) (Shane) As one of Ol Pejeta's resident veterinarians, Dr. Florence Kang'ethe has a big job.
-
-From health check-ups with the conservancy's anti-poaching dogs, to wound care with a blind and very grumpy black rhino, her to-do list is long.
-
-At the top of it is saving the northern white rhino.
-
-("If I Ruled the World" by Nas playing) (Dr. Florence) Today, I had to be here early to do stimulations.
-
-So, that involves me injecting a hormone.
-
-(Shane) Dr. Florence is part of a groundbreaking initiative that aims to bring baby northern white rhinos back into the world.
-
-Using cryo-preserved sperm from deceased males, researchers fertilize eggs collected from the last females to create embryos, which they can implant into surrogate females of the closely related southern white rhino.
-
-(Dr. Florence) It's sad that we have come to that point where we have to do such efforts, but we're quite hopeful that soon we shall be talking about a northern white rhino baby running around, yeah.
-
-(Shane) If, for whatever reason, the northern white rhino were to go extinct without a baby coming to be, what will we have lost?
-
-We would have lost the chance to redeem ourselves.
-
-(soulful vocalizing) (Shane) The people fighting to save these rhinos embody humanity's compassion for wild species, yet this species' story also reveals our capacity and willingness to destroy them.
-
-And while losing a rare species like the northern white rhino is a tragedy... ...losing an abundant species can unravel the fabric of an ecosystem.
-
-(percussive hip-hop music) (Sara) You always like it when you can't get your arms all the way around it, right?
-
-(assistant) I know, that's a good sign.
-
-(Sara) Beautiful.
-
-(Shane) This is Sara Fern Fitzsimmons.
-
-Her love of spreadsheets-- used for everything from planning family weekends to tracking her hikes-- is matched only by her passion for a tree whose ghost still haunts Eastern forests.
-
-(Sara) The American Chestnut Foundation is a nonprofit organization dedicated to restoring the American chestnut back to its original range.
-
-(serene music) (Shane) American chestnuts once numbered in the billions.
-
-They sustained wildlife-- from deer to turkey, and black bears to passenger pigeons-- and they were the foundation for an entire subsistence culture in Appalachia (Sara) So, I grew up in southern West Virginia, and they called it a cradle-to-grave species because it could be used for cribs, coffins, and everything in between.
-
-(Shane) But the American chestnut can't do any of those things anymore.
-
-The chestnut blight put an end to all that.
-
-(Sara) The chestnut blight is a fungus.
-
-Um, and it was brought over in the 1800s.
-
-(Shane) The blight hitchhiked here on another chestnut species imported from Asia for landscaping.
-
-And exactly what does the blight do to the tree?
-
-(ripping sound) (Sara) The cambium tissue of a tree is its living layer; a fungal spore can get in, germinate in that tissue.
-
-It completely strangles the tree by eating the tissue around it.
-
-It's pretty gruesome, actually.
-
-(Shane) It sounds like a horror movie.
-
-It really is.
-
-(Shane) The fungus was discovered in 1904, and it spread fast.
-
-(Sara) By 1950, pretty much the entire range from Maine to Georgia had become infected and all the big trees had--had succumbed.
-
-(Shane) Today, the scale of that loss is hard to comprehend.
-
-(Sara) It's approximately 180 million acres.
-
-And, in some locations, especially Southeastern Pennsylvania, some areas of Massachusetts and Virginia, it was as much as 50% of the forest.
-
-(Shane) Today, some of those places are still covered in trees... but without the chestnut, it's not the same forest.
-
-No one alive remembers the forest that was.
-
-Some of its parts remain, but the ecosystem is gone.
-
-For the chestnut as a tree, it's more complicated.
-
-(Sara) So, the American chestnut is not technically extinct.
-
-But, it's functionally extinct.
-
-There's an estimated 400 million sprouts out there on the landscape.
-
-(Shane) But Sara's using the word "sprouts" in the same way that a zombie "sprouts" from its grave.
-
-(Sara) So, this is a pretty classic oak-hickory forest type.
-
-Back in the day, chestnuts would have covered this forest.
-
-(Sara) Here's a perfect example of an American chestnut that has died back and then is sending up these new re-sprouts.
-
-(Shane) This definitely isn't a normal sapling.
-
-(Sara) So, the roots are probably older than the blight.
-
-(Shane) Because chestnut blight doesn't attack the roots.
-
-(Sara) So, this is still original genetics from when the blight first swept through.
-
-It'll die back, it'll re-sprout.
-
-This will continue forever, I imagine.
-
-(Shane) It's like a very sickly phoenix that keeps rising.
-
-(Sara) There you go.
-
-I like that.
-
--Okay.
-
--Yeah.
-
-(birds chirping) (Shane) This little tree-- through a series of past lives, each cut tragically short-- might have been here longer than the blight has.
-
-(Shane) God, this is weird to look at.
-
-The sprouts rarely get large enough to produce nuts because the blight is never far away.
-
-(Sara) Even when the tree dies, the fungus is still around, just, you know, spewing spores into the, into the atmosphere.
-
-(Shane) But that doesn't mean the American chestnut is doomed.
-
-Sara and her colleagues are trying to breed a better chestnut-- one that can hold its own against the blight.
-
-(Sara) You say, "Well, this tree looks really good, it has really good resistance.
-
-This tree looks really good, it has good resistance."
-
-And then you have to put that together and see if you can build that up in the population.
-
-(Shane) So, where can you find these genes for resistance?
-
-One strategy is to look for the rare American chestnut that's doing more than just sprouting and dying.
-
-A new find in Central Pennsylvania might be the biggest chestnut tree in the state.
-
-(Sara) There we go.
-
-Ha ha!
-
-Look at that.
-
-That's awesome.
-
-So, these two are good and then that one's, that one's a dud.
-
-(cameraman) That's exciting.
-
-It's very exciting.
-
-We grow the tree up, we take the fungus, we put it in the tree and we say, did it survive?
-
-(Shane) It's painstaking work, made possible by an army of volunteers.
-
-(man) .3, Sara.
-
-(Shane) Another source of potential blight-resistant genes are Chinese chestnut trees, which evolved with the fungus and are naturally resistant.
-
-Scientists are hybridizing the two species, trying to breed trees that are mostly American, but have the disease resistance of the Chinese species.
-
-Some chestnut researchers are even using genome editing, although the exact genetic causes of resistance are still mostly unknown.
-
-(smooth bass music) The chestnut's allies aren't taking anything off the table.
-
-(Sara) It's not that it's an American chestnut and it's got, uh, you know, waving an American flag and has eagles flying over, you know, it's not that which we are trying to, you know, restore into this tree.
-
-It's its ecological function.
-
-Can it feed the insects?
-
-Can it produce the nuts that all of our wildlife wants to eat?
-
-(serene music) (Shane) Sara knows that American chestnuts won't reclaim their former glory in her lifetime.
-
-That kind of success could still be generations away.
-
-But that doesn't make her, or the chestnut's other champions, any less devoted to the cause.
-
-(Sara) In this world of instant gratification, I think having something that's more of a slow movement, I think that that's kind of refreshing.
-
-(Shane) And it's the least we can do for a species that's fighting so hard to keep going.
-
-(Shane) Are there any American chestnuts that existed before the blight that are still, like, adult trees now?
-
-(Sara) We think we know of about four that survived the original pandemic.
-
-Four?
-
-Oh, God.
-
-(Sara) It's not, so, from an estimated four billion, I mean, those aren't great odds.
-
-(Shane) But one of those one-in-a-billion trees-- surviving despite the fungus growing under its bark-- stood alone in a farmer's field, not far away.
-
-What are we all here for, if not to serve a function?
-
-So, to be functionally extinct, to be around but serve no function... somehow seems sadder to me than just being gone.
-
-You think about forests that contained billions of these trees, and now this is one of a handful of this age.
-
-I mean, yeah, one of four.
-
-When chestnuts vanished from Eastern forests, a whole ecosystem was lost to human memory.
-
-An interdependent web of life, built around a single "keystone" species.
-
-For generations, humans have played a similar "keystone" role on the lands they call home.
-
-But with Earth's cultures disappearing as fast as its biodiversity... these fading connections leave some species in even greater peril.
-
-(deckhand) To the right of that shiny spot.
-
-Making giant splashing-- look at that!
-
-(Giles) Yeah, that's whales.
-
-Good eyes.
-
-Okay.
-
-Everybody hang on.
-
-(Shane) This is Deborah Giles, or as most people know her, Giles.
-
-She's been studying orcas, also known as killer whales, for nearly 20 years.
-
-But it's her newest assistant who might just be the team's MVP.
-
-(dog barks) (Giles) She's trying to orient to smell.
-
-(Shane) Okay.
-
-(Giles) And then, as we're coming into the scent cone, she'll move to the front of the bow, she'll start maybe whining.
-
-(Shane) Okay, but she's basically your poop compass.
-
-(Giles) She is our poop compass.
-
-The tip of her nose is gonna point us at that smell.
-
-(Shane) Okay.
-
-(Giles) And then she's working for playtime, that's her reward, is playtime.
-
-(Shane) Aww.
-
-You heard that right.
-
-The hero of Giles's research is an Orca-poop-sniffing pooch named Eba.
-
-(quirky music) (Giles) We go in and we collect the scat sample off the water.
-
-(Shane) Whale poop can yield a smorgasbord of data with minimal disturbance.
-
-DNA identifies the pooper, while other tests paint a detailed picture of the whale's diet, hormones, and overall health.
-
-Giles is monitoring these orcas, a distinct population known as the southern resident killer whales-- because they're in deep trouble.
-
-(Giles) So, 70% of the females in this population who are getting pregnant are unable to bring their calves to term.
-
-So, they're miscarrying or the baby is born alive and dies right away, 70%.
-
-How long is an orca pregnant before she gives birth?
-
-Seventeen months.
-
-(Shane) Wow.
-
-Long time.
-
-(grim music) (news anchor) A mother orca whose calf died after birth is still carrying her baby, 17 days later.
-
-(Shane) The southern residents aren't the only orcas in the Salish Sea, but they are the most endangered.
-
-(Giles) By far the biggest problem is the lack of prey.
-
-(Shane) Most orcas hunt other mammals, but the southern residents prefer fish.
-
-(Giles) The fish eaters are dictated by what mom says, what grandmother says.
-
-These are matriarchal societies.
-
-(Shane) The southern residents are particularly reliant on Chinook or King salmon, which have declined by more than 90% in the last century.
-
-Without the salmon, orca mothers are starving and many can't carry their babies to term.
-
-Despite legal protection, the population is still dwindling.
-
-(melancholic music) When I visited, there were just 73 left.
-
-(Ellie) We're a perfect triangle.
-
-We call orca Quahamitchdon.
-
-So, us, Quahamitchdon, and salmon, we need all three to be able to survive.
-
-(Shane) Quahamitchdon are more than neighbors.
-
-(Ellie) We believe they've just put on their underwater regalia and they've become Quahamitchdon.
-
-Hmm.
-
-(Ellie) So, they are just members of our family.
-
-(Shane) Ellie Kinley is a member of the Lummi Nation.
-
-(mellow music) When she's not working on a beautiful flower arrangement, you might find Ellie on her boat-- fishing in waters that the Lummi, the orca, and the salmon all call home.
-
-(Ellie) I just love the fact that there is no word for famine or starvation in our language, because we never starved.
-
-(Ellie) A lot of our stories talk about all our creeks and rivers being so full of salmon, you could walk across their backs.
-
-(Shane) Whoa.
-
-(Ellie) We've always had plenty from the Salish Sea.
-
-(solemn music) (Shane) But in the past century, dams, pollution, development, and overfishing have decimated the salmon runs, while many Lummi fishers have been displaced from their traditional fishing grounds.
-
-And the Lummi's underwater relatives faced another threat.
-
-(news anchor) The so-called "killer whale" was the first of the whale family to be successfully kept in captivity.
-
-(Shane) In the 1960s and '70s, amusement parks and aquariums were stocking up, and the southern residents proved easy to catch.
-
-At least 50 orcas, including babies, were captured for aquariums around the world.
-
-A female named Tokitae was kept in a tiny tank at the Miami Seaquarium, mostly alone, for more than half a century.
-
-For the Lummi, the story is painfully resonant.
-
-(Ellie) The aquarium was the residential school.
-
-She was taken there, and the savage was taken out of her.
-
-She was taught to perform.
-
-It's the same thing our children went through.
-
-(Shane) Like other indigenous children in the U.S. and Canada, Lummi children were often sent to boarding schools with the explicit goal of forced assimilation.
-
-(teacher) Now, let's pick up where we left off yesterday, with the English lesson.
-
-(Shane) As Ellie sees it, the Lummi and their underwater family have both suffered the same trauma.
-
-And it's only by repairing that trauma and restoring their connection to the Salish Sea that both can thrive again.
-
-(Ellie) Family takes care of family.
-
-So, it's our job to make the Salish Sea healthy enough to provide for us all again.
-
-(Shane) That means rebuilding the legendary salmon runs that once sustained the orca and the Lummi.
-
-(tranquil music) (Ellie) We're still the biggest tribal fishing fleet in the nation, but we were once twice the size.
-
-What you see is people that aren't fishing.
-
-There's a lot of broken people.
-
--I know where home is.
-
--Mm-hm.
-
-And when I get there, I know it.
-
-I can just stand on the bow of my boat, and I just feel it.
-
-There has never been a generation in my family that hasn't fished.
-
-(Shane) Mh-hm...never.
-
-Yep.
-
-(Shane) In the Salish Sea, a culture was born of this place and the creatures who share it.
-
-The erosion of that culture puts species at risk just as surely as the loss of those species diminishes the culture.
-
-Our ties to other life run deep.
-
-It might be why extinction feels so wrong.
-
-But look around, and it kinda feels like humans are just getting started.
-
-Whether by ignorance, apathy, or greed, we don't have any trouble ending another species' journey.
-
-Which is why, for some, preventing extinction just isn't enough.
-
-(Beth) We get drawings from kids every week of pictures of mammoths and dodos and thylacine.
-
-Some of them are good, some of them are not.
-
-(laughter) (Shane) This is Beth Shapiro.
-
-She's trying to put the pieces of lost ecosystems back together using biotechnology to undo extinction.
-
-Beth is chief science officer of Colossal Biosciences, a startup that's captivated the world with their goal of reviving extinct animals from ancient DNA.
-
-Sound familiar?
-
-("Jurassic Park" soundtrack plays) (Beth) There's no DNA in dinosaurs, we can't do that.
-
-(Shane) I'm never gonna get Jurassic Park?
-
--No, I'm sorry.
-
--Okay.
-
-A flesh-and-blood T. rex is still firmly in the realm of sci-fi.
-
-But Colossal is working on species that disappeared more recently.
-
-(news reporter) At Colossal Biosciences in Dallas, the mission is clear.
-
-(researcher) We are less than five years away from seeing mammoths back on the planet.
-
-(Shane) When Beth wrote her first book in 2015, she was...ambivalent about de-extinction.
-
-(Beth) I thought that... it's a little far-fetched.
-
-Probably too hard, probably too many technical, ethical, ecological hurdles that need to be overcome.
-
-(Shane) But her perspective has evolved.
-
-(Beth) As we make these advances, we are creating new tools that can be applied to stop extinctions from happening today.
-
-(Shane) High on Colossal's list is a species I got to know at the La Brea Tar Pits.
-
-(wolf howling) In April 2025, Colossal announced the birth of three puppies, which they described as the first living dire wolves in 10,000 years.
-
-They hailed the achievement as "the world's first de-extinction."
-
-But a lot of scientists cried foul.
-
-Were these really dire wolves?
-
-(Beth) It is never going to be possible to bring back a species that is 100% identical in every way, genetically, physiologically, behaviorally, to a species that is extinct.
-
-(Shane) In this case, the team created the so-called dire wolves by cloning cells from modern gray wolves, with DNA edited to give them dire wolf-like traits.
-
-The goal isn't so much to bring back lost species as it is to create new ones to do the same job.
-
-(Beth) I think it's about interactions in ecosystems, so, I don't care what species is there that's doing this really important role, as long as it's there.
-
-(Shane) Some of Colossal's critics say, "Okay...then why dire wolves?"
-
-Their Pleistocene ecosystem is long gone.
-
-(wolf howling) But Beth points out that it's big flashy species like the dire wolf that make this work possible.
-
-(Beth) It is incredibly hard to raise money to do conservation work.
-
-(Shane) Yet Colossal is doing exactly that.
-
-(Beth) That is new money, tech money, that's directly going to develop tools that we can use to stop species from becoming extinct, and that is really what I think an incredible benefit of the idea of de-extinction is.
-
-It's energizing.
-
-(Shane) But not everyone is convinced that de-extinction is a goal worth chasing.
-
-(phone ringing) (Christopher) If we bring them back, can we ensure that they stay alive this time?
-
-There's no good evidence that we can do that.
-
-("Born to Roll" by Masta Ace plays) (Shane) This is Christopher Preston.
-
-When he isn't prepping for mountain bike season, Christopher teaches environmental philosophy at the University of Montana.
-
-He's thought a lot about extinction and why it matters.
-
-(Christopher) In some ways, what you're losing when you lose a species is you-- you're losing a thread.
-
-You're losing a DNA thread that goes back in time over tens of millions of years, sometimes.
-
-If you put an end to that continuous chain back into the past, you've lost something really that has philosophical value, and arguably, something that has moral value, too.
-
-(Shane) Our species has proven all too capable of breaking those chains, but we can't necessarily repair them.
-
-(Christopher) To make restitution to a species, that thing has to be around, but it's not around anymore.
-
-So, what exactly are you making restitution to?
-
-I don't think we're making things right again.
-
-(Shane) But even skeptics understand why de-extinction has gotten so much attention.
-
-(dark music) (Christopher) That word "extinction" has such a central place in the whole environmental discussion.
-
-It's the worst of all environmental sins, and we all know extinction is forever, right?
-
-And so, if someone walks in the room and says, "Hey, extinction, it's not forever," we're gonna look up, and we're gonna get excited.
-
-(moody music) (Shane) Will de-extinction become part of our conservation toolkit?
-
-I honestly don't know.
-
-But what would it look like if it did?
-
-What if someone really did bring back a mammoth?
-
-African elephants are among the woolly mammoth's closest living relatives.
-
-And a big reason why they're endangered is that they're not so easy to live with.
-
-Just ask folks in Kenya who have them as neighbors.
-
-To me, they are good animals,1000 (Shane) David Mwiti has been farming on the edge of Kenya's Lewa Wildlife Conservancy for 30 years.
-
-("Jamboree" by Naughty by Nature feat.
-
-ZhanÃ© plays) (male singer) I want to see y'all who wanna plan with me Wave your hands across the land If we family Say hot damn (Shane) Most of his neighbors rely on their farms to make a living.
-
-So, when elephants raid their fields, the results can be devastating.
-
-(Shane) Whoa.
-
-(Shane) And hungry elephants aren't just destructive, they're dangerous.
-
--Okay.
-
--Yeah.
-
-(Shane) But everything's different now.
-
-(serene music) (Shane) Okay.
-
-(Shane) This electrified fence keeps most elephants out of the village and out of harm's way.
-
-(Shane) Nearby, an elephant underpass prevents deadly vehicle collisions on the highway.
-
-These huge infrastructure investments are part of a bigger strategy to make human-elephant coexistence possible.
-
-("Fight the Power" by Public Enemy plays) (male singer) Let's get down to business Mental self defensive fitness (Shane) Meet John Pameri, head of general security at Lewa Conservancy.
-
-The way John takes care of himself, you'd never know he's been working here for 30 years.
-
-As human and elephant populations have grown, managing conflict between the two has gotten more demanding.
-
-(Shane) Some elephants cause more problems than others.
-
-(elephant trumpeting) GPS collars allow the team to monitor the habitual troublemakers 24/7.
-
-(Shane) Yeah.
-
-(calm music) (speaking foreign language) That monitoring effort is just one part of a comprehensive security operation that John oversees.
-
-(phone beeping) (Shane) When the call comes in, a human-wildlife conflict team deploys to defuse the situation before it escalates.
-
-The ops room can also rapidly mobilize anti-poaching units.
-
-But Lewa's strategy isn't just reactive, it's proactive, too.
-
-The Conservancy has spent decades building goodwill with the surrounding communities-- digging wells, constructing schools, and creating good, reliable jobs, all funded by conservation.
-
-(Shane) It's been really successful, but also hugely expensive.
-
-If the elephants were gone, do you think farmers, like, would they be upset about it?
-
-Would they be happy about it?
-
-(Shane) It all makes me think again about mammoths.
-
-(deeply percussive music) If we brought them back, could we coexist with them?
-
--Mmm.
-
-(Shane) Here in Kenya, people are keeping megafauna alive in a fast-changing world.
-
-But it means doing things differently.
-
-(Christopher) I think behavioral change is difficult.
-
-If someone comes along and says, "Hey, I can fix that for you, and you don't have to change a thing," that is going to be very appealing.
-
-(Shane) And that might be why de-extinction gets so much attention.
-
-The same day Colossal made its "dire wolf" announcement, critics of the U.S.
-
-Endangered Species Act claimed that de-extinction-- not regulations that protect wildlife-- could become the bedrock of species conservation.
-
-Could the promise of a techno-fix for extinction change how we value our fellow species?
-
-(Beth) It's a good question, and I think it assumes both something beautiful about humanity, but also something that's wrong.
-
-And that is that most people value biodiversity now.
-
-I think most people don't value biodiversity or think about extinction, and I worry that that's a problem.
-
-(solemn music) (Shane) Beth might be right about a lot of folks, maybe even most.
-
-But everywhere I've gone, I've met amazing people taking extraordinary measures to keep species from disappearing.
-
-(Christopher) Humans, unlike other species, can choose to do differently.
-
-If we can put empathy at the center of our world, I think that helps in human relations and it helps in our relationships with the natural world.
-
-So, let's choose to do something differently.
-
-(Shane) We're living in a new age of extinction, one crafted by our own hands.
-
-It might be the first time one species has snuffed out so many others.
-
-But we're also the first of this planet's creatures to grasp the consequences of our actions and to consider changing our ways.
-
-I want to believe that we can turn the tide, that we can keep wild species from going over the brink, or maybe even bring them back.
-
-If we act thoughtfully, empathetically, and urgently, maybe our species will redefine the legacy we leave on all the others that share our one incredible planet.
-
-(announcer) This program is available with PBS Passport and on Amazon Prime Video
+:::::

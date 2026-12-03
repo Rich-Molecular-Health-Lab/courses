@@ -1,6 +1,5 @@
 ---
 title: "Climate Change & Biodiversity"
-date: "2026-11-16T16:00:00"
 date-modified: "2026-08-29T11:15:01"
 profile:
   - "topic"
@@ -12,10 +11,6 @@ listing:
   template: "resources.ejs.md"
   contents: "Climate Change & Biodiversity_resources.yaml"
 ---
-
-## Class Meetings
-
-**Dates:** 2026-11-16T16:00:00, 2026-11-18T16:00:00
 
 ## Assigned Background
 
@@ -33,7 +28,7 @@ listing:
 
 **Textbook:** Conservation biology for all *(see details below)*
 
-**Days Covered:** BIOL4120_W11D1, BIOL4120_W11D2, BIOL4120_W12D1, BIOL4120_W12D2, BIOL4120_W13D1
+**Days Covered:** BIOL4120_W11D1, BIOL4120_W11D2, BIOL4120_W12D1, BIOL4120_W12D2, BIOL4120_W13D1, BIOL4120_W15D2
 
 :::
 
@@ -56,6 +51,8 @@ listing:
 :::
 
 ## Optional Material (Dive Deeper)
+
+::::: {.panel-tabset}
 
 ### Readings
 
@@ -99,7 +96,7 @@ listing:
 
 **Textbook:** Conservation biology for all *(see details below)*
 
-**Days Covered:** BIOL4120_W11D1, BIOL4120_W11D2, BIOL4120_W12D1, BIOL4120_W12D2, BIOL4120_W13D1
+**Days Covered:** BIOL4120_W11D1, BIOL4120_W11D2, BIOL4120_W12D1, BIOL4120_W12D2, BIOL4120_W13D1, BIOL4120_W15D2
 
 :::
 
@@ -122,303 +119,6 @@ listing:
 :::
 
 ### Video Clips
-
-#### Are We Living In the Sixth Extinction
-
-**Be Smart**, *11 17, 2014*
-
-##### Video (9:11)
-
-<iframe width="560" height="315" src=https://www.youtube.com/embed/z9gHuAwxwAs title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-
-##### Description
-
-This time, we're the asteroid.
-
-Viewers like you help make PBS (Thank you 😃) . Support your local PBS Member Station here: https://to.pbs.org/PBSDSDonate
-
-Subscribe to It's Okay To Be Smart: http://bit.ly/iotbs_sub 
-
-Read "The Sixth Extinction by Elizabeth Kolbert: http://amzn.to/1xGKn0K 
-
-Rodolfo Dirzo et al. "Defaunation in the Anthropocene" http://bit.ly/1H7JQdw 
-
-Stuart Pimm et al. "Biodiversity of Species and Their Rates of Extinction" http://bit.ly/1A5UZJM 
-
-Get to know an endangered species: http://discover.iucnredlist.org/ 
-
-Half of world's wildlife has died off in past 40 years: http://bit.ly/1BHl8jR 
-
-Have an idea for an episode or an amazing science question you want answered? Leave a comment below!
-
-Produced for PBS Digital Studios 
-
-Joe Hanson - Host/Writer
-
-Joe Nicolosi - Director
-
-Amanda Fox - Producer, Spotzen Inc
-
-Kate Eads - Associate Producer
-
-Katie Graham - Director of Photography
-
-Andrew Matthews - Editing/Motion Graphics
-
-Dalton Allen - Post-production intern
-
-John Knudsen - Gaffer 
-
-Theme music:
-
-"Ouroboros" by Kevin MacLeod
-
-Stock images by Shutterstock
-
-
-Join us on Patreon! 
-
-https://patreon.com/itsokaytobesmart
-
-Twitter 
-
-http://www.twitter.com/DrJoeHanson
-
-http://www.twitter.com/okaytobesmart 
-
-Instagram 
-
-http://www.instagram.com/DrJoeHanson 
-
-http://www.instagram.com/okaytobesmart 
-
-Merch
-
-https://store.dftba.com/collections/its-okay-to-be-smart
-
-Facebook
-
-https://www.facebook.com/itsokaytobesmartpbs/
-
-##### Transcript
-
-###### The history of extinction
-
-**0:02** · [MUSIC] The California Golden Bear The Great Auk The Passenger pigeon The Tasmanian tiger The Pinta Island tortoise The Golden toad All dead. And the killer is right there in the room with you.
-
-**0:22** · [MUSIC] The walls of France’s Lascaux cave hold some of humankind’s earliest art, almost mythical species: a wooly rhinoceros, enormous-antlered Megaloceros elk and massive aurochs. The artists lived on, became us, but those cave walls are the last place that those animals still run. They’re gone. Extinct.
-
-**0:51** · We all pretty much understand extinction, it’s when a species kicks the proverbial bucket, it rides off into the great biological sunset, bites the dust from whence it came and shall return, which is all just a pretty way of saying that every last one of them dies.
-
-**1:05** · Even kids are used to the idea that sometimes groups of living things just… don’t exist anymore. Okay, mostly don’t exist.
-
-###### Discovering mass events
-
-**1:13** · But extinction, as a thing, is a surprisingly new concept. In the 1790’s, by studying various fossils, naturalist Georges Cuvier was the first to show that they were not from living, yet undiscovered creatures, as many thought, but from what he called “lost species”.
-
-**1:29** · In the decades to come, scientists like Charles Lyell and ol' Chuck Darwin began to popularize the idea that Earth’s processes, like geology, evolution, and even extinction, did occur, just very, very, verrrry slowly. So slowly that we’d surely never actually see something go extinct. The idea of so-called catastrophic change was just impossible… It wasn’t until the 1980’s that scientists were able to shake that idea. Geologist Walter Alvarez was puzzled by the sudden disappearance of tiny aquatic fossils between two rock layers that dated from about 66 million years ago, the same age as the last dinosaurs.
-
-**2:01** · With the help of his Nobel Prize winning father, he analyzed the chemistry of that boundary and found iridium levels that were off the charts. Now, there’s usually not much iridium in Earth’s crust, but it’s very common in asteroids. So Alvarez’s theory? A 10-km wide rock collided with Earth, wiping out 75% of Earth’s plants and animals. To be honest scientists kinda laughed at it… until the 1991 discovery of the Chicxulub crater near the Yucatan peninsula finally settled it.
-
-**2:36** · Everything alive today is a descendent of a survivor of that terrible, horrible, no good, very bad day, the so-called Cretaceous-Paleogene mass extinction event, the most recent of the Big 5.
-
-###### The big five extinctions
-
-**2:50** · You should feel pretty lucky. When we look at all of Earth’s fossil record together, 98% of the species that have ever lived are extinct,. Only they haven’t always disappeared at a constant rate.
-
-**3:02** · In the history of life on Earth, we know of 5 different mass extinctions, when a majority of life on Earth at the time disappeared in the blink of a geologic eye.
-
-**3:13** · Besides the most recent dino-killer, there’s the Triassic-Jurassic, Late Devonian, Ordivician-Silurian, and the worst of all, the End Permian. This was the mother of mass extinctions, it wiped out as many as 96% of Earth’s species, so it got the best nickname: The Great Dying.
-
-**3:34** · We’ve learned about all these just in time to get some bad news: We are in the 6th mass extinction, and this time, we are the asteroid.
-
-###### The sixth mass extinction
-
-**3:46** · The hard facts of life mean that even when things are going pretty well on Earth, there’s a background rate of extinction. Among mammals, for instance, we’d expect to see one species go extinct every 700 years, or maybe one amphibian every thousand years.
-
-**4:00** · Studies of current extinction rates say we’re roughly one thousand times past that, and in some groups, like amphibians, are disappearing forty-five thousand times faster than normal.
-
-**4:13** · And since there are so many species still unknown or uncharacterized, all of those numbers are probably underestimates.
-
-**4:19** · Goodbye, gastric brooding frog, Pyrenean ibex, the Fomosan clouded leopard. We could have been friends.
-
-**4:29** · So how do we know we’re to blame?
-
-**4:32** · Around 13,000 years ago, as Earth thawed from its most recent big freeze, all of our favorite weird megafauna like the wooly mammoth, Smilodon, and our old friend Megatherium disappeared from the Earth, thanks to a changing climate and the invention of sharp stabby hunting tools. I really wish we had saved the 8-foot long beaver though. That would be awesome.
-
-**4:53** · Along the way, through hunting and farming, humans have been altering ecosystems in small but significant ways, but since the Industrial Revolution, man we have really kicked it into overdrive.
-
-**5:05** · With the exception of maybe the first bacteria to breathe oxygen into the air, no living thing has ever altered life on Earth to the degree that we have, which is why scientists now refer to current epoch as the Anthropocene.
-
-###### Drivers of species loss
-
-**5:18** · "We are the ultimate problem. There are 7 billion people on the planet, we tend to destroy critical habitats where species live, we tend to be warming the planet, we tend to be very careless about moving species around the planet."
-
-**5:32** · According to a 2014 paper by Stuart Pimm in Science (link in the doobly do), the main cause of the current extinction is human population growth and increased consumption. But those two things lead to a whole mess of threats: The most obvious are climate change and habitat destruction. Scientists found that most land species have very small ranges, so they can’t just pack up and move when we cut down their forest or turn it into a desert.
-
-**5:55** · Ocean species have more freedom to move to better waters, unless they’re coral reefs, but thanks to the highest atmospheric CO2 concentrations in 800,000+ years turning the oceans more acidic, anything with a calcium based shell has nowhere to run… or swim. If current trends hold up and the ocean hits pH 7.8 by end of century, it could wipe out ⅓ of the species in the ocean.
-
-**6:23** · Then there’s the invaders! Thanks to a species of snake hitching a ride on military cargo in the 1940s, Guam has lost all of its native birds. "I have had it with these (invasive) snakes on this (Guam-bound cargo) plane" In Africa’s Lake Victoria, 100s of species of cichlid fish species vanished after fishermen introduced the Nile Perch. Go us! We’re erasing species faster than we can even name them.
-
-**6:50** · Stanford’s Rodolfo Dirzo says that in the past 40 years, invertebrate populations, which might make up 97% of species on Earth, have declined 45% worldwide, and that’s just the ones we know about. (Link in the doobly do to that one too) You have to feel worst for the amphibians. Over the past 350 million years, they’ve survived multiple mass extinctions, but this time we’re giving them all we’ve got.
-
-**7:17** · Dirzo gives this loss of animal life a rather harmless sounding name: Defaunation. But there is nothing cute about it. There is not a group of living things on Earth today that is not threatened by the current and coming extinction. That includes us.
-
-###### Why saving species matters
-
-**7:34** · Extinction is about more than gorillas, tigers, polar bears, and rhinos, and the dozens of other “famous” or “charismatic” species out there. Those are all important and worth saving, but we need to care just as much about the humble beetles, the ugly little worms, and the slimy frogs.
-
-**7:52** · Every species, big or small, panda or protozoa, is important and worth saving, whether or not we understand exactly why it’s worth saving.
-
-**8:02** · John Muir once said, “When we try to pick out anything by itself we find that it is bound fast by a thousand invisible cords that cannot be broken, to everything in the universe.”
-
-**8:15** · I’ve put some links down in the description where you can get to know some of Earth’s less-loved endangered species. Go make friends with one.
-
-**8:23** · Our knowledge and understanding of the planet’s ecosystems may be incomplete, but our effect on them knows no bounds. I hope the same tools and technology that we’ve used to push life on Earth to the edge might also give us power to bring ‘em back.
-
-**8:39** · So what are we gonna do? Let’s talk about it down there.
-
-**8:43** · Stay curious.
-
-**8:44** · If you want to read more about the brilliant and tragic stories of extinction in this age of humans, check out "The Sixth Extinction" by Elizabeth Kolbert, link in the description.
-
-#### Climate change can money stop deforestation
-
-**The Economist**, *11 01, 2022*
-
-##### Video (12:50)
-
-<iframe width="560" height="315" src=https://www.youtube.com/embed/cOfWyCkcSvg title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-
-##### Description
-
-Rampant deforestation has driven economic growth, but accelerates climate change. How do you put a price on trees, to make them worth more alive than dead?
-
-Film supported by Bain and Company
-
-00:00 - Can money grow on trees?
-
-00:55 - What Costa Rica can teach us
-
-01:52 - Down with the trees: rapid deforestation around the world
-
-03:15 - Why tree-planting schemes aren’t always the answer
-
-04:24 - Paying for existing trees: carbon credits
-
-06:38 - How to finance the restoration of forests
-
-08:10 - What are Payments for Environmental Services?
-
-09:31 - Swapping to sustainable returns
-
-10:40 - Is focusing on economic growth the problem?
-
-11.50 - Why world leaders need to decarbonise the economy
-
-Sign up to our daily newsletter to keep up to date: https://econ.st/3n3kIjj 
-
-Why tree planting alone is not an adequate solution for climate change: https://econ.st/3rC50Oq
-
-How the world’s wealthiest countries cause deforestation in poor ones: https://econ.st/3rBgW3d
-
-The role of forests in climate change - listen to The Economist’s Intelligence podcast about their importance: https://econ.st/3rJ527a
-
-How Jair Bolsonaro has damaged the Amazon rainforest: https://econ.st/3CFQiwa
-
-Sign up to our climate change newsletter: https://econ.st/3b1dtCQ 
-
-A balance-sheet could help to save the planet:https://econ.st/3VcAZSS
-
-Why is the Amazon rainforest doing more harm than good? https://econ.st/3T50KCV
-
-##### Transcript
-
-###### Can money grow on trees?
-
-**0:00** · [Music] money doesn't grow on trees but chopping them down has helped lots of the world get richer since the beginning of the 20th century humans have been raiding these resources almost as though they were Limitless the problem is the world is now paying a heavy environmental price it certainly looks like a crisis after the worst drought in 80 years so is
-
-**0:26** · there a financial solution if we don't change the movement of money we'll continue to finance ourselves into Extinction is paying for trees to be protected and restored the answer and how do you put a price on their worth foreign
-
-**0:51** · to understand the alarming story of deforestation let's start with Costa Rica in the 1980s [Music] Maria's family was typical of many enticed by The Riches of Agriculture her father cleared and converted their Forest to pasture foreign
-
-###### What Costa Rica can teach us
-
-**1:29** · markets with the driving force behind deforestation from 1940 to 1987 the proportion of land in Costa Rica covered by forests plummeted from 75 percent to 21 percent
-
-**1:45** · Costa Rica's experience is far from unique the rest of the world jumped on the bandwagon too humans have been cutting trees for thousands of years but there was a massive acceleration in the last century the U.N estimates around 10 million
-
-###### Down with the trees: rapid deforestation around the world
-
-**2:01** · hectares of forest are being lost each year that's around 27 football fields every minute fewer trees means less carbon dioxide being absorbed from the atmosphere and their destruction only adds more emissions accelerating climate change
-
-**2:24** · The Heart Of This Global crisis sits the world's largest rainforest and the so-called Trump of the tropics jair bolsonaro um from 2019 to 2022 the rate of
-
-**2:41** · deforestation in Brazil Rose by roughly 50 percent attracting critics around the world the problem is it's a bit Rich for wealthy countries to demand that poorer ones give up the economic benefits of deforestation the majority of deforestation in recent
-
-**2:59** · years has really been driven by agriculture expansion in developing countries it can almost seem hypocritical to criticize these developing nations for following a pathway that effectively made rich countries wealthy in previous centuries
-
-###### Why tree-planting schemes aren’t always the answer
-
-**3:15** · so what can be done the simple answer is for rich countries to incentivize poorer ones to protect and restore their forests one thing the wealthy world has tried is stumping up cash for new tree planting schemes but many of these haven't borne
-
-**3:33** · fruit tree planting programs are incredibly popular they can seem almost childishly easy you plant a tree you save the climate the reality of course is nowhere near that simple in terms of the climate it can be far more beneficial to conserve the forest that's there so another way is to focus rewards for
-
-**3:55** · developing countries on conserving existing forests it works like this using historic rates of deforestation a country predicts how much Forest is likely to lose in the future any Forest that it manages to conserve is judged against this Benchmark the
-
-**4:12** · donor hands over a financial reward to the developing country for the trees it saved paying a sum for each ton of carbon dioxide that would have otherwise been emitted it's not just the developing country that stands to gain the donors often
-
-###### Paying for existing trees: carbon credits
-
-**4:28** · rich countries or companies can benefit too in exchange for their money they can claim what's called a carbon credit which they can use to offset their emissions elsewhere Carmen credits are a way of allowing companies countries people who can't
-
-**4:47** · reduce their own emissions currently to offset those emissions elsewhere they are seen as an important part of transitioning towards a net zero economy I started out hugging orangutans but now I find myself hugging asset managers and bankers a bit more often Andrew Mitchell is a zoologist turned financial advisor he encourages investors to buy carbon credits and believes they're an important tool for Forest conservation these credits are hugely valuable it's a
-
-**5:18** · transition strategy whilst you're reducing your carbon emissions you have to buy offsets you should buy offsets it sounds like a win-win but so far the results are mixed Shady players have gained the system and pulled dirty tricks like duplicating credits or
-
-**5:36** · claiming to conserve land never under threat or moving the problem to the forest next door built into the Paris agreement is this consensus that there should be a global scheme for exchanging carbon credits across borders in practice the rules and standards that would govern such a global market have been incredibly difficult to establish and so right now
-
-**6:01** · what we've got is a system which is really unregulated and although standards and the scale of carbon credit schemes are improving there's still one big sticking point the rewards for conserving trees still lag behind those for deforesting we need carbon markets to grow they
-
-**6:22** · won't really achieve their full potential unless the price of offsetting a ton of carbon is competitive with the profits that can be generated from other activities on that land ultimately conservation has to become profitable
-
-###### How to finance the restoration of forests
-
-**6:38** · re-enter Costa Rica once the poster child of deforestation but now a global leader in conservation and an example of how to make saving nature pay here landowners are paid by the government to restore and conserve forests and this has helped to create new and sustainable economic opportunities [Music]
-
-**7:07** · remember Maria whose father made a living out of chopping down trees like many in Costa Rica her family have since branched out and now do the very opposite [Music]
-
-**7:24** · Maria and her grandchildren we plant forests so far 350 hectares worth the government pays them and many other families around 80 a year for each hectare of forest that's restored or kept intact Graces
-
-**7:55** · Ramos [Music] it might sound like a government subsidy scheme but here's the key bit it's not
-
-###### What are Payments for Environmental Services?
-
-**8:12** · it's a system known as payments for Environmental Services launched in the late 90s is paid for by citizens who are seen as benefiting from the services provided by healthy forests like carbon storage the protection of vital food chains and clean water the money is not coming from from the national budget the money comes from those who benefit
-
-**8:38** · Carlos Manuel Rodriguez is Costa Rica's former environment Minister and the brains behind the scheme which is paid for by a levy on consumers water bills and attacks on their fuel use Costa Rica was the first developing country that put a tax on on carbon to
-
-**8:56** · generate a revenue for the payment of Environmental Services everybody who uses fuel in Costa Rica and pollutes the environment contributing to climate change must pay in the price of purchases that fuel an extra amount that
-
-**9:13** · goes to this foreign fund that pays Farmers so far the scheme has invested more than 500 million dollars in the conservation of forests and it's paid off in the space of a generation Forest covering Costa Rica jumped from 21 to more than 50 percent
-
-###### Swapping to sustainable returns
-
-**9:32** · with the restoration of trees have come new opportunities for profitable and sustainable Industries blowing away the idea that conservation and economic development are always at loggerheads nature-based tourism has become naturally important because of our jobs in rural Costa Rica as opposed to what we had in the past which was this irrational unsustainable agricultural production there is no dichotomy between preservation and economic development
-
-**10:05** · since 1987 the peak of deforestation in Costa Rica the country's GDP has risen by an average of 4.2 percent a year Costa Rica isn't a magic formula for saving the world's forests since it began prioritizing conservation it's increased food imports an option not available to all countries but there is a lot Costa Rica can teach others for one thing it's improved some
-
-**10:32** · of its bad spending habits reversing subsidies that incentivize the clearance of land at all costs a lead more countries should follow we should put more money into the protection of nature from governments but the reality is even if we doubled all that money it wouldn't come close to beating the subsidies that
-
-###### Is focusing on economic growth the problem?
-
-**10:52** · directly cause harm to Nature each year the world spends around 150 billion dollars on protecting nature but around 12 times that on subsidies that harm it some campaigners argue a more radical fix is needed to save the volume of forests necessary to avert environmental catastrophe they say what's required is a fundamental shift away from society's focus on profits and growth the problem
-
-**11:20** · with GDP is that it measures everything we build and nothing that we protect it's all beginning to change now people are waking up to the importance of keeping nature going to keep our economy going not everyone supports such a drastic change to economic thinking but
-
-**11:36** · most do agree that change is not happening fast enough with the eyes of many global leaders on other challenges the world is facing multiple crises in the midst of all this there is a risk that nature conservation and the climate crisis are demoted in the pecking order but climate change the global climate does not wait for short-term crises to pass foreign
-
-**12:12** · bullet that will reverse climate change the world needs to urgently reduce industrial emissions and prioritize policies to decarbonize economies but unless trees are worth more alive than dead deforestation and its Devastation will continue I'm Tom standage Deputy editor of The Economist and editor of the world ahead to read more of our future gazing coverage click on the link thanks for watching and don't forget to subscribe
 
 #### Climate change the trouble with trees
 
@@ -472,9 +172,9 @@ Follow us on Instagram: https://www.instagram.com/theeconomist/
 
 Follow us on Medium: https://medium.com/@the_economist
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
-###### The deforestation crisis
+**The deforestation crisis**
 
 **0:00** · Summer 2019 More than 38,000 fires raged across the Amazon...
 
@@ -492,7 +192,7 @@ Follow us on Medium: https://medium.com/@the_economist
 
 **0:41** · ...to get our way out of this really difficult problem of climate change Some people have latched on to tree planting as a kind of panacea But the reality is tree planting is not always good This woman runs safaris...
 
-###### The case for wilding
+**The case for wilding**
 
 **1:05** · ...in England Guests are not only here to see wild animals...
 
@@ -510,7 +210,7 @@ Follow us on Medium: https://medium.com/@the_economist
 
 **2:04** · ...all that will be contributing to this carbon sink To stabilise the climate global carbon emissions...
 
-###### The pitfalls of planting
+**The pitfalls of planting**
 
 **2:12** · ...need to drop to net zero by 2050 Of course not all sectors are going to get down to zero emissions by 2050 Simon Lewis is a professor of global change science We need to take some carbon out of the atmosphere...
 
@@ -548,7 +248,7 @@ Follow us on Medium: https://medium.com/@the_economist
 
 **3:58** · ...it decomposes and that carbon goes back into the atmosphere Simon analysed pledges from 43 countries in the tropics and sub-tropics These big announcements are not going to deliver...
 
-###### Policy and ecological impacts
+**Policy and ecological impacts**
 
 **4:10** · ...on the carbon capture that we’re expecting If they were all natural forests we would sequester...
 
@@ -578,7 +278,7 @@ Follow us on Medium: https://medium.com/@the_economist
 
 **5:58** · ...are very poor for biodiversity and can really affect people living nearby Tree-planting programmes invariably have an impact...
 
-###### Community-led regeneration
+**Community-led regeneration**
 
 **6:09** · ...on the people living nearby In east Africa one project is demonstrating what can be achieved...
 
@@ -602,7 +302,7 @@ Follow us on Medium: https://medium.com/@the_economist
 
 **7:30** · ...just leave the land and it can do it spontaneously itself There is no need for interventions by humans in most cases But this approach brings its own challenges The problem with this kind of natural regeneration is that...
 
-###### Limits of the tree solution
+**Limits of the tree solution**
 
 **7:45** · ...it’s very difficult to get funding The funding is all driven by targets...
 
@@ -627,6 +327,8 @@ Follow us on Medium: https://medium.com/@the_economist
 **8:54** · ...that used to have forest on from before agriculture And if we did that it would be about 200bn tonnes of carbon Now that sounds a lot but to put it in context...
 
 **9:05** · ...that’s about 20 years’ worth of emissions at present rates Tree planting might be looked at as a saviour But it’s not It’s not an excuse not to cut fossil-fuel emissions
+
+:::
 
 #### Inside the monarch butterfly migration mystery flying to Mexico from Canada, the U.S
 
@@ -662,9 +364,9 @@ Try Paramount+ free: https://bit.ly/2OiW1kZ
 
 For video licensing inquiries, contact: licensing@veritone.com
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
-###### The monarch migration
+**The monarch migration**
 
 **0:04** · One of the most remarkable and mysterious migrations in the natural world is happening right now from Mexico to the United States. Tens of millions of monarch butterflies are on an epic aerial journey home. They've spent the winter hanging out in trees in a forest on a remote mountain in Mexico, resting up after flying all the way from Canada in the northern US where they were born.
 
@@ -672,7 +374,7 @@ For video licensing inquiries, contact: licensing@veritone.com
 
 **0:47** · The story will continue in a moment.
 
-###### Roosting in Mexican forests
+**Roosting in Mexican forests**
 
 **0:54** · The monarchs come to these mountains in Mitchakan in central Mexico starting in late October. Do you still get excited going up to see them?
 
@@ -696,7 +398,7 @@ For video licensing inquiries, contact: licensing@veritone.com
 
 **3:06** · On the forest floor all around us, monarchs litter the ground. But most are not dead. They've just fallen from trees during the night and their muscles are too cold for them to fly. Cup them in your hands. You can revive them with your breath. So, they need a certain temperature to get their m wing muscles back. They are very, very vulnerable when they're on the floor. And the birds know that and the mice know that. That's almost ready. There you go.
 
-###### Butterflies take flight
+**Butterflies take flight**
 
 **3:39** · Come on, little buddy. Maybe a little more. There you go. Yeah, he likes you.
 
@@ -718,7 +420,7 @@ For video licensing inquiries, contact: licensing@veritone.com
 
 **5:16** · Wa. This is about as good as it possibly gets.
 
-###### The mystery of navigation
+**The mystery of navigation**
 
 **5:22** · It's like a snow globe of monarchs. You got a butterfly on you. Oh, there we go.
 
@@ -734,7 +436,7 @@ For video licensing inquiries, contact: licensing@veritone.com
 
 **7:30** · That's that's that's one of the most magical things that can happen in the natural world. How do they know? The monarchs were discovered by researchers on this mountain range in 1975, and the Mexican government declared the area a federal reserve 11 years later. But for decades, illegal logging threatened the butterflies roosting spots, which once covered as much as 45 acres. It's now down to 4 1/2.
 
-###### Conservation and threats
+**Conservation and threats**
 
 **7:58** · World Wildlife Fund has spent years trying to combat the destruction, assessing the health of the forest, measuring the size of butterfly colonies and planting trees. They've also worked with local communities and indigenous groups to protect the land and help them profit from tourism. The good news is the forest is rebounding cuz it's just so unusual to see this. It's like almost an optical illusion cuz everything's beating at this weird frequency. It's like the whole world's just kind of pulsing.
 
@@ -744,7 +446,7 @@ For video licensing inquiries, contact: licensing@veritone.com
 
 **9:05** · They're finally ready to mate and migrate north to lay their eggs. They'll die before they can make it back to where they were born, and their offspring might not live long enough to get there either, but future generations will. And there's an army of people trying to help them.
 
-###### Tracking and tradition
+**Tracking and tradition**
 
 **9:26** · Oh, you got one. In Kansas, volunteers come out to catch and tag monarchs so scientists can track their migration.
 
@@ -777,6 +479,356 @@ For video licensing inquiries, contact: licensing@veritone.com
 **12:03** · It was particularly welcome news in Mexico where the butterflyy's arrival in late October coincides with a deeply spiritual celebration, what's known as the day of the dead. That's when many here believe the souls of family and friends who died return to visit their loved ones. And so that's why the butterflies are returning as well.
 
 **12:27** · Local people believe that the monarchs are the returning spirits of That is correct. of the of the dead. That is correct. Yes. So, who knows? Maybe we are actually you are reviving. You're helping someone's ancestor fly back. Yes, indeed. So, it's very magical.
+
+:::
+
+#### Is this how to get lithium without ruining the planet
+
+**DW Planet A**, *2026-09-25*
+
+##### Video (00:14:13)
+
+<iframe width="560" height="315" src=https://www.youtube.com/embed/PmMFRhlKjuI title="Is this how to get lithium without ruining the planet" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+##### Description
+
+ln the German countryside, a company extracts Lithium from hot underground water. Is this a breakthrough for mining-free batteries?
+
+
+
+Reporter: Jonas Mayer  
+
+Camera: Marco Borowski  
+
+Edit: David Jacobi  
+
+Editor: Adam Baheej Adada  
+
+Fact Check: Kirsten Funck  
+
+Thumbnail: Em Chabridon 
+
+Read more:  
+
+Vulcan's website with details and reports: https://v-er.eu/ 
+
+More of Schenker's research: https://www.sciencedirect.com/science/article/pii/S1364032124001795?ref=pdf_download&fr=RR-2&rr=a3c0723f89fe7641  
+
+More on global deposits and pilots: https://pubs.geoscienceworld.org/segweb/economicgeology/article/120/3/575/653196/Lithium-Brines-Origin-Characteristics-and-Global  
+
+More on demand and supply: https://www.iea.org/data-and-statistics/data-tools/critical-minerals-data-explorer 
+
+Chapters:  
+
+0.00 Intro 
+
+00.30 Drilling for hot water 
+
+03.36 Other lithium mining 
+
+05.12 Extraction from brine 
+
+08.43 Environmental footprint 
+
+11.09 The business case 
+
+12.22 Is this scalable? 
+
+13.02 What now?
+
+We're destroying our environment at an alarming rate. But it doesn't need to be this way. Planet A explores the shift towards an eco-friendly world — and challenges our ideas about what dealing with climate change means. We look at the big and the small: What we can do and how the system needs to change. We'll take a truly global look at how to get us out of this mess.
+
+Follow Planet A on TikTok: https://www.tiktok.com/@dw_planeta
+
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
+
+**0:01** · This huge drilling rig was once used for oil and natural gas.
+
+**0:06** · Now it's after hot, salty water.
+
+**0:08** · And in it, lithium.
+
+**0:10** · That's the stuff that goes into big, powerful batteries, and getting it this way supposedly uses way less water, creates fewer emissions, and it's cheaper.
+
+**0:20** · And you can use the hot water to make energy.
+
+**0:23** · It's like "two for the price of one".
+
+**0:25** · Sounds too good to be true?
+
+**0:26** · Only one way to find out.
+
+**0:32** · "That's massive.
+
+**0:34** · It's like a skyscraper rising from the fields."
+
+**0:37** · That's not the sort of thing you are used to seeing here in southwestern Germany.
+
+**0:43** · Amidst all these peaceful fields, a geothermal energy company is drilling deep into the earth's crust.
+
+**0:56** · "Ready to go."
+
+**0:58** · This is Manfred Boeckmann, of Vulcan Energy.
+
+**1:01** · The company produces heat and electricity from hot, salty water, or "brine" that they pump up from more than 3,000 meters below the ground.
+
+**1:10** · And mixed into that brine is lithium.
+
+**1:15** · "Around 180 to 200 mg per liter.
+
+**1:17** · One fifth of a gram, roundabout."
+
+**1:22** · "That sounds very little."
+
+**1:24** · "It's very tiny, and it's of course dissolved in the brine.
+
+**1:27** · If you look at the geothermal brine, you won't see it."
+
+**1:32** · Here's how it works.
+
+**1:33** · Below our feet, groundwater seeps down into hot rock layers, heats up, and flows back up again under pressure.
+
+**1:40** · That's the brine.
+
+**1:41** · It accumulates in reservoirs made of porous rock.
+
+**1:45** · Normally, geothermal companies just use that water to make power and heat.
+
+**1:49** · But the rock below here is packed with minerals, including lithium, and over millions of years, the water has absorbed those minerals.
+
+**1:57** · Overall, these are tiny amounts, but it's still enough for the company to start exploring the possibility of extracting here.
+
+**2:07** · "This is where the main action happens.
+
+**2:09** · This is where you see the human roughnecks and the steel roughneck and the driller work."
+
+**2:16** · "Like, a rough neck?"
+
+**2:17** · "Yes, because that name comes from the old days where this used to be even harder, rougher work."
+
+**2:25** · "And from here, how deep does the drilling go into the ground?"
+
+**2:28** · "This particular well has a length of 3,400 meters."
+
+**2:35** · To get there, you need a rotating drill head – called the "bit".
+
+**2:39** · As it munches its way into the ground, the roughnecks – human and machine – add one pipe section after another.
+
+**2:46** · Up to 300 meters a day.
+
+**2:49** · Drilling fluid is constantly pumped down to cool the bit and stabilize the borehole.
+
+**2:56** · "This smells like the paint you would use at home to paint your walls."
+
+**3:02** · The fluid also washes crushed rock up to the surface.
+
+**3:05** · This can indicate where the drilling is at.
+
+**3:09** · Once the borehole finally reaches the reservoir, it is secured with steel and cement and then cleaned.
+
+**3:15** · To do this, another drill head is lowered into the hole and then brought back up.
+
+**3:20** · That's what happened while we were there.
+
+**3:23** · When that's completed, the hot geothermal brine can start flowing to the surface through holes in the pipe and be tested for what Vulcan – and many others – want: Lithium.
+
+**3:36** · It's an essential ingredient in manufacturing batteries for pretty much anything – like your laptop or phone – but mostly for EVs and the grid-scale energy storage that we need to store power from solar or wind.
+
+**3:49** · But there's a problem, and the opponents of EVs can't stop talking about it: Lithium mining isn't exactly a clean business.
+
+**3:58** · Two thirds of Lithium production come from hard-rock mining in open-pits and tunnels, mostly in Australia, where lithium-bearing rock is blasted, crushed and processed.
+
+**4:08** · This needs massive amounts of energy, often from fossil fuels, and leaves behind mountains of waste.
+
+**4:14** · The other third comes from salar brines in places like Chile and Argentina, where in most cases lithium-rich saltwater is pumped from underground into huge evaporation ponds.
+
+**4:26** · It's then left there for months or even years until enough water has evaporated to concentrate the lithium.
+
+**4:33** · The problem is that these regions have little freshwater for communities, and lithium mining can pollute it.
+
+**4:40** · In comparison to that, extracting lithium from geothermal brines seems to be a good alternative.
+
+**4:46** · It needs no pit, and no pond.
+
+**4:49** · The machines here run on electricity, not oil or gas, and all the water comes from deep underground reservoirs that we can't use for anything else.
+
+**4:58** · "We extract the energy from the hot water.
+
+**5:03** · We extract the lithium, and then the lithium-depleted, or the cold brine goes back into the subsurface, into the same reservoir."
+
+**5:12** · To see what the Lithium extraction looks like, we need to go to the town of Landau, just a few minutes from the rig.
+
+**5:19** · This geothermal plant belongs to the same company.
+
+**5:22** · It supplies heat to local households.
+
+**5:26** · "Hey, nice to meet you."
+
+**5:28** · "Hello."
+
+**5:28** · This pipe is where the geothermal brine comes from the ground.
+
+**5:32** · "You cannot see it because it has a temperature of 160°C which means it's above the boiling point."
+
+**5:38** · Out in the open air, the water would simply evaporate.
+
+**5:41** · 160 °C is also way too hot to use for heating.
+
+**5:46** · Instead, a heat exchanger transfers most of the heat of the brine onto fresh water that's used for district heating in a big, closed loop.
+
+**5:56** · The cooled down brine goes here, into this pilot plant.
+
+**6:02** · "So, this column has a temperature of 70 °C.
+
+**6:06** · And at this temperature, the Direct Lithium Extraction takes place."
+
+**6:11** · Inside these columns, the now 70 degrees Celsius brine flows through this material.
+
+**6:17** · It basically works like a filter and makes the lithium stick to it.
+
+**6:21** · You can then wash the lithium out of the powder with fresh water.
+
+**6:25** · This extraction process produces two things: The brine, now without lithium, is reinjected into the ground through this pipe.
+
+**6:34** · And a watery solution with a high lithium concentration that goes through a few more steps to increase concentration and remove impurities.
+
+**6:44** · "'Impurities' means all the other elements that can also be found in the geothermal brine.
+
+**6:49** · Like, for example, sodium, potassium, calcium, magnesium."
+
+**6:54** · To be honest, the whole process is a lot to take in – and I should've paid more attention in chemistry class.
+
+**7:00** · But what you get at the end of it is this lithium-rich powder.
+
+**7:04** · It's perfect for manufacturing long-duration batteries for EVs and grid-scale energy storage.
+
+**7:10** · Though it could also be used to build batteries for smartphones, for example.
+
+**7:13** · The amount in this jar would make 100 of them.
+
+**7:17** · "And how much of that are you producing already?"
+
+**7:20** · "We have produced lithium hydroxide monohydrate in the tons scale already.
+
+**7:27** · However, from our commercial plants we're just building, they will have a capacity of 24,000 tons per year" "24,000?"
+
+**7:37** · "Yeah, and that is sufficient for 500,000 electric vehicles."
+
+**7:43** · "Ok, that's a lot of cars."
+
+**7:45** · With only about a fifth of a gram of lithium per liter of brine, this means they'll have to process more than 50 million liters a day, the equivalent of 22 Olympic sized swimming pools.
+
+**7:56** · To be able to deliver that much brine, the company is building a commercial extraction plant, and several new well sites in the region.
+
+**8:04** · Not everyone here is happy about that.
+
+**8:07** · Some residents in a nearby town even petitioned against Vulcan to stop construction of a lithium extraction plant – and the company's activities in general.
+
+**8:17** · That's because pumping geothermal brine can change pressure underground and trigger tiny earthquakes.
+
+**8:23** · A magnitude 2.7 event in 2009 was officially linked to activity at the exact place we visited, and to this day some residents are still very worried.
+
+**8:35** · Vulcan, who owns both the drilling rig and the plant, claims that the tech has improved, and the quake risk is now minimal.
+
+**8:43** · The company wants to produce as much lithium as a small hard-rock mine or evaporation pond.
+
+**8:48** · But at what impact, compared to them?
+
+**8:51** · "Geothermal lithium doesn't necessarily mean that it is more sustainable."
+
+**8:55** · Vanessa Schenker has looked at hundreds of geothermal brines in the Upper Rhine area and elsewhere – and what the environmental impact of extracting lithium from them would be.
+
+**9:05** · "We actually found that the range of potential impacts is quite high, and it can definitely exceed the ones that are currently on the market."
+
+**9:16** · A lot of it depends on the brine.
+
+**9:17** · It contains other minerals too, which you have to remove to get to pure lithium.
+
+**9:22** · But more treatment means you need more energy and chemical additives, and you end up with more chemical waste, more transportation and higher carbon emissions.
+
+**9:33** · Vulcan says their brine is relatively pure, which makes it easier to remove the remaining impurities.
+
+**9:40** · They wouldn't tell us which chemicals they use, and how much chemical waste is generated in the process but said that most of it, like salt or magnesium, is reused or reinjected into the underground reservoir with the used brine.
+
+**9:54** · But all of this operation – the machines here, the transportation, the drilling, building wells with lots of steel and cement – all that needs energy and creates emissions.
+
+**10:08** · 5 to 46 tons of Co2 per ton of lithium carbonate equivalent, according to Vanessa Schenker's research.
+
+**10:15** · But Vulcan argues: "We also produce the geothermal energy, which is clean, which is sustainable, in order to produce lithium chloride solution, and that's the reason why we have a CO2 footprint which is zero."
+
+**10:35** · Their calculation is: the CO2 reductions through geothermal energy, offset against the emissions of running all this, result in net-zero emissions.
+
+**10:44** · Another big plus is the reduced water use.
+
+**10:46** · "If I use the direct lithium extraction technology, I can recycle a lot of the process water.
+
+**10:52** · And with that, you substantially reduce the water consumption."
+
+**10:56** · Vulcan says they use 300 liters of freshwater per ton of lithium – whereas one ton from hard-rock mining or salar brine evaporation consumes tens or even hundreds of thousands of liters.
+
+**11:09** · Vulcan hasn't put a price tag on its lithium yet but says to produce one ton of it will cost them less than US$4,200.
+
+**11:17** · That compares to more than US$6,000 for the same type of Lithium from salar brine evaporation and almost US$11,000 for hard-rock mining.
+
+**11:26** · The advantage of geothermal is that just one resource, the brine, generates two profits at once: from energy and lithium.
+
+**11:35** · And it all happens locally.
+
+**11:37** · No shipping across countries and continents needed.
+
+**11:40** · At the same time, that's a big plus when it comes to safe supply chains.
+
+**11:44** · "We think, it's a good thing that, you know, that Europe tries to develop some lithium production here to be partly self-sufficient.
+
+**11:53** · Geothermal lithium for Europe is certainly a good alternative."
+
+**11:57** · Robin Francois is head of Lithium at Glencore, one of the biggest resource trading companies in the world, and one of the companies that have signed deals with Vulcan to buy the Lithium we just saw.
+
+**12:10** · With the need for making powerful batteries, demand is growing quickly, and the existing sources likely can't keep up.
+
+**12:17** · That gap between demand and supply is where geothermal lithium could come in.
+
+**12:22** · Of course, it's not only found in Germany.
+
+**12:25** · Pilot sites have opened in the U.S., the UK and elsewhere.
+
+**12:30** · And there's evidence of lithium in geothermal and even oilfield brines in many more countries around the world.
+
+**12:37** · So far, nothing is happening on a commercial scale, yet.
+
+**12:40** · But that could change within the next 20 years or so.
+
+**12:44** · "We see many projects, and if these projects can really produce the volume that they claim, they could play, I would say they could be a good part of the market.
+
+**12:56** · Can it be 5%, 10%, 20%?
+
+**12:59** · Maybe something in that range is absolutely possible."
+
+**13:02** · While geothermal lithium may sound like a no-brainer, it isn't "plug and play."
+
+**13:07** · The technology is still super young.
+
+**13:10** · Geology and the brine can differ a lot in each place, and that means a lot of testing and finetuning.
+
+**13:17** · That's way more complicated than blasting rock or evaporating water and therefore won’t replace it.
+
+**13:24** · But if it works, it could provide a domestic lithium supply here and there, nice and steady from underground.
+
+**13:32** · "Over decades, it will deplete.
+
+**13:35** · However, we do not expect a significant decrease of the lithium concentration over the next 30 years."
+
+**13:42** · "And then after that?"
+
+**13:43** · "We can still run our geothermal plants and further produce heat and electricity."
+
+**13:48** · For a mining site, that could be a really good legacy.
+
+**13:52** · "Are there any other 2-for-1 clean energy solutions we should check out?
+
+**13:57** · Let us know in the comments below, don't forget to subscribe, and check out our channel for more stories like this."
+
+:::
 
 #### New Trees Won’t Solve Global Warming
 
@@ -816,9 +868,9 @@ Subscribe for business news, but not as you've known it: exclusive interviews, f
 
 Visit our partner channel Bloomberg Quicktake for global news and insight in an instant.
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
-###### The tree planting craze
+**The tree planting craze**
 
 **0:00** · People deal with anxiety in different ways.
 
@@ -842,7 +894,7 @@ Visit our partner channel Bloomberg Quicktake for global news and insight in an 
 
 **0:41** · But as we start to realize how problematic tree planting programs can be, is this path truly as redeeming as we thought?
 
-###### The appeal of simple solutions
+**The appeal of simple solutions**
 
 **0:55** · The idea of planting trees to solve the climate crisis has taken off in recent years.
 
@@ -886,7 +938,7 @@ Visit our partner channel Bloomberg Quicktake for global news and insight in an 
 
 **2:14** · If the idea that you can simply invest a little money and make your carbon footprint disappear sounds too good to be true, that's because it absolutely is.
 
-###### Problems with mass planting
+**Problems with mass planting**
 
 **2:23** · And in our quest to meet demand from individuals, governments, and corporations, we're disregarding the complicated nature of our forest ecosystem.
 
@@ -942,7 +994,7 @@ Visit our partner channel Bloomberg Quicktake for global news and insight in an 
 
 **4:22** · And whether we like it or not the solutions are complicated too.
 
-###### Better paths forward
+**Better paths forward**
 
 **4:25** · Planting trees can distract from the core issues of the climate crisis like burning fossil fuels and the socioeconomic pressures that led us here in the first place.
 
@@ -982,6 +1034,8 @@ Visit our partner channel Bloomberg Quicktake for global news and insight in an 
 
 **5:41** · So as far as this problem is concerned, maybe the answer isn't some radical human innovation but maybe the best thing we can do is to simply get out the way and let nature do its thing.
 
+:::
+
 #### One fifth of the Amazon rainforest lost to deforestation  BBC News
 
 **BBC News**, *09 24, 2024*
@@ -1004,9 +1058,9 @@ For more news, analysis and features visit: www.bbc.com/news
  
 
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
-###### Amazon deforestation report
+**Amazon deforestation report**
 
 **0:00** · and talk about this new study that shows that the world's biggest rainforest, the Amazon, has lost an area the size of Germany and France combined to deforestation in four decades. Let's show you this image. It's a map showing the scale of the Brazilian rainforest in 1985.
 
@@ -1018,7 +1072,7 @@ For more news, analysis and features visit: www.bbc.com/news
 
 **0:24** · And you can see how much of the forest has disappeared. Let's speak to Professor Michael Sweet, head of the Nature-Based Solutions Research Centre at the University of Derby. Very good to have you with us, Michael. I think it almost needs repeating, doesn't it? The Amazon has lost an area the size of Germany and France combined in four decades. Just take us through what's happening to one of the world's most precious resources.
 
-###### Expert analysis of loss
+**Expert analysis of loss**
 
 **0:50** · Yeah, so that's that's 12.5% of the Amazon's cover. Um, previously people have been talking about deforestation of around 17%. Uh, so it's it's not unsurprising this value.
 
@@ -1028,7 +1082,7 @@ For more news, analysis and features visit: www.bbc.com/news
 
 **1:27** · And Michael, this is the fault of humankind?
 
-###### Causes and environmental impact
+**Causes and environmental impact**
 
 **1:30** · Yeah, so sadly it's mostly deforestation associated with agriculture for the most part.
 
@@ -1039,6 +1093,652 @@ For more news, analysis and features visit: www.bbc.com/news
 **2:12** · And we're now starting to see devastating effects with this recently 120 of the the endangered river dolphins being found dead as the river subsides.
 
 **2:24** · Professor Malhi, thank you very much for joining us.
+
+:::
+
+#### Researchers say Washington will likely see effects of super El Nino on marine life
+
+**KING 5 Seattle**, *2026-11-20*
+
+##### Video (00:01:02)
+
+<iframe width="560" height="315" src=https://www.youtube.com/embed/bBWzdxElgrs title="Researchers say Washington will likely see effects of super El Nino on marine life" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+##### Description
+
+UW researchers are watching for signs of stress in seabirds as emergency crews work to slow erosion in Ocean Shores.
+
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
+
+**0:00** · Today in Ocean Shores we watched a team identify a dead bird they found on the beach.
+
+**0:04** · It's part of a UW program with about 600 people surveying beaches from Mendocino, California to Alaska.
+
+**0:12** · Right now along the Washington coast it's pretty.
+
+**0:16** · All quiet on the Western Front.
+
+**0:19** · We're not really seeing a lot.
+
+**0:21** · We're not seeing more carcasses, more dead bodies than normal, not the case in California.
+
+**0:28** · Julia Parish is a marine biology professor at the University of Washington.
+
+**0:33** · She says right now more dead birds are turning up on California beaches.
+
+**0:37** · Parish says warmer water from El Nino can disrupt the ocean food chain, making it harder for seabirds to find enough to eat.
+
+**0:45** · She says what's happening there is a preview of what we can expect here in the Pacific Northwest.
+
+**0:50** · Parish says we'll likely start seeing the impacts of this year's Super El Nino on marine life starting in December and into the new year in Ocean Shores, Bridget Chavez, King Five News.
+
+:::
+
+#### The Arctic Has a Hidden Leak
+
+**NOVA PBS Official**, *2026-11-04*
+
+##### Video (00:11:36)
+
+<iframe width="560" height="315" src=https://www.youtube.com/embed/yT1Yyc6qlwA title="The Arctic Has a Hidden Leak  NOVA  PBS" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+##### Description
+
+Explore how scientists are uncovering ancient leaks beneath the Arctic permafrost.
+
+Ancient gas reserves, trapped for millions of years beneath the Arctic permafrost, are finding a way to the surface. With an estimated 1.3 trillion tons of methane stored beneath the region, scientists are racing to understand how these mysterious leaks could impact the future. 
+
+📺 Watch the full documentary, "Arctic Sinkholes": https://www.pbs.org/wgbh/nova/video/arctic-sinkholes/
+
+📰 Stay up to date on the latest science discoveries, full episodes, articles, videos, and more by signing up for NOVA's newsletter here: https://to.pbs.org/4brCC7Y
+
+▶️ Stream NOVA documentaries & more with PBS Documentaries on Prime Video: https://amzn.to/4hXBlsu
+
+💙 Help us bring the universe closer to home. Your donation ensures that NOVA’s deep-space discoveries and quantum physics explorations remain free and inspiring for the next generation of scientists. Support fact-based storytelling today. https://bit.ly/48UnsrD
+
+🌟 Follow on social for more NOVA content
+
+Twitter: https://twitter.com/novapbs
+
+Instagram: https://www.instagram.com/novapbs
+
+TikTok: https://www.tiktok.com/@novapbs
+
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
+
+**0:02** · Good dog.
+
+Straight ahead.
+
+**0:03** · On by, on by, on by.
+
+**0:05** · Fairbanks, Interior Alaska.
+
+**0:08** · Ecologist
+
+Katey Walter Anthony is heading out onto the frozen terrain.
+
+**0:15** · Come on, Biggy.
+
+Come on.
+
+**0:17** · Walter Anthony was among
+
+the first to study Esieh Lake.
+
+**0:22** · She's found concerning evidence it's not the only lake
+
+in the permafrost region that's releasing methane.
+
+**0:32** · When you spear the spot, if I hear gas coming out,
+
+I'm going to try to ignite it.
+
+**0:38** · If there's fire,
+
+we both need to get out of the way.
+
+**0:40** · Okay.
+
+**0:42** · -Ready?
+
+-Yeah.
+
+**0:47** · Whoa.
+
+**0:52** · -That got me.
+
+-Oh, shoot.
+
+**0:54** · -Am I on fire?
+
+-No, I was wondering.
+
+**0:58** · What's smoking?
+
+**1:03** · -You okay?
+
+-Yeah, I'm fine.
+
+**1:05** · -That was a good one.
+
+-That was a good one.
+
+**1:08** · All right.
+
+**1:12** · The methane comes
+
+from organic matter in permafrost, thawing and decomposing
+
+at the bottom of the lake, then rising in methane bubbles
+
+to the surface.
+
+**1:25** · Across the Arctic, permafrost thaw is generating
+
+vast numbers of new lakes.
+
+**1:31** · As the soil warms,
+
+ice beneath the surface melts, causing the ground to slump
+
+and fill with water.
+
+**1:39** · Once a lake is formed,
+
+you can't stop it, because that water has heat,
+
+and it causes the ground to thaw so fast.
+
+**1:48** · The lakes then start releasing methane.
+
+**1:51** · As the methane escapes,
+
+it causes more permafrost to thaw, and more methane to be generated,
+
+which is more warming, and you get what's called
+
+a positive feedback cycle.
+
+**2:02** · Positive feedback cycles
+
+from permafrost regions are another scenario
+
+not sufficiently accounted for in current climate models.
+
+**2:10** · As permafrost thaws,
+
+greenhouse gases like CO2 and methane will be released
+
+back to the atmosphere much faster.
+
+**2:20** · Warming is causing more warming.
+
+**2:27** · Due to positive feedback, permafrost emissions
+
+could increase the rate of warming, compounding the need for humans
+
+to reduce their emissions if climate targets are to be met.
+
+**2:43** · But permafrost carbon
+
+isn't the only potential driver of a positive feedback cycle.
+
+**2:53** · Permafrost is actually
+
+not the largest carbon reserve on Earth.
+
+**2:57** · There's a much larger carbon reserve
+
+in Earth's crust as fossil carbon, but we often don't talk about this carbon.
+
+**3:06** · This is because this carbon
+
+is considered very stable.
+
+**3:14** · But some scientists now wonder if this mega source of carbon
+
+is as stable as they thought.
+
+**3:22** · Disturbing evidence comes
+
+from the bubbles in Esieh Lake.
+
+**3:29** · Methane released by thawing permafrost
+
+has a particular chemical fingerprint.
+
+**3:35** · When the scientists at Esieh Lake
+
+studied the methane in the bubbles, they discovered it originated
+
+deeper inside Earth.
+
+**3:43** · Much deeper.
+
+**3:48** · Miles beneath the permafrost,
+
+deep in Earth's crust, lie huge fossil methane reservoirs.
+
+**3:56** · While methane from permafrost
+
+comes from organic matter thousands of years old, fossil methane comes from organisms
+
+that decomposed millions of years ago.
+
+**4:08** · But if it's miles beneath the surface, how is this methane
+
+getting through Earth's crust, and why here?
+
+**4:19** · Above ground,
+
+the landscape itself gives scientists a clue.
+
+**4:24** · Looking up at the peaks around here
+
+and studying the local geology, we know that this is a highly
+
+fractured and faulted region.
+
+**4:36** · As of 2021, Alaska is the most
+
+seismically active state in the US.
+
+**4:45** · In the territory close to Esieh Lake, scientists have discovered
+
+a network of geological fault lines.
+
+**4:52** · Although not on a tectonic plate boundary, movements of Earth's crust
+
+have caused it to crack here.
+
+**5:00** · The closest fault line discovered so far is fewer than 5 miles from the lake.
+
+**5:08** · Fault lines make cracks in Earth's crust through which fossil methane
+
+can rise to the surface.
+
+**5:15** · Though it hasn't been confirmed, the scientists suspect
+
+a fault line lies near or directly beneath Esieh Lake.
+
+**5:23** · But if so, there's a mystery.
+
+**5:26** · Seismic evidence from the area suggests Esieh Lake sits above
+
+500 feet of still-frozen permafrost.
+
+**5:35** · This should form a rock-solid,
+
+frozen barrier trapping the fossil methane inside Earth.
+
+**5:44** · How are these deep stocks
+
+of greenhouse gas breaking through to the surface?
+
+**5:52** · So far, the team's sonar scan
+
+has revealed a 50-foot hole in the lake floor.
+
+**5:59** · But what if they could look deeper
+
+into the permafrost itself?
+
+**6:06** · Geophysicist
+
+Nick Hasson joins the team with technology used by the military.
+
+**6:13** · Seventy-five is just after the shrub.
+
+**6:16** · I'm essentially scanning the permafrost using a geophysical method
+
+called very low frequency.
+
+**6:24** · Very low frequency, or VLF, measures a special kind
+
+of electromagnetic wave as it moves through Earth.
+
+**6:32** · These waves are sent out
+
+globally by the Navy to communicate with submarines.
+
+**6:39** · But as those waves
+
+pass through the Earth below, Hasson's equipment can pick them up.
+
+**6:46** · By measuring the speed the wave travels, Hasson can tell whether the ground
+
+deep beneath him is frozen or not.
+
+**6:54** · When it moves through the ground,
+
+if there's permafrost or ice, these waves are coming up
+
+against a lot of resistance.
+
+**7:02** · But if there's no permafrost or ice,
+
+it quickly moves through.
+
+**7:08** · If they're strong enough,
+
+the electromagnetic VLF waves should enable Hasson
+
+to see whatever lies beneath the lake.
+
+**7:16** · We can scan the Earth similar to how a doctor
+
+scans you with a MRI.
+
+**7:23** · Esieh Lake is the biggest
+
+on-land methane seep yet found in the Arctic, but no one has used
+
+VLF to look beneath it.
+
+**7:33** · Until now.
+
+**7:35** · Wow, fantastic signals.
+
+**7:39** · Yeah, so I'm starting to notice a change.
+
+**7:45** · We're over the largest seep and there's some large anomaly happening right here where I'm located.
+
+**7:53** · The VLF is picking it up.
+
+It's very exciting.
+
+**7:57** · The signals are just outstanding.
+
+**8:05** · Back at camp, Hasson takes the first-ever
+
+high-resolution glimpse beneath Esieh Lake.
+
+**8:13** · This slice through 500 feet
+
+of ground below the lake reveals an anomaly.
+
+**8:20** · The dark blue is the permafrost region.
+
+**8:23** · Anything that's light blue
+
+to red is thawed.
+
+**8:29** · This shouldn't be here.
+
+**8:30** · There should be permafrost
+
+covering this entire area, but for some reason,
+
+what you can see here is a thawed chimney going from somewhere below 150 meters to the surface
+
+where we see the rising bubbles, and so this is really unique.
+
+**8:52** · So far, the scientists have only seen
+
+50 feet beneath the lake.
+
+**8:57** · Now, Hasson's VLF image
+
+lets them look 10 times deeper.
+
+**9:04** · Below the lake
+
+stretches a deep layer of permafrost, but the scientists now know
+
+this hasn't just thawed at the surface.
+
+**9:14** · Instead, a chimney of material has thawed
+
+right through the frozen permafrost, a warmer, semi-permeable passageway through which fossil methane
+
+rises to the surface.
+
+**9:32** · Thawing permafrost means not one, but two sources of methane
+
+for our atmosphere.
+
+**9:38** · As it warms,
+
+permafrost releases its own methane gas, and as thawed chimneys form within it, they provide an escape route
+
+for fossil methane that has been safely trapped
+
+for millions of years.
+
+**9:55** · Scientists estimate there are around
+
+1.3 trillion tons of methane stored beneath the Arctic.
+
+**10:03** · That's nearly 250 times as much methane
+
+as there is in Earth's atmosphere today.
+
+**10:11** · Is Esieh Lake's thawed chimney unique, or is fossil methane escaping elsewhere?
+
+**10:18** · While the leak in Esieh Lake
+
+is unusually large, smaller seeps of fossil methane
+
+are being discovered across the Arctic.
+
+**10:27** · In Alaska alone,
+
+over 70 sites have been found.
+
+**10:34** · There's no current sign
+
+the entire reserve of fossil methane is moving toward the surface, but the appearance of even small amounts
+
+of this ancient greenhouse gas has some scientists concerned.
+
+**10:48** · If permafrost thaws, then that's a scary wild card
+
+in the climate change story because we think
+
+there's a huge amount of methane and natural gas trapped inside permafrost
+
+and under permafrost.
+
+**11:01** · If permafrost becomes like Swiss cheese
+
+with lots of holes in it, then you can have chimneys
+
+where that gas is erupting out.
+
+**11:08** · That is not included in climate models.
+
+**11:13** · If only a tiny fraction
+
+of the fossil reservoirs were to reach the atmosphere, it could intensify warming, putting even more pressure
+
+on human emissions targets.
+
+**11:25** · How fast that's going to happen
+
+and just how much methane will come out, we don't know.
+
+:::
+
+#### The Lost Forest  Nobel Peace Prize documentary
+
+**Nobel Prize**, *2026-07-24*
+
+##### Video (00:21:41)
+
+<iframe width="560" height="315" src=https://www.youtube.com/embed/5C6oSGK60Rw title="The Lost Forest  Nobel Peace Prize documentary" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+##### Description
+
+An international team of scientists and explorers, lead by Dr Julian Bayliss, go on an extraordinary mission in Mozambique to reach a forest that no human has set foot in. The team, including some of the world’s foremost climate change experts, aims to collect data from the forest to help in our understanding of how climate change is affecting our planet. But the forest sits atop a mountain, and to reach it, the team must first climb a sheer 100m wall of rock. The scientists’ work is based on research conducted by the Intergovernmental Panel on Climate Change, recipients of the Nobel Peace Prize in 2007.
+
+National Geographic Documentary Films, The Nobel Prize and Academy Award-winning filmmaker Orlando von Einsiedel have collaborated on a 5-part short documentary series, celebrating the ongoing impact and influence of Nobel Peace Prize Laureates around the world. 
+
+Watch all five films here: https://www.nobelprize.org/peace-prize-documentary-films/
+
+Inspired by The Nobel Prize, and distributed by National Geographic Documentary Films, the five Orlando von Einsiedel-directed short documentaries, produced by Grain Media and Rideback, each gives center stage to the legacy of a different Nobel Peace Prize Laureate.
+
+© Nobel Prize Outreach
+
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
+
+**0:32** · Get me.
+
+**1:11** · This one.
+
+**1:12** · Yes.
+
+**1:13** · So, look, Poppy. Look. Can you see? This is where daddy's going to go. going to go and climb this mountain.
+
+**1:23** · My name is Julian Bis. I'm a conservation scientist. I'm an ecologist. My job is to try and help conserve and protect areas that are not previously under any form of official protection.
+
+**1:37** · Daddy go a big I saw this site through satellite imagery and I've never ever come across a site like this. What was interesting about this site was the surrounding land was heavily cultivated and then the crater containing rainforest was very dense and intact and I thought that was a little bit strange because there should be evidence of human disturbance. So then I thought well maybe actually you [music] cannot get to the forest.
+
+**2:08** · Therefore, potentially this forest has never had any human interference. To actually find a site with no human interference gives us this unique chance to investigate and measure aspects of climate change.
+
+**2:25** · Okay. Can daddy help you?
+
+**2:28** · Yes.
+
+**2:28** · the speed at [music] which climate change is occurring at the moment. There is only one variable that wasn't there before and that's the number of human beings that are on this planet. We planting a forest dedic.
+
+**2:45** · My hope for this expedition to Mount Leo is that it'll help us understand various aspects of climate change. Mount Leo looks a bit like a volcano. It's about a kilometer [music] across. It has a crater. It has a rim. And it has a basin of rainforest. It has these very smooth granite edges that rise up to over half a kilometer.
+
+**3:31** · It looks a little bit like a fortress. Kamash everybody. Welcome to this expedition to Mount Leo. We got a great team together. Lots of specialities, lots of nationalities, uh young and old and uh everything in between.
+
+**3:52** · [laughter] The two climbers, Jules Lions, one of the best free climbers in the UK, and Mike Robinson, also one of the best free climbers in the UK, have been rigging the climb. It's 125 mters the last couple of days now, and it's basically ready. They're going to finish it off this morning, and then we're going to start sending people up. So, good. I think this is going to be a really interesting expedition. I think it's going to be a really exciting expedition. Um, I'm expecting to find lots of new stuff, new species hopefully. um and make this trip really worthwhile. Anyway, everybody's welcome.
+
+**4:25** · Thank you very much for coming. Let's start working. I'm very nervous about the climb yet. [laughter] The thought of being alone and exposed on the rock face is terrifying to most of the scientists because none of us are actually climbers.
+
+**5:02** · The local people, we know of nobody in the surrounding communities who has ever been up to the forest.
+
+**5:09** · Okay. So, that that feel okay?
+
+**5:11** · Yeah, that feels okay.
+
+**5:16** · Okay. So, you keep doing that. So, it's tighter and tighter.
+
+**5:18** · Yeah. And then if you get then you just tuck it away in like this.
+
+**5:24** · If you can your your foot should be tight in the leg all the time. Stand on that leg.
+
+**5:41** · You okay?
+
+**5:56** · I don't know what [music] [music] Okay, I'm up.
+
+**6:26** · Woohoo.
+
+**6:33** · Oh, wow.
+
+**6:35** · Look at all these beautiful butterflies.
+
+**6:48** · Beautiful.
+
+**6:57** · Very very nice to be here. As a scientist, I'm very lucky to be able to visit these largely unexplored natural areas such as these rainforests and to spend time in them and to see the magic and the beauty that they have to offer and to show people.
+
+**7:26** · We can't camp up here unless we find some water. But I I noticed from down the base camp there's a massive seepage thing coming off the cliff over that side. So, we can find we can find the source of that. Have a camp nearby. There should be good. Okay, let's go to this flat bit up here. But this would make a lovely campsite. Look at it. Beautiful. Nice on the edge. Nice and open.
+
+**7:58** · Perfect. Okay, let's set up camp. We have the best scientists in the world on this expedition. We have a truly [music] international and global team. There's nobody being paid for this expedition. [music] Everybody who is here is here because of the desire to conserve these places.
+
+**8:21** · Done. Home [laughter] up the hill. Are you exhausted?
+
+**8:26** · Not exhausted. Excited. [laughter] Climate change will [music] change habitats. Nothing works in isolation. So if the climate changes, [music] then the forest changes, the plants change, the animals change. When you've got human interference on top of [music] these habitats, it's very difficult to actually distinguish between what is actually relating [music] to climate change and what is actually relating to human interference.
+
+**9:06** · So here we have a very unique experience with a forest which has had no human interference. And so therefore any changes that we find on Mount Leo compared to other forests that we've looked at will be down to climate change. to have a good baseline to compare it to. So be like this is the carbon that should be in the forest and then compare that to other sites that are disturbed. We can see effectively what the human influences and add that to the man-made climate change part of the equation because it's not the forest releasing carbon, it's us causing the forests to release carbon.
+
+**9:40** · We're looking to maybe through the soil cores go down, go back in history and see if we can get some estimation on what the climate was like maybe a thousand years ago here. We're looking for a history, a bit of a story line between then and now.
+
+**9:57** · The other major aspects of this expedition will be to look for new species to science.
+
+**10:02** · Going to pass me a bucket. So, I had an idea.
+
+**10:03** · There's a bucket right here. See how you're doing. Oh, so bad.
+
+**10:08** · Oh my goodness. Yeah, we put them level with the soil.
+
+**10:12** · So, what we're doing is putting in buckets so that we can catch small vertebrates. So, any shrew we get up here is almost certainly going to be uh new to science. So, any shrew I will be very excited about.
+
+**10:32** · The world is full of secrets and we have not discovered a fraction of them. And the more new species a particular site has, the more importance you can then attribute to that site and that can then leverage protecting these sites. That would be a nice The idea is to raise the butterfly trap as high as possible. And then you bait it with a fermenting banana mix and that attracts the canopy flying butterflies such as your caraxis.
+
+**11:08** · If we could find a new species of caraxis, that would be as big as it gets in the butterfly world. That's like finding a new monkey. Not too far off this time. And probably tomorrow we'll come back and we'll have a look at it. And I can almost guarantee we'll have butterflies in there. They are very magical creatures. Most of the time I just like watching them.
+
+**11:43** · We only have a limited amount of time in the forest on Mount Leo to discover as much as we can. It's going to be intense work.
+
+**11:58** · Oh, haven't heard that yet?
+
+**12:00** · Yeah.
+
+**12:01** · Or is it?
+
+**12:06** · That's the first one.
+
+**12:26** · I've been lucky enough to find quite a few new species over the years, including many butterflies. And for my daughter's first birthday, I named a butterfly after her. Poppiana.
+
+**12:39** · Simati bailisai papiana.
+
+**12:42** · My beautiful daughter [music] Poppy. She's very inquisitive. So she says, "Daddy's going to the mountain or daddy's going to the forest." So she's already knows where I am. It is a unique experience to see the wonders [music] of nature, see the magic of nature and for my daughter not to be able to experience that would make me makes me very sad.
+
+**13:11** · It is a possibility that she won't because it is possible that these sites won't be there. They're just being destroyed through climate change or through human destruction. These animals and plants that are being forced into extinction [music] have been evolving over millions and millions of years to get to where they are today. And for them to be just [music] destroyed in a matter of years by ignorance and shortsightedness makes me very angry.
+
+**15:14** · Antelope this be.
+
+**15:23** · But this is obviously his part of the mountain. So maybe we put a camera trap here and a new new species of reed buck maybe. Yep, there's somebody inside.
+
+**15:40** · Little fellow.
+
+**15:43** · Have you got something, Aaron?
+
+**15:45** · We got a musk shrew.
+
+**15:47** · Yes.
+
+**15:47** · Hey, that could be our first new species. Super.
+
+**15:51** · I hope so. [laughter] It's pretty cool.
+
+**15:54** · Yeah, I was very happy.
+
+**15:55** · Our first decent discovery. Excellent.
+
+**15:56** · Great. All that hard work has paid off already.
+
+**16:02** · Every layer of soil is going back in time. And at this point, well, the deepest part of this pit is probably at 1.3 m. And at the average rate of deposition around [music] here, we'd expect that to be several thousands of years old. We were expecting maybe a 30 cm saw pit. To go back this deep back in that many thousands of years of life history of this forest and knowing that that's been without people is well it it be fascinating. The results from this will be incredible.
+
+**16:34** · They could dramatically improve our understanding of how climate change is affecting our planet.
+
+**16:39** · But I'm surprised how many animals have made it.
+
+**16:42** · The droppings that you found that you And there's antelope. We haven't seen the antelope yet. We've put camera traps out. But how would an antelope get up that cliff face? It's just bizarre. I don't know. It's very interesting. Okay, there's five here. Three of them are the black caraxis, which is that group black margarita. And they're the two that are remaining. So, these are the interesting ones.
+
+**17:22** · of the black carexus group uh which is very [music] interesting group. There is potential for this to be new. So there's a [music] fair chance that this could be a new species within these forests. You could have all sorts of medicines and new antibiotics that we as a human race could actually use to make our lives more valuable and richer and healthier. Rainforests are also where [music] 70% of all terrestrial life is found on this planet.
+
+**17:58** · What is being lost is disgraceful. It's actually disgusting. And and I'm I'm almost a little bit ashamed uh [music] that we as a human race cannot actually gather ourselves together and see the magic and the quality [music] and the value uh of that these these habitats actually contain.
+
+**18:20** · Oh yeah. Oh look, it's beautiful.
+
+**18:25** · It is grumpy.
+
+**18:28** · And hopefully the evidence that we generate, the research, the new species, all of that we're going to use towards protecting these sites and conserving them for future generations.
+
+**18:41** · Is that Poppy?
+
+**18:43** · Daddy.
+
+**18:44** · Hello, Poppy. It's Daddy.
+
+**18:46** · Where's Daddy?
+
+**18:47** · Daddy's in the forest on the mountain.
+
+**18:52** · I'm having a lovely day on the mountain. Thank you, Poppy. Yes. I wish you could be here, Poppy. I think we have it in us to find a different path.
+
+**19:05** · I have to believe that it's not too late.
+
+**20:16** · Heat. Heat.
+
+**20:32** · [music] Hallelujah.
+
+:::
 
 #### The salmon dilemma
 
@@ -1088,7 +1788,7 @@ Or Twitter: http://goo.gl/XFrZ5H
 
 This video has been updated to remove fish research footage.
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
 **0:00** · I eat meat.
 
@@ -1266,6 +1966,480 @@ This video has been updated to remove fish research footage.
 
 **7:37** · So by safeguarding the welfare of fish, I think it benefits everyone, whether you care about the fish themselves or not.
 
+:::
+
+#### This Island Has Been A Science Experiment for 100 Years
+
+**WWF International**, *2026-10-01*
+
+##### Video (00:16:58)
+
+<iframe width="560" height="315" src=https://www.youtube.com/embed/GTtSCzjRnE8 title="This Island Has Been A Science Experiment for 100 Years" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+##### Description
+
+Thank you to Opera for supporting PBS! To learn more about the Opera Browser you can check out their website: https://opr.as/Opera-browser-pbsterra-0  
+
+Deep in Panama’s Barro Colorado Island, scientists are investigating a mystery that has puzzled them for decades. Why are giant tropical trees dying? The answer leads to lightning, a remarkable tree species, and a hidden battle for survival in one of the world’s most important forests.
+
+Hosted by Joe Hanson from Be Smart, Overview uses stunning aerial and nature footage to reveal the hidden wonders that shape our planet.
+
+*****
+PBS Member Stations rely on viewers like you. To support your local station, go to: http://to.pbs.org/DonateTerra
+*****
+
+Subscribe to PBS Terra so you never miss an episode! https://bit.ly/3mOfd77 
+
+And keep up with PBS Terra on: 
+
+Facebook:  https://facebook.com/pbsdigitalstudios
+
+Tiktok: https://www.tiktok.com/@pbsterra
+
+Instagram:  https://instagram.com/pbsterra
+
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
+
+**0:00** · Thanks to Opera for supporting PBS, and you can learn more about them at the end of our episode.
+
+**0:06** · [Narrator] Hidden
+
+inside the Panama Canal, one of the busiest waterways on Earth, lies a special island
+
+closed to the outside world. It is a living laboratory where scientists have
+
+been continuously studying one tropical forest ecosystem
+
+for more than a hundred years. This island is full of giants, giant trees, like this one. For decades, it slowly pulled
+
+carbon out of the atmosphere and turned it into wood.
+
+**0:37** · But now it's fallen, and that carbon is slowly
+
+returning back to the atmosphere. And it's not just this tree. Giants like this one are
+
+dying all over the tropics faster than we expected.
+
+**0:51** · And the question is why?
+
+**0:53** · (insects chittering)
+
+(eerie music) [Narrator] Hidden among them is a tree that seems unusually hard to kill. Scientists on this island
+
+are starting to figure out what makes it different. The mystery involves an invisible killer, technology that sees forests
+
+the way that no human can, and a tree that has somehow turned one of the most destructive
+
+forces in the atmosphere into an advantage.
+
+**1:19** · Today, we've come here
+
+to solve that mystery. (footsteps crunching) (energetic music) [Narrator] This is
+
+Barro Colorado Island. A little over a century ago,
+
+this wasn't an island at all. It was part of the rainforest
+
+along the Chagres River. (gentle music) In 1914, when engineers dammed that river to build the Panama Canal,
+
+it created Gatun Lake. The rising waters drowned a mountain, leaving only its tip exposed.
+
+**1:53** · It's an island of ancient jungle,
+
+cut off from the mainland, now surrounded by one of the busiest shipping lanes on Earth. (gentle music) Since 1923, this island
+
+has operated as one of the leading tropical
+
+research stations in the world. It's likely that Barro Colorado is the most intensively studied
+
+piece of tropical forest on the entire planet.
+
+**2:17** · The mammals, the birds, the
+
+bugs, the fungi, plants, everything else that lives here
+
+is cut off from the mainland by this wall of water. It's isolated here, and this gives scientists the
+
+unique opportunity to study what nature does when it's
+
+left to work on its own. But there's something
+
+strange happening here. (pensive music) In these tropical forests,
+
+the trees are starting to die more than they did in the past, and this is really concerning.
+
+**2:50** · They're dying at faster rates
+
+than they were in the past, and we don't know why.
+
+(birds chirping) [Narrator] But among these
+
+giant trees that are dying, But among these giant
+
+trees that are dying, one species on Barro Colorado seems It's thriving. This is Dipteryx oleifera. (pensive music) A Dipteryx like this can
+
+live for up to 300 years. It's the largest tree in this forest and the one species that seems to outlast everything around it.
+
+**3:19** · They rule the upper forest in
+
+a way that doesn't make sense, given how fiercely trees
+
+in this forest compete. Scientists needed to understand not only what's killing giant trees, but also why Dipteryx is surviving. And on Barro Colorado Island,
+
+one way scientists have begun to understand just how
+
+unusual Dipteryx is starts with the animals moving
+
+through the forest.
+
+**3:46** · (monkeys chittering) (energetic music) So one of the really exciting things that BCI has allowed us to
+
+do is pioneer new methods of studying animals,
+
+using increasingly methods that allow us to monitor every aspect of their life 24 hours a day. So basically, using the kinds of sensors that we have on our mobile phones and put them in collars that
+
+we place on the monkeys' necks.
+
+**4:06** · And that lets us both find them so we can track them actively,
+
+come out into the forest, we can listen for the signal,
+
+and walk right up to them. But it also allows us to continuously collect
+
+data on where they are. In some of our collars, we
+
+even have little microphones that allow us to know what they're saying.
+
+**4:24** · (monkeys barking and squeaking) What I'm doing out here
+
+is trying to understand how other species that live in
+
+complex social groups achieve things together that they
+
+couldn't achieve alone. (monkeys squeaks) (gentle music) [Narrator] Meg combines that GPS data with a full three-dimensional LiDAR scan of the entire forest to build a portrait of animal life in the treetops, one that has never existed before.
+
+**4:55** · From the movement paths
+
+that we see in the GPS data, we see these animals moving consistently along the same routes. And so we think that these are
+
+highways through the forest. And one way that we have to
+
+actually see these highways, to see the traffic, to see how these paths bring
+
+animals together to interact, is using camera traps.
+
+**5:12** · [Narrator] And something
+
+interesting keeps showing up.
+
+**5:15** · In a forest of hundreds of tree species where the animals could
+
+theoretically go anywhere, they keep coming back to Dipteryx.
+
+**5:25** · Each of these dots is
+
+a spider monkey moving through the forest on BCI with the colored blobs being
+
+crowns of Dipteryx trees, colored depending on how
+
+much sugar they have. The more yellow, the more sugar. And one of the things
+
+that we notice is that during the time when Dipteryx is fruiting, it seems to be the most
+
+important driver of all of the frugivores' movement decisions.
+
+**5:45** · (birds chirping)
+
+(insects chittering) [Narrator] The monkeys, the kinkajous, they've all organized their
+
+lives around this tree. If Dipteryx fails to
+
+fruit, the failure ripples through the entire food web. Everything that depends on it suffers. Dipteryx oleifera aren't just producing the most important fruit,
+
+they dominate the canopy. Their crowns are 30% wider
+
+and 50% taller than average. And every June they erupt
+
+in purple-pink blossoms like a beacon above the forest.
+
+**6:21** · Dipteryx is thriving even as giant trees across
+
+the tropics are dying at alarming rates.
+
+(leaves rustling) Why do these forest giants die?
+
+**6:32** · It sounds like a simple question, but it's one that we still
+
+don't have a good answer for. Remember, these giant trees,
+
+they hold something like half of the carbon and living
+
+biomass in this rainforest. And when they fall and
+
+die, they slowly return that carbon back to the atmosphere. So it's essential that we
+
+understand why it's happening and how fast it's happening if we want to understand the health of our planet.
+
+**6:58** · (footsteps crunching)
+
+(eerie music) Then with trees, it's
+
+actually really challenging because they have these
+
+tremendous lifespans. They have these complex life cycles. So we end up with this problem of scale where we suddenly understand
+
+what kills trees actually need to work at scales vastly
+
+larger than how humans operate. (zipper zooms) Suhigante solves this problem by essentially imaging these forests at two to four centimeter resolution.
+
+**7:23** · And from that, we can actually reconstruct the three-dimensional
+
+surface of our forests, and do this month over
+
+month and start to track when and where we're seeing
+
+these trees be damaged, when and where are they dying, something we've never been able to do before because we
+
+haven't been able to get to these trees in time to
+
+do this type of basic work.
+
+**7:41** · We have people on our
+
+team who have built these really incredible systems
+
+that take those images, assemble them into products
+
+that we can then align and analyze over time to
+
+figure out, all right, from last month to this month, which trees across our
+
+landscape are starting to show major changes in their health?
+
+**7:57** · Which trees are breaking?
+
+**7:58** · Which trees are dying?
+
+**7:59** · (grass rustling)
+
+(insects chittering) (Maikol speaks in foreign language) [Narrator] This is essentially a crime scene investigation. You're doing a postmortem on a tree.
+
+**8:11** · (suspense music) They go to each tree, and they start to record information about its health, how much of its crown has been lost?
+
+**8:19** · Is it still having leaves on
+
+its branches that are green or has it lost all of its leaves?
+
+**8:23** · And then they start recording other things that might contribute or lead to death.
+
+**8:27** · So are they infested by beetles?
+
+**8:29** · Do they have these vines
+
+colonizing their crowns?
+
+**8:31** · Does it have heart rot
+
+at the place, you know, or rotten wood where it snapped?
+
+**8:36** · And at the end, they
+
+take all that information and they make a subjective decision. (equipment zooming) When we took the wood from the drill, we see that the wood is dry, so that indicate us the tree is dying and the bark is separated out of the wood. That is something that really indicate us. Sometimes it's hard to say because the wood can get
+
+completely wet through the tree and we can like feel the wood wet.
+
+**9:12** · (gentle music) [Narrator] And there's
+
+one suspected killer that scientists never expected to find, one they didn't even think
+
+to look for for decades.
+
+**9:25** · (thunder crashes) Lightning.
+
+**9:28** · More lightning strikes in the tropics than almost anywhere on Earth. During the rainy season, lightning storms can occur almost daily.
+
+**9:38** · Just in tropical forests
+
+alone, they experience somewhere between 30 to 60
+
+million lightning strikes every single year. Almost none of those lightning
+
+strikes are documented. We find that over the
+
+last hundred years or so, maybe 10 lightning
+
+strikes were described out of about a billion.
+
+**9:55** · In this sort of a wet,
+
+shadowy environment, scientists originally assumed that lightning strikes didn't have much effect on the forest. That turned out to be very wrong.
+
+**10:06** · So about 10 years ago, some colleagues and I
+
+started doing work studying how lightning affects forests, and we really thought we'd be figuring out how lightning wasn't killing trees. And then, in the process of starting to track lightning strikes,
+
+where they're hitting forests, where they're entering
+
+forests, about 10 years ago, we figured out that actually lightning is a really important killer of large trees.
+
+**10:26** · The only place we've actually been able to start precisely
+
+tracking lightning strikes, go in the forest and study
+
+them is in this forest, what we ended up finding, tracking about 100 lightning strikes and performing really detailed
+
+studies over many months and years is that lightning
+
+isn't producing scars or explosions or fires. Instead, what we're seeing is
+
+this process called flashover. It's a physics term.
+
+**10:46** · It means the jumping of
+
+electric current from one object through an air gap to a second object. And when we go out into
+
+the forest, what we see is that lightning comes down,
+
+attaches to a large canopy tree, and then from this canopy tree, jumps outwards to its neighbors. It's little electric static
+
+shocks all over the forest. And that's what lightning
+
+actually looks like. So it basically forms this
+
+ring of death around that tree.
+
+**11:10** · So it has these huge
+
+outcomes in this forest, but we can't identify them
+
+if we go looking for a scar or an explosion or a fire.
+
+**11:17** · [Narrator] It's now thought
+
+a single lightning strike in this forest damages
+
+an average of 23 trees and kills five of them outright. And the largest trees
+
+are disproportionately among the victims. (footsteps crunching)
+
+(leaves rustling) This is the aftermath of a lightning strike
+
+here in the rainforest. Normally, this area behind me that's sunny and clear would be dark,
+
+covered by the canopy, but it's been cleared out by something. You can see that there's
+
+damage all around us.
+
+**11:48** · Trees are cracked and falling down. I have to be careful where I walk.
+
+**11:53** · These vines have died and
+
+pulled away from this main tree, and what's right at the center?
+
+**11:59** · Dipteryx, the fruit-bearing
+
+keystone species of this rainforest. (ominous music) [Narrator] Evan and his
+
+colleagues ran lab tests on multiple tree species from this island, measuring
+
+electrical conductivity. And what they found was
+
+something that no one expected. Dipteryx came out on top. It's the most electrically
+
+conductive tree they've tested. So when lightning strikes
+
+it, the current flows through with less resistance, less heat than almost
+
+any other species here. The tree isn't fighting the
+
+lightning, it's conducting it.
+
+**12:41** · They don't show almost
+
+any damage at all. It's like no damage at all after receiving, on average, 30,000 amps of current into their tissues. And not only do they survive, but we've really shown pretty
+
+conclusively they benefit from being struck by lightning. So they get struck, and the parasitic liana
+
+is colonizing their crown, they get fried off of these trees.
+
+**13:02** · And we also see that it damages and kills their neighbors
+
+just like it does for any other normal lightning strike, but instead of the Dipteryx
+
+dying as well, it survives. So it essentially, if we
+
+anthropomorphize a little bit, Dipteryx uses lightning
+
+to kill its competitors and also lianas infesting its crown.
+
+**13:20** · Electricity, that is
+
+this tree's secret weapon.
+
+**13:24** · It's turned the most powerful
+
+force in the atmosphere into a competitive advantage.
+
+**13:30** · Their neighbors are shorter.
+
+**13:31** · They have fewer lianas. They're experiencing less competition because they have these
+
+repeated benefits over and over.
+
+**13:39** · [Narrator] From above, the
+
+signature is unmistakable, a halo of open forest carved out around every ancient Dipteryx crown. But by blasting away its competitors, this tree doesn't just
+
+secure light for itself, it completely reshapes the
+
+world on the ground below.
+
+**14:01** · This tree became a keystone
+
+species in this ecosystem, not simply because of the feast
+
+that it provides for birds and mammals and everything else, it's because it figured out how to turn destruction
+
+into an opportunity. (insects chittering)
+
+(ominous music) [Narrator] Understanding
+
+trees like Dipteryx isn't just about solving a local mystery, it's about understanding the fate of the planet's largest carbon vaults.
+
+**14:32** · Tropical forests cover around
+
+12% of Earth's land surface, but they store somewhere between 25 and 30% of all terrestrial carbon, more than any other ecosystem on land. And the giants, the top 1% by size, store a disproportionate share
+
+of that, lose the giants, and the forest exhales centuries of stored carbon back into the atmosphere.
+
+**15:03** · For the first time,
+
+we're really understanding what causes the death of giant trees, but more importantly, we're starting to learn
+
+which trees, which species, which traits might actually
+
+help giant trees survive. And this is going to be really
+
+important for figuring out how to conserve different places. If we want that to be
+
+successful, we don't want trees to do well for 10 years. We want them to do well for 200.
+
+**15:26** · (ominous music) [Narrator] What these
+
+researchers are building here together on this accidental island is a new kind of knowledge, not just about how Dipteryx
+
+survives, about what resilience for both plants and animals
+
+looks like in a tropical forest at a moment when
+
+resilience is the one thing that matters most. (gentle music) Thanks again to Opera for supporting PBS. The Opera browser offers a variety of features for privacy, security, and personalization to explore the world around us.
+
+**16:02** · When you drag your tabs downward, your screen splits into four, resizable ways. You can also choose from unlimited customizable themes like animated backgrounds, and browser sounds for your browser to fit your needs. For those who enjoy listening to music while getting work done, Opera’s detachable Player allows you to seamlessly control your music with the ability to move the player around the screen.
+
+**16:22** · And with Opera’s Tab Islands, you can group, name and color your tabs based on theme, project, or context which is useful for organizing a lot of information while maintaining visibility across multiple windows. To try out all the features of the Opera Browser, check out the link in the description.
+
+:::
+
 ### Films
 
 #### Ocean With David Attenborough
@@ -1278,3 +2452,5 @@ This video has been updated to remove fish research footage.
 ##### Description
 
 The world’s leading natural historian draws on a lifetime of knowledge to reveal how Earth’s vast,  ,interconnected waterways can be restored.…SEE MORE
+
+:::::

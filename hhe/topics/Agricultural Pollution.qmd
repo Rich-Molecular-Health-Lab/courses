@@ -14,6 +14,8 @@ listing:
 
 ## Optional Material (Dive Deeper)
 
+::::: {.panel-tabset}
+
 ### Podcasts
 
 #### Are Plant- and Fungus-Based Meats Really Better than the Real Thing?
@@ -26,7 +28,7 @@ listing:
 
 **Series:** Gastropod
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/2BcL2DPcmYXF885UA95eC2)
 
@@ -46,7 +48,7 @@ Move over, beef: there’s a new burger in town. Plant-based meats are sizzling 
 
 **Series:** The Excerpt
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/1yl8QT0Cibhi22f1s4PQYx)
 
@@ -64,9 +66,9 @@ Read more: https://tinyurl.com/4zj9fkaf
 
 Sign up for our newsletter for the day's top stories, from sports to movies to politics to world events: https://profile.usatoday.com/newsletters/daily-briefing/
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
-###### Iowa's rising cancer crisis
+**Iowa's rising cancer crisis**
 
 **0:04** · Most of us think about cancer risk in terms of genetics or lifestyle [music] choices, but how much could your zip code matter? In Iowa, that question is no longer abstract. It's being asked in hospitals, in farm towns, and by families who are looking for answers.
 
@@ -84,7 +86,7 @@ Sign up for our newsletter for the day's top stories, from sports to movies to p
 
 **1:23** · Iowa has really become one of the country's biggest cancer outliers. It not only ranks second in the nation for cancer incidence, but it is one of only three states where incidence is still rising. We're talking about 21,700 Iowans who are expected to be diagnosed with cancer in 2026 alone. And about 6,400 Iowans who will die from cancer. And that's because Kentucky is getting better while Iowa is getting worse.
 
-###### Statewide impact and scale
+**Statewide impact and scale**
 
 **2:14** · And you can see that pressure on the ground. Cass Health quadrupled the size of its cancer center in 2022. Four years later, in 2026, they are already struggling to meet demand again. And people are again having to wait for months to see a specialist.
 
@@ -94,7 +96,7 @@ Sign up for our newsletter for the day's top stories, from sports to movies to p
 
 **3:09** · Yeah, they're not You know, Iowans, from my experience, especially farmers and and rural Iowans, can often be very stoic in nature. They take things in stride. They push and persevere. But sitting around kitchen tables in in some of these rural communities, there becomes evident this seismic shift in how cancer is being perceived. For years, cancer was almost treated as as a way of life.
 
-###### Community perspective
+**Community perspective**
 
 **3:46** · But now the toll and the suffering have become too overwhelming and too visible to ignore. And there is real pain and there's a real anger and hunger and demand for answers. I spoke with Maureen Reeves Horsley, a nurse in Palo Alto County, Iowa, which is the county with the second highest rate in the state. It used to have the highest in the state.
 
@@ -104,7 +106,7 @@ Sign up for our newsletter for the day's top stories, from sports to movies to p
 
 **5:03** · Well, a big focus here is on water quality.
 
-###### Environmental factors
+**Environmental factors**
 
 **5:07** · Why have nitrates become such a major concern?
 
@@ -126,7 +128,7 @@ Sign up for our newsletter for the day's top stories, from sports to movies to p
 
 **7:57** · That begs the question, why is it so difficult to prove that a specific environmental exposure caused someone's cancer?
 
-###### Challenges in research
+**Challenges in research**
 
 
 **8:05** · Cancer can be and is so overwhelming.
@@ -145,7 +147,7 @@ Sign up for our newsletter for the day's top stories, from sports to movies to p
 
 **9:29** · Nicky spoke to a lot of families who still want answers.
 
-###### Personal stories of survival
+**Personal stories of survival**
 
 **9:33** · What struck you the most in these conversations?
 
@@ -159,6 +161,8 @@ Sign up for our newsletter for the day's top stories, from sports to movies to p
 
 **11:07** · Our stories come from USA Today journalists across the country. I'm Dana Taylor. Tap subscribe for more [music] from The Excerpt.
 
+:::
+
 #### Chemical Contaminants and Fungal Fixes in Wastewater and Agriculture
 
 ![1033 - Chemical Contaminants and Fungal Fixes in Wastewater and Agriculture](https://i.scdn.co/image/ab67656300005f1fefaffe37a746200f9af25327)
@@ -169,7 +173,7 @@ Sign up for our newsletter for the day's top stories, from sports to movies to p
 
 **Series:** Public Health On Call
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/1L7W2QN16bsE8lv4xcq7Y2)
 
@@ -189,7 +193,7 @@ About this episode: Biosolids created by the wastewater treatment process are us
 
 **Series:** Veritasium
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/1x1BbOUAJGK7QxxltLyw6X)
 
@@ -209,7 +213,7 @@ This is the history of Monsanto’s herbicides…▀▀▀You'll find our full b
 
 **Series:** Gastropod
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/52TfOnwPmdlGv1aocs0zsV)
 
@@ -229,7 +233,7 @@ For most of us, when we sit on the porcelain throne to drop the deuce, priority 
 
 **Series:** Humans in Public Health
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/3tyf25x764LPstSdko1fSb)
 
@@ -249,7 +253,7 @@ In this episode, we sit down with Professor Meredith Niles to explore how climat
 
 **Series:** Science Friday
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/0OVGW9cAhw6Ucw9qdoOqLN)
 
@@ -260,7 +264,7 @@ Climate change is having a profound effect on agriculture. Farmers over the past
 :::
 
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
 IRA FLATOW: This is Science Friday. I’m Ira Flatow. Climate change is having a profound effect on agriculture. Farmers are facing intensifying drought and heat stress on crops, leading many to wonder what will agriculture look like 50 years from now.
 
@@ -492,6 +496,8 @@ PATRICK SCHNABEL: Thank you.
 
 *Copyright © 2024 Science Friday Initiative. All rights reserved. Science Friday transcripts are produced on a tight deadline by 3Play Media. Fidelity to the original aired/published audio or video file might vary, and text might be updated or amended in the future. For the authoritative record of Science Friday’s programming, please visit the original aired/published recording. For terms of use and more information, visit our policies pages at* [***http://www.sciencefriday.com/about/policies/***](https://www.sciencefriday.com/about/policies/)
 
+:::
+
 ##### Meet the Producers and Host
 
 ###### About Dee Peterschmidt
@@ -512,7 +518,7 @@ Ira Flatow is the founder and host of Science Friday*.* His green thumb has revi
 
 **Series:** TED Health
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/64r5TANHOEuBKivWbgWEmB)
 
@@ -532,7 +538,7 @@ A Chinese saying goes, "There's no pleasure in eating without meat." And the dat
 
 **Series:** Gastropod
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/60Ee7eB8owB4xjaWC7pMvf)
 
@@ -552,7 +558,7 @@ A chemical that kills the plants you don’t want—weeds—and keeps the plants
 
 **Series:** How to Save a Planet
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/21IdhPJKgD29bn9OhJmrjh)
 
@@ -572,7 +578,7 @@ A quarter of global greenhouse gas emissions come from agriculture and land use 
 
 **Series:** Gastropod
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/7DzONV2oDbp9S4NbzjAAsp)
 
@@ -592,7 +598,7 @@ Your pantry's sweetest ingredient has an extremely bitter history. The sap-produ
 
 **Series:** Public Health On Call
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/05F47P2wjRYCCRxAKCdEap)
 
@@ -612,7 +618,7 @@ About this episode: In late 2025, the EPA approved two pesticides for agricultur
 
 **Series:** Gastropod
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/0m9sv5UynG1iQcvNXR3Ut7)
 
@@ -632,7 +638,7 @@ Here’s a little riddle for you: What’s all around you, but can’t be seen, 
 
 **Series:** The Poison Detectives
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/0nmuxli2tXjqdFL38r3vaa)
 
@@ -652,7 +658,7 @@ For more than thirty years, scientists, regulators, and one of the world’s mos
 
 **Series:** TED Radio Hour
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/60Q77NnwBNNLC3F6r9bCCM)
 
@@ -672,7 +678,7 @@ From the farm, to the lab, to our tables, what we eat and how it's grown is chan
 
 **Series:** Gastropod
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/0ji8cDzZ3uhXKpAZ82wjn0)
 
@@ -694,7 +700,7 @@ Can we really have our burger, eat it—and never need to kill a cow? Growing me
 
 **Series:** TED Health
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/34N7Yvgv9VvgsHOqDMiznM)
 
@@ -724,9 +730,11 @@ For years, national conversations about cancer have often focused on the so-call
 
 For years, national conversations about cancer have often focused on the so-called “Cancer Alley” in the Deep South or Appalachian states with high smoking rates. But recently, a different state has grabbed headlines. Iowa has the second-highest cancer incidence in the country and is one of only three states where rates are rising. Special correspondent Fred de Sam Lazaro reports. Amna Nawaz: For years, national conversations about cancer often focused on the so-called Cancer Alley in the Deep South or Appalachian states with high smoking rates. But, recently, a different state has grabbed headlines. Iowa. It now has the second highest cancer incidence in the country, and is one of only three states where rates are rising. Special correspondent Fred De Sam Lazaro went to Iowa and has this report on the search for answers. Fred De Sam Lazaro: For 35-year-old Becca Mataloni, it started in 2019 with a crackling noise every time she inhaled. Becca Mataloni, Iowa Resident: Kind of like dial-up Internet, is how I always describe what it sounded like. Fred De Sam Lazaro: In 2022, she developed pneumonia, in 2024, another bout of pneumonia. Mataloni, who lives in the Des Moines area, had multiple scans and met with a pulmonologist, who delivered the diagnosis, a cancerous tumor on her lung. Becca Mataloni: It's really devastating to get a cancer diagnosis in your 30s. And even though my pulmonologist told me that I was going to be OK, it sucks, and hearing I'm going to lose two-thirds of my lung. Like, one of the first questions I asked was, am I still going to be able to do the things I love? Fred De Sam Lazaro: In rural Northern Iowa, Shelley Phelps lost her sister to breast cancer in 2015. Two years later, her husband, Michael, was diagnosed with stage four colon cancer. Shelley Phelps, Iowa Resident: You think, how can I go through this again? And how can my kids go through this again? Fred De Sam Lazaro: They had to drive at least an hour any time Michael needed treatment. In 2020, he died at the age of 50. Shelley Phelps: I have always said that, if it wasn't for my faith, I would not have gotten through this, because you're always waiting for that next shoe to fall. Who's going to be diagnosed next? Fred De Sam Lazaro: The stories represent a grim reality for Iowa, which was following national cancer trends until about 2013, when rates began to rise, driven by prostate, breast and lung cancer, as well as melanoma. Now, for the third year in a row, it's got the second highest cancer incidence in the country. Its rate among young people is also near the top. As Iowa's high cancer rates have persisted in recent years, there's been growing public concern, with key unanswered questions. What's to blame for them and what are state officials doing about it? Mary Charlton, Iowa Cancer Registry: As much as we would love to reduce it down to one thing and figure this out and change Iowa's rates, we would do that. But that's not how cancer works. Fred De Sam Lazaro: Mary Charlton leads the Iowa Cancer Registry, which has tracked the state's cancer data for over 50 years. Charlton and her staff have been traveling Iowa's 99 counties, meeting with residents. Mary Charlton: A lot of people that come to the meetings have had cancer, had a loved one diagnosed with cancer, and they want to know why. That's a really maddening thing about cancer too is, people can be exposed to the same things and their immune system might process them differently. It's not an excuse to not try to figure out what's causing the cancer and do something about it, but it kind of explains why it's kind of a slow slog to figure out what's causing our rates to be higher than the rest of the country. Fred De Sam Lazaro: Charlton does talk about some potential culprits and solutions. Iowa has among the nation's worst binge-drinking rates. It hasn't raised its cigarette tax, proven to reduce smoking, in almost 20 years. And the entire state is labeled high risk for radon, a radioactive gas found naturally in the earth that can seep into homes and cause lung cancer. Adam Shriver is the director of wellness and nutrition policy at The Harkin Institute of Drake University in Des Moines. Adam Shriver, The Harkin Institute, Drake University: We felt like a lot of the discussions in the state had been focusing on behavioral factors and genetic factors, but there was sort of this big elephant in the room in Iowa, which is the fact that we are one of the most intensively farmed states in the country. Fred De Sam Lazaro: Agriculture accounts for over 80 percent of Iowa's total land. The state produces more corn, eggs, and pork than anywhere else in the country. In March, Shriver and a team of researchers released a report that showed links between Iowa's most common cancers and certain environmental risk factors like pesticide use and nitrate run-off from fertilizers. Dan Voss is a fifth-generation corn and soybean farmer near Cedar Rapids. In 2012, Voss' wife, Susan, was having a routine checkup when doctors found a mass in her abdomen. It was liver cancer. She underwent treatment and surgery and is now cancer-free. In 2024, after experiencing some issues with his hands, Dan was diagnosed with non-Hodgkin's lymphoma. He's currently undergoing maintenance chemotherapy. Have you wrestled with the mystery of what -- you know, what got you here? Dan Voss, Iowa Farmer: Well in my case, could it be ag? Well, I think there's a chance. Can I say it is with 100 percent certainty? No. I think the state needs to have a good honest discussion about where we're at, what we can do. There are some things we can do on the ag side that would probably help. Fred De Sam Lazaro: For years, Voss has used farming techniques that reduce the amount of nitrates in the water. Dan Voss: Just because you talk about it, that's not an indictment of agriculture. Adam Shriver: I would definitely argue that, right now, public health is not part of the equation when we're deciding on agricultural policy. And it seems like it really should be. Fred De Sam Lazaro: You are convinced that the fertilizers that you use today and the insecticides are safe if applied as directed on the label? Steve Kuiper, Vice President, Iowa Corn Growers Association: Yes. Fred De Sam Lazaro: Steve Kuiper is vice president of the Iowa Corn Growers Association, a major industry group in the state. Steve Kuiper: Too many people are poking farmers in the chest and saying, you're polluting, you're polluting, you're polluting. Farmers are more than willing to make changes and make adjustments to their operations, but they need some data to support that. A lot of products have gone -- had years and years of testing before they ever went to market. So then, all of a sudden, everybody's like, well, this has got to be the problem. Fred De Sam Lazaro: Iowa Corn has joined a coalition mostly made up of health organizations working to solve the state's cancer crisis. Dr. Daniel Kollmorgen, Mahaska Health: When a patient comes to see me with a new cancer, they typically aren't asking about, why are the cancer rates in Iowa so high? They're asking about, what do I do for mine. It does pick up stuff. Fred De Sam Lazaro: Daniel Kollmorgen is the medical director of oncology at Mahaska Health in Oskaloosa, a city of about 12,000 about an hour east of Des Moines. Dr. Daniel Kollmorgen: Oftentimes, in a rural location, there can be delay from onset of symptoms to accessibility of diagnosis, getting a biopsy, getting scheduled. I try to move them off the bubble of not knowing what's going on, I have a cancer and I'm going crazy, but they don't know what comes next, and to reassure them that there is treatment, that there's a pathway forward. Fred De Sam Lazaro: Although the incidence of cancer in Iowa is high, mortality rates so far are in line with the rest of the country. It's one reason Kollmorgen says he'd like to see better cancer screening in rural areas, but also tighter regulation of farm chemicals and more water quality monitoring. Zach Lahn (R), Iowa Gubernatorial Candidate: It's about stopping the cancer crisis that is plaguing our state. Fred De Sam Lazaro: In November, Iowans will vote for a governor, U.S. senator and agriculture secretary. Tackling the state's cancer problem has already come up repeatedly on the campaign trail. And while many residents want more action from lawmakers, people like Shelley Phelps are filling in the gaps where they can. She's part of a foundation that's helped over 700 people in her county dealing with cancer. More requests come every week. For the "PBS News Hour," I'm Fred De Sam Lazaro in Iowa.
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
 \*Notice: Transcripts are machine and human generated and lightly edited for accuracy. They may contain errors.\* \*\*Amna Nawaz:\*\* For years, national conversations about cancer often focused on the so-called Cancer Alley in the Deep South or Appalachian states with high smoking rates. But, recently, a different state has grabbed headlines. Iowa. It now has the second highest cancer incidence in the country, and is one of only three states where rates are rising. Special correspondent Fred De Sam Lazaro went to Iowa and has this report on the search for answers. \*\*Fred De Sam Lazaro:\*\* For 35-year-old Becca Mataloni, it started in 2019 with a crackling noise every time she inhaled. \*\*Becca Mataloni, Iowa Resident:\*\* Kind of like dial-up Internet, is how I always describe what it sounded like. \*\*Fred De Sam Lazaro:\*\* In 2022, she developed pneumonia, in 2024, another bout of pneumonia. Mataloni, who lives in the Des Moines area, had multiple scans and met with a pulmonologist, who delivered the diagnosis, a cancerous tumor on her lung. \*\*Becca Mataloni:\*\* It's really devastating to get a cancer diagnosis in your 30s. And even though my pulmonologist told me that I was going to be OK, it sucks, and hearing I'm going to lose two-thirds of my lung. Like, one of the first questions I asked was, am I still going to be able to do the things I love? \*\*Fred De Sam Lazaro:\*\* In rural Northern Iowa, Shelley Phelps lost her sister to breast cancer in 2015. Two years later, her husband, Michael, was diagnosed with stage four colon cancer. \*\*Shelley Phelps, Iowa Resident:\*\* You think, how can I go through this again? And how can my kids go through this again? \*\*Fred De Sam Lazaro:\*\* They had to drive at least an hour any time Michael needed treatment. In 2020, he died at the age of 50. \*\*Shelley Phelps:\*\* I have always said that, if it wasn't for my faith, I would not have gotten through this, because you're always waiting for that next shoe to fall. Who's going to be diagnosed next? \*\*Fred De Sam Lazaro:\*\* The stories represent a grim reality for Iowa, which was following national cancer trends until about 2013, when rates began to rise, driven by prostate, breast and lung cancer, as well as melanoma. Now, for the third year in a row, it's got the second highest cancer incidence in the country. Its rate among young people is also near the top. As Iowa's high cancer rates have persisted in recent years, there's been growing public concern, with key unanswered questions. What's to blame for them and what are state officials doing about it? \*\*Mary Charlton, Iowa Cancer Registry:\*\* As much as we would love to reduce it down to one thing and figure this out and change Iowa's rates, we would do that. But that's not how cancer works. \*\*Fred De Sam Lazaro:\*\* Mary Charlton leads the Iowa Cancer Registry, which has tracked the state's cancer data for over 50 years. Charlton and her staff have been traveling Iowa's 99 counties, meeting with residents. \*\*Mary Charlton:\*\* A lot of people that come to the meetings have had cancer, had a loved one diagnosed with cancer, and they want to know why. That's a really maddening thing about cancer too is, people can be exposed to the same things and their immune system might process them differently. It's not an excuse to not try to figure out what's causing the cancer and do something about it, but it kind of explains why it's kind of a slow slog to figure out what's causing our rates to be higher than the rest of the country. \*\*Fred De Sam Lazaro:\*\* Charlton does talk about some potential culprits and solutions. Iowa has among the nation's worst binge-drinking rates. It hasn't raised its cigarette tax, proven to reduce smoking, in almost 20 years. And the entire state is labeled high risk for radon, a radioactive gas found naturally in the earth that can seep into homes and cause lung cancer. Adam Shriver is the director of wellness and nutrition policy at The Harkin Institute of Drake University in Des Moines. \*\*Adam Shriver, The Harkin Institute, Drake University:\*\* We felt like a lot of the discussions in the state had been focusing on behavioral factors and genetic factors, but there was sort of this big elephant in the room in Iowa, which is the fact that we are one of the most intensively farmed states in the country. \*\*Fred De Sam Lazaro:\*\* Agriculture accounts for over 80 percent of Iowa's total land. The state produces more corn, eggs, and pork than anywhere else in the country. In March, Shriver and a team of researchers released a report that showed links between Iowa's most common cancers and certain environmental risk factors like pesticide use and nitrate run-off from fertilizers. Dan Voss is a fifth-generation corn and soybean farmer near Cedar Rapids. In 2012, Voss' wife, Susan, was having a routine checkup when doctors found a mass in her abdomen. It was liver cancer. She underwent treatment and surgery and is now cancer-free. In 2024, after experiencing some issues with his hands, Dan was diagnosed with non-Hodgkin's lymphoma. He's currently undergoing maintenance chemotherapy. Have you wrestled with the mystery of what -- you know, what got you here? \*\*Dan Voss, Iowa Farmer:\*\* Well in my case, could it be ag? Well, I think there's a chance. Can I say it is with 100 percent certainty? No. I think the state needs to have a good honest discussion about where we're at, what we can do. There are some things we can do on the ag side that would probably help. \*\*Fred De Sam Lazaro:\*\* For years, Voss has used farming techniques that reduce the amount of nitrates in the water. \*\*Dan Voss:\*\* Just because you talk about it, that's not an indictment of agriculture. \*\*Adam Shriver:\*\* I would definitely argue that, right now, public health is not part of the equation when we're deciding on agricultural policy. And it seems like it really should be. \*\*Fred De Sam Lazaro:\*\* You are convinced that the fertilizers that you use today and the insecticides are safe if applied as directed on the label? \*\*Steve Kuiper, Vice President, Iowa Corn Growers Association:\*\* Yes. \*\*Fred De Sam Lazaro:\*\* Steve Kuiper is vice president of the Iowa Corn Growers Association, a major industry group in the state. \*\*Steve Kuiper:\*\* Too many people are poking farmers in the chest and saying, you're polluting, you're polluting, you're polluting. Farmers are more than willing to make changes and make adjustments to their operations, but they need some data to support that. A lot of products have gone -- had years and years of testing before they ever went to market. So then, all of a sudden, everybody's like, well, this has got to be the problem. \*\*Fred De Sam Lazaro:\*\* Iowa Corn has joined a coalition mostly made up of health organizations working to solve the state's cancer crisis. \*\*Dr. Daniel Kollmorgen, Mahaska Health:\*\* When a patient comes to see me with a new cancer, they typically aren't asking about, why are the cancer rates in Iowa so high? They're asking about, what do I do for mine. It does pick up stuff. \*\*Fred De Sam Lazaro:\*\* Daniel Kollmorgen is the medical director of oncology at Mahaska Health in Oskaloosa, a city of about 12,000 about an hour east of Des Moines. \*\*Dr. Daniel Kollmorgen:\*\* Oftentimes, in a rural location, there can be delay from onset of symptoms to accessibility of diagnosis, getting a biopsy, getting scheduled. I try to move them off the bubble of not knowing what's going on, I have a cancer and I'm going crazy, but they don't know what comes next, and to reassure them that there is treatment, that there's a pathway forward. \*\*Fred De Sam Lazaro:\*\* Although the incidence of cancer in Iowa is high, mortality rates so far are in line with the rest of the country. It's one reason Kollmorgen says he'd like to see better cancer screening in rural areas, but also tighter regulation of farm chemicals and more water quality monitoring. Zach Lahn (R), Iowa Gubernatorial Candidate: It's about stopping the cancer crisis that is plaguing our state. \*\*Fred De Sam Lazaro:\*\* In November, Iowans will vote for a governor, U.S. senator and agriculture secretary. Tackling the state's cancer problem has already come up repeatedly on the campaign trail. And while many residents want more action from lawmakers, people like Shelley Phelps are filling in the gaps where they can. She's part of a foundation that's helped over 700 people in her county dealing with cancer. More requests come every week. For the "PBS News Hour," I'm Fred De Sam Lazaro in Iowa.
+
+:::
 
 #### Drowning in seaweed How to stop invasive Sargassum
 
@@ -742,7 +750,7 @@ The story of Sargassum stretches from the Congo to the Amazon, from soybean farm
 
 Additional photographs and footage in this film were provided by Drake Lee-Patterson, Gary Marshall, Joseph Weekes, Driven Visual Media, Kerwin Noel,  Nick Hurley, Akeisha Clark, Sargassum Information Hub, NASA, Chuanmin Hu, Jeff Davis's team, Hazel Oxenford, Caroline Juang, Melvina Walsh, Morgan Lewis, Kerton Jobe, P McConney, Markel Gomez Letona and Nico Frohberg who were mistakenly missed off the film credits.
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
 **0:03** · VOICE OVER: The Great Atlantic Sargassum Belt is the largest seaweed bloom in the world, and it's expanding.
 
@@ -898,6 +906,8 @@ Additional photographs and footage in this film were provided by Drake Lee-Patte
 
 **10:15** · But I just think that things would move a lot faster if everyone could like work together.
 
+:::
+
 #### How Do You Share a Shrinking River Fairly
 
 **PBS**, *09 10, 2026*
@@ -936,9 +946,9 @@ Miles O'Brien travels the globe searching for solutions to climate, water, and h
 
 
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
-###### The Imperial Valley oasis
+**The Imperial Valley oasis**
 
 **0:01** · The Imperial Valley sits downstream of two massive reservoirs: Lake Powell and Lake Mead.
 
@@ -984,7 +994,7 @@ Miles O'Brien travels the globe searching for solutions to climate, water, and h
 
 **1:24** · O'BRIEN (voiceover): After all the lemons were boxed and shipped, Gina unpacked her family story.
 
-###### Water use and crop priorities
+**Water use and crop priorities**
 
 **1:31** · I am fourth-generation, and my son is fifth-generation.
 
@@ -1028,7 +1038,7 @@ Miles O'Brien travels the globe searching for solutions to climate, water, and h
 
 **3:34** · You think municipalities are gonna come in, you think the cities are gonna come and, and take our water.
 
-###### Water management and policy
+**Water management and policy**
 
 **3:40** · O'BRIEN: That's exactly what happened in 2003.
 
@@ -1068,7 +1078,7 @@ Miles O'Brien travels the globe searching for solutions to climate, water, and h
 
 **5:14** · (water rushing) SHIELDS: And he delivered it at 6:30, and then here's his measurement what he took, 9.3.
 
-###### Modern irrigation strategies
+**Modern irrigation strategies**
 
 **5:21** · So, how long will this gate be open today?
 
@@ -1112,7 +1122,7 @@ Miles O'Brien travels the globe searching for solutions to climate, water, and h
 
 **6:55** · He showed me an alfalfa field that he put in the Imperial Irrigation District's Deficit Irrigation Program, or DIP.
 
-###### Adapting to a limited supply
+**Adapting to a limited supply**
 
 **7:04** · Farmers are paid to cease irrigating some of their crops during the hot summer months when evaporation is at its peak.
 
@@ -1152,6 +1162,8 @@ Miles O'Brien travels the globe searching for solutions to climate, water, and h
 
 **8:28** · It's not like the old days where we could just water at will.
 
+:::
+
 #### How FIVE BILLION Pounds of Las Vegas Garbage Powers a City
 
 **PBS Terra**, *04 20, 2021*
@@ -1179,9 +1191,9 @@ Subscribe to PBS Terra! - https://bit.ly/3mOfd77
 **********************************************
 Hosted by Joe Hanson from It's Okay to be Smart, Overview uses incredible 4k drone footage to reveal the natural phenomena shaping our planet from a 10,000-foot view—literally.
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
-###### Intro
+**Intro**
 
 
 **0:02** · [Host Joe Hanson] Americans produce 4.9 pounds of waste per person per day. That's nearly 600 billion pounds per year.
@@ -1194,7 +1206,7 @@ Hosted by Joe Hanson from It's Okay to be Smart, Overview uses incredible 4k dro
 
 **0:29** · [synth music] ♪ [Joe] Welcome to Las Vegas, the place for glitz, glam, gambling and garbage. Three main categories of waste are solid waste, recyclables, and food waste. And here in the neon city, we're going to explore the ways they're turning each of these trash types into treasure. Las Vegas produces more than five billion pounds of waste per year, and all that trash ends up here. The Apex Landfill lies in the mountains beyond the city.
 
-###### Apex Landfill
+**Apex Landfill**
 
 **1:12** · At 1900 acres, it's one of the largest landfills in North America, and also one of the busiest. Apex is one of the only landfills in North America that runs 24 hours a day, seven days a week, 365 days a year. As many as 250 trucks enter the landfill each day and deliver up to 16 million pounds of waste. It used to be a place like this was called a dump, and that's exactly what they were.
 
@@ -1204,7 +1216,7 @@ Hosted by Joe Hanson from It's Okay to be Smart, Overview uses incredible 4k dro
 
 **2:26** · [Joe]: David Vossmer has been working in the solid waste industry for 42 years and oversees operations at Apex.
 
-###### Working Phase
+**Working Phase**
 
 
 **2:33** · [David]: The working face is the active area of the landfill, usually anywhere from two to three acres in size.
@@ -1223,7 +1235,7 @@ Hosted by Joe Hanson from It's Okay to be Smart, Overview uses incredible 4k dro
 
 **4:01** · Not only is the site large, but it's also growing. A mining company on site digs out the surrounding mountains. In the process, it expands the landfill's footprint and the space it has to operate. But the best way to keep a landfill from filling up is to waste less. Las Vegas boasts the largest residential recycling center in North America. The state-of-the-art facility takes in up to 1.8 million pounds of recyclables per day.
 
-###### Recycling
+**Recycling**
 
 **4:32** · Because Las Vegas uses single stream recycling, all the sorting happens here. These recyclables will get conveyed through a complex system of sorting machines.
 
@@ -1239,7 +1251,7 @@ Hosted by Joe Hanson from It's Okay to be Smart, Overview uses incredible 4k dro
 
 **6:28** · [Joe]: They take in up to 40,000 pounds per day of the casinos' food waste. Everything from lobster to ice cream gets processed in giant cookers to make it safe for the hogs to eat. This fragrant stew won't make the menu in any casino, but it's irresistible to these hogs.
 
-###### Food Waste
+**Food Waste**
 
 **6:48** · I mean, yummy.
 
@@ -1260,6 +1272,8 @@ Hosted by Joe Hanson from It's Okay to be Smart, Overview uses incredible 4k dro
 **8:51** · And one more thing, for those of you in the U.S., you should check out "Greta Thunberg: A Year to Change the World," a new three-hour Earth Day broadcast event on your local PBS station. The special is going to premiere on Thursday, April 22nd at 8:00 pm, 7:00 pm Central, and will then repeat starting Wednesday, April 28th at 8:00 pm, 7:00 pm Central.
 
 **9:10** · See you then.
+
+:::
 
 #### How is Taiwan beating everyone at plastics recycling
 
@@ -1329,9 +1343,9 @@ We're destroying our environment at an alarming rate. But it doesn't need to be 
 
 Follow Planet A on TikTok: https://www.tiktok.com/@dw_planeta
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
-###### Intro
+**Intro**
 
 **0:00** · How did a country that used to look like this – now have one of the best recycling systems in the world?
 
@@ -1353,7 +1367,7 @@ Follow Planet A on TikTok: https://www.tiktok.com/@dw_planeta
 
 **0:42** · And within hours of being there, I discovered that something pretty important was missing.
 
-###### Trash in Taipei
+**Trash in Taipei**
 
 **0:47** · "So I just had my little snack, and look how much waste I already produced."
 
@@ -1391,7 +1405,7 @@ Follow Planet A on TikTok: https://www.tiktok.com/@dw_planeta
 
 **2:07** · Got on one of these myself, of course.
 
-###### On the recycling fleet
+**On the recycling fleet**
 
 **2:09** · "Ready, go!"
 
@@ -1423,7 +1437,7 @@ Follow Planet A on TikTok: https://www.tiktok.com/@dw_planeta
 
 **3:05** · "Recycling is great, but I am getting heat stroke!"
 
-###### What about AI arms?
+**What about AI arms?**
 
 **3:12** · To cool off, we went to another plant to hang out with some special robots, who have one of the most important jobs in the industry.
 
@@ -1519,7 +1533,7 @@ Follow Planet A on TikTok: https://www.tiktok.com/@dw_planeta
 
 **7:21** · I'm taking a free wok."
 
-###### Pellet magic
+**Pellet magic**
 
 **7:24** · The effort to AI upgrade everything isn't just for the sorting facility – Da Fon also wants to bring it to its regeneration plant, which is where all the good plastic goes to get a chance at a second chance at life: this time as pellets.
 
@@ -1537,7 +1551,7 @@ Follow Planet A on TikTok: https://www.tiktok.com/@dw_planeta
 
 **8:00** · This plant employs only 50 or so people, but the AI takeover isn't far in the future.
 
-###### The bigger picture
+**The bigger picture**
 
 **8:32** · So how good is Taiwan at plastics recycling?
 
@@ -1579,6 +1593,8 @@ Follow Planet A on TikTok: https://www.tiktok.com/@dw_planeta
 
 **10:10** · See you next time."
 
+:::
+
 #### Mexico’s Caribbean beaches overwhelmed by record sargassum influx I Inside Latin America
 
 **Al Jazeera English**, *09 05, 2026*
@@ -1615,7 +1631,7 @@ Check out our Instagram page: https://www.instagram.com/aljazeeraenglish/
 
 Download AJE Mobile App: https://aje.news/AJEMobile
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
 **0:04** · [music] Welcome to Inside Latin America and to Mexico's Riviera Maya. For the last decade, growing amounts of algae called sargassum have been washing up on beaches across the Caribbean, transforming once pristine coastlines and threatening the communities that depend on them.
 
@@ -1701,6 +1717,8 @@ Download AJE Mobile App: https://aje.news/AJEMobile
 
 **9:58** · Still ahead on Al Jazeera, from buried underpants. Yes, you heard that
 
+:::
+
 #### WHO Preventing disease through healthy environments
 
 **World Health Organization (WHO)**, *04 20, 2016*
@@ -1715,9 +1733,9 @@ An estimated 12.6 million people died as a result of living or working in an unh
  
 For more information visit: http://who.int/quantifying_ehimpacts/publications/preventing-disease/en/
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
-###### Environmental health impacts
+**Environmental health impacts**
 
 **0:03** · wherever you live your health is impacted by the environment around the world more than 50 million people die every year from disease and nearly one quarter of those deaths are directly caused by environmental factors can you imagine that's 1,400 deaths every hour
 
@@ -1725,13 +1743,15 @@ For more information visit: http://who.int/quantifying_ehimpacts/publications/pr
 
 **0:51** · sector under dangerous dirty and demeaning conditions we all face the impact of chemicals and poisons radiation and poor farming practices and climate change means our very uncertain future so now we are at a crossroads
 
-###### The critical crossroads
+**The critical crossroads**
 
 **1:09** · things can continue getting worse or we can work together to improve our world simple measures can be taken immediately to protect our health and the environment we can reduce our consumption and clean our air by using sustainable fuels and walking or cycling more we can safely store toxic substances in
 
-###### Call to action for health
+**Call to action for health**
 
 **1:32** · our homes and workplaces we can protect our water resources by disposing of waste appropriately and introduce clean energy technologies we can bring multiple government sectors together to ensure all policies actively support health let us all work together to improve our health and well-being
+
+:::
 
 #### Why don’t we just burn our trash
 
@@ -1785,9 +1805,9 @@ Video editor: Amanda Coulson-Drasner, Cem Springer
 
 Supervising editor: Kiyo Dörrer
 
-##### Transcript
+::: {.callout-note collapse="true" icon="false" title="Transcript"}
 
-###### Intro
+**Intro**
 
 **0:01** · These skiers are all here because of trash.
 
@@ -1803,7 +1823,7 @@ Supervising editor: Kiyo Dörrer
 
 **0:30** · Or are we going to end up just getting burned?
 
-###### Why we need better waste management
+**Why we need better waste management**
 
 **0:39** · Globally, we produce over two billion tons of household waste annually, with high income countries generating an outsized amount compared to their populations.
 
@@ -1827,7 +1847,7 @@ Supervising editor: Kiyo Dörrer
 
 **1:53** · Burning trash this way is a serious problem. But done differently, there are advantages to it.
 
-###### Waste to energy
+**Waste to energy**
 
 **2:01** · Here’s where controlled burning, aka incineration, comes in.
 
@@ -1901,7 +1921,7 @@ Supervising editor: Kiyo Dörrer
 
 **5:51** · So, where it can be correctly built and managed, controlled incineration is better than a landfill – but it’s by far not the cleanest option to handle waste, no matter how much energy is won.
 
-###### The Waste Hierarchy
+**The Waste Hierarchy**
 
 **6:04** · Have a look at this “waste hierarchy pyramid” – bear with me, it’s less complicated than it looks.
 
@@ -1919,7 +1939,7 @@ Supervising editor: Kiyo Dörrer
 
 **6:42** · That is why waste to energy is seen by some as a quick “solution” for countries struggling with their waste.
 
-###### A waste solution for the Global South?
+**A waste solution for the Global South?**
 
 **6:51** · Not surprisingly, plants are opening up around the world, like in China, Indonesia and India.
 
@@ -1973,7 +1993,7 @@ Supervising editor: Kiyo Dörrer
 
 **9:28** · And you really need to look at what's most appropriate for that local area.”
 
-###### When incineration makes sense
+**When incineration makes sense**
 
 **9:34** · Waste to energy plants can work, but a trash collection system and a strong environmental regulator are both necessary.
 
@@ -1996,3 +2016,7 @@ Supervising editor: Kiyo Dörrer
 **10:30** · If this video make you think at all, come back every Friday for new ones.
 
 **10:33** · And don’t forget to subscribe.
+
+:::
+
+:::::

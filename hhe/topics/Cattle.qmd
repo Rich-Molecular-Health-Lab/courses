@@ -14,6 +14,8 @@ listing:
 
 ## Optional Material (Dive Deeper)
 
+::::: {.panel-tabset}
+
 ### Podcasts
 
 #### Are Plant- and Fungus-Based Meats Really Better than the Real Thing?
@@ -26,7 +28,7 @@ listing:
 
 **Series:** Gastropod
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/2BcL2DPcmYXF885UA95eC2)
 
@@ -46,7 +48,7 @@ Move over, beef: there’s a new burger in town. Plant-based meats are sizzling 
 
 **Series:** TED Health
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/64r5TANHOEuBKivWbgWEmB)
 
@@ -66,7 +68,7 @@ A Chinese saying goes, "There's no pleasure in eating without meat." And the dat
 
 **Series:** 1A
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/0t1KduppfOB2QGqCV6gT5s)
 
@@ -86,7 +88,7 @@ In 1966, the United States declared victory over a destructive flesh-eating para
 
 **Series:** How to Save a Planet
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/21IdhPJKgD29bn9OhJmrjh)
 
@@ -106,7 +108,7 @@ A quarter of global greenhouse gas emissions come from agriculture and land use 
 
 **Series:** Gastropod
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/0ji8cDzZ3uhXKpAZ82wjn0)
 
@@ -128,7 +130,7 @@ Can we really have our burger, eat it—and never need to kill a cow? Growing me
 
 **Series:** TED Health
 
-::: {.callout-description collapse="true"}
+::: {.callout-note collapse="true"}
 
 [Open Episode in Spotify](https://open.spotify.com/episode/34N7Yvgv9VvgsHOqDMiznM)
 
@@ -137,3 +139,5 @@ Can we really have our burger, eat it—and never need to kill a cow? Growing me
 In 2021, a survey of over 1,000 Americans found that nearly two-thirds had eaten plant-based meat alternatives in the past year. Many cited potential health and environmental benefits as their motivation. But are these alternative meats actually better for us and the planet? Carolyn Beans investigates the differences between farmed meat, plant-based meat, and lab-grown meat. This TED-Ed lesson was directed by Laura Jayne Hodkin, and narrated by Alexandra Panzer and the music is by Carlos Magaña Bru, cAMP Studio. Hosted on Acast. See acast.com/privacy for more information.
 
 :::
+
+:::::
