@@ -1,6 +1,5 @@
 ---
 title: "Lead Azide Detonation"
-date: "2026-11-24T16:00:00"
 date-modified: "2026-11-24T13:24:40"
 profile:
   - "topic"
@@ -12,10 +11,6 @@ listing:
   template: "resources.ejs.md"
   contents: "Lead Azide Detonation_resources.yaml"
 ---
-
-## Class Meetings
-
-**Dates:** 2026-11-24T16:00:00
 
 ## Optional Material (Dive Deeper)
 

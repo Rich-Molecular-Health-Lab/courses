@@ -317,8 +317,10 @@ W14:
     date: "2026-11-24"
     themes: "Toxins"
     topics:
-      - title: "Lead Azide Detonation"
-        path: "topics/Lead Azide Detonation.qmd"
+      - title: "Heavy Metals"
+        path: "topics/Heavy Metals.qmd"
+    slides:
+      - "slides/Heavy Metals Slides/index.html"
   D2:
     date: "2026-11-26"
     themes: "Breaks ENVN4320"
@@ -330,13 +332,22 @@ W15:
     date: "2026-12-01"
     themes: "Toxins"
     topics:
-      - title: "Synthetic Chemicals & Pollutants"
-        path: "topics/Synthetic Chemicals & Pollutants.qmd"
+      - title: "Synthetic Chemicals & Pollutants - Iowa Cancer Rates"
+        path: "topics/Synthetic Chemicals & Pollutants - Iowa Cancer Rates.qmd"
     slides:
-      - "slides/Synthetic Chemicals & Pollutants Slides/index.html"
+      - "slides/Iowa Cancer/index.html"
     background:
       - title: "Cancer is falling nationwide. Except in Iowa.  The Excerpt"
         type: "video"
+  D2:
+    date: "2026-12-03"
+    themes: "Toxins"
+    topics:
+      - title: "Synthetic Chemicals & Pollutants - PFAS"
+        path: "topics/Synthetic Chemicals & Pollutants - PFAS.qmd"
+    slides:
+      - "slides/PFAS Slides/index.html"
+    background:
       - title: "Environmental Toxicology (POISONS + TRAIN DERAILMENT)  with Kimberly K Garrett"
         type: "podcast"
         path_spotify: "https://open.spotify.com/episode/1AItn0j70q8FPouz0FHdcr"
@@ -344,63 +355,15 @@ W15:
         duration_string: "01:19:15"
         released: "2023-02-22"
         series: "Ologies with Alie Ward"
-  D2:
-    date: "2026-12-03"
-    themes: "Pathogens"
-    topics:
-      - title: "Vectors"
-        path: "topics/Vectors.qmd"
-    background:
-      - title: "Our tick nightmare"
-        type: "podcast"
-        path_spotify: "https://open.spotify.com/episode/4vRcV7xGs5aSMJWLKxJrUL"
-        path_page: "podcast/Our tick nightmare.qmd"
-        duration_string: "00:28:42"
-        released: "2026-07-23"
-        series: "Today, Explained"
-      - title: "Ticks are a growing problem, no matter where you live"
-        type: "podcast"
-        path_spotify: "https://open.spotify.com/episode/5m5WghWyi9qJIZcvJej9cs"
-        path_page: "podcast/Ticks are a growing problem, no matter where you live.qmd"
-        duration_string: "00:13:14"
-        released: "2026-06-30"
-        series: "Short Wave"
-      - title: "Should we reengineer the world's deadliest animal?"
-        type: "podcast"
-        path_spotify: "https://open.spotify.com/episode/4pXSr8F6Z539jrtjxdMGy3"
-        path_page: "podcast/Should we reengineer the world's deadliest animal?.qmd"
-        duration_string: "00:11:59"
-        released: "2026-05-27"
-        series: "Short Wave"
-      - title: "A New Test for Lyme Disease, Developed by High Schoolers"
-        type: "podcast"
-        path_spotify: "https://open.spotify.com/episode/5N8msWH12wFtnygV2LaKah"
-        path_page: "podcast/A New Test for Lyme Disease, Developed by High Schoolers.qmd"
-        duration_string: "00:11:50"
-        released: "2026-06-17"
-        series: "Public Health On Call"
 W16:
   D1:
     date: "2026-12-08"
-    themes: "Pathogens"
+    themes: "Toxins"
     topics:
-      - title: "Infectious Disease"
-        path: "topics/Infectious Disease.qmd"
-    background:
-      - title: "Animal Diseases and Human Health - The Sloth and Screwworm Episode"
-        type: "podcast"
-        path_spotify: "https://open.spotify.com/episode/4V0aoyBiprLCm4B6F4wAfT"
-        path_page: "podcast/Animal Diseases and Human Health - The Sloth and Screwworm Episode.qmd"
-        duration_string: "00:21:48"
-        released: "2026-06-25"
-        series: "Public Health On Call"
-      - title: "Patient Zero"
-        type: "podcast"
-        path_spotify: "https://open.spotify.com/episode/1kLUeg9jURyuJTJ6qctukc"
-        path_page: "podcast/Patient Zero.qmd"
-        duration_string: "01:16:29"
-        released: "2011-11-14"
-        series: "Radiolab"
+      - title: "Synthetic Chemicals & Pollutants - PFAS"
+        path: "topics/Synthetic Chemicals & Pollutants - PFAS.qmd"
+    slides:
+      - "slides/PFAS Slides/index.html"
   D2:
     date: "2026-12-10"
     themes: "Review Days ENVN4320"

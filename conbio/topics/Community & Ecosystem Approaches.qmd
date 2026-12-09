@@ -1,6 +1,6 @@
 ---
 title: "Community & Ecosystem Approaches"
-date: "2026-12-07T16:00:00"
+date: "2026-12-09T16:00:00"
 date-modified: "2026-08-29T11:15:01"
 profile:
   - "topic"
@@ -15,7 +15,10 @@ listing:
 
 ## Class Meetings
 
-**Dates:** 2026-12-07T16:00:00, 2026-12-09T16:00:00
+**Dates:** 2026-12-09T16:00:00
+
+<a class='btn btn-outline-primary p-3 m-2' href='../slides/Community &amp; Ecosystem Approaches Slides/index.html'>Community &amp; Ecosystem Approaches Slides <i class='fa-solid fa-link'></i></a>
+<a class='btn btn-outline-secondary p-3 m-2' href='../slides/Community &amp; Ecosystem Approaches Slides/index.html?print-pdf' target='_blank' rel='noopener'>Printable PDF <i class='fa-solid fa-file-pdf'></i></a>
 
 ## Assigned Background
 
@@ -33,7 +36,7 @@ listing:
 
 **Textbook:** Conservation Biology for All *(see details below)*
 
-**Days Covered:** BIOL4120_W15D1, BIOL4120_W15D2, BIOL4120_W16D1
+**Days Covered:** BIOL4120_W15D1, BIOL4120_W15D2, BIOL4120_W16D1, BIOL4120_W16D2
 
 :::
 
@@ -101,7 +104,7 @@ listing:
 
 **Textbook:** Conservation Biology for All *(see details below)*
 
-**Days Covered:** BIOL4120_W15D1, BIOL4120_W15D2, BIOL4120_W16D1
+**Days Covered:** BIOL4120_W15D1, BIOL4120_W15D2, BIOL4120_W16D1, BIOL4120_W16D2
 
 :::
 

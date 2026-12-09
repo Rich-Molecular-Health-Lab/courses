@@ -38,6 +38,47 @@
     - "Exam 1 Review-1.png"
     - "Exam 1 Review-2.png"
     - "Exam 1 Review-4.png"
+- title: "Community & Ecosystem Approaches Slides"
+  image: null
+  tags:
+    - "teaching"
+    - "slides"
+  course_prefix: "BIOL"
+  course_number: "4120"
+  projects:
+    - "Conservation Biology Fall 2026"
+  dates:
+    - "2026-12-09T16:00:00"
+  videos:
+    []
+  films:
+    []
+  class_days:
+    - "BIOL4120_W16D1"
+    - "BIOL4120_W16D2"
+  themes:
+    - "Approaches to Conservation"
+  area: "teaching"
+  topics:
+    - "Community & Ecosystem Approaches"
+  date_start: "2026-12-09T16:00:00"
+  class_start: "BIOL4120_W16D2"
+  week_start: 16
+  week_end: 16
+  class_end: "BIOL4120_W16D2"
+  date_end: "2026-12-09T16:00:00"
+  margin: 0
+  maxScale: 4
+  css:
+    - "slides-teaching.css"
+    - "callouts.css"
+    - "custom-snippets.css"
+  defaultTemplate: "tpl-fig-boxflow"
+  enableOverview: "true"
+  course_name: "Conservation Biology"
+  profile: "slides"
+  attachments:
+    - "NA_ProtectedAreas_2025.png"
 - title: "Contemporary Conservation Biology"
   image: "figures/Ch02/c02fig008.jpg"
   topics:
@@ -246,6 +287,7 @@
   dates:
     - "2026-11-30T16:00:00"
     - "2026-12-02T16:00:00"
+    - "2026-12-07T16:00:00"
   videos:
     - "In Uganda procuring responsibly with FSC"
     - "Sustainable Logging"
@@ -260,6 +302,7 @@
   class_days:
     - "BIOL4120_W15D1"
     - "BIOL4120_W15D2"
+    - "BIOL4120_W16D1"
   themes:
     - "Threats to Biodiversity"
   area: "teaching"
@@ -268,9 +311,9 @@
   date_start: "2026-11-30T16:00:00"
   class_start: "BIOL4120_W15D1"
   week_start: 15
-  week_end: 15
-  class_end: "BIOL4120_W15D2"
-  date_end: "2026-12-02T16:00:00"
+  week_end: 16
+  class_end: "BIOL4120_W16D1"
+  date_end: "2026-12-07T16:00:00"
   margin: 0
   maxScale: 4
   css:

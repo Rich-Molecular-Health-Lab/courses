@@ -1,0 +1,125 @@
+/*
+author: kneecaps
+source: https://discord.com/channels/686053708261228577/702656734631821413/1053024490843557958
+*/
+
+.callout::after {
+  content: "";
+  width: 48px;
+  height: 12px;
+  border-radius: 8px;
+  position: absolute;
+  display: inline-block;
+  background: rgb(var(--callout-color));
+  margin-top: 0.3%;
+  margin-left: auto;
+  border: var(--border-lowOp);
+  box-shadow: var(--sbs);
+}
+
+/*
+author: Kapirklaa
+source: https://discord.com/channels/686053708261228577/702656734631821413/1285396797090697289
+*/
+
+.markdown-source-view.mod-cm6 .cm-callout,
+.callout {
+  --callout-icon-size: 14px;
+  --callout-icon-bullet-size: calc(var(--callout-icon-size) + var(--size-4-3));
+}
+
+.callout {
+  --callout-radius: var(--radius-m);
+  --callout-border-width: 4px;
+  --callout-border-opacity: 1;
+
+  border-top: none;
+  border-right: none;
+  border-bottom: none;
+
+  position: relative;
+  overflow: visible;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+  min-height: calc(var(--icon-bullet-size) + 2 * var(--size-4-3));
+
+  .callout-icon {
+    --icon-size: var(--callout-icon-size);
+    position: absolute;
+    top: calc(var(--size-4-3) * 0.75);
+    left: calc(-0.5 * var(--callout-icon-bullet-size) - 0.5 * var(--callout-border-width));
+    gap: 0;
+    background-color: rgb(var(--callout-color));
+    border-radius: 50%;
+    width: var(--callout-icon-bullet-size);
+    height: var(--callout-icon-bullet-size);
+    justify-content: center;
+    align-items: center;
+  }
+
+  .callout-icon svg {
+    color: white;
+  }
+}
+
+.markdown-preview-view .callout {
+  margin-left: calc(0.5 * var(--callout-icon-bullet-size));
+}
+
+.markdown-source-view.mod-cm6 .cm-callout {
+  padding-left: calc(0.5 * var(--callout-icon-bullet-size));
+}
+
+.markdown-source-view.mod-cm6 .cm-content>.cm-callout[contenteditable=false] {
+  contain: unset !important;
+}
+
+/*
+author:
+  - sailKite
+  - Lunairee
+source: https://discord.com/channels/686053708261228577/702656734631821413/1073456247849881610
+
+to use:
+> [!note|label] title
+> content...
+*/
+
+.callout[data-callout-metadata*="label"] {
+  --block-spacing: 1rem;
+  --speaker-block-width: 20%;
+  margin: 0px;
+  padding: 0px;
+  display: grid;
+  grid-template-columns: var(--speaker-block-width) calc(100% - var(--speaker-block-width));
+  background-color: var(--background-primary);
+  border: none;
+}
+
+.callout[data-callout-metadata*="label"] .callout-title {
+  display: inline-block;
+  height: calc(100% - var(--block-spacing));
+  text-align: right;
+  border-right: 3px solid;
+  padding-right: var(--block-spacing);
+  flex: 1 0 auto;
+}
+
+.callout[data-callout-metadata*="label"]>* {
+  margin-top: var(--block-spacing);
+}
+
+.callout[data-callout-metadata*="label"]>.callout-title>.callout-icon {
+  display: none;
+}
+
+.callout[data-callout-metadata*="label"]>.callout-content {
+  padding: 0px var(--block-spacing);
+}
+
+.callout[data-callout-metadata*="label"]>.callout-content>p:first-child {
+  margin-top: 0px;
+}
+
+.callout[data-callout-metadata*="label"]>.callout-content>p:last-child {
+  margin-bottom: 0px;
+}

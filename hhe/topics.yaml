@@ -1228,16 +1228,18 @@
   dates:
     - "2026-11-17T16:00:00"
     - "2026-11-19T16:00:00"
+    - "2026-11-24T16:00:00"
   class_days:
     - "ENVN4320_W13D1"
     - "ENVN4320_W13D2"
+    - "ENVN4320_W14D1"
   course_name: "Human Health & the Environment"
   class_start: "ENVN4320_W13D1"
   date_start: "2026-11-17T16:00:00"
   week_start: 13
-  class_end: "ENVN4320_W13D2"
-  date_end: "2026-11-19T16:00:00"
-  week_end: 13
+  class_end: "ENVN4320_W14D1"
+  date_end: "2026-11-24T16:00:00"
+  week_end: 14
   background_possible:
     - "10 Years After Flint, The Fight To Replace Lead Pipes Continues"
     - "All About Legionnaires' Disease"
@@ -1308,16 +1310,15 @@
   created: "2026-08-29"
   datetimeModified: "Saturday 29th August 2026 11:15:01"
   dates:
-    - "2026-12-08T16:00:00"
-  class_days:
-    - "ENVN4320_W16D1"
+    []
+  class_days: null
   course_name: "Human Health & the Environment"
-  class_start: "ENVN4320_W16D1"
-  date_start: "2026-12-08T16:00:00"
-  week_start: 16
-  class_end: "ENVN4320_W16D1"
-  date_end: "2026-12-08T16:00:00"
-  week_end: 16
+  class_start: null
+  date_start: null
+  week_start: null
+  class_end: null
+  date_end: null
+  week_end: null
   background_possible:
     - "A new approach to fighting malaria"
     - "A New Test for Lyme Disease, Developed by High Schoolers"
@@ -1377,10 +1378,10 @@
   images:
     - "00_InfectiousDisease_CanvaSlides"
     - "00_InfectiousDisease_Graphics"
+  skip: true
 - title: "Lead Azide Detonation"
   keyword: "lead_azide"
-  class_days:
-    - "ENVN4320_W14D1"
+  class_days: null
   unit:
     - "Toxins"
   background: null
@@ -1412,13 +1413,13 @@
     - "Iowa Lead Azide Explosion New EPA Documents, Updated Plume Maps, and What Families Need to Know"
     - "US court clears Iowa explosives blast Is there a safer option  DW News"
   dates:
-    - "2026-11-24T16:00:00"
-  class_start: "ENVN4320_W14D1"
-  date_start: "2026-11-24T16:00:00"
-  week_start: 14
-  class_end: "ENVN4320_W14D1"
-  date_end: "2026-11-24T16:00:00"
-  week_end: 14
+    []
+  class_start: null
+  date_start: null
+  week_start: null
+  class_end: null
+  date_end: null
+  week_end: null
   background_duration: 0
   background_duration_string: "00:00:00"
   video_duration: 0
@@ -1426,6 +1427,7 @@
   film_duration: 0
   film_duration_string: "00:00:00"
   course_name: "Human Health & the Environment"
+  skip: true
 - title: "No Class - Dr. Rich Travelling"
   unit: "Breaks ENVN4320"
   chapter: null
@@ -1695,75 +1697,6 @@
   video_duration_string: "00:00:00"
   film_duration: 0
   film_duration_string: "00:00:00"
-- title: "PFAS"
-  unit: "Toxins"
-  chapter: 4
-  section: 6
-  days_needed: 3
-  semesters:
-    - "26f"
-  course_prefix: "ENVN"
-  course_number: 4320
-  projects:
-    - "Human Health & the Environment Fall 2026"
-  background: null
-  quizzes: null
-  slides: null
-  videos: null
-  films: null
-  exercises: null
-  handouts: null
-  assignments: null
-  area: "teaching"
-  tags:
-    - "teaching"
-    - "lesson"
-  created: "2026-08-29"
-  datetimeModified: "Saturday 29th August 2026 11:15:01"
-  dates:
-    []
-  class_days: null
-  course_name: "Human Health & the Environment"
-  class_start: null
-  date_start: null
-  week_start: null
-  class_end: null
-  date_end: null
-  week_end: null
-  background_possible:
-    - "A Brief History of How PFAS Poisoned the World"
-    - "Are PFAS-Free Products Possible?"
-    - "Are there 'forever chemicals' in your drinking water?"
-    - "Environmental Toxicology (POISONS + TRAIN DERAILMENT)  with Kimberly K Garrett"
-    - "European Companies Are Far Ahead"
-    - "Forever Chemicals - Hidden Dangers in Everyday Beauty"
-    - "From Atomic Bombs to Teflon Pans - How the PFAS Controversy Began"
-    - "Have We Ever Needed PFAS in Our Outdoor Gear?"
-    - "How One Company Secretly Poisoned The Planet"
-    - "How PFAS From A Military Base Has Sickened Nearby Residents"
-    - "PFAS as a Cautionary Tale"
-    - "PFAS in the Outdoor Industry - A Performance Chemistry"
-    - "Phasing Out PFAS in US Apparel"
-    - "Some Chemicals are Forever"
-    - "The Canal (Love Canal)"
-    - "The Devil They Knew"
-    - "The EPA's Approval of Two New Pesticides"
-    - "The Path Ahead - Remediation and Clean-Up"
-    - "The Rise and Limitations of PFAS Regulations"
-    - "What Worsening Floods Mean For Superfund Sites"
-    - "What's a brownfield remediation project?"
-  films_possible:
-    - "Contaminated - The Carpet Industry's Toxic Legacy"
-  videos_possible:
-    - "What we know about toxic ‘forever chemicals’ and how to reduce our exposure"
-    - "Why decades-old, toxic PFAS foam is still contaminating northern Michigan waterways"
-  skip: true
-  background_duration: 0
-  background_duration_string: "00:00:00"
-  video_duration: 0
-  video_duration_string: "00:00:00"
-  film_duration: 0
-  film_duration_string: "00:00:00"
 - title: "Poster Session"
   skip: false
   class_days:
@@ -2000,6 +1933,7 @@
     - "Why decades-old, toxic PFAS foam is still contaminating northern Michigan waterways"
     - "As cancer rates fall nationally, Iowa sees a troubling rise in diagnoses"
     - "Iowa’s Cancer Rate Is Skyrocketing. Our Tests Prove Why"
+    - "How “forever chemicals” polluted America’s water"
   area: "teaching"
   tags:
     - "teaching"
@@ -2007,16 +1941,15 @@
   created: "2026-08-29"
   datetimeModified: "Saturday 29th August 2026 11:15:01"
   dates:
-    - "2026-12-01T16:00:00"
-  class_days:
-    - "ENVN4320_W15D1"
+    []
+  class_days: null
   course_name: "Human Health & the Environment"
-  class_start: "ENVN4320_W15D1"
-  date_start: "2026-12-01T16:00:00"
-  week_start: 15
-  class_end: "ENVN4320_W15D1"
-  date_end: "2026-12-01T16:00:00"
-  week_end: 15
+  class_start: null
+  date_start: null
+  week_start: null
+  class_end: null
+  date_end: null
+  week_end: null
   background_possible:
     - "A Brief History of How PFAS Poisoned the World"
     - "Allergy Reason"
@@ -2086,17 +2019,131 @@
     - "Why PFAS are so impervious, and who is most at risk from the forever chemicals"
   background_duration: 5438
   background_duration_string: "01:30:38"
-  video_duration: 4131
-  video_duration_string: "01:08:51"
+  video_duration: 4857
+  video_duration_string: "01:20:57"
   film_duration: 0
   film_duration_string: "00:00:00"
   images:
     - "00_Synthetic_Chemicals_Graphics"
     - "00_Synthetic_Chemicals_CanvaSlides"
   lecture_archive:
-    - "Synthetic_Chemicals_Pollutants"
+    - "Synthetic Chemicals & Pollutants - Iowa Cancer Rates"
   slides:
-    - "Synthetic Chemicals & Pollutants Slides"
+    - "Iowa's Cancer Problem"
+    - "PFAS Slides"
+  skip: true
+- title: "Synthetic Chemicals & Pollutants - Iowa Cancer Rates"
+  unit: "Toxins"
+  chapter: 4
+  section: 5
+  days_needed: 2
+  semesters:
+    - "26f"
+  course_prefix: "ENVN"
+  course_number: 4320
+  projects:
+    - "Human Health & the Environment Fall 2026"
+  background:
+    - "Cancer is falling nationwide. Except in Iowa."
+  videos:
+    - "Cancer is falling nationwide_ Except in Iowa_"
+    - "As cancer rates fall nationally, Iowa sees a troubling rise in diagnoses"
+    - "Iowa’s Cancer Rate Is Skyrocketing. Our Tests Prove Why"
+  area: "teaching"
+  tags:
+    - "teaching"
+    - "lesson"
+  created: "2026-08-29"
+  datetimeModified: "Saturday 29th August 2026 11:15:01"
+  dates:
+    - "2026-12-01T16:00:00"
+  class_days:
+    - "ENVN4320_W15D1"
+  course_name: "Human Health & the Environment"
+  class_start: "ENVN4320_W15D1"
+  date_start: "2026-12-01T16:00:00"
+  week_start: 15
+  class_end: "ENVN4320_W15D1"
+  date_end: "2026-12-01T16:00:00"
+  week_end: 15
+  background_possible:
+    - "Cancer is falling nationwide_ Except in Iowa_"
+  films_possible:
+    []
+  videos_possible:
+    - "As cancer rates fall nationally, Iowa sees a troubling rise in diagnoses"
+    - "Cancer is falling nationwide. Except in Iowa."
+    - "Iowa’s Cancer Rate Is Skyrocketing. Our Tests Prove Why"
+  background_duration: 683
+  background_duration_string: "00:11:23"
+  video_duration: 2023
+  video_duration_string: "00:33:43"
+  film_duration: 0
+  film_duration_string: "00:00:00"
+  images:
+    - "00_Synthetic_Chemicals_Graphics"
+    - "00_Synthetic_Chemicals_CanvaSlides"
+  lecture_archive:
+    - "Synthetic Chemicals & Pollutants - Iowa Cancer Rates"
+  slides:
+    - "Iowa's Cancer Problem"
+- title: "Synthetic Chemicals & Pollutants - PFAS"
+  unit: "Toxins"
+  chapter: 4
+  section: 5
+  days_needed: 2
+  semesters:
+    - "26f"
+  course_prefix: "ENVN"
+  course_number: 4320
+  projects:
+    - "Human Health & the Environment Fall 2026"
+  background:
+    - "Environmental Toxicology (POISONS + TRAIN DERAILMENT)  with Kimberly K Garrett"
+  videos:
+    - "How PFAS harm our health — and why they’re everywhere"
+    - "Why decades-old, toxic PFAS foam is still contaminating northern Michigan waterways"
+    - "How “forever chemicals” polluted America’s water"
+  area: "teaching"
+  tags:
+    - "teaching"
+    - "lesson"
+  created: "2026-08-29"
+  datetimeModified: "Saturday 29th August 2026 11:15:01"
+  dates:
+    - "2026-12-03T16:00:00"
+    - "2026-12-08T16:00:00"
+  class_days:
+    - "ENVN4320_W15D2"
+    - "ENVN4320_W16D1"
+  course_name: "Human Health & the Environment"
+  class_start: "ENVN4320_W15D2"
+  date_start: "2026-12-03T16:00:00"
+  week_start: 15
+  class_end: "ENVN4320_W16D1"
+  date_end: "2026-12-08T16:00:00"
+  week_end: 16
+  background_possible:
+    - "Environmental Toxicology (POISONS + TRAIN DERAILMENT)  with Kimberly K Garrett"
+  films_possible:
+    []
+  videos_possible:
+    - "How “forever chemicals” polluted America’s water"
+    - "How PFAS harm our health — and why they’re everywhere"
+    - "Why decades-old, toxic PFAS foam is still contaminating northern Michigan waterways"
+  background_duration: 4755
+  background_duration_string: "01:19:15"
+  video_duration: 2834
+  video_duration_string: "00:47:14"
+  film_duration: 0
+  film_duration_string: "00:00:00"
+  images:
+    - "00_Synthetic_Chemicals_Graphics"
+    - "00_Synthetic_Chemicals_CanvaSlides"
+  lecture_archive:
+    - "Synthetic Chemicals & Pollutants - Iowa Cancer Rates"
+  slides:
+    - "PFAS Slides"
 - title: "Thanksgiving Break ENVN4320"
   unit: "Breaks ENVN4320"
   chapter: 5
@@ -2416,16 +2463,15 @@
   created: "2026-08-29"
   datetimeModified: "Saturday 29th August 2026 11:15:01"
   dates:
-    - "2026-12-03T16:00:00"
-  class_days:
-    - "ENVN4320_W15D2"
+    []
+  class_days: null
   course_name: "Human Health & the Environment"
-  class_start: "ENVN4320_W15D2"
-  date_start: "2026-12-03T16:00:00"
-  week_start: 15
-  class_end: "ENVN4320_W15D2"
-  date_end: "2026-12-03T16:00:00"
-  week_end: 15
+  class_start: null
+  date_start: null
+  week_start: null
+  class_end: null
+  date_end: null
+  week_end: null
   background_possible:
     - "A new approach to fighting malaria"
     - "A New Test for Lyme Disease, Developed by High Schoolers"
@@ -2464,3 +2510,4 @@
   images:
     - "00_Vectors_Graphics"
     - "00_Vectors_CanvaSlides"
+  skip: true

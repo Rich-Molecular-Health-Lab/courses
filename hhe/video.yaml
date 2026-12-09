@@ -396,6 +396,7 @@
   class_days:
     - "ENVN4320_W13D1"
     - "ENVN4320_W13D2"
+    - "ENVN4320_W14D1"
   topics:
     - "Heavy Metals"
   themes:
@@ -403,6 +404,7 @@
   dates:
     - "2026-11-17T16:00:00"
     - "2026-11-19T16:00:00"
+    - "2026-11-24T16:00:00"
   course_name: "Human Health & the Environment"
   profile: "video"
   attachments:
@@ -423,6 +425,7 @@
     - "Agricultural Pollution"
     - "Synthetic Chemicals & Pollutants"
     - "Environmental Justice"
+    - "Synthetic Chemicals & Pollutants - Iowa Cancer Rates"
   genre: "Health"
   source: "PBS News"
   tags:
@@ -457,8 +460,11 @@
     - "ENVN4320_W12D1"
     - "ENVN4320_W14D1"
     - "ENVN4320_W15D1"
+    - "ENVN4320_W15D2"
+    - "ENVN4320_W16D1"
   topics:
     - "Synthetic Chemicals & Pollutants"
+    - "Synthetic Chemicals & Pollutants - Iowa Cancer Rates"
   themes:
     - "Toxins"
   dates:
@@ -482,6 +488,7 @@
     - "Human Health & the Environment Fall 2026"
   topics_possible:
     - "Synthetic Chemicals & Pollutants"
+    - "Synthetic Chemicals & Pollutants - Iowa Cancer Rates"
   genre: "News & Politics"
   source: "YouTube"
   tags:
@@ -513,6 +520,7 @@
       date: "2026-12-01T16:00:00"
   topics:
     - "Synthetic Chemicals & Pollutants"
+    - "Synthetic Chemicals & Pollutants - Iowa Cancer Rates"
   themes:
     - "Toxins"
   class_start: "ENVN4320_W15D1"
@@ -567,6 +575,7 @@
   class_days:
     - "ENVN4320_W13D1"
     - "ENVN4320_W13D2"
+    - "ENVN4320_W14D1"
   topics:
     - "Heavy Metals"
   themes:
@@ -574,6 +583,7 @@
   dates:
     - "2026-11-17T16:00:00"
     - "2026-11-19T16:00:00"
+    - "2026-11-24T16:00:00"
   course_name: "Human Health & the Environment"
   profile: "video"
   attachments:
@@ -743,6 +753,65 @@
   profile: "video"
   attachments:
     []
+- title: "How “forever chemicals” polluted America’s water"
+  video: "https://www.youtube.com/watch?v=sZHuZkUUYM4"
+  description: "Why 99% of Americans have these chemicals in their blood.Become a Video Lab member! http://bit.ly/video-labNorth Carolina’s Cape Fear River is a massive water system. It stretches across the lower"
+  duration_string: "00:12:06"
+  duration: "726"
+  creator: "Vox"
+  author: "Vox"
+  published_at: "2020-08-04"
+  released: "2020-08-04"
+  cover: "https://i.ytimg.com/vi/sZHuZkUUYM4/maxresdefault.jpg"
+  embed: "https://www.youtube.com/embed/sZHuZkUUYM4"
+  course_prefix: "ENVN"
+  course_number: "4320"
+  projects:
+    - "Human Health & the Environment Fall 2026"
+  topics_possible:
+    - "Synthetic Chemicals & Pollutants"
+    - "Endocrine Disrupting Chemicals"
+    - "Environmental Justice"
+    - "One Health"
+    - "Synthetic Chemicals & Pollutants - PFAS"
+  genre: "News & Politics"
+  source: "YouTube"
+  tags:
+    - "teaching"
+    - "resource"
+    - "video"
+  area: "teaching"
+  aspect_ratio: "16 / 9"
+  mx-uid: "sZHuZkUUYM4"
+  type: "video"
+  image: "![How “forever chemicals” polluted America’s water](https://i.ytimg.com/vi/sZHuZkUUYM4/maxresdefault.jpg)"
+  authors: "Vox"
+  series: "Vox"
+  published: "2020-08-04T00:00:00.000Z"
+  year: 2020
+  assigned: true
+  themes_possible:
+    - "Toxins"
+    - "Introduction"
+  author_first: "Vox"
+  author_last: "Vox"
+  author_display: "Vox"
+  class_days:
+    - "ENVN4320_W15D1"
+    - "ENVN4320_W15D2"
+    - "ENVN4320_W16D1"
+  topics:
+    - "Synthetic Chemicals & Pollutants"
+    - "Synthetic Chemicals & Pollutants - PFAS"
+  themes:
+    - "Toxins"
+  dates:
+    - "2026-12-03T16:00:00"
+    - "2026-12-08T16:00:00"
+  course_name: "Human Health & the Environment"
+  profile: "video"
+  attachments:
+    []
 - title: "How Can Walkable Cities Become the Norm  One Small Step"
   video: "https://www.youtube.com/watch?v=wz3OZajk2A0&t=25s"
   description: "Living in walkable cities is not only healthier for you, it's healthier for the environment — here’s how we can make more cities accessible and how that could benefit us in the long run. This episode"
@@ -826,6 +895,7 @@
     - "Endocrine Disrupting Chemicals"
     - "One Health"
     - "Environmental Justice"
+    - "Synthetic Chemicals & Pollutants - PFAS"
   genre: "News & Politics"
   source: "YouTube"
   tags:
@@ -851,12 +921,16 @@
   class_days:
     - "ENVN4320_W14D1"
     - "ENVN4320_W15D1"
+    - "ENVN4320_W15D2"
+    - "ENVN4320_W16D1"
   topics:
     - "Synthetic Chemicals & Pollutants"
+    - "Synthetic Chemicals & Pollutants - PFAS"
   themes:
     - "Toxins"
   dates:
-    - "2026-12-01T16:00:00"
+    - "2026-12-03T16:00:00"
+    - "2026-12-08T16:00:00"
   course_name: "Human Health & the Environment"
   profile: "video"
   attachments:
@@ -1020,6 +1094,7 @@
   class_days:
     - "ENVN4320_W13D1"
     - "ENVN4320_W13D2"
+    - "ENVN4320_W14D1"
   topics:
     - "Heavy Metals"
   themes:
@@ -1027,6 +1102,7 @@
   dates:
     - "2026-11-17T16:00:00"
     - "2026-11-19T16:00:00"
+    - "2026-11-24T16:00:00"
   course_name: "Human Health & the Environment"
   profile: "video"
   attachments:
@@ -1102,6 +1178,7 @@
   topics_possible:
     - "Synthetic Chemicals & Pollutants"
     - "Toxicology"
+    - "Synthetic Chemicals & Pollutants - Iowa Cancer Rates"
   genre: "News & Politics"
   source: "YouTube"
   tags:
@@ -1125,8 +1202,11 @@
   author_display: "More Perfect Union"
   class_days:
     - "ENVN4320_W15D1"
+    - "ENVN4320_W15D2"
+    - "ENVN4320_W16D1"
   topics:
     - "Synthetic Chemicals & Pollutants"
+    - "Synthetic Chemicals & Pollutants - Iowa Cancer Rates"
   themes:
     - "Toxins"
   dates:
@@ -1176,6 +1256,7 @@
   class_days:
     - "ENVN4320_W13D1"
     - "ENVN4320_W13D2"
+    - "ENVN4320_W14D1"
   topics:
     - "Heavy Metals"
   themes:
@@ -1183,6 +1264,7 @@
   dates:
     - "2026-11-17T16:00:00"
     - "2026-11-19T16:00:00"
+    - "2026-11-24T16:00:00"
   course_name: "Human Health & the Environment"
   profile: "video"
   attachments:
@@ -1230,6 +1312,7 @@
   class_days:
     - "ENVN4320_W13D1"
     - "ENVN4320_W13D2"
+    - "ENVN4320_W14D1"
   topics:
     - "Heavy Metals"
   themes:
@@ -1237,6 +1320,7 @@
   dates:
     - "2026-11-17T16:00:00"
     - "2026-11-19T16:00:00"
+    - "2026-11-24T16:00:00"
   course_name: "Human Health & the Environment"
   profile: "video"
   attachments:
@@ -1349,6 +1433,7 @@
   class_days:
     - "ENVN4320_W13D1"
     - "ENVN4320_W13D2"
+    - "ENVN4320_W14D1"
   topics:
     - "Heavy Metals"
   themes:
@@ -1356,6 +1441,7 @@
   dates:
     - "2026-11-17T16:00:00"
     - "2026-11-19T16:00:00"
+    - "2026-11-24T16:00:00"
   course_name: "Human Health & the Environment"
   profile: "video"
   attachments:
@@ -1403,6 +1489,7 @@
   class_days:
     - "ENVN4320_W13D1"
     - "ENVN4320_W13D2"
+    - "ENVN4320_W14D1"
   topics:
     - "Heavy Metals"
   themes:
@@ -1410,6 +1497,7 @@
   dates:
     - "2026-11-17T16:00:00"
     - "2026-11-19T16:00:00"
+    - "2026-11-24T16:00:00"
   course_name: "Human Health & the Environment"
   profile: "video"
   attachments:
@@ -1726,10 +1814,11 @@
   projects:
     - "Human Health & the Environment Fall 2026"
   topics_possible:
-    - "PFAS"
+    - "PFAS Slides"
     - "One Health"
     - "Environmental Justice"
     - "Synthetic Chemicals & Pollutants"
+    - "Synthetic Chemicals & Pollutants - PFAS"
   genre: "News & Politics"
   source: "YouTube"
   tags:
@@ -1756,12 +1845,16 @@
   class_days:
     - "ENVN4320_W14D1"
     - "ENVN4320_W15D1"
+    - "ENVN4320_W15D2"
+    - "ENVN4320_W16D1"
   topics:
     - "Synthetic Chemicals & Pollutants"
+    - "Synthetic Chemicals & Pollutants - PFAS"
   themes:
     - "Toxins"
   dates:
-    - "2026-12-01T16:00:00"
+    - "2026-12-03T16:00:00"
+    - "2026-12-08T16:00:00"
   course_name: "Human Health & the Environment"
   profile: "video"
   attachments:

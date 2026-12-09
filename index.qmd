@@ -8,17 +8,21 @@ listing:
     contents:
       - "*/hhe.qmd"
       - "hhe/topics/*.qmd"
+      - "hhe/assignment/*.qmd"
+      - "hhe/slides/*/index.html"
       - "hhe/film/*.qmd"
       - "hhe/video/*.qmd"
-      - "hhe/case_convos/*.qmd"
+      - "hhe/podcast/*.qmd"
       - "hhe/*.qmd"
   - id: conbio-updates
     contents:
       - "*/conbio.qmd"
       - "conbio/topics/*.qmd"
+      - "conbio/slides/*/index.html"
       - "conbio/film/*.qmd"
       - "conbio/video/*.qmd"
       - "conbio/case_convos/*.qmd"
+      - "conbio/textbook/*.qmd"
       - "conbio/*.qmd"
 ---
 

@@ -34,13 +34,15 @@
       date: "2026-12-01T16:00:00"
     - class_day: "ENVN4320_W15D2"
       date: "2026-12-03T16:00:00"
+    - class_day: "ENVN4320_W16D1"
+      date: "2026-12-08T16:00:00"
   duration_string: "00:11:50"
-  class_start: "ENVN4320_W15D2"
-  date_start: "2026-12-03T16:00:00"
-  week_start: 15
-  class_end: "ENVN4320_W15D2"
-  date_end: "2026-12-03T16:00:00"
-  week_end: 15
+  class_start: null
+  date_start: null
+  week_start: null
+  class_end: null
+  date_end: null
+  week_end: null
   topics_possible:
     - "Vectors"
     - "Epidemiology"
@@ -169,12 +171,12 @@
     - class_day: "ENVN4320_W16D1"
       date: "2026-12-08T16:00:00"
   duration_string: "00:21:48"
-  class_start: "ENVN4320_W16D1"
-  date_start: "2026-12-08T16:00:00"
-  week_start: 16
-  class_end: "ENVN4320_W16D1"
-  date_end: "2026-12-08T16:00:00"
-  week_end: 16
+  class_start: null
+  date_start: null
+  week_start: null
+  class_end: null
+  date_end: null
+  week_end: null
   topics_possible:
     - "Infectious Disease"
     - "One Health"
@@ -336,6 +338,7 @@
     []
 - topics:
     - "Synthetic Chemicals & Pollutants"
+    - "Synthetic Chemicals & Pollutants - Iowa Cancer Rates"
   themes:
     - "Toxins"
   classes_assigned:
@@ -368,6 +371,7 @@
   topics_possible:
     - "Agricultural Pollution"
     - "Synthetic Chemicals & Pollutants"
+    - "Synthetic Chemicals & Pollutants - Iowa Cancer Rates"
   type: "podcast"
   cover: "https://i.scdn.co/image/ab67656300005f1f35bb739af4bea6b3e521ae70"
   authors: "The Excerpt"
@@ -384,6 +388,8 @@
   class_days:
     - "ENVN4320_W14D1"
     - "ENVN4320_W15D1"
+    - "ENVN4320_W15D2"
+    - "ENVN4320_W16D1"
   dates:
     - "2026-12-01T16:00:00"
   profile: "podcast"
@@ -590,6 +596,7 @@
     []
 - topics:
     - "Synthetic Chemicals & Pollutants"
+    - "Synthetic Chemicals & Pollutants - PFAS"
   themes:
     - "Toxins"
   deadline: null
@@ -617,10 +624,11 @@
   duration: 4755
   duration_string: "01:19:15"
   topics_possible:
-    - "PFAS"
+    - "PFAS Slides"
     - "Heavy Metals"
     - "Synthetic Chemicals & Pollutants"
     - "Environmental Justice"
+    - "Synthetic Chemicals & Pollutants - PFAS"
   themes_possible:
     - "Toxins"
     - "Introduction"
@@ -645,11 +653,13 @@
       date: "2026-11-24T16:00:00"
     - class_day: "ENVN4320_W15D1"
       date: "2026-12-01T16:00:00"
-  class_start: "ENVN4320_W15D1"
-  date_start: "2026-12-01T16:00:00"
+    - class_day: "ENVN4320_W15D2"
+      date: "2026-12-03T16:00:00"
+  class_start: "ENVN4320_W15D2"
+  date_start: "2026-12-03T16:00:00"
   week_start: 15
-  class_end: "ENVN4320_W15D1"
-  date_end: "2026-12-01T16:00:00"
+  class_end: "ENVN4320_W15D2"
+  date_end: "2026-12-03T16:00:00"
   week_end: 15
   profile: "podcast"
   attachments:
@@ -1143,13 +1153,15 @@
       date: "2026-12-01T16:00:00"
     - class_day: "ENVN4320_W15D2"
       date: "2026-12-03T16:00:00"
+    - class_day: "ENVN4320_W16D1"
+      date: "2026-12-08T16:00:00"
   duration_string: "00:28:42"
-  class_start: "ENVN4320_W15D2"
-  date_start: "2026-12-03T16:00:00"
-  week_start: 15
-  class_end: "ENVN4320_W15D2"
-  date_end: "2026-12-03T16:00:00"
-  week_end: 15
+  class_start: null
+  date_start: null
+  week_start: null
+  class_end: null
+  date_end: null
+  week_end: null
   topics_possible:
     - "Vectors"
     - "Epidemiology"
@@ -1211,12 +1223,12 @@
   series_spotify: "https://open.spotify.com/show/2hmkzUtix0qTqvtpPcMzEL"
   duration: 4589
   duration_string: "01:16:29"
-  class_start: "ENVN4320_W16D1"
-  date_start: "2026-12-08T16:00:00"
-  week_start: 16
-  class_end: "ENVN4320_W16D1"
-  date_end: "2026-12-08T16:00:00"
-  week_end: 16
+  class_start: null
+  date_start: null
+  week_start: null
+  class_end: null
+  date_end: null
+  week_end: null
   topics_possible:
     - "Epidemics & Pandemics"
     - "Infectious Disease"
@@ -1343,13 +1355,15 @@
       date: "2026-12-01T16:00:00"
     - class_day: "ENVN4320_W15D2"
       date: "2026-12-03T16:00:00"
+    - class_day: "ENVN4320_W16D1"
+      date: "2026-12-08T16:00:00"
   duration_string: "00:11:59"
-  class_start: "ENVN4320_W15D2"
-  date_start: "2026-12-03T16:00:00"
-  week_start: 15
-  class_end: "ENVN4320_W15D2"
-  date_end: "2026-12-03T16:00:00"
-  week_end: 15
+  class_start: null
+  date_start: null
+  week_start: null
+  class_end: null
+  date_end: null
+  week_end: null
   topics_possible:
     - "Vectors"
     - "Epidemics & Pandemics"
@@ -1475,13 +1489,15 @@
       date: "2026-12-01T16:00:00"
     - class_day: "ENVN4320_W15D2"
       date: "2026-12-03T16:00:00"
+    - class_day: "ENVN4320_W16D1"
+      date: "2026-12-08T16:00:00"
   duration_string: "00:13:14"
-  class_start: "ENVN4320_W15D2"
-  date_start: "2026-12-03T16:00:00"
-  week_start: 15
-  class_end: "ENVN4320_W15D2"
-  date_end: "2026-12-03T16:00:00"
-  week_end: 15
+  class_start: null
+  date_start: null
+  week_start: null
+  class_end: null
+  date_end: null
+  week_end: null
   topics_possible:
     - "Vectors"
     - "Infectious Disease"

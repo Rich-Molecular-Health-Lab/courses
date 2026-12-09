@@ -9,12 +9,10 @@
   class_days:
     - "BIOL4120_W14D1"
     - "BIOL4120_W15D2"
-    - "BIOL4120_W16D1"
     - "BIOL4120_W16D2"
   dates:
     - "2026-11-23T16:00:00"
     - "2026-12-02T16:00:00"
-    - "2026-12-07T16:00:00"
     - "2026-12-09T16:00:00"
   exams: null
   films:
@@ -36,13 +34,13 @@
   created: "2026-08-29"
   datetimeModified: "Saturday 29th August 2026 11:40:47"
   content:
-    []
+    - "Community & Ecosystem Approaches Slides"
   background:
     - "Endangered species management - the US experience"
     - "miranda_etal_2023a"
     - "Conservation planning and priorities"
   slides:
-    []
+    - "Community & Ecosystem Approaches Slides"
   course_name: "Conservation Biology"
   videos:
     []
@@ -289,6 +287,7 @@
     - "BIOL4120_W13D2"
     - "BIOL4120_W15D1"
     - "BIOL4120_W15D2"
+    - "BIOL4120_W16D1"
     - "BIOL4120_W4D2"
     - "BIOL4120_W5D2"
     - "BIOL4120_W6D1"
@@ -314,6 +313,7 @@
     - "2026-11-18T16:00:00"
     - "2026-11-30T16:00:00"
     - "2026-12-02T16:00:00"
+    - "2026-12-07T16:00:00"
   exams: null
   films:
     - "Shark Hunters"
@@ -400,7 +400,7 @@
   class_start: "BIOL4120_W4D2"
   date_start: "2026-09-16T16:00:00"
   week_start: 4
-  class_end: "BIOL4120_W15D2"
-  date_end: "2026-12-02T16:00:00"
-  week_end: 15
+  class_end: "BIOL4120_W16D1"
+  date_end: "2026-12-07T16:00:00"
+  week_end: 16
   title: "Threats to Biodiversity"

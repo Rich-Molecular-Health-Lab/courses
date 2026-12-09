@@ -46,7 +46,8 @@ get_icon <- function(x, size = NULL) {
     "link"       = "fa-solid fa-link",
     "pdf"        = "fa-solid fa-file-pdf",
     "topic"      = "fa-solid fa-arrow-up-right-from-square",
-    "page"       = "fa-solid fa-arrow-up-right-from-square"
+    "page"       = "fa-solid fa-arrow-up-right-from-square",
+    "assignment" = "fa-solid fa-pen-to-square"
   )
   icon <- if (is.null(size)) name else paste(name, size)
   return(str_glue("<i class='{icon}'></i>"))
@@ -80,6 +81,7 @@ flatten_background <- function(x) {
 }
 
 blank_rows <- function(x) {
+  assignments <- if ("assignments" %in% names(x) && length(pluck(x, "assignments")) > 0)    pluck(x, "assignments" ) else ""
   cases <- if ("cases" %in% names(x) && length(pluck(x, "cases")) > 0)    pluck(x, "cases" ) else ""
   slides <- if ("slides" %in% names(x) && length(pluck(x, "slides")) > 0) pluck(x, "slides") else ""
   topics <- if ("topics" %in% names(x) && length(pluck(x, "topics")) > 0) pluck(x, "topics") else ""
@@ -108,6 +110,10 @@ populate_schedule <- function(course = str_remove(params$course, "_.+$")) {
       2,
       \(x) modify_at(x, "slides", \(y) map(y, content_slides))
     ) %>%
+  map_depth(
+    2,
+    \(x) modify_at(x, "assignments", \(y) map(y, content_assignment))
+  ) %>%
     map_depth(
       2,
       \(x) list_assign(
@@ -115,6 +121,7 @@ populate_schedule <- function(course = str_remove(params$course, "_.+$")) {
         background = flatten_background(x),
         topics     = flatten_content(x, "topics"),
         slides     = flatten_content(x, "slides"),
+        assignments = flatten_content(x, "assignments"),
         cases      = flatten_content(x, "case_convo")
       )
     ) %>%
@@ -164,6 +171,17 @@ content_slides <- function(slides) {
 
 
 
+content_assignment <- function(assignments) {
+  if (is.null(assignments) || length(assignments) < 1) return(NA_character_)
+  links <- map(assignments, \(x) icon_link(pluck(x, "path"), icon = get_icon("assignment", size = "fa-lg"))) %>%
+    unlist() %>%
+    unique() %>%
+    str_flatten(na.rm = TRUE)
+  return(str_glue("<li class='list-group-item list-group-item-info d-flex justify-content-between align-items-center'><span class='badge bg-info me-1 float-start'>Assignments</span><span class='float-end'>{links}</span></li>"))
+}
+
+
+
 content_background <- function(x) {
   if (is.null(x) || length(x) < 1) return(NA_character_)
   type <- pluck(x, "type")
@@ -200,7 +218,7 @@ content_background <- function(x) {
 }
 
 day_card <- function(x) {
-  str_glue_data(x, "<div class='list-group-item card {class} m-1 p-1 w-50'><div class='card-header'>{date}</div><div class='card-body'><h5 class='card-title'>{topics}</h5><h6 class='card-subtitle text-muted mb-3'>{unit}</h6><ul class='list-group my-3'>{background}{cases}{slides}</ul></div></div>")
+  str_glue_data(x, "<div class='list-group-item card {class} m-1 p-1 w-50'><div class='card-header'>{date}</div><div class='card-body'><h5 class='card-title'>{topics}</h5><h6 class='card-subtitle text-muted mb-3'>{unit}</h6><ul class='list-group my-3'>{background}{cases}{slides}{assignments}</ul></div></div>")
 }
 
 accord_week <- function(x, idx) {

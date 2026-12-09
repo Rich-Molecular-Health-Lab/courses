@@ -1,0 +1,1658 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+
+    <title>PFAS</title>
+    <link rel="stylesheet" href="dist/reset.css">
+    <link rel="stylesheet" href="dist/reveal.css" />
+    <link rel="stylesheet" href="css/slides-extended.css" />
+    <link rel="stylesheet" href="dist/theme/consult.css" id="theme" />
+    <link rel="stylesheet" href="plugin/highlight/zenburn.css" />
+    <link rel="stylesheet" href="plugin/customcontrols/style.css">
+    <link rel="stylesheet" href="plugin/chalkboard/style.css">
+
+    <link rel="stylesheet" href="plugin/reveal-pointer/pointer.css" />
+
+    <link rel="stylesheet" href="css/slides-teaching.css" />
+
+    <script defer src="dist/fontawesome/all.min.js"></script>
+
+    <script type="text/javascript">
+        function pageInIframe() {
+            return (window.location !== window.parent.location);
+        }
+
+        let forgetPop = true;
+        function onPopState(event) {
+            if(forgetPop){
+                forgetPop = false;
+            } else if( pageInIframe()) {
+                parent.postMessage(event.target.location.href, "app://obsidian.md");
+            }
+        }
+        window.onpopstate = onPopState;
+        window.onmessage = event => {
+            if(event.data == "reload"){
+                window.document.location.reload();
+            }
+            forgetPop = true;
+        }
+
+        function fitElements() {
+            const itemsToFit = document.getElementsByClassName('fitText');
+            for (const item in itemsToFit) {
+                if (Object.hasOwnProperty.call(itemsToFit, item)) {
+                    const element = itemsToFit[item];
+                    fitElement(element, 1, 1000);
+                    element.classList.remove('fitText');
+                }
+            }
+        }
+
+        function fitElement(element, start, end) {
+
+            let size = (end + start) / 2;
+            element.style.fontSize = `${size}px`;
+
+            if (Math.abs(start - end) < 1) {
+                while (element.scrollHeight > element.offsetHeight) {
+                    size--;
+                    element.style.fontSize = `${size}px`;
+                }
+                return;
+            }
+
+            if (element.scrollHeight > element.offsetHeight) {
+                fitElement(element, start, size);
+            } else {
+                fitElement(element, size, end);
+            }
+        }
+
+        document.onreadystatechange = () => {
+            fitElements();
+            if (document.readyState === 'complete') {
+                if (pageInIframe() && window.location.href.indexOf("?export") != -1){
+                    parent.postMessage(event.target.location.href, "app://obsidian.md");
+                }
+                if (window.location.href.indexOf("print-pdf") != -1){
+                    let stateCheck = setInterval(() => {
+                        clearInterval(stateCheck);
+                        window.print();
+                    }, 250);
+                }
+            }
+        };
+    </script>
+</head>
+
+<body>
+    <div class="reveal">
+        <div class="slides"><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 700px; width: 960px; min-height: 700px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="presentation-title" style="position: absolute; left: 1%; top: 0%; height: 10%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+PFAS
+ 
+</div>
+
+ 
+</div> 
+
+<div class="slide-image" style="position: absolute; left: 2%; top: 7%; height: 68%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+
+
+<div class="block">
+
+<img src="2_Areas/24_Teaching/ENVN4320_Human_Health_the_Environment/figures/synthetic_chemicals/pfas_inhalation.png" alt="" style="object-fit: scale-down">
+
+
+</div>
+
+ <!-- .element: class="fit-image" -->
+
+</div>
+
+<div class="presentation-subtitle" style="position: absolute; left: 0%; top: 80%; height: 5%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+
+
+<div class="block">
+
+Toxins
+
+</div>
+
+
+
+
+</div>
+
+<div class="presentation-date" style="position: absolute; left: 48%; top: 80%; height: 5%; width: 50%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+
+
+<div class="block">
+
+December 1, 2026, December 3, 2026
+
+</div>
+
+
+ 
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+<div class="footer-course" style="position: absolute; left: 0%; top: 85%; height: 5%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+Human Health & the Environment (ENVN 4320)
+
+</div>
+
+
+
+</div> 
+
+<div class="footer-copyrite" style="position: absolute; left: 74%; top: 85%; height: 5%; width: 25%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+ © 2026 Alicia M. Rich, Ph.D.
+ 
+</div>
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 700px; width: 960px; min-height: 700px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="slide-title" style="position: absolute; left: 1%; top: 0%; height: 6%; width: 98%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+How PFAS Harm Our Health — and Why They're Everywhere
+
+</div>
+
+ 
+</div> 
+
+<div class="" style="position: absolute; left: 1%; top: 7%; height: 85%; width: 98%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+<div class="block">
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/VfYNGZJIlB4" title="How PFAS harm our health — and why they're everywhere" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+</div>
+
+
+
+</div> 
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+<div class="footer-course" style="position: absolute; left: 0%; top: 85%; height: 5%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+ENVN 4320 Human Health & the Environment
+</div>
+
+
+
+</div> 
+
+<div class="footer-copyrite" style="position: absolute; left: 74%; top: 85%; height: 5%; width: 25%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+ © 2026 Alicia M. Rich, Ph.D.
+ 
+</div>
+</div>
+
+<aside class="notes"><p>Play this video in class or assign as pre-class viewing. It covers the full lifecycle of PFAS from industrial use to human exposure to health effects. Pause at key moments to discuss specific health outcomes or contamination stories (e.g., Hoosick Falls, Camp Lejeune).</p>
+<p>PBS NewsHour (2026). A 27-minute deep dive into PFAS chemistry, health effects, contamination pathways, and regulatory responses. Features investigative journalist Mariah Blake and scientist Laurel Schaider from the Silent Spring Institute.</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 700px; width: 960px; min-height: 700px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="slide-title" style="position: absolute; left: 1%; top: 0%; height: 6%; width: 98%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+Where PFAS Come From
+
+</div>
+
+ 
+</div> 
+
+<div class="" style="position: absolute; left: 1%; top: 7%; height: 85%; width: 98%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+<div class="block">
+
+<img src="4_System/43_Attachments/2_Areas/24_Teaching/ENVN4320_Human_Health_the_Environment/PFAS-2.png" alt="" style="object-fit: scale-down">
+
+
+</div>
+
+
+
+</div> 
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+<div class="footer-course" style="position: absolute; left: 0%; top: 85%; height: 5%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+ENVN 4320 Human Health & the Environment
+</div>
+
+
+
+</div> 
+
+<div class="footer-copyrite" style="position: absolute; left: 74%; top: 85%; height: 5%; width: 25%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+ © 2026 Alicia M. Rich, Ph.D.
+ 
+</div>
+</div>
+
+<aside class="notes"><p>The ubiquity of PFAS exposure is striking. Use this to emphasize that this is not a problem of individual consumer choice alone — it&#39;s a systemic contamination issue.</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 700px; width: 960px; min-height: 700px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="slide-title" style="position: absolute; left: 1%; top: 0%; height: 6%; width: 97%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+What Are PFAS?
+
+</div>
+
+ 
+</div> 
+
+
+<div class="text-row" style="position: absolute; left: 1%; top: 6%; height: 10%; width: 97%; display: flex; flex-direction: column; align-items: start; justify-content: flex-start" align="left">
+
+
+<div class="block">
+
+**PFAS** = Per- and Polyfluoroalkyl Substances, also known as "Forever Chemicals"
+</div>
+
+
+
+
+</div>
+
+<div class="has-light-background stretch-row flex-even" style="background-color: #ffffffBF; padding: 1px 1px 1px 5px; box-sizing: border-box; position: absolute; left: 1%; top: 14%; height: 72%; width: 97%; display: flex; flex-direction: row; align-items: start; justify-content: start" align="stretch">
+
+
+<div class="block">
+
+<img src="4_System/43_Attachments/2_Areas/24_Teaching/ENVN4320_Human_Health_the_Environment/PFAS-1.png" alt="" style="object-fit: scale-down">
+
+
+</div>
+
+<!-- .element: class="fit-image" -->
+
+
+
+
+
+
+
+
+
+
+
+<div class="block">
+
+<div class="block">
+
+<!-- .element: class="divider-rows" -->
+Composition<!-- .element: class="divider" -->
+- A class of highly persistent synthetic chemicals with:
+	+ A long chain of carbons bonded to fluorine atoms (hydrophobic tail)
+	+ A polar functional group (hydrophilic head)
+</div>
+
+
+
+<div class="block">
+
+<!-- .element: class="divider-list" -->
+Utility<!-- .element: class="divider" -->
+- &shy;<!-- .element: class="fragment" data-fragment-index="3" -->Resist heat, water, and oil
+- &shy;<!-- .element: class="fragment" data-fragment-index="4" -->Non-stick, stain-resistant, waterproof, grease-proof properties
+- &shy;<!-- .element: class="fragment" data-fragment-index="5" -->Valuable in industrial and consumer applications
+
+Persistence<!-- .element: class="divider" -->
+- &shy;<!-- .element: class="fragment" data-fragment-index="6" -->Extremely stable
+- &shy;<!-- .element: class="fragment" data-fragment-index="7" -->High affinity for fats and lipids
+- &shy;<!-- .element: class="fragment" data-fragment-index="8" -->Persist indefinitely in soil, water, and living organisms
+- &shy;<!-- .element: class="fragment" data-fragment-index="9" -->Accumulate and biomagnify
+
+</div>
+
+
+
+</div>
+
+
+
+
+
+
+
+</div> 
+
+<div class="source" style="position: absolute; left: 1%; top: 87%; height: 3%; width: 93%; display: flex; flex-direction: column; align-items: start; justify-content: end" >
+
+
+
+
+</div>
+
+<div class="fragment" style="padding: 1px 20px; box-sizing: border-box; position: absolute; left: 1%; top: 77%; height: 3%; width: 97%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+
+
+
+
+</div>
+
+<div class="footer-course" style="position: absolute; left: 0%; top: 85%; height: 5%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+ENVN 4320 Human Health & the Environment
+</div>
+
+
+
+</div> 
+
+<div class="footer-copyrite" style="position: absolute; left: 74%; top: 85%; height: 5%; width: 25%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+ © 2026 Alicia M. Rich, Ph.D.
+ 
+</div>
+</div>
+
+<aside class="notes"><p>The dual nature of PFAS — useful but persistent — is key to understanding why they became so widespread and why they&#39;re so hard to remove from the environment.</p>
+</aside></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 700px; width: 960px; min-height: 700px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="slide-title" style="position: absolute; left: 1%; top: 0%; height: 6%; width: 97%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+PFOA (Perfluorooctanoic Acid, "C-8")
+</div>
+
+ 
+</div> 
+
+
+<div class="text-row" style="position: absolute; left: 1%; top: 6%; height: 10%; width: 97%; display: flex; flex-direction: column; align-items: start; justify-content: flex-start" align="left">
+
+
+<div class="block">
+
+Longer carbon chains persist longer in the body. This is why PFOA and PFOS are the most studied and regulated.
+</div>
+
+
+
+
+</div>
+
+<div class="has-light-background stretch-row flex-even" style="background-color: #ffffffBF; padding: 1px 1px 1px 5px; box-sizing: border-box; position: absolute; left: 1%; top: 14%; height: 72%; width: 97%; display: flex; flex-direction: row; align-items: start; justify-content: start" align="stretch">
+
+
+<div class="block">
+
+<img src="2_Areas/24_Teaching/ENVN4320_Human_Health_the_Environment/figures/synthetic_chemicals/try_teflon.jpg" alt="" style="object-fit: scale-down">
+
+</div>
+
+<!-- .element: class="fit-image" -->
+
+
+
+
+
+
+
+
+
+
+
+<div class="block">
+
+<div class="block">
+
+<!-- .element: class="callout-label" -->
+### Historical use<!-- .element: style="--accent-color: #1b85b8" -->
+
+Production of non-stick coatings, water-resistant textiles, industrial applications<!-- .element: class="fragment" element style="--accent-color:#1b85b81A;" -->
+### Long carbon chain<!-- .element: style="--accent-color: #559e83" -->
+
+8 carbons with fluorine bonds<!-- .element: class="fragment" element style="--accent-color:#559e831A;" -->
+### Functional group<!-- .element: style="--accent-color: #ae5a41" -->
+
+Carboxylic acid<!-- .element: class="fragment" element style="--accent-color:#ae5a411A;" -->
+### Persistence<!-- .element: style="--accent-color: #c3cb71" -->
+
+Very high; long half-life in human body<!-- .element: class="fragment" element style="--accent-color:#c3cb711A;" -->
+
+</div>
+
+
+
+</div>
+
+
+
+
+
+
+</div> 
+
+<div class="source" style="position: absolute; left: 1%; top: 87%; height: 3%; width: 93%; display: flex; flex-direction: column; align-items: start; justify-content: end" >
+
+
+
+
+</div>
+
+<div class="fragment" style="padding: 1px 20px; box-sizing: border-box; position: absolute; left: 1%; top: 77%; height: 3%; width: 97%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+
+
+
+
+</div>
+
+<div class="footer-course" style="position: absolute; left: 0%; top: 85%; height: 5%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+ENVN 4320 Human Health & the Environment
+</div>
+
+
+
+</div> 
+
+<div class="footer-copyrite" style="position: absolute; left: 74%; top: 85%; height: 5%; width: 25%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+ © 2026 Alicia M. Rich, Ph.D.
+ 
+</div>
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 700px; width: 960px; min-height: 700px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="slide-title" style="position: absolute; left: 1%; top: 0%; height: 6%; width: 97%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+PFOS (Perfluorooctane Sulfonate)
+
+</div>
+
+ 
+</div> 
+
+
+<div class="text-row" style="position: absolute; left: 1%; top: 6%; height: 10%; width: 97%; display: flex; flex-direction: column; align-items: start; justify-content: flex-start" align="left">
+
+
+<div class="block">
+
+Longer carbon chains persist longer in the body. This is why PFOA and PFOS are the most studied and regulated.
+</div>
+
+
+
+
+</div>
+
+<div class="has-light-background stretch-row flex-even" style="background-color: #ffffffBF; padding: 1px 1px 1px 5px; box-sizing: border-box; position: absolute; left: 1%; top: 14%; height: 72%; width: 97%; display: flex; flex-direction: row; align-items: start; justify-content: start" align="stretch">
+
+
+<div class="block">
+
+<img src="2_Areas/24_Teaching/ENVN4320_Human_Health_the_Environment/figures/synthetic_chemicals/foam_navy.jpeg" alt="" style="object-fit: scale-down">
+
+</div>
+
+<!-- .element: class="fit-image" -->
+
+
+
+
+
+
+
+
+
+
+
+<div class="block">
+
+<div class="block">
+
+<!-- .element: class="callout-label" -->
+### Historical use<!-- .element: style="--accent-color: #1b85b8" -->
+
+Firefighting foams (AFFF), industrial processes, some consumer products<!-- .element: class="fragment" element style="--accent-color:#1b85b81A;" -->
+### Long carbon chain<!-- .element: style="--accent-color: #559e83" -->
+
+8 carbons with fluorine bonds<!-- .element: class="fragment" element style="--accent-color:#559e831A;" -->
+### Functional group<!-- .element: style="--accent-color: #ae5a41" -->
+
+Sulfonic acid<!-- .element: class="fragment" element style="--accent-color:#ae5a411A;" -->
+### Persistence<!-- .element: style="--accent-color: #c3cb71" -->
+
+Very high; long half-life in human body<!-- .element: class="fragment" element style="--accent-color:#c3cb711A;" -->
+### Major Source<!-- .element: style="--accent-color: #666547" -->
+
+Military bases, airports<!-- .element: class="fragment" element style="--accent-color:#6665471A;" -->
+
+</div>
+
+
+
+</div>
+
+
+
+
+
+
+</div> 
+
+<div class="source" style="position: absolute; left: 1%; top: 87%; height: 3%; width: 93%; display: flex; flex-direction: column; align-items: start; justify-content: end" >
+
+
+
+
+</div>
+
+<div class="fragment" style="padding: 1px 20px; box-sizing: border-box; position: absolute; left: 1%; top: 77%; height: 3%; width: 97%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+
+
+
+
+</div>
+
+<div class="footer-course" style="position: absolute; left: 0%; top: 85%; height: 5%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+ENVN 4320 Human Health & the Environment
+</div>
+
+
+
+</div> 
+
+<div class="footer-copyrite" style="position: absolute; left: 74%; top: 85%; height: 5%; width: 25%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+ © 2026 Alicia M. Rich, Ph.D.
+ 
+</div>
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 700px; width: 960px; min-height: 700px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="slide-title" style="position: absolute; left: 1%; top: 0%; height: 6%; width: 97%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+PFBS (Perfluorobutanesulfonic Acid)
+
+</div>
+
+ 
+</div> 
+
+
+<div class="text-row" style="position: absolute; left: 1%; top: 6%; height: 10%; width: 97%; display: flex; flex-direction: column; align-items: start; justify-content: flex-start" align="left">
+
+
+<div class="block">
+
+Longer carbon chains persist longer in the body. This is why PFOA and PFOS are the most studied and regulated.
+</div>
+
+
+
+
+</div>
+
+<div class="has-light-background stretch-row flex-even" style="background-color: #ffffffBF; padding: 1px 1px 1px 5px; box-sizing: border-box; position: absolute; left: 1%; top: 14%; height: 72%; width: 97%; display: flex; flex-direction: row; align-items: start; justify-content: start" align="stretch">
+
+
+<div class="block">
+
+<img src="2_Areas/24_Teaching/ENVN4320_Human_Health_the_Environment/figures/synthetic_chemicals/stain_proof.jpeg" alt="" style="object-fit: scale-down">
+
+</div>
+
+<!-- .element: class="fit-image" -->
+
+
+
+
+
+
+
+
+
+
+
+<div class="block">
+
+<div class="block">
+
+<!-- .element: class="callout-label" -->
+### Historical use<!-- .element: style="--accent-color: #1b85b8" -->
+
+Certain polymers and consumer products (sometimes marketed as "safer" alternatives)<!-- .element: class="fragment" element style="--accent-color:#1b85b81A;" -->
+### Shorter carbon chain<!-- .element: style="--accent-color: #559e83" -->
+
+4 carbons with fluorine bonds<!-- .element: class="fragment" element style="--accent-color:#559e831A;" -->
+### Functional group<!-- .element: style="--accent-color: #ae5a41" -->
+
+Sulfonic acid<!-- .element: class="fragment" element style="--accent-color:#ae5a411A;" -->
+### Persistence<!-- .element: style="--accent-color: #c3cb71" -->
+
+Shorter half-life in human body compared to PFOA/PFOS<!-- .element: class="fragment" element style="--accent-color:#c3cb711A;" -->
+
+</div>
+
+
+
+</div>
+
+
+
+
+
+
+</div> 
+
+<div class="source" style="position: absolute; left: 1%; top: 87%; height: 3%; width: 93%; display: flex; flex-direction: column; align-items: start; justify-content: end" >
+
+
+
+
+</div>
+
+<div class="fragment" style="padding: 1px 20px; box-sizing: border-box; position: absolute; left: 1%; top: 77%; height: 3%; width: 97%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+
+
+
+
+</div>
+
+<div class="footer-course" style="position: absolute; left: 0%; top: 85%; height: 5%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+ENVN 4320 Human Health & the Environment
+</div>
+
+
+
+</div> 
+
+<div class="footer-copyrite" style="position: absolute; left: 74%; top: 85%; height: 5%; width: 25%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+ © 2026 Alicia M. Rich, Ph.D.
+ 
+</div>
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 700px; width: 960px; min-height: 700px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="has-light-background stretch-row flex-even" style="background-color: #ffffffBF; padding: 0px 1px 1px 5px; box-sizing: border-box; position: absolute; left: 1%; top: 0%; height: 85%; width: 97%; display: flex; flex-direction: row; align-items: start; justify-content: start" align="stretch">
+ 
+
+
+
+
+
+<img src="2_Areas/24_Teaching/ENVN4320_Human_Health_the_Environment/figures/synthetic_chemicals/pfas_integrated_framework.png" alt="" style="object-fit: scale-down">
+
+
+
+
+
+<!-- .element: class="fit-image" -->
+
+</div> 
+
+<div class="source" style="position: absolute; left: 1%; top: 87%; height: 3%; width: 93%; display: flex; flex-direction: column; align-items: start; justify-content: end" >
+
+
+<div class="block">
+
+Ingwani, et al. 2026. Preprints. https://doi.org/10.20944/preprints202608.0002.v1
+</div>
+
+
+
+
+</div>
+
+<div class="footer-course" style="position: absolute; left: 0%; top: 85%; height: 5%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+ENVN 4320 Human Health & the Environment
+</div>
+
+
+
+</div> 
+
+<div class="footer-copyrite" style="position: absolute; left: 74%; top: 85%; height: 5%; width: 25%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+ © 2026 Alicia M. Rich, Ph.D.
+ 
+</div>
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 700px; width: 960px; min-height: 700px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="slide-title" style="position: absolute; left: 1%; top: 0%; height: 6%; width: 97%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+The C8 Health Project: PFOA Exposure
+</div>
+
+ 
+</div> 
+
+
+<div class="text-row" style="position: absolute; left: 1%; top: 6%; height: 10%; width: 97%; display: flex; flex-direction: column; align-items: start; justify-content: flex-start" align="left">
+
+
+<div class="block">
+
+Created as part of a class-action settlement, enrolled 69,030 residents across six affected water districts in Ohio and West Virginia.
+</div>
+
+
+
+
+</div>
+
+<div class="has-light-background stretch-row flex-even" style="background-color: #ffffffBF; padding: 1px 1px 1px 5px; box-sizing: border-box; position: absolute; left: 1%; top: 14%; height: 72%; width: 97%; display: flex; flex-direction: row; align-items: start; justify-content: start" align="stretch">
+
+
+<div class="block">
+
+<img src="2_Areas/24_Teaching/ENVN4320_Human_Health_the_Environment/figures/synthetic_chemicals/c8_map.jpg" alt="" style="object-fit: scale-down">
+
+</div>
+
+<!-- .element: class="fit-image" -->
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="block">
+
+<div class="block">
+
+<!-- .element: class="callout-label" -->
+### Data Collection<!-- .element: style="--accent-color: #1b85b8" -->
+
+Participants completed detailed health questionnaires, underwent clinical lab tests, and had their blood tested for PFOA and other perfluorocarbons.<!-- .element: class="fragment" element style="--accent-color:#1b85b81A;" -->
+### C8 Science Panel<!-- .element: style="--accent-color: #ae5a41" -->
+
+ Three court-appointed epidemiologists analyzed the data and ran follow-up studies to determine whether there was a "probable link" between PFOA exposure and human diseases.<!-- .element: class="fragment" element style="--accent-color:#ae5a411A;" -->
+### PFOA Results<!-- .element: style="--accent-color: #559e83" -->
+
+Study participants had a geometric mean serum PFOA level of 32.91 ng/mL (~ 500% higher than general U.S. levels at the time).<!-- .element: class="fragment" element style="--accent-color:#559e831A;" -->
+
+</div>
+
+
+
+</div>
+
+
+
+
+
+
+</div> 
+
+<div class="source" style="position: absolute; left: 1%; top: 87%; height: 3%; width: 93%; display: flex; flex-direction: column; align-items: start; justify-content: end" >
+
+
+
+
+</div>
+
+<div class="fragment" style="padding: 1px 20px; box-sizing: border-box; position: absolute; left: 1%; top: 77%; height: 3%; width: 97%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+
+
+
+
+</div>
+
+<div class="footer-course" style="position: absolute; left: 0%; top: 85%; height: 5%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+ENVN 4320 Human Health & the Environment
+</div>
+
+
+
+</div> 
+
+<div class="footer-copyrite" style="position: absolute; left: 74%; top: 85%; height: 5%; width: 25%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+ © 2026 Alicia M. Rich, Ph.D.
+ 
+</div>
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 700px; width: 960px; min-height: 700px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="has-light-background stretch-row flex-even" style="background-color: #ffffffBF; padding: 0px 1px 1px 5px; box-sizing: border-box; position: absolute; left: 1%; top: 0%; height: 85%; width: 97%; display: flex; flex-direction: row; align-items: start; justify-content: start" align="stretch">
+ 
+
+
+
+
+<img src="2_Areas/24_Teaching/ENVN4320_Human_Health_the_Environment/figures/synthetic_chemicals/pfas_toxicokinetics.png" alt="" style="object-fit: scale-down">
+
+
+
+
+
+
+<!-- .element: class="fit-image" -->
+
+</div> 
+
+<div class="source" style="position: absolute; left: 1%; top: 87%; height: 3%; width: 93%; display: flex; flex-direction: column; align-items: start; justify-content: end" >
+
+
+<div class="block">
+
+Ingwani, et al. 2026. Preprints. https://doi.org/10.20944/preprints202608.0002.v1
+</div>
+
+
+
+
+</div>
+
+<div class="footer-course" style="position: absolute; left: 0%; top: 85%; height: 5%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+ENVN 4320 Human Health & the Environment
+</div>
+
+
+
+</div> 
+
+<div class="footer-copyrite" style="position: absolute; left: 74%; top: 85%; height: 5%; width: 25%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+ © 2026 Alicia M. Rich, Ph.D.
+ 
+</div>
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 700px; width: 960px; min-height: 700px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="has-light-background stretch-row flex-even" style="background-color: #ffffffBF; padding: 0px 1px 1px 5px; box-sizing: border-box; position: absolute; left: 1%; top: 0%; height: 85%; width: 97%; display: flex; flex-direction: row; align-items: start; justify-content: start" align="stretch">
+ 
+
+
+
+
+<img src="2_Areas/24_Teaching/ENVN4320_Human_Health_the_Environment/figures/synthetic_chemicals/pfas_molecular_mechanisms.png" alt="" style="object-fit: scale-down">
+
+
+
+
+
+
+<!-- .element: class="fit-image" -->
+
+</div> 
+
+<div class="source" style="position: absolute; left: 1%; top: 87%; height: 3%; width: 93%; display: flex; flex-direction: column; align-items: start; justify-content: end" >
+
+
+<div class="block">
+
+Ingwani, et al. 2026. Preprints. https://doi.org/10.20944/preprints202608.0002.v1
+</div>
+
+
+
+
+</div>
+
+<div class="footer-course" style="position: absolute; left: 0%; top: 85%; height: 5%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+ENVN 4320 Human Health & the Environment
+</div>
+
+
+
+</div> 
+
+<div class="footer-copyrite" style="position: absolute; left: 74%; top: 85%; height: 5%; width: 25%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+ © 2026 Alicia M. Rich, Ph.D.
+ 
+</div>
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 700px; width: 960px; min-height: 700px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="slide-title" style="position: absolute; left: 1%; top: 0%; height: 6%; width: 97%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+Effects of PFAS Exposure: Endocrine Disruption
+</div>
+
+ 
+</div> 
+
+
+<div class="text-row" style="position: absolute; left: 1%; top: 6%; height: 10%; width: 97%; display: flex; flex-direction: column; align-items: start; justify-content: flex-start" align="left">
+
+
+
+
+</div>
+
+<div class="has-light-background stretch-row flex-even" style="background-color: #ffffffBF; padding: 1px 1px 1px 5px; box-sizing: border-box; position: absolute; left: 1%; top: 14%; height: 72%; width: 97%; display: flex; flex-direction: row; align-items: start; justify-content: start" align="stretch">
+
+
+<div class="block">
+
+<img src="2_Areas/24_Teaching/ENVN4320_Human_Health_the_Environment/figures/synthetic_chemicals/Synthetic_Chemicals_Pollutants (19).png" alt="" style="object-fit: scale-down">
+
+</div>
+
+<!-- .element: class="fit-image" -->
+
+
+
+
+
+
+
+
+
+<div class="block">
+
+PFAS mimic or block steroid receptors<!-- .element: class="fragment feature" -->
+
+Disrupt hormone signaling pathways<!-- .element: class="fragment feature" -->
+
+Affect reproductive, thyroid, and metabolic function<!-- .element: class="fragment feature" -->
+
+</div>
+
+
+
+
+
+
+</div> 
+
+<div class="source" style="position: absolute; left: 1%; top: 87%; height: 3%; width: 93%; display: flex; flex-direction: column; align-items: start; justify-content: end" >
+
+
+
+
+</div>
+
+<div class="fragment" style="padding: 1px 20px; box-sizing: border-box; position: absolute; left: 1%; top: 77%; height: 3%; width: 97%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+
+
+
+
+</div>
+
+<div class="footer-course" style="position: absolute; left: 0%; top: 85%; height: 5%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+ENVN 4320 Human Health & the Environment
+</div>
+
+
+
+</div> 
+
+<div class="footer-copyrite" style="position: absolute; left: 74%; top: 85%; height: 5%; width: 25%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+ © 2026 Alicia M. Rich, Ph.D.
+ 
+</div>
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 700px; width: 960px; min-height: 700px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="slide-title" style="position: absolute; left: 1%; top: 0%; height: 6%; width: 97%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+The C8 Health Project: Health Outcomes
+</div>
+
+ 
+</div> 
+
+
+<div class="text-row" style="position: absolute; left: 1%; top: 6%; height: 10%; width: 97%; display: flex; flex-direction: column; align-items: start; justify-content: flex-start" align="left">
+
+
+<div class="block">
+
+Probable Link = “more likely than not that a connection exists between C8 exposure and a particular human disease”
+</div>
+
+
+
+
+</div>
+
+<div class="has-light-background stretch-row flex-even" style="background-color: #ffffffBF; padding: 1px 1px 1px 5px; box-sizing: border-box; position: absolute; left: 1%; top: 14%; height: 72%; width: 97%; display: flex; flex-direction: row; align-items: start; justify-content: start" align="stretch">
+
+
+<div class="block">
+
+<img src="2_Areas/24_Teaching/ENVN4320_Human_Health_the_Environment/figures/synthetic_chemicals/pfas_organs.jpg" alt="" style="object-fit: scale-down">
+
+</div>
+
+<!-- .element: class="fit-image" -->
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="block">
+
+>[!example] Diseases found by the C8 Science Panel to have a probable link with PFOA
+>- &shy;<!-- .element: class="fragment" data-fragment-index="1" -->high cholesterol
+>- &shy;<!-- .element: class="fragment" data-fragment-index="2" -->thyroid disease
+>- &shy;<!-- .element: class="fragment" data-fragment-index="3" -->kidney and testicular cancer
+>- &shy;<!-- .element: class="fragment" data-fragment-index="4" -->pregnancy-induced hypertension
+>- &shy;<!-- .element: class="fragment" data-fragment-index="5" -->ulcerative colitis
+
+</div>
+
+
+
+
+
+
+
+
+</div> 
+
+<div class="source" style="position: absolute; left: 1%; top: 87%; height: 3%; width: 93%; display: flex; flex-direction: column; align-items: start; justify-content: end" >
+
+
+<div class="block">
+
+Frisbee, et. al. 2009. https://doi.org/10.1289/ehp.0800379; Steenland, et. al. 2020. https://doi.org/10.1016/j.envint.2020.106125.; Blake & Fenton. 2020. https://doi.org/10.1016/j.tox.2020.152565.
+</div>
+
+
+
+
+</div>
+
+<div class="fragment" style="padding: 1px 20px; box-sizing: border-box; position: absolute; left: 1%; top: 77%; height: 3%; width: 97%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+
+
+
+
+</div>
+
+<div class="footer-course" style="position: absolute; left: 0%; top: 85%; height: 5%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+ENVN 4320 Human Health & the Environment
+</div>
+
+
+
+</div> 
+
+<div class="footer-copyrite" style="position: absolute; left: 74%; top: 85%; height: 5%; width: 25%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+ © 2026 Alicia M. Rich, Ph.D.
+ 
+</div>
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 700px; width: 960px; min-height: 700px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="slide-title" style="position: absolute; left: 1%; top: 0%; height: 6%; width: 97%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+The C8 Health Project: Health Outcomes
+</div>
+
+ 
+</div> 
+
+
+<div class="text-row" style="position: absolute; left: 1%; top: 6%; height: 10%; width: 97%; display: flex; flex-direction: column; align-items: start; justify-content: flex-start" align="left">
+
+
+<div class="block">
+
+Probable Link = “more likely than not that a connection exists between C8 exposure and a particular human disease”
+</div>
+
+
+
+
+</div>
+
+<div class="has-light-background stretch-row flex-even" style="background-color: #ffffffBF; padding: 1px 1px 1px 5px; box-sizing: border-box; position: absolute; left: 1%; top: 14%; height: 72%; width: 97%; display: flex; flex-direction: row; align-items: start; justify-content: start" align="stretch">
+
+
+<div class="block">
+
+<img src="2_Areas/24_Teaching/ENVN4320_Human_Health_the_Environment/figures/synthetic_chemicals/pfas_outcomes.png" alt="" style="object-fit: scale-down">
+
+</div>
+
+<!-- .element: class="fit-image" -->
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="block">
+
+>[!example] Conclusions updated in 2020 based on additional information
+>- &shy;<!-- .element: class="fragment" data-fragment-index="1" -->Evidence supports an association between PFOA and kidney and testicular cancer.
+>- &shy;<!-- .element: class="fragment" data-fragment-index="2" -->Consistent evidence for a link with cholesterol, but not with heart disease.
+>- &shy;<!-- .element: class="fragment" data-fragment-index="3" -->Suggestive evidence for a link between PFOA and ulcerative colitis.
+>- &shy;<!-- .element: class="fragment" data-fragment-index="4" -->A link with liver and immune function but little link for liver or infectious disease.
+>- &shy;<!-- .element: class="fragment" data-fragment-index="5" -->A possible link with low birthweight may be due to reverse causality or confounding.
+
+</div>
+
+
+
+
+
+
+
+
+</div> 
+
+<div class="source" style="position: absolute; left: 1%; top: 87%; height: 3%; width: 93%; display: flex; flex-direction: column; align-items: start; justify-content: end" >
+
+
+<div class="block">
+
+Frisbee, et. al. 2009. https://doi.org/10.1289/ehp.0800379; Steenland, et. al. 2020. https://doi.org/10.1016/j.envint.2020.106125.; Blake & Fenton. 2020. https://doi.org/10.1016/j.tox.2020.152565.
+</div>
+
+
+
+
+</div>
+
+<div class="fragment" style="padding: 1px 20px; box-sizing: border-box; position: absolute; left: 1%; top: 77%; height: 3%; width: 97%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+
+
+
+
+</div>
+
+<div class="footer-course" style="position: absolute; left: 0%; top: 85%; height: 5%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+ENVN 4320 Human Health & the Environment
+</div>
+
+
+
+</div> 
+
+<div class="footer-copyrite" style="position: absolute; left: 74%; top: 85%; height: 5%; width: 25%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+ © 2026 Alicia M. Rich, Ph.D.
+ 
+</div>
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 700px; width: 960px; min-height: 700px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="slide-title" style="position: absolute; left: 1%; top: 0%; height: 6%; width: 98%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+Known PFAS Contamination Sites (August 2025)
+</div>
+
+ 
+</div> 
+
+<div class="" style="position: absolute; left: 1%; top: 7%; height: 78%; width: 98%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+
+
+<div class="block">
+
+<iframe src="https://experience.arcgis.com/experience/12412ab41b3141598e0bb48523a7c940/" height="550" width="900" title="Known PFAS Contamination Sites (August 2025)"></iframe>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+</div> 
+
+<div class="source" style="position: absolute; left: 1%; top: 82%; height: 3%; width: 98%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+
+
+<div class="block">
+
+https://experience.arcgis.com/experience/12412ab41b3141598e0bb48523a7c940/
+</div>
+
+
+
+</div>
+
+
+
+<div class="footer-course" style="position: absolute; left: 0%; top: 85%; height: 5%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+ENVN 4320 Human Health & the Environment
+</div>
+
+
+
+</div> 
+
+<div class="footer-copyrite" style="position: absolute; left: 74%; top: 85%; height: 5%; width: 25%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+ © 2026 Alicia M. Rich, Ph.D.
+ 
+</div>
+</div></script></section><section data-separator="?
+---?
+" data-separator-vertical="?
+--?
+" data-separator-notes="note:" data-markdown><script type="text/template"><!-- .slide: class="drop" -->
+<div class="" style="position: absolute; left: 0px; top: 0px; height: 700px; width: 960px; min-height: 700px; display: flex; flex-direction: column; align-items: start; justify-content: center" absolute="true">
+
+<div class="slide-title" style="position: absolute; left: 1%; top: 0%; height: 6%; width: 98%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+Video: How “forever chemicals” polluted America’s water
+
+</div>
+
+ 
+</div> 
+
+<div class="" style="position: absolute; left: 1%; top: 7%; height: 85%; width: 98%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+<div class="block">
+
+<iframe src="https://www.youtube.com/embed/sZHuZkUUYM4" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen>
+</iframe>
+
+</div>
+
+
+
+</div> 
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+<div class="footer-course" style="position: absolute; left: 0%; top: 85%; height: 5%; width: 100%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+<div class="block">
+
+ENVN 4320 Human Health & the Environment
+</div>
+
+
+
+</div> 
+
+<div class="footer-copyrite" style="position: absolute; left: 74%; top: 85%; height: 5%; width: 25%; display: flex; flex-direction: column; align-items: start; justify-content: center" >
+ 
+
+ © 2026 Alicia M. Rich, Ph.D.
+ 
+</div>
+</div>
+
+<aside class="notes"><p><strong>Length: 00:12:06</strong></p>
+<p>Why 99% of Americans have these chemicals in their blood.Become a Video Lab member! <a href="http://bit.ly/video-labNorth">http://bit.ly/video-labNorth</a> Carolina’s Cape Fear River is a massive water system. It stretches across the lower</p>
+</aside></script></section></div>
+    </div>
+
+    <script src="dist/reveal.js"></script>
+    <script src="plugin/notes/notes.js"></script>
+    <script src="plugin/markdown/markdown.js"></script>
+    <script src="plugin/obsidian-markdown.js"></script>
+    <script src="plugin/highlight/highlight.js"></script>
+
+    <script src="plugin/zoom/zoom.js"></script>
+    <script src="plugin/math/math.js"></script>
+    <script src="plugin/mermaid/mermaid.js"></script>
+    <script src="plugin/chart/chart.umd.js"></script>
+    <script src="plugin/chart/plugin.js"></script>
+    <script src="plugin/menu/menu.js"></script>
+    <script src="plugin/customcontrols/plugin.js"></script>
+    <script src="plugin/chalkboard/plugin.js"></script>
+    <script src="plugin/reveal-pointer/pointer.js"></script>
+    <script src="plugin/elapsed-time-bar/elapsed-time-bar.js"></script>
+
+
+    <script>
+        function extend() {
+            const target = {};
+            for (let i = 0; i < arguments.length; i++) {
+                const source = arguments[i];
+                for (const key in source) {
+                    if (source.hasOwnProperty(key)) {
+                        target[key] = source[key];
+                    }
+                }
+            }
+            return target;
+        }
+
+        function isLight(color) {
+            // normalize to rgb(a)
+            const optionEl = document.createElement("option");
+            optionEl.style.color = color;
+            const normalizedColor = optionEl.style.color;
+
+            const match = normalizedColor.match(/(\d+), (\d+), (\d+)/);
+            if (!match) return false;
+            const [, c_r, c_g, c_b] = match;
+
+            const brightness = ((c_r * 299) + (c_g * 587) + (c_b * 114)) / 1000;
+            return brightness > 155;
+        }
+
+        const bgColor = getComputedStyle(document.documentElement).getPropertyValue('--r-background-color').trim();
+
+        if (isLight(bgColor)) {
+            document.body.classList.add('has-light-background');
+        } else {
+            document.body.classList.add('has-dark-background');
+        }
+
+        // default options to init reveal.js
+        const defaultOptions = {
+            controls: true,
+            progress: true,
+            history: true,
+            center: true,
+            transition: 'default', // none/fade/slide/convex/concave/zoom
+            plugins: [
+                ObsidianMarkdown,
+                RevealHighlight,
+                RevealZoom,
+                RevealNotes,
+                RevealMath.KaTeX,
+                RevealMermaid,
+                RevealChart,
+                RevealCustomControls,
+                RevealMenu,
+                RevealPointer,
+                RevealChalkboard,
+                ElapsedTimeBar
+            ],
+            allottedTime: "120",
+
+            katex: {
+                local: 'plugin/math/katex',
+                extensions: ["mhchem"],
+            },
+            markdown: {
+                gfm: true,
+            },
+            mermaid: {
+                theme: isLight(bgColor) ? 'default' : 'dark',
+            },
+            customcontrols: {
+                controls: [
+                    {
+                        id: 'toggle-overview',
+                        title: 'Toggle overview (O)',
+                        icon: '<i class="fa fa-th"></i>',
+                        action: 'Reveal.toggleOverview();'
+                    },
+                    {
+                        icon: '<i class="fa fa-pen-square"></i>',
+                        title: 'Toggle chalkboard (B)',
+                        action: 'RevealChalkboard.toggleChalkboard();'
+                    },
+                    {
+                        icon: '<i class="fa fa-pen"></i>',
+                        title: 'Toggle notes canvas (C)',
+                        action: 'RevealChalkboard.toggleNotesCanvas();'
+                    },
+                ]
+            },
+            menu: {
+                loadIcons: false
+            },
+        };
+
+        if ( pageInIframe() ) {
+            defaultOptions.scrollActivationWidth = 5;
+        }
+
+        // options from URL query string
+        const queryOptions = Reveal().getQueryHash() || {};
+
+        const options = extend(defaultOptions, {"controls":true,"progress":true,"slideNumber":false,"center":false,"transition":"slide","transitionSpeed":"normal","width":960,"height":700,"margin":0,"maxScale":4}, queryOptions);
+    </script>
+
+    <script>
+      /**
+       * KaTeX Equation Numbering Note
+       *
+       * KaTeX maintains a global equation counter for \begin{equation} environments.
+       * When navigating between slides, reveal.js math plugin may re-render math, causing
+       * equation numbers to change randomly.
+       *
+       * Note: Regular $$ blocks don't have equation numbers - only \begin{equation} does.
+       *
+       * If you experience issues with equation numbers changing:
+       * Use manual \tag{} commands: \begin{equation}\tag{1} ... \end{equation}
+       */
+
+      Reveal.initialize(options);
+    </script>
+    <!-- created with Slides Extended reveal.html template -->
+</body>
+</html>

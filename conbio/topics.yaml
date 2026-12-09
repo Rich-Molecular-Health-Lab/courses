@@ -139,14 +139,14 @@
   course_prefix: "BIOL"
   course_number: "4120"
   class_days:
-    - "BIOL4120_W16D1"
     - "BIOL4120_W16D2"
   projects:
     - "Conservation Biology Fall 2026"
   background:
     - "Conservation planning and priorities"
   quizzes: null
-  slides: null
+  slides:
+    - "Community & Ecosystem Approaches Slides"
   videos: null
   films: null
   exercises: null
@@ -159,11 +159,10 @@
   created: "2026-08-29"
   datetimeModified: "Saturday 29th August 2026 11:15:01"
   dates:
-    - "2026-12-07T16:00:00"
     - "2026-12-09T16:00:00"
   course_name: "Conservation Biology"
-  class_start: "BIOL4120_W16D1"
-  date_start: "2026-12-07T16:00:00"
+  class_start: "BIOL4120_W16D2"
+  date_start: "2026-12-09T16:00:00"
   week_start: 16
   class_end: "BIOL4120_W16D2"
   date_end: "2026-12-09T16:00:00"
@@ -227,6 +226,8 @@
   video_duration_string: "00:00:00"
   film_duration: 0
   film_duration_string: "00:00:00"
+  lecture_archive:
+    - "community_ecosystem"
 - title: "Ex Situ Conservation"
   unit:
     - "Approaches to Conservation"
@@ -835,8 +836,7 @@
     - "26f"
   course_prefix: "BIOL"
   course_number: "4120"
-  class_days:
-    - "BIOL4120_W16D1"
+  class_days: null
   projects:
     - "Conservation Biology Fall 2026"
   background: null
@@ -850,14 +850,14 @@
   created: "2026-08-29"
   datetimeModified: "Saturday 29th August 2026 11:15:01"
   dates:
-    - "2026-12-07T16:00:00"
+    []
   course_name: "Conservation Biology"
-  class_start: "BIOL4120_W16D1"
-  date_start: "2026-12-07T16:00:00"
-  week_start: 16
-  class_end: "BIOL4120_W16D1"
-  date_end: "2026-12-07T16:00:00"
-  week_end: 16
+  class_start: null
+  date_start: null
+  week_start: null
+  class_end: null
+  date_end: null
+  week_end: null
   background_possible:
     - "Ch 15 Landscape-Scale Conservation"
     - "Conservation in human‐modified landscapes"
@@ -904,6 +904,7 @@
   video_duration_string: "00:00:00"
   film_duration: 0
   film_duration_string: "00:00:00"
+  skip: true
 - title: "No Class - Dr. Rich Appointment"
   unit:
     - "Breaks BIOL4120"
@@ -1048,6 +1049,7 @@
   class_days:
     - "BIOL4120_W15D1"
     - "BIOL4120_W15D2"
+    - "BIOL4120_W16D1"
   projects:
     - "Conservation Biology Fall 2026"
   background:
@@ -1072,13 +1074,14 @@
   dates:
     - "2026-11-30T16:00:00"
     - "2026-12-02T16:00:00"
+    - "2026-12-07T16:00:00"
   course_name: "Conservation Biology"
   class_start: "BIOL4120_W15D1"
   date_start: "2026-11-30T16:00:00"
   week_start: 15
-  class_end: "BIOL4120_W15D2"
-  date_end: "2026-12-02T16:00:00"
-  week_end: 15
+  class_end: "BIOL4120_W16D1"
+  date_end: "2026-12-07T16:00:00"
+  week_end: 16
   background_possible:
     - "Ch 10 Overexploitation"
     - "Overharvesting"

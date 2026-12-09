@@ -1,6 +1,6 @@
 date-modified: today
 date-format: "ddd MMM D, YYYY"
-subtitle: "Assigned Textbook Reading"
+subtitle: "Assignment Due"
 format:
   html:
     toc: false

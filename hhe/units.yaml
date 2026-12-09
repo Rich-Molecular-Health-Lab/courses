@@ -447,11 +447,9 @@
   created: "2026-08-29"
   datetimeModified: "Saturday 29th August 2026 11:40:47"
   class_days:
-    - "ENVN4320_W15D2"
-    - "ENVN4320_W16D1"
+    []
   dates:
-    - "2026-12-03T16:00:00"
-    - "2026-12-08T16:00:00"
+    []
   content:
     []
   background:
@@ -468,12 +466,12 @@
   course_name: "Human Health & the Environment"
   videos:
     []
-  class_start: "ENVN4320_W15D2"
-  date_start: "2026-12-03T16:00:00"
-  week_start: 15
-  class_end: "ENVN4320_W16D1"
-  date_end: "2026-12-08T16:00:00"
-  week_end: 16
+  class_start: null
+  date_start: null
+  week_start: null
+  class_end: null
+  date_end: null
+  week_end: null
   title: "Pathogens"
 - unit:
     - "Review Days ENVN4320"
@@ -528,9 +526,10 @@
     - "Biotoxins & Microbes"
     - "Heavy Metals"
     - "Lead Azide Detonation"
-    - "PFAS"
     - "Radiation"
     - "Synthetic Chemicals & Pollutants"
+    - "Synthetic Chemicals & Pollutants - Iowa Cancer Rates"
+    - "Synthetic Chemicals & Pollutants - PFAS"
     - "Toxicology"
   exams:
     - "Final Exam ENVN4320"
@@ -557,6 +556,8 @@
     - "ENVN4320_W13D2"
     - "ENVN4320_W14D1"
     - "ENVN4320_W15D1"
+    - "ENVN4320_W15D2"
+    - "ENVN4320_W16D1"
   dates:
     - "2026-10-29T16:00:00"
     - "2026-11-05T16:00:00"
@@ -564,14 +565,18 @@
     - "2026-11-19T16:00:00"
     - "2026-11-24T16:00:00"
     - "2026-12-01T16:00:00"
+    - "2026-12-03T16:00:00"
+    - "2026-12-08T16:00:00"
   content:
-    - "Intro to Toxicology"
-    - "Synthetic Chemicals & Pollutants Slides"
+    - "Iowa's Cancer Problem"
     - "Cancer is falling nationwide_ Except in Iowa_"
-    - "How PFAS harm our health — and why they’re everywhere"
-    - "Why decades-old, toxic PFAS foam is still contaminating northern Michigan waterways"
     - "As cancer rates fall nationally, Iowa sees a troubling rise in diagnoses"
     - "Iowa’s Cancer Rate Is Skyrocketing. Our Tests Prove Why"
+    - "PFAS Slides"
+    - "How PFAS harm our health — and why they’re everywhere"
+    - "Why decades-old, toxic PFAS foam is still contaminating northern Michigan waterways"
+    - "How “forever chemicals” polluted America’s water"
+    - "Intro to Toxicology"
     - "Heavy Metals Slides"
     - "Hundreds of toxic sites await cleanup under Superfund program"
     - "Living in Omaha's Lead superfund site"
@@ -586,16 +591,18 @@
     - "Lead Poisoning - Heavy Metal Episode"
     - "Investigation finds toxic levels of lead in Nebraska yards, despite expensive cleanup effort"
   slides:
+    - "Iowa's Cancer Problem"
+    - "PFAS Slides"
     - "Intro to Toxicology"
-    - "Synthetic Chemicals & Pollutants Slides"
     - "Heavy Metals Slides"
   course_name: "Human Health & the Environment"
   videos:
     - "Cancer is falling nationwide_ Except in Iowa_"
-    - "How PFAS harm our health — and why they’re everywhere"
-    - "Why decades-old, toxic PFAS foam is still contaminating northern Michigan waterways"
     - "As cancer rates fall nationally, Iowa sees a troubling rise in diagnoses"
     - "Iowa’s Cancer Rate Is Skyrocketing. Our Tests Prove Why"
+    - "How PFAS harm our health — and why they’re everywhere"
+    - "Why decades-old, toxic PFAS foam is still contaminating northern Michigan waterways"
+    - "How “forever chemicals” polluted America’s water"
     - "Hundreds of toxic sites await cleanup under Superfund program"
     - "Living in Omaha's Lead superfund site"
     - "Lead remediation underway at five Omaha Public Schools"
@@ -606,7 +613,7 @@
   class_start: "ENVN4320_W10D2"
   date_start: "2026-10-29T16:00:00"
   week_start: 10
-  class_end: "ENVN4320_W15D1"
-  date_end: "2026-12-01T16:00:00"
-  week_end: 15
+  class_end: "ENVN4320_W16D1"
+  date_end: "2026-12-08T16:00:00"
+  week_end: 16
   title: "Toxins"

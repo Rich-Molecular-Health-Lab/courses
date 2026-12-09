@@ -33,12 +33,13 @@
   published: "2025-09-20T00:00:00.000Z"
   released: "2025-09-20"
   year: 2025
-  assigned: false
+  assigned: true
   themes_possible:
     - "Threats to Biodiversity"
   class_days:
     - "BIOL4120_W15D1"
     - "BIOL4120_W15D2"
+    - "BIOL4120_W16D1"
   topics:
     - "Overexploitation"
   themes:
@@ -46,12 +47,13 @@
   dates:
     - "2026-11-30T16:00:00"
     - "2026-12-02T16:00:00"
+    - "2026-12-07T16:00:00"
   class_start: "BIOL4120_W15D1"
   date_start: "2026-11-30T16:00:00"
   week_start: 15
-  class_end: "BIOL4120_W15D2"
-  date_end: "2026-12-02T16:00:00"
-  week_end: 15
+  class_end: "BIOL4120_W16D1"
+  date_end: "2026-12-07T16:00:00"
+  week_end: 16
   course_name: "Conservation Biology"
   profile: "film"
   attachments:

@@ -306,12 +306,20 @@ W15:
 W16:
   D1:
     date: "2026-12-07"
+    themes: "Threats to Biodiversity"
+    topics:
+      - title: "Overexploitation"
+        path: "topics/Overexploitation.qmd"
+    slides:
+      - "slides/Overexploitation Slides/index.html"
+  D2:
+    date: "2026-12-09"
     themes: "Approaches to Conservation"
     topics:
       - title: "Community & Ecosystem Approaches"
         path: "topics/Community & Ecosystem Approaches.qmd"
-      - title: "Landscape-Scale Approaches"
-        path: "topics/Landscape-Scale Approaches.qmd"
+    slides:
+      - "slides/Community & Ecosystem Approaches Slides/index.html"
     background:
       - title: "Conservation planning and priorities"
         type: "textbook"
@@ -319,12 +327,6 @@ W16:
         path_external: "https://conbio.org/publications/free-textbook/"
         chapter: 11
         duration_string: "20 pages"
-  D2:
-    date: "2026-12-09"
-    themes: "Approaches to Conservation"
-    topics:
-      - title: "Community & Ecosystem Approaches"
-        path: "topics/Community & Ecosystem Approaches.qmd"
     case_convo:
       - number: 8
         topic: "Landscape-Scale Approaches"
